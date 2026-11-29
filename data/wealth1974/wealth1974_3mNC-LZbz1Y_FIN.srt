@@ -1,0 +1,25 @@
+[METADATA]
+Source: wealth1974_3mNC-LZbz1Y_youtube-transcript-auto
+Language: en
+---
+(00:00.300) Even Chairman Gou mentioned that China
+(00:02.374) is growing stronger, but why is this
+(00:04.342) happening? The process of US-China
+(00:06.067) competition has actually allowed both
+(00:07.799) the US and China to see each other's
+(00:09.485) weaknesses. In the past, the US was
+(00:11.357) better at basic science, including
+(00:13.209) technologies like algorithm science,
+(00:15.167) while China was better at applications,
+(00:17.284) such as robotics and electric vehicles.
+(00:19.448) In the past, perhaps because it was an
+(00:21.099) era of globalization, the two sides
+(00:22.623) cooperated, with the US developing
+(00:24.105) technology for China to turn into
+(00:25.545) applications, but under US-China
+(00:26.942) competition, this is unlikely to happen
+(00:28.635) again. Since China realized its key
+(00:30.295) technologies rely too much on the West,
+(00:32.095) it is clear that China must develop its
+(00:33.895) own ecosystem for AI basic science and
+(00:35.650) applications.

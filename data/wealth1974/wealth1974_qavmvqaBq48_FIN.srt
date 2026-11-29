@@ -1,0 +1,24 @@
+[METADATA]
+Source: wealth1974_qavmvqaBq48_youtube-transcript-auto
+Language: en
+---
+(00:00.100) For AI, there are 120 data centers that
+(00:02.228) need to be built by 2028, with another
+(00:04.303) 460 currently in the planning stage.
+(00:06.319) Even if we consider a more pessimistic
+(00:08.229) scenario—where a new Congress or new
+(00:10.139) governors might implement a more
+(00:11.755) stringent review process—the chairman
+(00:13.714) believes that any new policies would be
+(00:15.673) counterproductive. For instance, if
+(00:17.523) regulations on power plants or
+(00:19.105) environmental assessments were to slow
+(00:21.097) down the overall deployment or
+(00:22.680) construction speed, even if I were to
+(00:24.620) cancel my orders for the 460 centers, AI
+(00:26.714) ultimately remains a crucial pillar of
+(00:28.705) the US-China competition. If the US were
+(00:30.818) to suddenly hit the brakes while China
+(00:32.731) continues to push forward, would the US
+(00:34.695) really be willing to settle for second
+(00:36.609) place in AI? That is impossible.
