@@ -40,6 +40,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/07DUA7Hqw54/maxresdefault.jpg"/>
       <media:community><media:statistics views="1087"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_07DUA7Hqw54.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>台股融資大洗盤，年底作帳行情可期？產業隊長看好ASIC、散熱、CCL｜張捷、佑佑｜理財佑佑班</title>
