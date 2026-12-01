@@ -198,6 +198,14 @@ def run_policy(source: dict, policy: dict, override: str) -> None:
 
     video_list_path = None
     if api_entries is not None:
+        # list_uploads() returns every entry back to the cursor/date_after cutoff, which
+        # can be dozens of videos — unlike the yt-dlp fallback path below, nothing here
+        # applied `limit`/INCREMENTAL_FETCH_LIMIT before this fix, so once the API path's
+        # policy["channel_url"] KeyError was fixed (making this path actually run), every
+        # run processed the whole backlog in one shot instead of 8/channel, blowing the
+        # 60-minute step timeout (confirmed in run 46636785562: fubonsec alone silently
+        # exceeded it with 36 unfiltered candidates).
+        api_entries = api_entries[:limit]
         video_list = tempfile.NamedTemporaryFile(
             mode="w", encoding="utf-8", suffix=".json", prefix="youtube-uploads-", delete=False
         )
