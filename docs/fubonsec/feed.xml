@@ -59,6 +59,7 @@ LINE 搜尋：富邦FUBON
       <media:thumbnail url="https://i.ytimg.com/vi_webp/q5d4vIAdOiQ/maxresdefault.webp"/>
       <media:community><media:statistics views="2808"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/fubonsec/transcripts/fubonsec_q5d4vIAdOiQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>上萬顆GPU如何一起運算？看懂AI資料中心的光通訊需求｜復華投信洪詩婷專訪</title>
