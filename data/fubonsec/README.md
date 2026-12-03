@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [50兆蒸發後， AI基本面變了嗎？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 100 感謝富邦說趨勢好朋友的陪伴](fubonsec_9II8T1wh1ks_keyframes.md) | 2026-11-27 |
 | [等跌深才買反而少賺?破解逢低加碼迷思與資產配置｜周冠男專訪 EP1](fubonsec_6hvj7CioqMQ_keyframes.md) | 2026-11-18 |
 | [美股還會跌嗎？VIX恐慌指數飆升到底透露什麼訊號？｜富邦Global Sight 美股小教室](fubonsec_Adc2r2EgXkM_keyframes.md) | 2026-11-06 |
 | [五萬點逆風局，誰是礦坑裡的金絲雀?｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 98](fubonsec_di631vSTgaY_keyframes.md) | 2026-11-04 |
@@ -57,14 +58,16 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [升息、通膨與戰爭利空落地後，台股行情如何規劃｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 88](fubonsec_8aaeq32zRXU_keyframes.md) | 2026-06-22 |
-| [2026紅包行情來了！光哥教你掌握台股春節後走勢｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 70](fubonsec_8EFaaEO5N9Q_keyframes.md) | 2026-02-13 |
-| [ESG到底是救命符還是行銷騙局？教授教你分辨真永續與假漂綠｜陳嬿如教授Q&A 第8集](fubonsec_8K-ghYZAyVI_keyframes.md) | 2025-12-10 |
-| [從利空到契機，台股第三季行情全面解析｜富邦投顧 陳奕光 董事長《富邦說趨勢》EP53](fubonsec_7auOIu46w58_keyframes.md) | 2025-06-18 |
-| [聰明買，不被市場吃豆腐 \| 新一代API x XQ的化學反應(3-2) \| Python自動下單 \| 新一代API \| XQ程式交易](fubonsec_8UVcMXu1Vas_keyframes.md) | 2024-12-11 |
-| [Python自動換股小幫手 \| 自組ETF \| 新一代API x XQ的化學反應(三) \| 新一代API \| XQ程式交易](fubonsec_7nARkp7ZESI_keyframes.md) | 2024-08-14 |
-| [下單美日股 週週抽mo幣！還有20萬大獎等著你！( 即日起至2024/9/28日止 )](fubonsec_8G4MxXVaUbE_keyframes.md) | 2024-07-31 |
-| [富邦證券不限用途期間限定優惠利率！說走就走、輕鬆圓夢！](fubonsec_8bQR_YxYqS4_keyframes.md) | 2024-03-11 |
-| [e01教學#4 \| 怎麼在e01下單股票呢?](fubonsec_7eqNSYEbea0_keyframes.md) | 2023-01-11 |
-| [熊市生存指南 債券、防禦型股票、融券放空 三招在跌勢中持盈保泰 I 富邦學Bar EP10 #債券 #升息 #資產配置](fubonsec_8CNYGAjPqV4_keyframes.md) | 2022-11-23 |
-| [五月報稅，我可以少繳點稅嗎？I 富邦說趨勢](fubonsec_8RgGuIcT9I4_keyframes.md) | 2021-05-26 |
+| [財報不是只用來看 會計師教你判斷目標價｜張明輝專訪 第4集](fubonsec_8zpF3sBW9uE_keyframes.md) | 2026-07-29 |
+| [看懂CapEx資本支出 抓住下個快速成長股 \| 富邦Global Sight EP8](fubonsec_GO8wep_hZrw_keyframes.md) | 2026-07-24 |
+| [真正拉開差距的不是選股　費用與紀律才是關鍵｜周岐原專訪 第2集](fubonsec_9PquLHxxesI_keyframes.md) | 2026-07-15 |
+| [富邦證券水鳥護生行動](fubonsec_9iaTrHsCKBQ_keyframes.md) | 2026-07-07 |
+| [主動式ETF為何爆發 AI行情下的關鍵風險解析｜羅際夫專訪 第2集](fubonsec_DxlJc9c9Tq0_keyframes.md) | 2026-07-01 |
+| [直擊Computex：  AI不只在雲端，真正的商機正在這裡!｜富邦投顧 劉立中 協理《富邦說趨勢》 EP 85](fubonsec_HfLoBFWRyfc_keyframes.md) | 2026-06-08 |
+| [港股正在回溫！資金為何重新進場？  \| 富邦Global Sight EP6 王捷民 資深協理](fubonsec_CbchREkC0lg_keyframes.md) | 2026-06-03 |
+| [殖利率上升為什麼會跌？海外債關鍵邏輯一次搞懂｜富邦證券 温德威 協理《富邦說趨勢》 EP 81](fubonsec_KJsIBu7Le84_keyframes.md) | 2026-05-22 |
+| [AI霸權正在移轉？從 GPU 到 CPU 的關鍵轉折｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 77](fubonsec_9bA_TFVHhyI_keyframes.md) | 2026-04-27 |
+| [AI快速成長 但真的開始賺錢了嗎？ \| 張錫專訪 第2集](fubonsec_CBjHi-8YaUM_keyframes.md) | 2026-03-25 |
+| [從日常生活發現投資機會？財女珍妮教你食衣住行選股策略\|財女珍妮專訪 第3集 @jcinsight財女珍妮](fubonsec_92WOcYEReGo_keyframes.md) | 2026-01-02 |
+| [選股太困難？「財報模範生」看分數超簡單！富邦Online](fubonsec_8eOduuTTgr0_keyframes.md) | 2023-10-04 |
+| [e01教學#6 \| 怎麼在e01查看委託紀錄呢?](fubonsec_KryoChl9sOc_keyframes.md) | 2023-01-11 |
