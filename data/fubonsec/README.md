@@ -27,8 +27,13 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [富邦證券突破 50 萬訂閱！投資 Q&A](fubonsec_TxAC4sh8V8s_keyframes.md) | 2026-12-03 |
+| [雙展看AI趨勢：六大受惠產業出列｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP101 eT富攻略](fubonsec_ZnDHMO-T0ps_keyframes.md) | 2026-12-03 |
+| [上萬顆GPU如何一起運算？看懂AI資料中心的光通訊需求｜復華投信洪詩婷專訪](fubonsec_MvIc6EVn8fg_keyframes.md) | 2026-11-30 |
 | [50兆蒸發後， AI基本面變了嗎？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 100 感謝富邦說趨勢好朋友的陪伴](fubonsec_9II8T1wh1ks_keyframes.md) | 2026-11-27 |
+| [高股息、主動式ETF、正二怎麼看？解析ETF投資五大迷思｜周冠男專訪 EP2](fubonsec_h3T83DLWRgY_keyframes.md) | 2026-11-20 |
 | [等跌深才買反而少賺?破解逢低加碼迷思與資產配置｜周冠男專訪 EP1](fubonsec_6hvj7CioqMQ_keyframes.md) | 2026-11-18 |
+| [一朝紅轉藍，誰是贏家？  民主黨上台後的產業與台股新變局｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 99](fubonsec_djOqiWstlTY_keyframes.md) | 2026-11-13 |
 | [美股還會跌嗎？VIX恐慌指數飆升到底透露什麼訊號？｜富邦Global Sight 美股小教室](fubonsec_Adc2r2EgXkM_keyframes.md) | 2026-11-06 |
 | [五萬點逆風局，誰是礦坑裡的金絲雀?｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 98](fubonsec_di631vSTgaY_keyframes.md) | 2026-11-04 |
 | [台灣塑化產業的華麗轉身：供應鏈高值化帶來的新契機｜富邦投顧 劉立中協理《富邦說趨勢》 EP 97](fubonsec_ZMV46WNrj5s_keyframes.md) | 2026-10-28 |
@@ -58,16 +63,10 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [財報不是只用來看 會計師教你判斷目標價｜張明輝專訪 第4集](fubonsec_8zpF3sBW9uE_keyframes.md) | 2026-07-29 |
-| [看懂CapEx資本支出 抓住下個快速成長股 \| 富邦Global Sight EP8](fubonsec_GO8wep_hZrw_keyframes.md) | 2026-07-24 |
-| [真正拉開差距的不是選股　費用與紀律才是關鍵｜周岐原專訪 第2集](fubonsec_9PquLHxxesI_keyframes.md) | 2026-07-15 |
-| [富邦證券水鳥護生行動](fubonsec_9iaTrHsCKBQ_keyframes.md) | 2026-07-07 |
-| [主動式ETF為何爆發 AI行情下的關鍵風險解析｜羅際夫專訪 第2集](fubonsec_DxlJc9c9Tq0_keyframes.md) | 2026-07-01 |
-| [直擊Computex：  AI不只在雲端，真正的商機正在這裡!｜富邦投顧 劉立中 協理《富邦說趨勢》 EP 85](fubonsec_HfLoBFWRyfc_keyframes.md) | 2026-06-08 |
-| [港股正在回溫！資金為何重新進場？  \| 富邦Global Sight EP6 王捷民 資深協理](fubonsec_CbchREkC0lg_keyframes.md) | 2026-06-03 |
-| [殖利率上升為什麼會跌？海外債關鍵邏輯一次搞懂｜富邦證券 温德威 協理《富邦說趨勢》 EP 81](fubonsec_KJsIBu7Le84_keyframes.md) | 2026-05-22 |
-| [AI霸權正在移轉？從 GPU 到 CPU 的關鍵轉折｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 77](fubonsec_9bA_TFVHhyI_keyframes.md) | 2026-04-27 |
-| [AI快速成長 但真的開始賺錢了嗎？ \| 張錫專訪 第2集](fubonsec_CBjHi-8YaUM_keyframes.md) | 2026-03-25 |
-| [從日常生活發現投資機會？財女珍妮教你食衣住行選股策略\|財女珍妮專訪 第3集 @jcinsight財女珍妮](fubonsec_92WOcYEReGo_keyframes.md) | 2026-01-02 |
-| [選股太困難？「財報模範生」看分數超簡單！富邦Online](fubonsec_8eOduuTTgr0_keyframes.md) | 2023-10-04 |
-| [e01教學#6 \| 怎麼在e01查看委託紀錄呢?](fubonsec_KryoChl9sOc_keyframes.md) | 2023-01-11 |
+| [同樣是IC設計為何差很大？一個觀念看懂財報差異｜張明輝專訪 第2集](fubonsec_QARtGjnhz0s_keyframes.md) | 2026-07-10 |
+| [巴菲特帶路 外資回流日股的3個原因｜富邦Global Sight EP7 王捷民 資深協理](fubonsec_P6C1HNP_tS8_keyframes.md) | 2026-07-03 |
+| [AI PRO 操作攻略   《預收款券》](fubonsec_TolpQfRrm54_keyframes.md) | 2026-06-01 |
+| [AI時代的程式交易-實戰階段1](fubonsec_VCV974MQkHs_keyframes.md) | 2026-05-19 |
+| [CPO產業加速成形：晶片到晶片傳輸的關鍵變革｜《富邦說趨勢》 EP 78](fubonsec__yeaQJkPYcU_keyframes.md) | 2026-04-29 |
+| [成長放緩下的新亮點 資金為何重新看好德國？ \| 富邦Global Sight EP3](fubonsec_PgsNcz3E0kg_keyframes.md) | 2026-04-08 |
+| [你買的是一籃子股票 還是一檔權值股？市值型ETF還能分散風險嗎?｜股添樂專訪 第3集](fubonsec_RWpblleS_Pc_keyframes.md) | 2026-04-03 |

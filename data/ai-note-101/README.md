@@ -17,7 +17,9 @@
 | [KAIST 腦科學家 Jaeseung Jeong 說，稅務師榜首靠 AI 考滿分，證明排名考試的第一名現在是 ChatGPT、Gemini、Claude #Shorts](ai-note-101_-hwhBDzXLTs_keyframes.md) | 2026-12-03 |
 | [OpenAI 一次丟出 722 篇 AI 數學成果，英國數學科學院院長 Alison Etheridge 說是公關噱頭，等於叫數學家當僕人收拾 #Shorts](ai-note-101_5p_XUZiaVgE_keyframes.md) | 2026-12-03 |
 | [馬斯克說，美國宣布的晶圓廠全蓋好也只有亞洲一成，台灣那一帶的地緣風險哪天成真，美國可能幾乎沒晶片 #Shorts](ai-note-101_Ak33q5_Z6VY_keyframes.md) | 2026-12-03 |
+| [輝達執行長黃仁勳在美國參議院宣誓作證：議員問他相不相信晶片正被偷運，他說很遺憾，他相信，漏洞出在一路轉手和雲端出租 【AI 大人說】](ai-note-101_Cbz-lrgZ5es_keyframes.md) | 2026-12-03 |
 | [前白宮 AI 主管 David Sacks 說，Anthropic 遊說的監管門檻只有現在前沿的 1%，負擔全落在新創 #Shorts](ai-note-101_OaTnwdsFi-Y_keyframes.md) | 2026-12-03 |
+| [輝達執行長黃仁勳在美國參議院說，中國公司遠端使用新加坡的晶片，跟真的拿到手基本上沒有差別 #Shorts](ai-note-101_YAYFqdiidJY_keyframes.md) | 2026-12-03 |
 | [菲爾茲獎得主陶哲軒在美國國會說，數學的新瓶頸不是解題，是看懂 AI 給的答案 #Shorts](ai-note-101_dM0YQsRunAg_keyframes.md) | 2026-12-03 |
 | [Windows 95 首席架構師中島聰說，今年 2 月他被 AI 超過，自己寫程式已經沒有意義 #Shorts](ai-note-101_fxR7y6ZIh74_keyframes.md) | 2026-12-03 |
 | [Windows 95 首席架構師中島聰：在美國，覺得有 AI 就不需要設計師的工程師直接離職自己開公司，最強的人先走，大企業叫每個人都用 AI，只快兩三成 【AI 大人說】](ai-note-101_hO0U7gGu85A_keyframes.md) | 2026-12-03 |
