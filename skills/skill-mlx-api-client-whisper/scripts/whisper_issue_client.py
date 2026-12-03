@@ -184,9 +184,17 @@ class WhisperIssueClient:
             page += 1
         return issues_by_title
 
-    def open_fin_request(self, stem: str, audio_url: str, task_type: str = "generate_fin_srt", stock_id: str | None = None) -> dict | None:
+    def open_fin_request(
+        self,
+        stem: str,
+        audio_url: str,
+        task_type: str = "generate_fin_srt",
+        stock_id: str | None = None,
+        open_issues: dict[str, dict] | None = None,
+    ) -> dict | None:
         """Open a generate-FIN issue for `stem` if one isn't already open. Idempotent."""
-        open_issues = self.list_open_issues()
+        if open_issues is None:
+            open_issues = self.list_open_issues()
         title = self.issue_title(stem)
         if title in open_issues:
             return None
@@ -206,18 +214,21 @@ class WhisperIssueClient:
             f"/repos/{self.target_repo}/issues/{new_issue['number']}/labels",
             {"labels": self.labels},
         )
+        open_issues[title] = new_issue
         return new_issue
 
     def check_fin_status(self, stem: str) -> bool:
         """True if FIN.srt for `stem` already exists locally in this (source) repo."""
         return (self.repo_root / self.fin_path_for(stem)).exists()
 
-    def close_if_done(self, stem: str) -> bool:
+    def close_if_done(self, stem: str, open_issues: dict[str, dict] | None = None) -> bool:
         """If FIN.srt exists locally and a matching open issue exists, comment + close it."""
         if not self.check_fin_status(stem):
             return False
-        open_issues = self.list_open_issues()
-        issue = open_issues.get(self.issue_title(stem))
+        if open_issues is None:
+            open_issues = self.list_open_issues()
+        title = self.issue_title(stem)
+        issue = open_issues.get(title)
         if not issue:
             return False
         fin_path = self.fin_path_for(stem)
@@ -227,6 +238,7 @@ class WhisperIssueClient:
             {"body": f"Fixed: `{self.source_repo}` now contains `{fin_path}` for `{stem}`."},
         )
         self.client.request("PATCH", f"/repos/{self.target_repo}/issues/{issue['number']}", {"state": "closed"})
+        open_issues.pop(title, None)
         return True
 
     def sync_manifest(self, manifest_path: str | Path) -> dict[str, int]:
@@ -239,14 +251,15 @@ class WhisperIssueClient:
         """
         manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
         self.ensure_labels()
+        open_issues = self.list_open_issues()
         created = closed = skipped = 0
         for stem, audio_url in sorted(manifest.items()):
             try:
                 if self.check_fin_status(stem):
-                    if self.close_if_done(stem):
+                    if self.close_if_done(stem, open_issues=open_issues):
                         closed += 1
                     continue
-                if self.open_fin_request(stem, audio_url) is None:
+                if self.open_fin_request(stem, audio_url, open_issues=open_issues) is None:
                     skipped += 1
                 else:
                     created += 1
