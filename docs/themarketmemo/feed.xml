@@ -148,6 +148,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi_webp/R_9MRo1QQ80/maxresdefault.webp"/>
       <media:community><media:statistics views="41951"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_R_9MRo1QQ80.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>靠信仰做投資，能不能實現財富自由？</title>
@@ -214,6 +215,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi_webp/NprSekVQ-aQ/maxresdefault.webp"/>
       <media:community><media:statistics views="75343"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_NprSekVQ-aQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後</title>

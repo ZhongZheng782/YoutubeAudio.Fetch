@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [等跌深才買反而少賺?破解逢低加碼迷思與資產配置｜周冠男專訪 EP1](fubonsec_6hvj7CioqMQ_keyframes.md) | 2026-11-18 |
 | [美股還會跌嗎？VIX恐慌指數飆升到底透露什麼訊號？｜富邦Global Sight 美股小教室](fubonsec_Adc2r2EgXkM_keyframes.md) | 2026-11-06 |
 | [五萬點逆風局，誰是礦坑裡的金絲雀?｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 98](fubonsec_di631vSTgaY_keyframes.md) | 2026-11-04 |
 | [台灣塑化產業的華麗轉身：供應鏈高值化帶來的新契機｜富邦投顧 劉立中協理《富邦說趨勢》 EP 97](fubonsec_ZMV46WNrj5s_keyframes.md) | 2026-10-28 |
@@ -56,13 +57,14 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [海外股票賠錢能抵稅嗎？報稅關鍵一次說清楚｜輕鬆投資必知指南《富邦學Bar》EP51](fubonsec_56fvnsNjSKk_keyframes.md) | 2026-05-01 |
-| [AI PRO 操作攻略   《量化積木篇》](fubonsec_3bosqgeN9gE_keyframes.md) | 2026-01-22 |
-| [AI PRO 操作攻略   《切換帳務模式篇》](fubonsec_3g1YQT4oooA_keyframes.md) | 2026-01-22 |
-| [AI PRO 操作攻略   《股利專區篇》](fubonsec_44FAr_vR-1Y_keyframes.md) | 2026-01-22 |
-| [AI泡沫吹起？2026投資新週期來了！富邦投顧董事長教你抓住機會｜富邦說趨勢特別篇 財經趨勢論壇精華 上集](fubonsec_3lKZwaHuwjA_keyframes.md) | 2025-12-17 |
-| [Python自動下單小幫手 \| 新一代API](fubonsec_38SKGTOty30_keyframes.md) | 2024-05-30 |
-| [減資是什麼？現金減資影響股價的秘密 \| 輕鬆投資必知指南《富邦學Bar》EP24](fubonsec_3y1cWLNgzT0_keyframes.md) | 2023-10-25 |
-| [基本面怎麼看 本益比、股價淨值比、殖利率 三指標看合理股價、找到潛力股 I 富邦學Bar EP12](fubonsec_4UZXGVn4AhM_keyframes.md) | 2022-12-15 |
-| [各大廠佈局電動車 汽車感應器商機在哪? I 富邦說趨勢 EP6](fubonsec_3Oc207gUyjg_keyframes.md) | 2021-12-29 |
-| [智慧型手機感測元件概況與商機 I 富邦說趨勢](fubonsec_4vHn6DT1QGM_keyframes.md) | 2020-11-30 |
+| [AI PRO 操作攻略   《條件下單篇》](fubonsec_6c4wO9ODYGY_keyframes.md) | 2026-01-28 |
+| [AI PRO 操作攻略   《查看行情篇》](fubonsec_5tBiwSeOjtg_keyframes.md) | 2026-01-22 |
+| [富邦證券AI PRO 亮點功能《AI助理篇》](fubonsec_6_BkYoHeBJQ_keyframes.md) | 2025-12-01 |
+| [期貨交易實戰指南：從開戶到下單全攻略！｜輕鬆投資必知指南 EP43 Ft.@fubonfutures ​](fubonsec_5uNa0Hkw8Yk_keyframes.md) | 2025-05-07 |
+| [2025股票出借 重要行事曆！股東會、除權息、報稅時間軸！｜輕鬆投資必知指南 EP41](fubonsec_6on_jD84L0I_keyframes.md) | 2025-04-09 |
+| [回覆觀眾 01.「股市長期向上」五大問題！《投資偏誤OUT!》特別篇 政大商學院 周冠男 教授](fubonsec_5DLUKj71yBA_keyframes.md) | 2025-03-12 |
+| [如何用 AI 提升效率？以及隱者的「人生觀」分享！股市隱者 專訪 第4集  @hermittaiwan ​](fubonsec_7RcSy9t5Mak_keyframes.md) | 2025-03-05 |
+| [強化X避坑X搶漲停 \| 新一代API x XQ的化學反應(1-1) \| Python GUI \| 新一代API \| XQ程式交易](fubonsec_5Z1nwm6S1ws_keyframes.md) | 2024-08-28 |
+| [股票獲利大解析！股利、做多、放空、當沖、常見問題｜股票入門四部曲 第4集｜ 輕鬆投資必知指南《富邦學Bar》EP31](fubonsec_6o8_pgtoeB0_keyframes.md) | 2024-04-10 |
+| [『資安產業探討』AI時代來臨、資安將如何發展？相關產業及概念股懶人包！｜進階產業趨勢《富邦說趨勢》EP27](fubonsec_6jNyanKcLs4_keyframes.md) | 2023-11-22 |
+| [蒐集資訊太麻煩？「股票健診」一秒就看完！富邦Online](fubonsec_5RVfOlyCVP0_keyframes.md) | 2023-10-04 |
