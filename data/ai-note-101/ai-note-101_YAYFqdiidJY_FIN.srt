@@ -1,0 +1,35 @@
+[METADATA]
+Source: ai-note-101_YAYFqdiidJY_youtube-transcript-auto
+Language: en
+---
+(00:14.160) So, let's talk about the remote access.
+(00:16.480) Um, if a Chinese company can remotely
+(00:18.880) access advanced NVIDIA chips located in,
+(00:22.160) you know, Singapore, is there something
+(00:24.480) is there a meaningful difference in AI
+(00:26.800) capabilities that can develop compared
+(00:29.439) to physically possessing those chips?
+(00:31.439) >> There's largely no no difference. Remote
+(00:33.840) access is not a loophole of the last
+(00:36.399) policy. It's a feature of the last
+(00:38.160) policy. And so that's simply the last
+(00:40.480) policy and we complied with a full
+(00:42.160) >> Do you think that it should change?
+(00:44.399) Changing that policy will have some
+(00:46.719) benefits and some disbenefits.
+(00:48.640) >> Okay. Can you very quickly tell me what
+(00:50.399) what the benefit and disbenefit would be
+(00:52.559) in in a very tight 20 second timeline?
+(00:55.360) >> It is beneficial to the United States
+(00:57.120) for the American technology stack to be
+(00:59.520) the foundation by which the world builds
+(01:01.520) its industry upon wherever it is.
+(01:05.040) >> And and then the the opposite of that
+(01:07.360) would be
+(01:07.920) >> the opposite of that would be
+(01:09.360) decoupling. When you decouple against
+(01:11.920) something a comp a country like China,
+(01:14.320) we we immediately concede 40 50 60% of
+(01:18.880) the world to China. Conceding six half
+(01:22.080) of the world to China will never allow
+(01:24.080) you to win it back.
