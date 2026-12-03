@@ -1,0 +1,66 @@
+[METADATA]
+Source: ai-note-101_KOLj9WtJ9vE_youtube-transcript-auto
+Language: en
+---
+(00:00.320) Newport.
+(00:18.320) AI makes this almost absurd
+(00:21.840) because with AI, you basically have a
+(00:23.600) machine where you turn a crank and it
+(00:25.439) spits out some visible task was done.
+(00:28.560) you know, however many seconds it takes
+(00:30.160) for the model to do it. Well, if we're
+(00:32.160) in an arbitrary efficiency world, you're
+(00:33.680) like, I'm going to start turning this
+(00:35.040) crank more and more. Hey, look, if I
+(00:37.200) turn this crank, I've produced as many
+(00:39.040) visible task as it used to take me a
+(00:40.640) whole day to do. But there's no bound to
+(00:42.399) that ratio. You can keep getting bigger.
+(00:44.800) So, you start turning faster and you
+(00:46.320) start turning longer and then you're
+(00:48.000) like, I'm going to actually create a uh
+(00:50.320) a bigger crank and that crank is going
+(00:52.399) to have 10 other crank arms and each of
+(00:53.920) those is turning another smaller crank.
+(00:55.520) talking about agents here and now we're
+(00:57.280) having like I I can I'm automating the
+(00:59.440) completion of task and automating things
+(01:01.280) that manage things and manage things to
+(01:02.719) manage things to complete task and oh my
+(01:04.320) god all I'm doing is running around with
+(01:05.920) all like monitoring all of my systems
+(01:07.520) where everything's connected together so
+(01:08.799) I can make this ratio get as big as
+(01:10.400) anyone's ever seen
+(01:12.880) and then you actually do the ROI and say
+(01:14.720) we're not making any more money
+(01:17.200) right we're not we're not shipping more
+(01:18.799) of the things that are actually valuable
+(01:20.479) our product isn't better
+(01:23.119) we're not producing more books
+(01:25.520) We're writing a lot of code, but we
+(01:27.119) don't actually have new more new
+(01:28.640) software that lots of people love.
+(01:31.280) And so I think AI is so accelerating the
+(01:36.079) flaws and the shortcomings of the
+(01:37.840) arbitrary efficiency approach. It has so
+(01:40.640) accelerated them that it's becoming
+(01:42.400) impossible to ignore. We went all the
+(01:44.079) way from the water wheel trying to make
+(01:45.920) the water wheel take more advantage of
+(01:47.520) water to today where I have an agent
+(01:49.759) orchestrator who's organizing sub agents
+(01:51.759) that are trying to make sure that the
+(01:53.439) color coding of my slide deck is going
+(01:55.680) to match what was in the website from
+(01:58.159) this client for a thing that some other
+(01:59.759) AI is going to summarize and that
+(02:01.280) summary is going to get put in the
+(02:02.560) bullet points that someone else is going
+(02:04.240) to read during a conference call that no
+(02:06.159) one's listening to because they're
+(02:07.119) looking at agents but we'll have another
+(02:08.399) note-taking agent summarize them for
+(02:09.920) again test test t test ratio is huge.
+(02:13.200) huge. Very little is actually getting
+(02:15.120) done.

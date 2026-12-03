@@ -1,0 +1,55 @@
+[METADATA]
+Source: ai-note-101_8gR0FPouFrg_youtube-transcript-auto
+Language: en
+---
+(00:00.100) Martin Britzson 是 克 雷 数 学 研 究 所 所 长。 千 禧
+(00:03.100) 年 难 题 每 题 100 万 美 元。 奖 金 怎 么 颁 由 他 们 决
+(00:06.700) 定。
+(00:07.500) AI 做 出 的 证 明 已 经 能 让 电 脑 验 过。 他 在 Number
+(00:10.500) File 说 明 这 样 的 证 明 要 过 哪 几 关 才 拿 得 到 奖。
+(00:14.400) >> So my my predecessors have drafted the
+(00:16.400) rules very carefully, which I'm very
+(00:18.400) thankful for. So there is an unhurried
+(00:21.400) process for evaluation. And now it is
+(00:24.900) worth bearing in mind that these rules
+(00:27.000) were drawn up in a pre-AI age.
+(00:30.500) But basically you can look at the rules
+(00:32.500) and they are about being absolutely sure
+(00:37.000) to the greatest extent one can be that
+(00:39.300) A, the problems have been solved and B,
+(00:41.700) they've been understood and widely
+(00:43.400) accepted by experts.
+(00:45.700) That they've been properly explained and
+(00:47.200) it's now
+(00:48.900) safe to say that that is secure human
+(00:51.000) knowledge. So the milestones are that it
+(00:53.600) has to be published in in an established
+(00:56.200) way.
+(00:57.400) And then the rules say we wait two years
+(01:01.300) to make sure that there's general
+(01:03.400) acceptance of the the published
+(01:05.800) material. And you can sense in that that
+(01:08.800) that was a mechanism both to encourage
+(01:12.300) good explanation and make sure there is
+(01:13.900) understanding, but also to have a
+(01:16.000) reasonable guarantee of correctness.
+(01:19.100) Now [snorts] we're living in a different
+(01:20.200) age where the notion of
+(01:22.800) correctness has been somewhat separated
+(01:25.700) from understanding because the
+(01:26.900) availability of formalization and so on.
+(01:29.600) But nevertheless, we intend to follow
+(01:31.000) those rules that that
+(01:33.500) that will guarantee both
+(01:36.500) of correctness and understanding. The
+(01:38.200) lean certificate is is not enough
+(01:40.200) because the rules don't talk about a
+(01:41.800) lean certificate.
+(01:43.800) But a lean certificate certainly has
+(01:45.800) something to say about correctness. It
+(01:48.300) doesn't have much to say about
+(01:51.200) acceptance and understanding. And but
+(01:53.600) we're in an evolving situation with with
+(01:55.800) those ideas and we and we will evolve,
+(01:58.500) but we won't drop the rigorous nature of
+(02:00.992) of the review.

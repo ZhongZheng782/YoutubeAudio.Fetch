@@ -1,0 +1,529 @@
+[METADATA]
+Source: themarketmemo_3c6kmQax2KU_youtube-transcript-auto
+Language: en
+---
+(00:00.510) Hello everyone, welcome back to Lin's
+(00:02.566) World Finance. Today, the TAIEX closed
+(00:05.088) at 23,908 points, up 156 points, a gain
+(00:07.862) of 0.4%, but the OTC index fell,
+(00:10.151) dropping 1.4%to close at 285.77 points.
+(00:12.956) The market turnover was 661 billion,
+(00:15.007) down nearly 20%from yesterday's 817.5
+(00:17.113) billion. If you look at individual
+(00:19.076) stocks, 441 rose while 55 fell. It's
+(00:21.162) more obvious in the OTC market, where
+(00:23.396) 262 rose and 524 fell—a ratio of nearly
+(00:25.865) 1 to 2. So, today is a classic case of
+(00:27.907) the index closing in the green while
+(00:29.734) most stocks are falling.
+(00:32.012) If you only look at the index closing up
+(00:33.910) , you might think it was a good day, but
+(00:35.855) seeing your own portfolio in the red is
+(00:37.754) quite normal.
+(00:39.274) Let's look at why later. First, let's
+(00:40.948) look at this week as a whole. Tuesday
+(00:42.745) saw a record-breaking jump of 3,310
+(00:44.675) points, Wednesday fell by 1,927 points,
+(00:46.818) yesterday rose by 956 points, and today
+(00:48.962) only rose by 156 points. Adding up the
+(00:51.263) whole week, from last Friday's 36,033
+(00:53.745) points to today's 39,308 points, the
+(00:56.161) market gained 3,275 points, a rise of
+(00:58.643) about 9%. The numbers look quite decent
+(01:00.577) and impressive. However, after
+(01:01.915) Wednesday's sharp drop, the rebound over
+(01:03.599) the last two days has gotten smaller
+(01:05.117) each day, and the volume has also
+(01:06.514) decreased daily. Today we'll discuss
+(01:08.099) NVIDIA pausing shipments to Southeast
+(01:09.672) Asia and how Taiwan's server sector will
+(01:11.370) react. Why did it only turn green in the
+(01:13.188) final minutes? Where did yesterday's
+(01:14.884) limit-up stocks go today? And have
+(01:16.515) foreign investors finally returned?
+(01:18.173) First, regarding the timing: I mentioned
+(01:19.997) yesterday that Thursday was Thanksgiving
+(01:21.822) in the U.S., so the U.S. stock market
+(01:23.514) was closed all day. There was no new
+(01:25.223) U.S. closing data to reference before
+(01:26.929) the TAIEX opened today. So, today's
+(01:28.666) TAIEX could only rely on U.S. stock
+(01:30.479) futures, other Asian markets, and
+(01:32.191) domestic chip trends. U.S. futures
+(01:33.907) actually saw a slight gain on
+(01:35.196) Thanksgiving. S&P 500 futures were up
+(01:37.034) about 0.5%at 1:00 PM Eastern Time, and
+(01:38.950) European markets also rebounded by
+(01:40.670) nearly 2%. The reason for the rise in
+(01:42.297) Europe is that after everyone studied
+(01:43.756) the tariff details released by the U.S.
+(01:45.290) on Wednesday, they realized the impact
+(01:46.787) wasn't as severe as initially feared. I
+(01:48.397) discussed this yesterday; the ceiling
+(01:50.115) for Taiwan is 15%, and semiconductors
+(01:51.834) are excluded, so I won't repeat it today
+(01:53.642) . Now, on Thanksgiving, there was only
+(01:55.766) one piece of truly new information:
+(01:57.691) NVIDIA. The Financial Times reported
+(01:59.585) that NVIDIA has asked its partners to
+(02:01.445) pause AI server shipments to Malaysia,
+(02:03.353) Singapore, Thailand, and Indonesia. Dell
+(02:05.382) and Supermicro have already notified
+(02:06.974) clients that they are not authorized to
+(02:08.696) ship there. The starting point for this
+(02:10.336) matter is the new regulation announced
+(02:11.821) by the U.S. Department of Commerce on
+(02:13.268) November 16th. The U.S. already blocked
+(02:14.932) the direct sale of the most advanced AI
+(02:16.581) chips to China, but Chinese companies
+(02:18.147) found a way around it: they rent
+(02:19.507) computing power from data centers in
+(02:21.032) Southeast Asia instead of buying the
+(02:22.557) chips. The chips aren't in China, but
+(02:24.274) Chinese companies are the ones using the
+(02:26.086) computing results. These new rules are
+(02:27.846) intended to close that loophole.
+(02:29.329) Advanced chips shipped to these
+(02:30.826) countries now require U.S. approval, and
+(02:32.744) cloud providers have 90 days to prove
+(02:34.521) their customers aren't on the restricted
+(02:36.440) list. U.S. companies can be granted
+(02:38.171) exemptions, so this isn't a total
+(02:39.755) embargo; it's more about verifying who
+(02:41.572) the buyers are before allowing shipments
+(02:43.435) . Southeast Asia is a huge market for
+(02:45.533) Nvidia. Their Singapore subsidiary’s
+(02:47.604) 2025 revenue is projected at $ 104
+(02:49.401) billion—though that includes some from
+(02:51.507) Taiwan and China, it shows the region's
+(02:53.561) importance. In Malaysia, a $ 480 million
+(02:55.523) loan for a data center meant to buy
+(02:57.134) Nvidia GPUs has been paused, and a large
+(02:58.969) number of second-hand B200s have started
+(03:00.803) appearing on the market looking for
+(03:02.414) buyers. Jensen Huang just returned as
+(03:04.304) CEO this Monday and is testifying to
+(03:06.125) Congress next week. Halting shipments to
+(03:08.152) Southeast Asia now is likely a signal to
+(03:10.091) Washington that Nvidia will comply. A
+(03:11.938) large portion of these servers are made
+(03:13.780) by Taiwanese contract manufacturers.
+(03:15.538) However, I don't believe Taiwanese
+(03:17.152) orders will disappear; at most, those
+(03:18.906) shipments to Southeast Asia will just be
+(03:20.797) delayed. U.S. firms can get exemptions,
+(03:22.680) and others have 90 days to apply for
+(03:24.368) permits. The Singaporean government is
+(03:26.039) already in talks with the U.S. to ensure
+(03:27.689) legitimate companies can keep buying,
+(03:29.218) and Malaysia is requiring data center
+(03:30.746) operators to cooperate. Furthermore,
+(03:32.326) current reports only name brand
+(03:33.693) manufacturers like Dell and Supermicro,
+(03:35.400) not the Taiwanese contract manufacturers
+(03:37.108) . The real risk is mid-to-long term: if
+(03:38.902) the demand for renting from China truly
+(03:40.641) vanishes, will the pace of data center
+(03:42.336) construction in Southeast Asia slow down
+(03:44.075) ? That remains to be seen over the
+(03:45.654) coming months; we can't tell today. None
+(03:47.512) of the server stocks hit the limit down
+(03:49.384) today; in fact, several of them actually
+(03:51.303) rose. Wiwynn rose 6.37%today, closing at
+(03:53.332) 1,670 yuan, nearly hitting the daily
+(03:55.123) limit in the morning with a turnover of
+(03:57.059) 11.6 billion. Foxconn rose 1.15%to close
+(03:59.395) at 219 yuan, but Quanta fell 1.07%and
+(04:01.655) Wistron dropped 2.99%. Yesterday,
+(04:03.521) Wistron and Wiwynn hit the limit up
+(04:05.018) together, but they diverged today.
+(04:06.533) Wiwynn's ability to keep rising has
+(04:08.015) nothing to do with Nvidia's news; it
+(04:09.539) relies on its own financial figures.
+(04:11.122) Third-quarter cost control was better
+(04:12.630) than market expectations, and October
+(04:14.138) revenue also beat forecasts. Shipments
+(04:15.728) of their self-designed AI chips paired
+(04:17.202) with liquid cooling cabinets are still
+(04:18.676) on the rise. This aligns with what I
+(04:20.207) said yesterday; once emotions stabilize
+(04:21.795) , capital flows back to companies with
+(04:23.385) orders on hand, but by the second day,
+(04:24.974) investors start picking, and only those
+(04:26.604) with truly superior figures continue to
+(04:28.233) rise, while others rest after a rally.
+(04:29.882) The third day saw a similar scene;
+(04:31.944) Jiantse rose 6.54%, while Qihong saw a
+(04:34.243) small gain of 0.36%. Let's look at how
+(04:36.251) today's market performed. The market
+(04:38.025) opened slightly higher at 39,169 points
+(04:40.429) today, but was sold off shortly after.
+(04:42.813) By around 9:40 AM, it hit the daily low
+(04:45.258) of 38,891 points, down 261 points from
+(04:47.642) yesterday's close. Later, buying
+(04:49.470) interest moved in, pushing the index to
+(04:51.263) a daily high of 39,495 points by around
+(04:53.056) 11:00 AM. I mentioned yesterday that the
+(04:54.891) annual moving average is roughly around
+(04:56.609) the 39,500-point mark. Yesterday's
+(04:58.181) intraday high reached 39,460 points
+(04:59.765) without touching it; today it almost
+(05:01.392) reached it, but as soon as it hit that
+(05:03.107) level, it was pushed back down. Being
+(05:04.837) sold off at the same spot for two
+(05:06.348) consecutive days indicates that the
+(05:07.947) selling pressure there is real, as many
+(05:09.724) people previously trapped at high levels
+(05:11.546) are taking the chance to unload. In the
+(05:13.378) afternoon, the market trended downward.
+(05:15.209) By 1:29 PM, the index was at 39,110
+(05:16.910) points, down 41 points from yesterday
+(05:18.706) and trading below the flat line. However
+(05:20.700) , in the final auction, it was pulled up
+(05:22.932) by 198 points to close at 39,308 points
+(05:25.056) . This final trade saw a volume of 69.8
+(05:27.208) billion, nearly 10%of the day's total
+(05:29.206) turnover. This is exactly the opposite
+(05:31.048) of yesterday, when the final auction saw
+(05:32.841) the market sold down by 110 points;
+(05:34.416) today, it was bought up by 198 points.
+(05:36.178) So, to put it bluntly, the fact that the
+(05:37.879) main index closed in the green today is
+(05:39.539) largely due to those last five minutes.
+(05:41.258) Without that final auction, the market
+(05:42.688) would have actually closed slightly
+(05:44.008) lower today. TSMC rose 1.63%today,
+(05:45.726) contributing to most of the index's
+(05:47.654) gains, though foreign investors still
+(05:49.690) sold over 8,700 shares, which is half of
+(05:51.886) yesterday's 18,000-plus shares. Combined
+(05:54.082) , investment trusts and dealers only
+(05:56.093) bought about 1,500 shares; TSMC's rise
+(05:58.214) today wasn't driven by foreign buying.
+(06:00.381) Let's see where yesterday's limit-up
+(06:01.848) stocks went today. Yesterday's strongest
+(06:03.575) sectors were circuit boards and
+(06:04.904) materials; Unimicron, Nanya PCB,
+(06:06.275) Kingboard, ITEQ, and Elite Material all
+(06:07.936) hit the daily limit. Today, Kingboard
+(06:09.994) fell 6.63%, closing at 929 yuan. Nanya
+(06:12.472) PCB fell 2.46%, and it was a drop on
+(06:14.038) heavy volume, with trading volume twice
+(06:15.732) the average of the previous five days.
+(06:17.442) Zhen Ding fell 2.53%, Accton fell 1.5%,
+(06:19.495) while Xingxing was one of the few to
+(06:21.394) hold its ground, edging up 0.47%. As for
+(06:23.451) AI chips, Alchip dropped 5.57%, and it's
+(06:24.995) now in a bearish alignment with the
+(06:26.351) short, medium, and long-term moving
+(06:27.707) averages all pressing down on the share
+(06:29.214) price. Wow, Wi-Fi chipmaker Accton also
+(06:31.326) fell 4%. Optical communication also took
+(06:33.142) a heavy hit; LuxNet plunged 9.71%,
+(06:34.545) nearly hitting the limit down, and Opto
+(06:36.149) Tech also fell 3.41%. This topic is
+(06:37.642) quite interesting too. Yesterday, Nanya
+(06:39.462) and Phison both hit the limit up, but
+(06:41.370) today Nanya only rose 0.65%, Vanguard
+(06:43.279) rose 0.48%, and Phison actually fell
+(06:45.138) 3.07%. That's why I said the limit-up
+(06:46.831) moves in Taiwanese memory stocks are
+(06:48.373) just oversold rebounds, not following
+(06:49.957) Micron; that's the nature of oversold
+(06:51.541) rebounds—fiercest on the first day, then
+(06:53.333) losing steam on the second, and
+(06:54.666) NAND-focused Phison is weaker than
+(06:56.125) DRAM-focused names, which aligns with
+(06:57.709) industry trends. Research firm
+(06:59.103) TrendForce estimates that NAND contract
+(07:00.895) prices early next year will dip between
+(07:02.688) 0%and 5%compared to the previous quarter
+(07:04.481) , partly because Chinese cloud operators
+(07:06.318) have slashed enterprise SSD orders,
+(07:07.931) though DRAM remains in short supply.
+(07:09.645) Next is low-orbit satellites; yesterday
+(07:11.357) , because SpaceX received FCC approval
+(07:13.070) for Starlink, Kinik, Universal Microwave
+(07:14.827) , Win Semiconductors, and Compeq all hit
+(07:16.628) the limit up. Today is the second day;
+(07:18.642) Compeq rose another 9.82%with a turnover
+(07:20.845) of 8.8 billion, and Universal Microwave
+(07:22.994) rose 7.25%. But Win Semiconductors is
+(07:24.815) different, closing flat despite a
+(07:26.293) turnover of 24.4 billion, the third
+(07:27.858) largest in the entire market today, on
+(07:29.553) explosive volume. With such high volume
+(07:31.257) but no price movement, it means one
+(07:32.674) group is selling on the news while
+(07:34.051) another is buying, indicating intense
+(07:35.546) hand-changing. When a trend reaches this
+(07:37.349) stage, it usually starts to diverge.
+(07:39.045) Looking at the data, foreign investors,
+(07:40.514) investment trusts, and dealers only
+(07:41.836) bought a small amount of Win
+(07:42.902) Semiconductors today, totaling over
+(07:44.224) 1,700 shares; this is a tiny fraction of
+(07:45.730) the 50,000-plus share volume, meaning
+(07:47.126) the hand-changing was mostly driven by
+(07:48.559) other short-term capital. Compeq is a
+(07:50.089) different story. Foreign investors
+(07:51.541) bought over 3,500 shares and investment
+(07:53.029) trusts bought over 2,400, making it one
+(07:54.516) of the few strong stocks bought by
+(07:55.818) institutional investors today. Yesterday
+(07:57.401) I said that what matters next is who
+(07:58.759) actually lands the next-generation
+(08:00.044) satellite orders, not who hit the limit
+(08:01.512) up, and the market is already starting
+(08:02.944) to separate today. Starlink won't start
+(08:04.568) launching until 2027 at the earliest;
+(08:06.131) this is a long-term play, so there's no
+(08:07.777) need to chase it on the second day. Next
+(08:09.520) is the glass and ceramic sector, which
+(08:11.110) fell 5.12%today, making it the
+(08:12.374) worst-performing industry on the main
+(08:13.923) board. Taiwan Glass fell 5.53%today,
+(08:15.635) closing at 56.4 NTD with over 140,000
+(08:17.366) shares traded, remaining the
+(08:18.688) highest-volume stock in the market; it
+(08:20.465) has broken below all moving averages,
+(08:22.197) and Nan Ya also fell 1.23%. Foreign
+(08:23.932) investors sold over 81,000 shares in a
+(08:25.901) single day, and another 3,000-plus today
+(08:27.922) , yet the stock still dropped 5.5%,
+(08:29.740) meaning others are selling; while the "
+(08:31.710) Guoxian" theme remains, the short-term
+(08:33.679) market sentiment is in disarray. When
+(08:35.604) you put all this together, it’s clear
+(08:37.276) why the index rose today while most
+(08:38.781) individual stocks declined. The small
+(08:40.474) and mid-cap electronics stocks that
+(08:42.151) gained the most over the past two days
+(08:43.968) saw profit-taking today; OTC electronic
+(08:45.831) components fell 2.31%, network
+(08:47.275) communications dropped 2.17%, and other
+(08:49.138) electronics fell 2.49%as funds rotated
+(08:50.954) back into TSMC. Next is TSMC, which rose
+(08:53.188) 35 NTD today, a gain of 1.63%, closing
+(08:55.427) at 2180 NTD with a trading value of 81.6
+(08:57.782) billion NTD, still the highest in the
+(08:59.964) market. I previously mentioned we need
+(09:01.888) to see if TSMC can stabilize; it was one
+(09:03.769) of the few large-cap stocks in the red
+(09:05.558) yesterday, but today it acted as the
+(09:07.256) primary support for the index, so this
+(09:09.046) goal was achieved for now. However,
+(09:10.746) TSMC's trading volume today was only
+(09:12.423) 0.66 times its five-day average; this is
+(09:14.280) a rise on shrinking volume with no
+(09:15.866) massive buying surge, appearing more
+(09:17.542) like a reduction in sellers, and the
+(09:19.219) position isn't ideal yet. TSMC reclaimed
+(09:21.181) its 5-day and 10-day moving averages
+(09:22.981) today, sitting around 2140 to 2150 NTD,
+(09:24.926) but the monthly line remains at 2213 NTD
+(09:26.921) and the quarterly line at 2373 NTD, both
+(09:28.915) still overhead. Therefore, TSMC’s
+(09:30.441) performance today is, at best, a
+(09:31.591) stabilization; it is too early to call
+(09:32.950) it a breakout, and we need to see it
+(09:34.239) reclaim those lines with volume for the
+(09:35.632) broader market to have a real chance at
+(09:37.026) breaking the annual line. MediaTek
+(09:38.470) didn't fare as well, falling 25 NTD
+(09:40.362) today to close at 3680 NTD, having
+(09:42.202) broken below all its moving averages.
+(09:44.247) After three limit-down days, it only
+(09:45.804) rebounded 1.65%yesterday before heading
+(09:47.487) downward again today; its weakness is
+(09:49.086) very apparent. Turning to financial
+(09:50.828) stocks, after yesterday's 2.52%gain,
+(09:52.682) they reversed course today and fell 1.03
+(09:54.686) %. Cathay Financial, which rose about 4
+(09:56.400) %yesterday, fell 2.39%today; Shin Kong
+(09:58.040) Financial fell 4.64%, and KGI Financial
+(09:59.722) dropped 3.7%, while Fubon Financial and
+(10:01.405) E.Sun Financial were among the few to
+(10:03.002) close in the red, both up just over 1%.
+(10:04.743) Over the past few days, Mega Financial,
+(10:06.305) First Financial, and SinoPac Financial—
+(10:07.906) which investment trusts have been buying
+(10:09.469) —have fallen for the third consecutive
+(10:11.070) day. Mega Financial is down 2.49%, First
+(10:12.871) Financial is down 2.59%, and SinoPac
+(10:14.459) Financial is down 1.41%, with trading
+(10:16.090) volumes for all three between 90,000 and
+(10:17.849) 110,000 shares. This aligns with what
+(10:19.398) I've been saying recently: while buying
+(10:20.864) by investment trusts can prevent share
+(10:22.292) prices from falling, it's very difficult
+(10:23.794) for prices to trend upward as long as
+(10:25.186) foreign investors are still selling.
+(10:26.605) Let's look directly at the institutional
+(10:28.244) figures. Foreign investors were net
+(10:29.690) sellers of 29.6 billion in the listed
+(10:31.135) market today, 40%less than yesterday's
+(10:32.619) 49.2 billion and nearly 80%less than
+(10:34.026) Wednesday's 123.7 billion. Investment
+(10:35.512) trusts were net buyers of 8.5 billion,
+(10:36.922) proprietary dealers sold a small amount
+(10:38.367) of 0.2 billion, and the three major
+(10:39.669) institutional investors were net sellers
+(10:41.151) of a combined 21.3 billion. Looking at
+(10:42.727) this week as a whole, from Monday,
+(10:44.320) November 23rd, to today, foreign
+(10:45.821) investors have been selling every single
+(10:47.687) day—a five-day net selling streak
+(10:49.325) totaling 281.8 billion. Furthermore, if
+(10:51.176) we look even further back, they haven't
+(10:52.937) been net buyers since Monday, November
+(10:54.653) 16th, marking 10 consecutive trading
+(10:56.282) days of selling. As for investment
+(10:57.873) trusts, they have been net buyers for
+(10:59.534) four consecutive days, totaling 93.5
+(11:01.152) billion. However, everyone should note
+(11:02.773) that the strength of their buying is
+(11:04.217) also diminishing: they bought 53.5
+(11:05.584) billion on Wednesday, 23.1 billion
+(11:06.951) yesterday, and only 8.5 billion today,
+(11:08.473) which explains why small and medium-cap
+(11:10.035) stocks couldn't hold up today.
+(11:11.307) Yesterday's rebound was mainly driven by
+(11:12.773) investment trusts and domestic capital.
+(11:14.268) Today, with investment trusts buying
+(11:15.461) less and no one else stepping in to take
+(11:16.784) over, small and medium-cap stocks were
+(11:18.042) the first to pull back. Foreign net
+(11:19.327) selling is decreasing day by day, which
+(11:20.800) might look like they're about to return
+(11:22.237) , but I think we shouldn't get too
+(11:23.526) excited just yet. I mentioned yesterday
+(11:25.242) that after U.S. holidays, foreign
+(11:26.770) investor activity is usually lower, so
+(11:28.524) today's figures should be taken with a
+(11:30.277) grain of salt. Today's data confirms
+(11:32.094) this. Foreign investors 'total buy and
+(11:33.757) sell turnover today was 579 billion,
+(11:35.232) compared to 652.9 billion yesterday. The
+(11:36.902) overall trading volume is shrinking; the
+(11:38.276) reduction in net selling is partly
+(11:39.449) because people are away, not necessarily
+(11:40.823) because their attitude has changed.
+(11:42.096) Therefore, while I did see the decrease
+(11:43.672) in foreign net selling that I spoke
+(11:45.091) about yesterday, a shift to net buying
+(11:46.628) has yet to appear. Only the figures from
+(11:48.363) next Monday, when foreign investors
+(11:49.877) return, will have more reference value.
+(11:51.618) The stocks foreign investors are picking
+(11:53.101) today are also different from yesterday
+(11:54.512) . Yesterday they bought over 24,000
+(11:56.219) shares of Innolux, but today only 2,000
+(11:58.020) . Yesterday they bought over 15,000
+(11:59.554) shares of AUO, but today they turned
+(12:01.063) around and sold over 13,000. They bought
+(12:02.902) over 8,700 shares of Yageo yesterday,
+(12:04.791) but today they sold over 3,500. I sold
+(12:06.742) the panel and passive component stocks I
+(12:08.556) bought yesterday; that was the
+(12:09.928) short-term rebound trade I mentioned.
+(12:11.665) Financial stocks show the same pattern.
+(12:13.553) Foreign investors sold over 43,000
+(12:15.076) shares of SinoPac, 37,000 of First
+(12:16.600) Financial, and 27,000 of Mega Financial
+(12:18.297) , while local investment trusts bought
+(12:19.995) 20,000 to 30,000 shares of each—this is
+(12:21.823) the third consecutive day of this trend
+(12:23.521) . The same goes for UMC: foreign
+(12:25.128) investors sold over 17,000 shares, while
+(12:27.064) investment trusts bought over 19,000.
+(12:28.912) Looking ahead, I mentioned at the close
+(12:30.798) yesterday that we need to see if the TWD
+(12:32.732) can hold within 33, whether foreign net
+(12:34.619) selling will shrink or turn into buying
+(12:36.459) , and if TSMC can stabilize. Today, the
+(12:38.468) TWD closed at 32.935, up 1.2 cents from
+(12:40.610) yesterday, staying within 33 for the
+(12:42.591) second day. TSMC has stabilized and
+(12:44.320) foreign selling has decreased, but they
+(12:46.053) haven't turned to buying yet, and with
+(12:47.744) today being a holiday, it doesn't really
+(12:49.520) count. So, I will stick to my usual
+(12:51.296) stance: as long as foreign investors are
+(12:53.297) net sellers daily, I won't say the
+(12:55.005) Taiwan market has stabilized. I still
+(12:56.899) view the past two days of gains as an
+(12:58.698) oversold rebound. Technically, it's the
+(13:00.663) same; the index was pushed back near the
+(13:02.641) yearly line for two days, volume is
+(13:04.377) shrinking, and most weighted stocks
+(13:06.113) closed below their monthly and quarterly
+(13:08.090) lines. Only when foreign investors truly
+(13:09.801) turn to net buying, the index climbs
+(13:11.239) above the yearly line with volume, and
+(13:12.754) the OTC index rises, will I feel the
+(13:14.192) market has actually turned for the
+(13:15.552) better. Keep an eye on the timing; US
+(13:17.429) stocks are only open for a half-day
+(13:19.234) today, closing at 2:00 AM Taiwan time on
+(13:21.290) Saturday, so that result won't be
+(13:22.995) reflected until Monday's market. Jensen
+(13:25.025) Huang will testify before the US
+(13:26.560) Congress behind closed doors next Monday
+(13:28.420) , and the Fed meets in December. Markets
+(13:30.365) are pricing in a rate hike, which will
+(13:32.104) move AI stocks and surely impact the
+(13:33.754) Taiwan market. Finally, I want to talk
+(13:35.485) about how to deal with this kind of
+(13:36.994) market. This is a great example: the
+(13:38.852) index closed up, and many saw headlines
+(13:40.872) about a 156-point gain, yet their own
+(13:42.791) portfolios are down. This is because
+(13:44.691) TSMC accounts for a huge weight in the
+(13:46.619) index; if TSMC rises while others fall,
+(13:48.596) the index can still close green. So,
+(13:50.472) when watching the market, don't just
+(13:52.273) look at the index; you must look at the
+(13:54.220) advance-decline ratio and the OTC index
+(13:56.118) . Furthermore, if you were the type to
+(13:57.732) chase stocks that hit the limit-up
+(13:59.119) yesterday, you should be feeling it
+(14:00.545) today. I warned you yesterday that many
+(14:01.955) stocks hitting the limit-up were on low
+(14:03.254) volume, and those chasing them at the
+(14:04.489) top would be in for a rough time. Take
+(14:05.847) Kingboard, Phison, or Wistron today for
+(14:07.331) example; they fell right back after
+(14:08.666) hitting the limit-up yesterday. In a
+(14:10.131) market swinging thousands of points a
+(14:11.767) week, chasing limit-ups is the riskiest
+(14:13.490) move. The price you buy at the limit-up
+(14:15.353) is often driven by the day's hype; once
+(14:17.173) that fades the next day, the price drops
+(14:19.039) back down. If you are still caught in a
+(14:21.014) position, my advice remains the same:
+(14:22.874) when it rebounds, don't rush to sell
+(14:24.685) good companies, especially those that
+(14:26.545) still have orders and solid profits.
+(14:28.408) Wiwynn is a great example today. In the
+(14:30.438) same AI server sector, everyone rose
+(14:32.132) together yesterday and rested today.
+(14:33.881) Only those with truly superior numbers
+(14:35.538) can keep climbing; the market will
+(14:37.026) eventually return to fundamentals. This
+(14:38.763) week in the Taiwan stock market has been
+(14:40.331) exhausting. Tuesday saw a record rise,
+(14:41.786) Wednesday a sharp drop, Thursday a
+(14:42.998) rebound, and today the index rose while
+(14:44.382) individual stocks fell. Take a break
+(14:45.769) this weekend; stop staring at the US
+(14:47.165) stock market all night. Let’s see how
+(14:48.730) things play out next Monday once foreign
+(14:50.262) investors return. That covers today’s
+(14:51.949) post-market analysis. If you liked
+(14:53.424) today’s content, remember to like and
+(14:54.860) subscribe, and feel free to leave a
+(14:56.152) comment telling me how you traded today
+(14:57.552) . Wishing everyone a great weekend. I’m
+(14:59.273) Xiao Ling, and I’ll see you in the next
+(15:00.845) episode. Bye.
