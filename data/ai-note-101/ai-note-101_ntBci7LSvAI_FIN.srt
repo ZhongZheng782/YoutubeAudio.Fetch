@@ -1,0 +1,45 @@
+[METADATA]
+Source: ai-note-101_ntBci7LSvAI_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Jonathan blow braid the witness
+(00:13.360) and so there have been all these claims
+(00:15.280) about oh it's so much better for
+(00:18.640) productivity and whatever and and now
+(00:20.480) the of course the proportion of people
+(00:22.640) making these kind of claims has gone up
+(00:24.800) right as the models have gotten better
+(00:27.359) um but I'm kind of sitting around and
+(00:29.279) I'm just like but so software is still
+(00:32.640) all really bad.
+(00:34.640) I don't see
+(00:37.440) um
+(00:39.840) uh I don't see software doing anything
+(00:41.280) new or more powerful either right
+(00:44.640) >> and so I just have to ask like if
+(00:47.520) productivity has gone up where is the
+(00:49.680) output any engineer should be asking
+(00:51.520) that right let's take a
+(00:54.640) there are some people who will say you
+(00:57.360) know it's a 100x productivity or
+(00:59.199) whatever but let's let's say it's only
+(01:00.559) 10x more productive which a lot of
+(01:03.039) people would tell you and let's say that
+(01:04.559) started 3 years ago again because it
+(01:06.320) just makes the math easy. So since 2003
+(01:09.280) and these systems started appearing um
+(01:12.159) we should have had 30 years of software
+(01:15.520) advancement.
+(01:16.080) >> Has anyone produced 30 years of you know
+(01:19.040) software advancement in in their domain
+(01:21.200) >> and I I see approximately zero years of
+(01:24.000) software advancement. You know it is so
+(01:27.680) AI itself is very impressive right and
+(01:30.320) these AI systems are legitimate
+(01:32.960) fundamental technological advancements
+(01:35.759) but
+(01:37.360) um as applied to
+(01:40.320) actual software production and creation
+(01:45.200) I don't see
+(01:48.799) really as an external observer I don't
+(01:50.880) see any increase in Anything.
