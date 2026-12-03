@@ -56,3 +56,10 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
+| [AI PRO 操作攻略   《對帳單篇》](fubonsec_-8YLYFtPSe0_keyframes.md) | 2026-01-22 |
+| [AI PRO 操作攻略   《整體架構導覽篇》](fubonsec_-OtYvxxl3HA_keyframes.md) | 2026-01-22 |
+| [AI PRO 操作攻略   《報價設定篇》](fubonsec_0fhgt2vzrW0_keyframes.md) | 2026-01-22 |
+| [不敗教主用九個字年領仟萬! 上集｜投資擂台 Feat. 不敗教主 陳重銘](fubonsec_0HceR7seJpg_keyframes.md) | 2025-12-19 |
+| [富邦證券AI PRO《智慧出發，有AI  投資更PRO》](fubonsec_06N_Zry-9Ng_keyframes.md) | 2025-12-01 |
+| [越早投資越有錢?  #複利 效應的時間魔法! 陳嬿如教授 專訪 第1集](fubonsec_0DBPF6tRsuY_keyframes.md) | 2025-08-13 |
+| [e01教學#5 \| 如何使用下單暫存匣?](fubonsec_0v5wpt6Gm84_keyframes.md) | 2023-01-11 |

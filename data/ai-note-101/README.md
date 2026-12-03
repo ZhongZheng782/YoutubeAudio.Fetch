@@ -13,6 +13,13 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [一直批評 AI 的 Bridget Todd 說，媽媽過世、爸爸住院時 ChatGPT 的安慰，讓她沒向身邊的人開口求助 #Shorts](ai-note-101_-GtMgNFraGQ_keyframes.md) | 2026-12-02 |
+| [千禧年大獎主辦人 Martin Bridson：AI 的證明就算電腦驗過也不夠，100 萬美元要發表滿兩年、專家看懂才發 #Shorts](ai-note-101_8gR0FPouFrg_keyframes.md) | 2026-12-02 |
+| [《深度工作力》作者 Cal Newport：AI 把上班的「效率劇場」推到荒謬，任務越刷越多，公司沒多賺錢 #Shorts](ai-note-101_KOLj9WtJ9vE_keyframes.md) | 2026-12-02 |
+| [「提示注入」命名者 Simon Willison 改口：頂級模型已經不太會上當，他開始讓 AI 代理讀他的信 #Shorts](ai-note-101_X5ZvC9M207s_keyframes.md) | 2026-12-02 |
+| [亞馬遜賺錢效率創紀錄，卻要再發130億美元可轉債，26年前撐過網路泡沫靠的也是這招【AI新聞快報 2026/12/03】](ai-note-101_ckyzEIpGEm8_keyframes.md) | 2026-12-02 |
+| [克雷數學研究所所長 Martin Bridson：OpenAI、Anthropic 宣布證出 Navier-Stokes、黎曼猜想，電腦驗過，他說還要等兩年、有專家看懂 【AI 大人說】](ai-note-101_i4wfB9C9kNM_keyframes.md) | 2026-12-02 |
+| [亞馬遜一邊推自家Trainium，一邊還得部署超過100萬顆輝達GPU【AI新聞快報 2026/12/02】](ai-note-101_HBOEghm02aU_keyframes.md) | 2026-12-01 |
 | [帶巴菲特買進比亞迪的李錄：AI 每用一次都要再花錢，跟網路不一樣，估值逃不掉財務紀律 【AI 大人說】](ai-note-101_7YtdYnoZM28_keyframes.md) | 2026-10-18 |
 | [AI 真的搶走年輕人的工作嗎？金融時報首席數據記者 John Burn-Murdoch 用數據拆給你看 【AI 大人說】](ai-note-101_NdTSBSH1mmk_keyframes.md) | 2026-10-18 |
 | [《深度工作力》作者 Cal Newport：ChatGPT 像人只是一場意外，AI 不只大型語言模型 【AI 大人說】](ai-note-101_rKu-I2JSMtA_keyframes.md) | 2026-10-18 |
@@ -47,6 +54,7 @@
 | [「這不是化學問題，是生物學問題」Coursera 共同創辦人 Daphne Koller：AI 五到十年治好所有疾病太樂觀 【AI 大人說】](ai-note-101_dGjprQY9dCI_keyframes.md) | 2026-10-11 |
 | [實習生 4 週的專案，AI 一個 prompt 就做完：華爾街交易公司 Jane Street 重寫整套新人訓練 【AI 大人說】](ai-note-101_e8EZnTFAwSQ_keyframes.md) | 2026-10-11 |
 | [AI讓老遊戲重建進入量產，版權戰全面加速【AI新聞快報 2026/10/12】](ai-note-101_uy7YBMAwztA_keyframes.md) | 2026-10-11 |
+| [「推出」就是函數｜How Lean Works 第 4 集](ai-note-101_7k3qG68PdYQ_keyframes.md) | 2026-10-10 |
 | [為什麼「P 或非 P」造不出來？｜How Lean Works 第 6 集](ai-note-101_Dqqh1G-CnL8_keyframes.md) | 2026-10-10 |
 | [且、或、非，都是型別｜How Lean Works 第 5 集](ai-note-101_H7KaiMwzyJQ_keyframes.md) | 2026-10-10 |
 | [你早就在用的推論規則｜How Lean Works 第 3 集](ai-note-101_aQP13mmH2mk_keyframes.md) | 2026-10-10 |
