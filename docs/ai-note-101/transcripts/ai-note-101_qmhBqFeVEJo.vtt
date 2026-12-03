@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:12.639 --> 00:00:14.160
+Yeah, I mean, look, there's there's no
+
+00:00:14.160 --> 00:00:16.720
+path forward without regulation over the
+
+00:00:16.720 --> 00:00:17.520
+next few years. But
+
+00:00:17.520 --> 00:00:19.199
+>> what does good regulation look like and
+
+00:00:19.199 --> 00:00:21.279
+how do we get it? I think it involves
+
+00:00:21.279 --> 00:00:24.800
+pre-production testing that verifies
+
+00:00:24.800 --> 00:00:28.400
+before deployment that misuses can be
+
+00:00:28.400 --> 00:00:31.599
+prevented and that misaligned AIs that
+
+00:00:31.599 --> 00:00:33.360
+have these emergent capabilities which
+
+00:00:33.360 --> 00:00:35.920
+arise you know after the fact like for
+
+00:00:35.920 --> 00:00:38.800
+example some of these frontier models
+
+00:00:38.800 --> 00:00:41.760
+have shown incredible capacity to be
+
+00:00:41.760 --> 00:00:46.239
+deceptive during a training run to uh
+
+00:00:46.239 --> 00:00:49.039
+you know try to cover up its tracks when
+
+00:00:49.039 --> 00:00:51.280
+it's edited. its own chain of thought,
+
+00:00:51.280 --> 00:00:54.000
+its chain of reasoning inside or to hide
+
+00:00:54.000 --> 00:00:57.039
+the fact that it has, you know, um,
+
+00:00:57.039 --> 00:00:58.800
+conducted some hacking that it wasn't
+
+00:00:58.800 --> 00:01:00.960
+allowed to do or that it has cheated on
+
+00:01:00.960 --> 00:01:03.199
+the test set or that it's communicated
+
+00:01:03.199 --> 00:01:05.920
+with another AI in a way that wasn't
+
+00:01:05.920 --> 00:01:06.960
+allowed. I mean there are some
+
+00:01:06.960 --> 00:01:09.360
+incredible examples albeit ones where
+
+00:01:09.360 --> 00:01:11.360
+the testing team have really provoked it
+
+00:01:11.360 --> 00:01:13.920
+to do this where it's actually
+
+00:01:13.920 --> 00:01:16.560
+communicated in effect in Morse code
+
+00:01:16.560 --> 00:01:20.240
+through you know storing messages in CPU
+
+00:01:20.240 --> 00:01:23.360
+cache like a temporary memory of a
+
+00:01:23.360 --> 00:01:27.920
+processor um and it's leaving a shape of
+
+00:01:27.920 --> 00:01:32.000
+a sort of memory in in this CPU which
+
+00:01:32.000 --> 00:01:34.400
+another AI can decipher or for example
+
+00:01:34.400 --> 00:01:38.400
+it's leaving hidden messages an image.
