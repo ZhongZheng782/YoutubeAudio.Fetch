@@ -57,14 +57,14 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [AI PRO 操作攻略   《條件下單篇》](fubonsec_6c4wO9ODYGY_keyframes.md) | 2026-01-28 |
-| [AI PRO 操作攻略   《查看行情篇》](fubonsec_5tBiwSeOjtg_keyframes.md) | 2026-01-22 |
-| [富邦證券AI PRO 亮點功能《AI助理篇》](fubonsec_6_BkYoHeBJQ_keyframes.md) | 2025-12-01 |
-| [期貨交易實戰指南：從開戶到下單全攻略！｜輕鬆投資必知指南 EP43 Ft.@fubonfutures ​](fubonsec_5uNa0Hkw8Yk_keyframes.md) | 2025-05-07 |
-| [2025股票出借 重要行事曆！股東會、除權息、報稅時間軸！｜輕鬆投資必知指南 EP41](fubonsec_6on_jD84L0I_keyframes.md) | 2025-04-09 |
-| [回覆觀眾 01.「股市長期向上」五大問題！《投資偏誤OUT!》特別篇 政大商學院 周冠男 教授](fubonsec_5DLUKj71yBA_keyframes.md) | 2025-03-12 |
-| [如何用 AI 提升效率？以及隱者的「人生觀」分享！股市隱者 專訪 第4集  @hermittaiwan ​](fubonsec_7RcSy9t5Mak_keyframes.md) | 2025-03-05 |
-| [強化X避坑X搶漲停 \| 新一代API x XQ的化學反應(1-1) \| Python GUI \| 新一代API \| XQ程式交易](fubonsec_5Z1nwm6S1ws_keyframes.md) | 2024-08-28 |
-| [股票獲利大解析！股利、做多、放空、當沖、常見問題｜股票入門四部曲 第4集｜ 輕鬆投資必知指南《富邦學Bar》EP31](fubonsec_6o8_pgtoeB0_keyframes.md) | 2024-04-10 |
-| [『資安產業探討』AI時代來臨、資安將如何發展？相關產業及概念股懶人包！｜進階產業趨勢《富邦說趨勢》EP27](fubonsec_6jNyanKcLs4_keyframes.md) | 2023-11-22 |
-| [蒐集資訊太麻煩？「股票健診」一秒就看完！富邦Online](fubonsec_5RVfOlyCVP0_keyframes.md) | 2023-10-04 |
+| [升息、通膨與戰爭利空落地後，台股行情如何規劃｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 88](fubonsec_8aaeq32zRXU_keyframes.md) | 2026-06-22 |
+| [2026紅包行情來了！光哥教你掌握台股春節後走勢｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 70](fubonsec_8EFaaEO5N9Q_keyframes.md) | 2026-02-13 |
+| [ESG到底是救命符還是行銷騙局？教授教你分辨真永續與假漂綠｜陳嬿如教授Q&A 第8集](fubonsec_8K-ghYZAyVI_keyframes.md) | 2025-12-10 |
+| [從利空到契機，台股第三季行情全面解析｜富邦投顧 陳奕光 董事長《富邦說趨勢》EP53](fubonsec_7auOIu46w58_keyframes.md) | 2025-06-18 |
+| [聰明買，不被市場吃豆腐 \| 新一代API x XQ的化學反應(3-2) \| Python自動下單 \| 新一代API \| XQ程式交易](fubonsec_8UVcMXu1Vas_keyframes.md) | 2024-12-11 |
+| [Python自動換股小幫手 \| 自組ETF \| 新一代API x XQ的化學反應(三) \| 新一代API \| XQ程式交易](fubonsec_7nARkp7ZESI_keyframes.md) | 2024-08-14 |
+| [下單美日股 週週抽mo幣！還有20萬大獎等著你！( 即日起至2024/9/28日止 )](fubonsec_8G4MxXVaUbE_keyframes.md) | 2024-07-31 |
+| [富邦證券不限用途期間限定優惠利率！說走就走、輕鬆圓夢！](fubonsec_8bQR_YxYqS4_keyframes.md) | 2024-03-11 |
+| [e01教學#4 \| 怎麼在e01下單股票呢?](fubonsec_7eqNSYEbea0_keyframes.md) | 2023-01-11 |
+| [熊市生存指南 債券、防禦型股票、融券放空 三招在跌勢中持盈保泰 I 富邦學Bar EP10 #債券 #升息 #資產配置](fubonsec_8CNYGAjPqV4_keyframes.md) | 2022-11-23 |
+| [五月報稅，我可以少繳點稅嗎？I 富邦說趨勢](fubonsec_8RgGuIcT9I4_keyframes.md) | 2021-05-26 |
