@@ -82,7 +82,16 @@ YT_DLP_JS_RUNTIME_ARGS = ["--js-runtimes", "node", "--remote-components", "ejs:g
 # A listing call is metadata-only and should be fast; audio download is the one call
 # that legitimately takes minutes for a long video.
 YT_DLP_LISTING_TIMEOUT = 90
-YT_DLP_DOWNLOAD_TIMEOUT = 1200
+# daily-channel-fetch.yml's "Fetch each tracked channel" step runs run_source_fetches.py,
+# which calls this script once per channel (17 channels/policies total) inside a single
+# 60-minute step. At 1200s, a single slow-but-not-failing download could by itself consume
+# nearly a third of that shared budget, and with INCREMENTAL_FETCH_LIMIT=8 candidates per
+# channel, two or three such downloads on one channel were enough to blow the whole step
+# (confirmed via run 46935253997/46663605258: fubonsec alone ran ~56min with no error, just
+# silence, before the step timed out — channel_fetch's own stdout is buffered until process
+# exit, so the exact slow call can't be pinpointed further without PYTHONUNBUFFERED, see
+# run_source_fetches.py's subprocess.run call).
+YT_DLP_DOWNLOAD_TIMEOUT = 300
 TRANSCRIPT_API_TIMEOUT = 30
 
 

@@ -100,8 +100,11 @@ jobs:
         # Bounds the worst case instead of silently eating the job's 6-hour GitHub
         # Actions limit (confirmed: that's what was happening on every run for days).
         # If this still times out, the two steps below run anyway (if: always()) so
-        # whatever channels did finish this run still get committed.
-        timeout-minutes: 60
+        # whatever channels did finish this run still get committed. run_source_fetches.py
+        # now also bounds each of the 17 channels/policies to CHANNEL_FETCH_TIMEOUT=240s
+        # individually (worst case 17*240s=68min), so 90 here is headroom for that, not a
+        # go-ahead to let a single channel run long again.
+        timeout-minutes: 90
         env:
           WHISPER_SOURCE_REPO: ZhongZheng782/YoutubeAudio.Fetch
           WHISPER_TARGET_REPO: ZhongZheng782/Mac-mini

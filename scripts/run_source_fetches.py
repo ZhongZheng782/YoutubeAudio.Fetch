@@ -21,6 +21,11 @@ FETCHER = ROOT / "skills/skill-youtube-channel-fetch/scripts/channel_fetch.py"
 # upload). 8/channel x 6 channels x 5 scheduled runs/day still clears a 70-deep backlog
 # in about a day, just spread across runs instead of attempted all at once.
 INCREMENTAL_FETCH_LIMIT = 8
+# 17 channels/policies share one 60-minute GitHub Actions step (see daily-channel-fetch.yml's
+# "Fetch each tracked channel"). ~190s/channel average fits all 17 with room to spare; one
+# genuinely slow channel still gets a few minutes of real work before being skipped for this
+# run rather than starving every channel scheduled after it.
+CHANNEL_FETCH_TIMEOUT = 240
 YOUTUBE_API_ROOT = "https://www.googleapis.com/youtube/v3"
 YOUTUBE_HANDLE_RE = re.compile(r"youtube\.com/@([^/?]+)", re.IGNORECASE)
 YOUTUBE_CHANNEL_ID_RE = re.compile(r"youtube\.com/channel/(UC[A-Za-z0-9_-]+)", re.IGNORECASE)
@@ -237,8 +242,19 @@ def run_policy(source: dict, policy: dict, override: str) -> None:
         command = [*command, *(arg for video_id in selected for arg in ("--video-id", video_id))]
 
     print(f"[run_source_fetches] fetching {policy.get('channel_name', source['name'])} ({mode})", flush=True)
+    # This subprocess.run() previously had no timeout, so one slow-but-not-failing channel
+    # could silently consume the entire 60-minute "Fetch each tracked channel" step budget
+    # shared across all 17 channels/policies (confirmed via run 46935253997: fubonsec alone
+    # ran ~56min with zero output before the step hard-timed-out). PYTHONUNBUFFERED makes
+    # this process's own prints flush immediately instead of only at exit, so a future hang
+    # shows exactly where it stalled; CHANNEL_FETCH_TIMEOUT bounds each channel so a stuck
+    # one just gets skipped for this run instead of starving every channel after it.
+    env = {**os.environ, "PYTHONUNBUFFERED": "1"}
     try:
-        result = subprocess.run(command, cwd=ROOT)
+        result = subprocess.run(command, cwd=ROOT, env=env, timeout=CHANNEL_FETCH_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        print(f"::warning::fetch timed out after {CHANNEL_FETCH_TIMEOUT}s for {policy['id']}; skipping for this run")
+        return
     finally:
         if video_list_path:
             video_list_path.unlink(missing_ok=True)
