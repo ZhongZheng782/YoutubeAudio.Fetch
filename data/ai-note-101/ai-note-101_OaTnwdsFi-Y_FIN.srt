@@ -1,0 +1,56 @@
+[METADATA]
+Source: ai-note-101_OaTnwdsFi-Y_youtube-transcript-auto
+Language: en
+---
+(00:00.160) David Saxanthropic
+(00:09.760) Dario
+(00:15.839) Bloomberg.
+(00:17.840) So, you know, Anthropic does have a
+(00:19.359) history here of lobbying very
+(00:21.760) aggressively for regulatory frameworks
+(00:24.240) that would benefit itself as a very
+(00:26.800) large company, as a multi-trillion
+(00:28.400) dollar frontier lab at the expense of
+(00:31.760) smaller labs and startups. And I think
+(00:34.880) you see that here in this essay that
+(00:36.960) Daario just penned. He says in here that
+(00:40.320) the AI regulation that we have
+(00:42.160) supported, this I'm quoting him, applies
+(00:44.160) entirely or disproportionately to
+(00:46.079) frontier companies. Uh but that's not
+(00:48.559) true. If you look at the sample
+(00:49.920) legislation that his own lobbyists have
+(00:51.680) been circulating on Capitol Hill, it
+(00:54.640) defines frontier models as models that
+(00:57.120) have been trained on 10 to the 25th
+(00:59.039) flops. Now that sounds like a big
+(01:00.960) number. It's not. That was the frontier
+(01:02.879) about three years ago. It's only about
+(01:05.439) 1% of the compute that current actual
+(01:09.040) frontier models are trained on. Uh the
+(01:11.600) current frontier is more like 10 the
+(01:13.920) 27th flops and that's not a 2x
+(01:16.640) difference. Like I said, that's a 100x
+(01:18.960) uh difference. So what this would do is
+(01:21.200) if you use Anthropic's definition of
+(01:23.680) frontier combined with all these new
+(01:25.439) compliance burdens and requirements that
+(01:27.680) Daario puts forth in this essay is that
+(01:30.080) you would subject virtually I think
+(01:32.400) every startup in Silicon Valley that's
+(01:34.079) working uh in the field of AI or SI to
+(01:38.000) again these very burdensome requirements
+(01:40.240) even though they are not truly on the
+(01:42.720) frontier and they are not creating
+(01:44.880) frontier risk and that's the thing I
+(01:46.640) have uh an objection to I you know I
+(01:50.079) don't mind Daio advocating for more
+(01:53.600) obligations on companies like his own
+(01:56.960) these huge frontier labs that already
+(01:59.759) are valued in the trillions and can
+(02:01.600) afford the compliance. What I have a
+(02:04.000) problem with is when these burdens are
+(02:06.159) shifted to smaller companies, smaller
+(02:08.560) labs, startups who will not be able to
+(02:11.440) afford the compliance thereby giving his
+(02:13.920) own company a big advantage.

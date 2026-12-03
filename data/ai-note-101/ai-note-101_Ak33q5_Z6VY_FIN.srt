@@ -1,0 +1,44 @@
+[METADATA]
+Source: ai-note-101_Ak33q5_Z6VY_youtube-transcript-auto
+Language: en
+---
+(00:13.360) We're trying to get silicon to come back
+(00:15.040) to United States again. We need it. We
+(00:17.440) need power. We need silicon.
+(00:19.920) No one's doing this except for you. How
+(00:21.760) come? Well, that's actually that's not
+(00:25.439) quite accurate in that TSMC and Samsung
+(00:27.920) are building fabs in the US. So TSMC is
+(00:30.880) building um large collection of fabs in
+(00:33.120) Arizona. Some of them are I believe
+(00:34.960) operational
+(00:36.559) and Samsung has some operational fabs
+(00:38.719) intact.
+(00:40.480) But relative to what's being done in
+(00:43.440) Asia, the amount of chip fabrication in
+(00:45.840) the US is very small. And even if you
+(00:48.239) take the best case assumptions of all
+(00:50.160) the chip fabs that that have been
+(00:52.800) announced that will be built in in
+(00:54.960) America, that's still a tiny fraction
+(00:57.760) perhaps on the order of 10%
+(00:59.920) optimistically 10% of what's in Asia. So
+(01:04.479) uh as I think most people know, Taiwan
+(01:06.799) does an incredible amount of heavy
+(01:08.080) lifting on chip production. Uh TSMC is
+(01:10.720) an amazing company. uh tr truly
+(01:13.119) incredible the the sheer number of
+(01:15.200) variety of chips and the magnitude and
+(01:17.360) the volume is incredible uh for that
+(01:19.680) that ties
+(01:21.759) um but the but it's overwhelmingly built
+(01:24.720) in Asia um the
+(01:29.360) so so my my my concern really is that
+(01:33.439) there is always like some geopolitical
+(01:35.360) risk in that region um and I think that
+(01:39.040) that risk may come to fruition at some
+(01:41.600) point in which case uh if we don't have
+(01:45.280) all the pieces necessary to build chips
+(01:47.600) at scale in America then um we may not
+(01:51.200) have any chips at all or very few the
+(01:53.439) 10% number type of

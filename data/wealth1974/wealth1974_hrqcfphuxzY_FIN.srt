@@ -1,0 +1,32 @@
+[METADATA]
+Source: wealth1974_hrqcfphuxzY_youtube-transcript-auto
+Language: en
+---
+(00:00.100) He mentioned that countries like China
+(00:01.915) and South Korea are currently developing
+(00:03.823) similar exoskeleton robots. What makes
+(00:05.767) FreeBionics unique is its incredibly
+(00:07.744) fast computing speed and its advanced
+(00:09.774) algorithm; it can reach up to 40,000
+(00:11.750) calculations per second, whereas
+(00:13.513) products from China are roughly around
+(00:15.596) 500 to 1,000 per second. In fact, we all
+(00:17.776) know that the faster the computing speed
+(00:19.769) , the faster the reaction time, which
+(00:21.663) means it can keep up with your movements
+(00:23.657) . Because I believe human movements are
+(00:25.556) very delicate, if it can keep up with
+(00:27.306) your motion, it won't make you feel like
+(00:29.194) you're about to trip. I was wondering,
+(00:31.066) if I put on that exoskeleton robot,
+(00:32.769) would it feel heavy, and would I feel
+(00:34.567) like it can't keep up with my pace,
+(00:36.270) actually becoming a resistance instead?
+(00:38.216) Because it can actually provide
+(00:39.828) different levels of force for the left
+(00:41.792) and right legs, as it senses both
+(00:43.505) simultaneously; since some people may
+(00:45.420) have weakness in only one leg, how it
+(00:47.334) distinguishes and uses its algorithm to
+(00:49.350) provide this assistance is very
+(00:50.962) important.

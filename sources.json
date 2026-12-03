@@ -11,7 +11,10 @@
       "date_after": "2026-08-05",
       "sync_completed_scope": "since_date:2026-08-05",
       "youtube_sync_scope": "since_date:2026-08-05",
-      "processing": "audio_and_frames"
+      "processing": "audio_and_frames",
+      "youtube_channel_id": "UC-3CRxWiPbnjwOyuA2yDFUQ",
+      "youtube_uploads_playlist_id": "UU-3CRxWiPbnjwOyuA2yDFUQ",
+      "youtube_sync_cursor": "q5d4vIAdOiQ"
     },
     {
       "id": "yutinghaofinance",
@@ -24,7 +27,10 @@
       "date_after": "2026-08-10",
       "processing": "audio_and_frames",
       "sync_completed_scope": "since_date:2026-08-10",
-      "youtube_sync_scope": "since_date:2026-08-10"
+      "youtube_sync_scope": "since_date:2026-08-10",
+      "youtube_channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
+      "youtube_uploads_playlist_id": "UU0lbAQVpenvfA2QqzsRtL_g",
+      "youtube_sync_cursor": "OAMCHF-82e8"
     },
     {
       "id": "smartmonthly-bw",
@@ -37,7 +43,10 @@
       "date_after": "2026-08-01",
       "processing": "audio_and_frames",
       "sync_completed_scope": "since_date:2026-08-01",
-      "youtube_sync_scope": "since_date:2026-08-01"
+      "youtube_sync_scope": "since_date:2026-08-01",
+      "youtube_channel_id": "UC26mgnC13yyRANhG8bEf26g",
+      "youtube_uploads_playlist_id": "UU26mgnC13yyRANhG8bEf26g",
+      "youtube_sync_cursor": "bFUD8rqkuHw"
     },
     {
       "id": "wealth1974",
@@ -63,7 +72,10 @@
       "date_after": "2026-07-30",
       "processing": "audio_and_frames",
       "sync_completed_scope": "since_date:2026-07-30",
-      "youtube_sync_scope": "since_date:2026-07-30"
+      "youtube_sync_scope": "since_date:2026-07-30",
+      "youtube_channel_id": "UCL4h5gpZdljd6cEPrvGRGzQ",
+      "youtube_uploads_playlist_id": "UUL4h5gpZdljd6cEPrvGRGzQ",
+      "youtube_sync_cursor": "pho-zg-akBM"
     },
     {
       "id": "ai-note-101",
@@ -77,7 +89,10 @@
       "date_after": "2026-09-09",
       "processing": "audio_and_frames",
       "sync_completed_scope": "since_date:2026-09-09",
-      "youtube_sync_scope": "since_date:2026-09-09"
+      "youtube_sync_scope": "since_date:2026-09-09",
+      "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
+      "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
+      "youtube_sync_cursor": "Ak33q5_Z6VY"
     },
     {
       "id": "jimainotebook",
@@ -119,7 +134,7 @@
           "id": "themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_channel_id": "UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_uploads_playlist_id": "UUZyTcQHJGKkGeotf0vWA7Rg",
-          "youtube_sync_cursor": "t_5Ig6Wk6B4",
+          "youtube_sync_cursor": "PxsLbouxejg",
           "youtube_sync_scope": "all"
         },
         {

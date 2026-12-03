@@ -1,0 +1,44 @@
+[METADATA]
+Source: ai-note-101_vr5Adw7pfIY_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Kevin Buzzard.
+(00:15.440) >> What do you give a PhD student to do if
+(00:18.480) if everything can be done uh much faster
+(00:23.600) uh using an AI? I mean,
+(00:25.359) >> well, you don't I mean, I know I know
+(00:28.080) what you don't do.
+(00:29.840) That's you don't say go go go read these
+(00:32.719) books and then go prove a theorem
+(00:35.920) >> uh and then you'll get a ph because if
+(00:38.399) if the goal is just to prove a theorem
+(00:40.800) then instead you could just say here's
+(00:42.559) $200 go [laughter]
+(00:44.879) you know go press a button
+(00:47.840) so we have to do new things right
+(00:50.079) >> so I'm I'm I'm going to be running a lab
+(00:53.120) uh this time next year with a bunch of
+(00:56.079) PhD students and a bunch of postocs
+(00:59.199) And we're going to be doing mathematics
+(01:00.960) collaboratively.
+(01:02.640) We're just going to be, you know, using
+(01:05.519) AI and other tools, but just to explore
+(01:08.560) the Langdland's pro. What am I going to
+(01:10.000) do with five PhD students? I think I
+(01:12.080) need to get them to understand the
+(01:13.840) Langland's philosophy. And the way we
+(01:16.640) used to check that they understood it
+(01:18.159) was they proved a new theorem in it. But
+(01:21.200) we can't test we can't test it like that
+(01:23.439) now. So I'm going to have to find new
+(01:25.200) ways of testing testing understanding.
+(01:28.479) And I figured that one way of one way of
+(01:30.640) checking if a human understands
+(01:32.000) something is can they give a seminar on
+(01:34.079) it. You know can they teach can they
+(01:35.360) teach it to somebody else.
+(01:36.720) >> Mhm.
+(01:37.600) >> So we'll have seminars where the
+(01:39.280) students can teach you know the students
+(01:41.119) will be able to teach each other various
+(01:43.680) aspects of the theory.
