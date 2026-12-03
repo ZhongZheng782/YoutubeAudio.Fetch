@@ -170,6 +170,16 @@ def main() -> int:
     (ROOT / "sources.json").write_text(
         json.dumps(config, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
+    manifest_file = ROOT / "audio_manifest.json"
+    whisper_client = ROOT / "skills/skill-mlx-api-client-whisper/scripts/whisper_issue_client.py"
+    if manifest_file.exists() and whisper_client.exists():
+        print("[run_source_fetches] syncing whisper issues once for audio_manifest.json", flush=True)
+        subprocess.run(
+            [sys.executable, str(whisper_client), "sync", str(manifest_file)],
+            cwd=ROOT,
+            env={**os.environ, "PYTHONUNBUFFERED": "1"},
+            check=False,
+        )
     return 0
 
 
@@ -189,7 +199,6 @@ def run_policy(source: dict, policy: dict, override: str) -> None:
     command = [
         sys.executable, str(FETCHER), "fetch", policy.get("channel_url", source["url"]),
         "--source-slug", source["channel_dir"],
-        "--sync",
     ]
     api_key = os.environ.get("YOUTUBE_DATA_API_KEY", "").strip()
     api_entries = None
