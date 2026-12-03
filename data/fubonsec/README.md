@@ -56,10 +56,22 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
+| [台灣邁向GDP人均5萬！背後的結構如何改變？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 80](fubonsec_1lxXzxM040o_keyframes.md) | 2026-05-15 |
+| [高股息ETF配息縮水？2026怎麼看？｜股添樂專訪 第4集](fubonsec_1487fOml35k_keyframes.md) | 2026-04-17 |
 | [AI PRO 操作攻略   《對帳單篇》](fubonsec_-8YLYFtPSe0_keyframes.md) | 2026-01-22 |
 | [AI PRO 操作攻略   《整體架構導覽篇》](fubonsec_-OtYvxxl3HA_keyframes.md) | 2026-01-22 |
 | [AI PRO 操作攻略   《報價設定篇》](fubonsec_0fhgt2vzrW0_keyframes.md) | 2026-01-22 |
 | [不敗教主用九個字年領仟萬! 上集｜投資擂台 Feat. 不敗教主 陳重銘](fubonsec_0HceR7seJpg_keyframes.md) | 2025-12-19 |
 | [富邦證券AI PRO《智慧出發，有AI  投資更PRO》](fubonsec_06N_Zry-9Ng_keyframes.md) | 2025-12-01 |
 | [越早投資越有錢?  #複利 效應的時間魔法! 陳嬿如教授 專訪 第1集](fubonsec_0DBPF6tRsuY_keyframes.md) | 2025-08-13 |
+| [降息將至？從債率、利率、匯率詳解盤勢行情！富邦投顧 陳奕光 董事長《富邦說趨勢》EP46](fubonsec_1zoIlOqZwxM_keyframes.md) | 2025-05-09 |
+| [「選擇權」懶人包！一次學會交易規則與類型！｜輕鬆投資必知指南 EP42 Ft.@fubonfutures ​](fubonsec_18JFl0AtFLQ_keyframes.md) | 2025-04-16 |
+| [市值型ETF如何選？與槓桿型ETF比較、挑選時的注意事項｜徹底研究ETF 03 ｜輕鬆投資必知指南 EP36  Ft.富邦投信 @FubonAssetManagement](fubonsec_1E0xVl8O5j4_keyframes.md) | 2024-11-27 |
+| [[精華] 條件單「當沖」設定技巧！自動停損停利+收盤前沖銷！｜投資痛點解決密技《富邦達人分享》EP04](fubonsec_1K1m6GnBIks_keyframes.md) | 2023-11-20 |
+| [[完整版] 降低成本就有機會提升獲利！用「模型估值」秒查進場時機！ \| 投資痛點解決密技《富邦達人分享》EP03](fubonsec_0vduCxNRW1U_keyframes.md) | 2023-11-13 |
 | [e01教學#5 \| 如何使用下單暫存匣?](fubonsec_0v5wpt6Gm84_keyframes.md) | 2023-01-11 |
+| [股市震盪怎麼辦？升息環境下的美股投資關鍵大公開 feat 股市隱者 \| 達人說趨勢 #美股 #升息 #產業趨勢](fubonsec_0xMTmX-95HE_keyframes.md) | 2022-10-18 |
+| [元宇宙大門鑰匙 AR/VR與產業核心應用 I 富邦說趨勢 EP14 #台股 #元宇宙 #ARVR](fubonsec_1WKJ6_vASSQ_keyframes.md) | 2022-09-22 |
+| [美股新手指南！美股vs台股 三個你可能不知道的美股特色 \| 富邦學Bar EP5 #美股 #股票入門](fubonsec_2MaMopD1ZP8_keyframes.md) | 2022-04-07 |
+| [電動車熱潮帶動 功率半導體起飛 I 富邦說趨勢 EP3](fubonsec_2MadWC7xXkQ_keyframes.md) | 2021-09-15 |
+| [富邦證券定期定額投資ETF 存小錢完成大夢想](fubonsec_1QtJMUF5Aeo_keyframes.md) | 2017-09-27 |

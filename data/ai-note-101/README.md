@@ -13,6 +13,9 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [菲爾茲獎得主陶哲軒在美國國會說，數學的新瓶頸不是解題，是看懂 AI 給的答案 #Shorts](ai-note-101_dM0YQsRunAg_keyframes.md) | 2026-12-03 |
+| [Windows 95 首席架構師中島聰：在美國，覺得有 AI 就不需要設計師的工程師直接離職自己開公司，最強的人先走，大企業叫每個人都用 AI，只快兩三成 【AI 大人說】](ai-note-101_hO0U7gGu85A_keyframes.md) | 2026-12-03 |
+| [費爾茲獎得主陶哲軒上美國國會作證：議員追問 AI 宣稱解出的世紀難題，他說新的難處是看懂答案，數學家至少還要讀好幾個月 【AI 大人說】](ai-note-101_usQ-I1ME6gk_keyframes.md) | 2026-12-03 |
 | [一直批評 AI 的 Bridget Todd 說，媽媽過世、爸爸住院時 ChatGPT 的安慰，讓她沒向身邊的人開口求助 #Shorts](ai-note-101_-GtMgNFraGQ_keyframes.md) | 2026-12-02 |
 | [千禧年大獎主辦人 Martin Bridson：AI 的證明就算電腦驗過也不夠，100 萬美元要發表滿兩年、專家看懂才發 #Shorts](ai-note-101_8gR0FPouFrg_keyframes.md) | 2026-12-02 |
 | [《深度工作力》作者 Cal Newport：AI 把上班的「效率劇場」推到荒謬，任務越刷越多，公司沒多賺錢 #Shorts](ai-note-101_KOLj9WtJ9vE_keyframes.md) | 2026-12-02 |
