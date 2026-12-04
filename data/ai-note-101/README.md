@@ -15,12 +15,16 @@
 | --- | --- |
 | [量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】](ai-note-101_5cu8Phs8bHE_keyframes.md) | 2026-12-04 |
 | [量子計算權威艾倫森說，三萬個量子位元就夠破解比特幣，現在只差把機器做大 #Shorts](ai-note-101_CF03ac9lfN0_keyframes.md) | 2026-12-04 |
+| [芬蘭總統 Stubb 說，烏克蘭四年半前一架無人機都沒生產，今年產能一千萬架，歐洲買的是數據和量產能力 #Shorts](ai-note-101_CQ6Lufzcjy4_keyframes.md) | 2026-12-04 |
 | [花旗執行長 Jane Fraser：強大 AI 模型出來後，全球系統修補量暴增五到十倍，當機還會再多一陣子 #Shorts](ai-note-101_G-vXqsxtLaw_keyframes.md) | 2026-12-04 |
+| [提出「監控資本主義」的哈佛教授 Shoshana Zuboff 說，她定位追蹤全關，手機還是知道她在哪 #Shorts](ai-note-101_MYLiamktNxs_keyframes.md) | 2026-12-04 |
 | [摩根大通投資策略主席 Michael Cembalest 認為，AI 會先取代做錯還能事後修正的工作，航管這種錯不起的會慢很多 #Shorts](ai-note-101_Mq5Lv7I708k_keyframes.md) | 2026-12-04 |
 | [劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts](ai-note-101_SZpngEv5mEg_keyframes.md) | 2026-12-04 |
+| [韓國讀書法達人 Kang Sung-tae 認為，工業革命讓體力活變成運動，AI 也會讓讀書變成運動 #Shorts](ai-note-101_U1R9-fgN6SU_keyframes.md) | 2026-12-04 |
 | [前哈佛醫學院教授 Andy Beam：數學好驗證，AI 才解得出來；大部分科學不行，論文還很多是錯的 #Shorts](ai-note-101_VR7go3t15p0_keyframes.md) | 2026-12-04 |
 | [MIT 物理教授泰格馬克：AI 被高估了七十年，這四年反而被低估，數學博士生已經開始退學 #Shorts](ai-note-101_Wrpip45jeeY_keyframes.md) | 2026-12-04 |
 | [估值教父 Damodaran 說，Anthropic 值 1.475 兆美元，靠的是 AI 代理進了公司就很難換掉 #Shorts](ai-note-101_YZk5bR07UAo_keyframes.md) | 2026-12-04 |
+| [Anthropic 副資安長 Jason Clinton 預言：開放權重模型 3～6 個月追上 Mythos，演講後不到兩個月 GLM-5.3 就逼近了 【AI 攻防：駭客大會現場】](ai-note-101_p4atwqQeIPI_keyframes.md) | 2026-12-04 |
 | [量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts](ai-note-101_zxnOR2UQkm4_keyframes.md) | 2026-12-04 |
 | [費爾茲獎得主吳寶珠說，以後招人面試得更嚴：用 AI 生出一千篇論文卻不懂的人，問三個問題就露餡 #Shorts](ai-note-101_-IGJBn1bAjI_keyframes.md) | 2026-12-03 |
 | [KAIST 腦科學家 Jaeseung Jeong 說，稅務師榜首靠 AI 考滿分，證明排名考試的第一名現在是 ChatGPT、Gemini、Claude #Shorts](ai-note-101_-hwhBDzXLTs_keyframes.md) | 2026-12-03 |

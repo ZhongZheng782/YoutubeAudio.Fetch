@@ -35,6 +35,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/BDWdYECPUhg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&amp;rs=AOn4CLC8fI40L5waMHHUa1TJ7_ZvA3Y1cw"/>
       <media:community><media:statistics views="723"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_BDWdYECPUhg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>加密科技勢不可擋立刻開箱009838</title>
