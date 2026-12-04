@@ -15,15 +15,22 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [馬斯克：歡迎來到奇點](jimainotebook_rd1FTbLtB3A_keyframes.md) | 2026-12-04 |
+| [以後還需要打開 App 嗎？](jimainotebook_xweQPF4-XHQ_keyframes.md) | 2026-11-26 |
 | [ZIP、JPEG、MP3，有什麼不一樣？](jimainotebook_LwXcrRk-JLs_keyframes.md) | 2026-11-25 |
+| [超級智慧正在到來｜Alexandr Wang](jimainotebook__9MXea8z2ps_keyframes.md) | 2026-11-24 |
 | [AI 會讓上班族變窮，還是變有錢？｜諾貝爾得主 Acemoglu](jimainotebook_8Vr8v-IuGYQ_keyframes.md) | 2026-11-23 |
 | [黎曼猜想有答案了嗎？同一天兩份證明](jimainotebook_9xxqIVr8uqo_keyframes.md) | 2026-11-22 |
 | [韋伯拍到的小紅點，到底是什麼？](jimainotebook_8gaCQvka-_c_keyframes.md) | 2026-11-21 |
 | [GTA 6，為什麼要做 13 年？](jimainotebook_XySVtyrUZSI_keyframes.md) | 2026-11-20 |
 | [老虎為什麼是橘色，不是綠色？](jimainotebook_HtU-YDBBj2M_keyframes.md) | 2026-11-19 |
 | [台灣的錢，95% 不是印出來的｜前 IMF 首席經濟學家 Gopinath](jimainotebook_VsQd_PqZOS4_keyframes.md) | 2026-11-18 |
+| [科學家為什麼聯名反對造一種細菌？](jimainotebook_qeRa1Tkbhd4_keyframes.md) | 2026-11-18 |
+| [【公開課】Google 的資料存在好幾個洲，怎麼保證一樣？Spanner、Aurora 到兩階段提交｜MIT 分散式系統｜中集](jimainotebook_nNWY1udB4PM_keyframes.md) | 2026-11-17 |
+| [在火星上，可以上網嗎？](jimainotebook_ezAaMINDazI_keyframes.md) | 2026-11-16 |
 | [星艦被接住了，到底難在哪？](jimainotebook_AdyPMuynVTE_keyframes.md) | 2026-11-15 |
 | [遇到外星人，人類該先開槍嗎？｜黑暗森林法則](jimainotebook_MkUNKKCzuC0_keyframes.md) | 2026-11-15 |
+| [AI 只是在猜下一個字嗎？｜Anthropic 研究員 Ameisen](jimainotebook_jn8DOD1pWmY_keyframes.md) | 2026-11-14 |
 | [兩千年前的孫子，算對了幾題？](jimainotebook_560B-9Sua7s_keyframes.md) | 2026-11-13 |
 | [誰決定了紐約長什麼樣子？｜Robert Caro](jimainotebook_JtQDKcQfdKs_keyframes.md) | 2026-11-10 |
 | [台積電，為什麼也做不出夠多的晶片？｜Intel 技術長 × Dwarkesh](jimainotebook_dgrSyztWz1w_keyframes.md) | 2026-11-10 |
@@ -90,4 +97,3 @@
 | [前沿系統：AI 產業的真實運轉｜Stanford 公開課｜CS153｜上集](jimainotebook_N1eF7fCm_Hk_keyframes.md) | 2026-09-07 |
 | [電腦如何理解人類語言？ 從 Embedding 說起](jimainotebook_ata4dmLP5IU_keyframes.md) | 2026-09-02 |
 | [從零開始訓練一個大型語言模型 ｜ Stanford 公開課 ｜中集](jimainotebook_ddTy5Fra4-4_keyframes.md) | 2026-08-30 |
-| [Claude Code 同時跑 1000 個 agent：Dynamic Workflows](jimainotebook_GHWckrzW-jc_keyframes.md) | 2026-05-31 |

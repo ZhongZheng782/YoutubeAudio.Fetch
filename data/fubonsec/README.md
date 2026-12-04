@@ -30,6 +30,7 @@
 | [《考股學家》 預告片EP2 - 選手篇](fubonsec_CcVkfVaw_1Y_keyframes.md) | 2026-12-04 |
 | [《考股學家》 預告片EP1 - 12/18 正式開播!](fubonsec_D7nE3YZ_GZU_keyframes.md) | 2026-12-04 |
 | [《考股學家》 預告片EP3 - 使者篇](fubonsec_hY3aFKysc6o_keyframes.md) | 2026-12-04 |
+| [三件瓷器為何拍出天價？從宮廷工藝到收藏價值｜盧泰康專訪｜今天不聊股票](fubonsec_xhlGpZNk3WU_keyframes.md) | 2026-12-04 |
 | [富邦證券突破 50 萬訂閱！投資 Q&A](fubonsec_TxAC4sh8V8s_keyframes.md) | 2026-12-03 |
 | [雙展看AI趨勢：六大受惠產業出列｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP101 eT富攻略](fubonsec_ZnDHMO-T0ps_keyframes.md) | 2026-12-03 |
 | [退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4](fubonsec_q5d4vIAdOiQ_keyframes.md) | 2026-12-02 |
