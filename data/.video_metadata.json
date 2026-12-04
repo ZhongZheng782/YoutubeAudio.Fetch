@@ -112,6 +112,29 @@
     "title": "破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91",
     "view_count": 45986
   },
+  "-N8u52bRbG8": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-07-24",
+    "description": "大家好，我是 Jim，這裡是 AI Notebook。舞台燈打下來，台上這個人沒有任何投影片。他只帶了一個問題上來——現在，我們到底該蓋什麼？他叫 Garry Tan，是全世界最有名的創業加速器 Y Combinator 的總裁。他說，這一刻能做到的事，遠遠超過大部分人願意相信的程度。而支撐這一切的，是一個他反覆講的東西——每一家公司，都該有一顆自己的大腦。\n\n📎 資料來源\n• Garry Tan — Every company should have a Brain (AI Engineer World's Fair) https://www.youtube.com/watch?v=eBUyTS7SzV4\n• GBrain — Garry Tan's company brain (GitHub, MIT) https://github.com/garrytan/gbrain\n• George Miller (1956) — The Magical Number Seven, Plus or Minus Two http://psychclassics.yorku.ca/Miller/\n• Y Combinator https://www.ycombinator.com\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #YCombinator #GarryTan #AIAgent #公司大腦 #GBrain #AI創業",
+    "duration": 807,
+    "tags": [
+      "AI",
+      "AIAgent",
+      "AI創業",
+      "GBrain",
+      "GarryTan",
+      "Jim AI Notebook",
+      "YCombinator",
+      "公司大腦"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-N8u52bRbG8/maxresdefault.jpg",
+    "title": "每家公司都該有一顆自己的大腦 : YC 總裁講座",
+    "view_count": 397
+  },
   "-hwhBDzXLTs": {
     "categories": [
       "Science & Technology"
@@ -141,6 +164,28 @@
     "thumbnail": "https://i.ytimg.com/vi/-hwhBDzXLTs/maxresdefault.jpg",
     "title": "KAIST 腦科學家 Jaeseung Jeong 說，稅務師榜首靠 AI 考滿分，證明排名考試的第一名現在是 ChatGPT、Gemini、Claude #Shorts",
     "view_count": 467
+  },
+  "-iH9VdAKdfA": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-05-01",
+    "description": "大家好，我是 Jim，這裡是 AI Notebook。用一首歌的時間，帶你看懂 AI 圈最重要的事。Reuters 揭露，DeepSeek V4 不只用華為晶片訓練，還故意把早期最佳化權限給了華為跟其他中國晶片廠。Nvidia 完全被擋在門外。這是 DeepSeek 對 NVIDIA 的精準刺殺，CUDA 護城河繼續崩。\n\n📎 資料來源\n• BusinessToday — Can DeepSeek dent Nvidia https://www.businesstoday.in/technology/story/can-deepseeks-huawei-powered-v4-dent-nvidias-5-trillion-dominance-527544-2026-04-27\n• Analytics Drift — DeepSeek V4 on Huawei https://analyticsdrift.com/deepseek-v4-huawei-chips-american-ai-stack/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#DeepSeek #Nvidia #CUDA #華為 #黃仁勳 #中美AI戰 #JimAINotebook",
+    "duration": 171,
+    "tags": [
+      "CUDA",
+      "DeepSeek",
+      "Jim AI Notebook",
+      "Nvidia",
+      "中美 AI 戰",
+      "華為",
+      "黃仁勳"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/-iH9VdAKdfA/maxresdefault.jpg",
+    "title": "DeepSeek 拒絕給 Nvidia 早期最佳化：CUDA 護城河繼續崩 | Jim AI Notebook",
+    "view_count": 250
   },
   "-p6MNVO0Mc4": {
     "categories": [
@@ -250,6 +295,27 @@
     "title": "2026/11/3(二)蘋果重奪市值第一 AI生產力革命是真是假 美股跌出買點了嗎?【早晨財經速解讀】",
     "view_count": 112742
   },
+  "0iFfqc0Y8qA": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-04-14",
+    "description": "想像一下，五個AI Agent同時幫你寫一篇完整的研究論文，只要四十分鐘就能從實驗筆記變成可投稿的manuscript。這不是科幻，是Google在2026年4月剛發表的PaperOrchestra。這個系統用多Agent協作，直接挑戰了學術寫作最耗時的部分。今天我們深入看看它怎麼做的。\n\n相關連結：\n\narXiv 論文\nhttps://arxiv.org/abs/2604.05018\n\n專案網站\nhttps://yiwen-song.github.io/paper_orchestra/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #PaperOrchestra #Google #AIAgent #MultiAgent #論文",
+    "duration": 231,
+    "tags": [
+      "AI Agent",
+      "Google AI",
+      "Jim AI Notebook",
+      "Multi-Agent",
+      "PaperOrchestra",
+      "Research"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/0iFfqc0Y8qA/maxresdefault.webp",
+    "title": "Google PaperOrchestra：五個AI Agent幫你寫論文，40分鐘搞定 | Jim AI Notebook",
+    "view_count": 232
+  },
   "0xed_EbG4r4": {
     "categories": [
       "Education"
@@ -263,6 +329,28 @@
     "thumbnail": "https://i.ytimg.com/vi/0xed_EbG4r4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBJKH8wDw==&rs=AOn4CLCp4ErcdT0yBGhT7hO1IwfVym6ceg",
     "title": "AI漲多該減碼？高殖利率股、現金比重該拉高？分散配置降風險！",
     "view_count": 4095
+  },
+  "0ymnbrwY2AQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-05-01",
+    "description": "大家好，我是 Jim，這裡是 AI Notebook。用一首歌的時間，帶你看懂 AI 圈最重要的事。Musk 跟 Altman 的恩怨終於上法庭了。四月二十八號加州奧克蘭聯邦法院開審，Musk 親自到場。他的主張很猛 — Altman 偷走了一個慈善組織。要把 OpenAI 拉回非營利。如果他贏了，整個 AI 巨頭格局會被翻盤。\n\n📎 資料來源\n• NPR — Musk testifies against OpenAI https://www.npr.org/2026/04/28/nx-s1-5801438/musk-altman-openai-trial-opening-statements\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#ElonMusk #SamAltman #OpenAI #法庭戰 #xAI #非營利 #JimAINotebook",
+    "duration": 172,
+    "tags": [
+      "Elon Musk",
+      "Jim AI Notebook",
+      "OpenAI",
+      "Sam Altman",
+      "xAI",
+      "法庭戰",
+      "非營利"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0ymnbrwY2AQ/maxresdefault.jpg",
+    "title": "Musk 把 Altman 告上法庭：要把 OpenAI 變回非營利 | Jim AI Notebook",
+    "view_count": 82
   },
   "12S-IFNvq3o": {
     "categories": [
@@ -1015,6 +1103,30 @@
     "title": "黃仁勳回歸！台股35000點是底？破年線0050如何加碼？3種策略23年回測，最高達6138萬！｜峰哥｜Smart智富．投資的一千零一夜260",
     "view_count": 57975
   },
+  "5cu8Phs8bHE": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "原素材（The Pretrained Pod，53 分 54 秒）：https://www.youtube.com/watch?v=Kz4X-1Yu40g\n\n「AI 破解加密」的傳言，跟你的信用卡現在會不會被盜，是兩件要分清楚的事。\n量子計算學者 Scott Aaronson 在 The Pretrained Pod 講清楚 Anthropic 的量子演算法究竟影響了什麼。\n他從 Shor 演算法、量子電腦的規模，談到美國抗量子加密標準為了效率加入的結構。\n演算法常數大到目前不實用，他仍擔心只靠常數撐著的安全，並澄清這不是現行加密的立即危險。\n最後他用資安找漏洞、搶時間修補的競賽，說明自己對密碼學未來的判斷。\n\n圖片署名：\n・Peter Shor：Peter Shor 2017 Dirac Medal Award Ceremony.png © International Centre for Theoretical Physics（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png\n・NIST：NIST logo.svg © Vectorization:  Eyrian~commonswiki（Public domain）｜https://commons.wikimedia.org/wiki/File:NIST_logo.svg\n・Levent Alpöge：Levent Alpöge 2024 MFO.jpg © Marlene Ruf（CC BY-SA 2.0 de）｜https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg\n\n章節\n00:00 加密炸彈傳言從哪來\n00:50 Shor 演算法與量子電腦的規模\n02:15 抗量子標準為了效率做的取捨\n04:47 銀河級常數為何仍讓他擔心\n07:37 澄清沒有立即危險，仍收到罵信\n08:16 AI 改變了對數學難題的信心\n10:28 密碼學可能變成補洞競賽",
+    "duration": 758,
+    "tags": [
+      "AI",
+      "AI 大人說",
+      "Anthropic",
+      "Claude",
+      "NIST",
+      "Scott Aaronson",
+      "密碼學",
+      "抗量子加密",
+      "量子電腦"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/5cu8Phs8bHE/maxresdefault.jpg",
+    "title": "量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】",
+    "view_count": 741
+  },
   "5gxEt8Vgtiw": {
     "channel_name": "財訊",
     "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
@@ -1438,6 +1550,20 @@
     "thumbnail": "https://i.ytimg.com/vi/7DizKqDjDUY/maxresdefault.jpg",
     "title": "AI 解出的數學題越來越多，人類還需要自己懂數學嗎？｜陶哲軒（Terence Tao）｜演講訪談系列",
     "view_count": 928
+  },
+  "7FXOUkCMzDQ": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-04",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n書名：讓AI為你投資\n作者： 簡憶茹  \n出版社：天下文化  \n出版日期：2026/11/30\nhttps://reurl.cc/qozyNq\n(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)\n(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)\n\n00:00 市場總覽\n02:00 兩黨圍攻\n04:50 Megaspeed疑雲\n06:50 愛情時間軸\n09:10 法務長證詞\n11:00 Jensen聽證\n13:20 東亞漏洞補足\n15:30 台灣人半導體\n18:40 流動性告急\n23:50 名目與體感經濟\n27:00 比特幣風暴\n29:00 資安風暴\n32:50 讓AI為你投資\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 2170,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/7FXOUkCMzDQ/maxresdefault.jpg",
+    "title": "2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】",
+    "view_count": 66767
   },
   "7FcOmfz--tE": {
     "categories": [
@@ -2285,6 +2411,29 @@
     "thumbnail": "https://i.ytimg.com/vi/BoizSUJ-z-s/maxresdefault.jpg",
     "title": "2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】",
     "view_count": 382352
+  },
+  "BoxKpMqY_p4": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-03",
+    "description": "Salesforce一邊購買Claude服務，一邊投資Anthropic，還把企業產品接進Claude。合作越深，AI能否取代現成軟體的疑問也越大。最新財報的營收與獲利超出預期，後續展望卻低於市場期待，新聞稿也少了上一季列出的Agentforce年化經常性收入。當AI代理工作量增加，Salesforce能把多少用量轉成持續收入，成了接下來的關鍵。\n\n片中照片：Dario Amodei © TechCrunch（CC BY 2.0）／Marc Benioff © Salesforce.（CC BY-SA 2.0）／Robin Washington（Stanford Law School Conferences - Stanford University：https://conferences.law.stanford.edu/directorscollege2022/speakers/robin-washington/）\n\n00:00 夥伴也是威脅\n01:57 付錢又投資\n03:32 入口交給誰\n05:13 財報贏了股價跌\n06:14 忙了收入呢\n07:45 用量變收入\n\n資料來源：\n・cnbc.com｜https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html\n・siliconangle.com｜https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/\n・tradingview.com｜https://www.tradingview.com/news/stocktwits:9cf10b334094b:0-salesforce-stopped-sharing-agentforce-revenue-here-s-why/\n・zh.wikipedia.org｜https://zh.wikipedia.org/wiki/Salesforce\n・youtube.com｜https://www.youtube.com/watch?v=qoUhsZKy39M\n・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx\n・docs.publicnow.com｜https://docs.publicnow.com/viewDoc?hash_primary=9A5BDC2A9D397531D32E7247B536ABF626FD85A2\n・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx\n・streetinsider.com｜https://www.streetinsider.com/dr/news.php?id=26983984\n・darioamodei.com｜https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx\n・salesforce.com｜https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+    "duration": 565,
+    "tags": [
+      "AI代理",
+      "AI新聞",
+      "Agentforce",
+      "Anthropic",
+      "Claude",
+      "Salesforce",
+      "企業軟體",
+      "財報"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/BoxKpMqY_p4/maxresdefault.jpg",
+    "title": "Salesforce每股獲利贏預期20%，股價盤後還跌10%，問題出在下一季營收差了1%【AI新聞快報 2026/12/04】",
+    "view_count": 618
   },
   "BxtHhc6P1n0": {
     "channel_name": "游庭皓的財經皓角",
@@ -5183,6 +5332,31 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/SSExzKZ7Iuk/maxresdefault.webp",
     "title": "每逢六都選舉必修正？杜金龍：選後到過年 有元宵行情｜#女王撩財經 ft.#杜金龍",
     "view_count": 1627
+  },
+  "SZpngEv5mEg": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "劍橋大學數學教授 Hannah Fry 在 podcast《The Rest Is Science》跟 Vsauce 主持人 Michael Stevens 談 AI 證出黎曼猜想之後，數學家還剩什麼。她說，數學界一直容許不問用途的基礎研究，其中一小部分最後成了世界運作的根本：密碼學建立在數論上，有些代數是量子物理的核心，有些是 AI 本身運作的核心。如果應用那一塊 AI 都能做了，數學家個人還是會找到樂趣，就像西洋棋手、圍棋棋手，還有相機發明以後的藝術家；但她擔心的是，圍棋和西洋棋本來就是休閒娛樂，數學卻一直是推動經濟的根本動力。\n\n影片來源：https://www.youtube.com/watch?v=kXMGtFHSnDQ",
+    "duration": 125,
+    "tags": [
+      "AI 101",
+      "AI 數學",
+      "Hannah Fry",
+      "Michael Stevens",
+      "Riemann hypothesis",
+      "The Rest Is Science",
+      "Vsauce",
+      "人工智慧",
+      "數學家",
+      "黎曼猜想"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/SZpngEv5mEg/maxresdefault.jpg",
+    "title": "劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts",
+    "view_count": 480
   },
   "S_jWTG0qUVc": {
     "categories": [
@@ -9052,6 +9226,20 @@
     "title": "通膨恐變得更難纏 促使聯準會加快升息步調？",
     "view_count": 2867
   },
+  "lUnlX6vSgXY": {
+    "categories": [
+      "Music"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2022-08-17",
+    "description": "隨半導體發展超過半個世紀，摩爾定律與資本支出受到挑戰，先進封裝逐漸成為顯學。本集從半導體發展趨勢、先進封裝產業鏈等議題切入，帶您了解半導體下個十年的終極解決方案與商機\n#台股#IC#先進封裝#富邦證券#富邦投顧\n👉立即就開戶享好禮 https://fbstw.link/52Fubon\n⚡️影片段落這邊找⚡️ \n00:00 半導體發展沿革\n03:17 半導體製程與摩爾定律的挑戰\n05:54 先進封裝解決方案與商機\n08:47 先進封裝概念股總結\n\nSoundcloud也可以收聽哦 \nhttps://soundcloud.com/xv95bqld6ble/bktws9wovlcs/s-aS5ajXJdRxs?si=f38237bc877f4979a201e391556b5ec3&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing\n\n[活動好禮等你拿] \n⭐富貴要人幫 台美存股找富邦  https://tinyurl.com/2ttb34kv \n⭐輕鬆一指開戶 台美股、基金開戶一次完成 https://tinyurl.com/2uj9vtjj \n\n🎬[訂閱我們 投資訊息隨時掌握] \n#按讚#訂閱#分享#開啟小鈴鐺 \nYoutube頻道: https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ \nFB粉絲頁: https://m.facebook.com/fubon.sec/ \nLINE搜尋:富邦FUBON",
+    "duration": 595,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi_webp/lUnlX6vSgXY/maxresdefault.webp",
+    "title": "半導體終極解決方案? 先進封裝產業商機全解 I 富邦說趨勢 EP13",
+    "view_count": 1590
+  },
   "lws-t7yr5gQ": {
     "categories": [
       "Science & Technology"
@@ -10234,6 +10422,20 @@
     "title": "2026/10/5(一)非農降溫 救得了美債?全球國債大逃殺 輝達創新高 科技股準備軋空?【早晨財經速解讀】",
     "view_count": 196955
   },
+  "sbj5LhCdiUk": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2026-06-29",
+    "description": "當AI產業進入2026年下半場，市場正在發生哪些關鍵變化？\n本集《富邦說趨勢》由陳奕光董事長，從產業角度出發，解析AI從「敘事階段」轉向「變現檢驗」所面臨的四大挑戰。首先，市場開始重新評估技術發展與實際需求之間的落差；其次，SpaceX等大型公司IPO與資金募集帶來資金排擠效應；再來，雲端巨頭大舉籌資擴大資本支出，使投資人開始關注現金流與報酬率；最後，部分華爾街資金加大做空半導體與AI族群，反映市場對過度樂觀預期的修正。整體而言，AI並非趨勢反轉，而是進入資金門檻提高、競爭加劇的淘汰賽階段，投資邏輯也將從題材驅動轉向獲利與成長驗證。\n\n🚨陳奕光董事長並未經營Line群組、Threads等社群帳號，若遇到聲稱為董事長本人之社群帳號皆為詐騙陷阱，請務必提高警覺，切勿點擊連結或提供個人資料。\n\n👉 立即線上開戶：https://fbstw.link/52Fubon\n👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8\n\n⚡️影片重點⚡️\n00:31 Semi Analysis 報告\n03:37 SpaceX 禁授旗 \n07:10 雲端巨頭現金流與ROI壓力\n08:53 華爾街天才大舉做空\n\n#富邦證券 #富投學苑  #投資趨勢 #富邦投顧 #華爾街 #SemiAnalysis #spacex  #alphabet #meta \n\n🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息\nYouTube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON\n看更多財經知識：https://pse.is/8nshnk\n連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz\n想看更多請上富投學苑：https://pse.is/8nshue\n \n富邦綜合證券股份有限公司\n許可證字號：112年金管證總字第0020號\n總公司地址：台北市大安區仁愛路四段169號3、4樓\n服務專線：0800-073-588 / 02-8178-3018",
+    "duration": 655,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi_webp/sbj5LhCdiUk/maxresdefault.webp",
+    "title": "巨頭瘋狂集資 天才大舉做空:AI 的冰火之歌｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 90",
+    "view_count": 62916
+  },
   "skm3kwzl_Bk": {
     "categories": [
       "News & Politics"
@@ -10856,6 +11058,20 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/vrLw6rf_zAw/maxresdefault.webp",
     "title": "耶魯金融課｜大家都知道會崩盤，為什麼還是一再崩盤？｜Robert Shiller｜中集",
     "view_count": 2984
+  },
+  "vwgqQ6X8qH4": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2026-06-26",
+    "description": "AI產業進入新一輪發展，投資方向該如何掌握？\n本集《富邦說趨勢》由陶治瑋副總從最新GTC與Computex觀察出發，整理出AI發展的三大關鍵趨勢，包括算力成本下降帶動應用爆發、Agent AI加速企業導入，以及機器人推動實體AI落地。在此架構下，半導體、先進封裝、CPO、散熱電源與感測器等產業將持續受惠。\n\n🚨陳奕光董事長並未經營Line群組、Threads等社群帳號，若遇到聲稱為董事長本人之社群帳號皆為詐騙陷阱，請務必提高警覺，切勿點擊連結或提供個人資料。\n\n👉 立即線上開戶：https://fbstw.link/52Fubon\n👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8\n\n⚡️影片重點⚡️\n00:18 下一波AI主流在哪裡?\n02:49 AI受惠產業\n03:57 相關ETF\n09:53 過熱時的ETF操作攻略\n\n#富邦證券 #富投學苑  #投資趨勢 #資產配置 #富邦投顧 #ai #etf #定期定額 \n\n🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息\nYouTube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON\n看更多財經知識：https://pse.is/8nshnk\n連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz\n想看更多請上富投學苑：https://pse.is/8nshue\n \n富邦綜合證券股份有限公司\n許可證字號：112年金管證總字第0020號\n總公司地址：台北市大安區仁愛路四段169號3、4樓\n服務專線：0800-073-588 / 02-8178-3018",
+    "duration": 727,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/vwgqQ6X8qH4/maxresdefault.jpg",
+    "title": "AI產業進入新一輪發展，投資方向該如何掌握？｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP 89 eT富攻略",
+    "view_count": 21486
   },
   "vyNgabvLfWY": {
     "categories": [
@@ -11576,6 +11792,45 @@
     "thumbnail": "https://i.ytimg.com/vi/zl_0SAhU3YU/maxresdefault.jpg",
     "title": "2026/11/17(二)費半重挫5.2%美股還有 多少壞消息?投信轉賣第四法人鬆了?【早晨財經速解讀】",
     "view_count": 269377
+  },
+  "zp6Ye6JXd8g": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2024-09-25",
+    "description": "講到股票投資，你一定聽過「ETF」這三個字，但你真的了解 \"它\" 嗎？本次我們特別邀請富邦投信@FubonAssetManagement 的基金經理人，來為我們詳細解說什麼是ETF，以及ETF的 3個優點、2大風險！讓投資人可以完全搞懂、徹底瞭解！立即開戶、享手續費超優惠👉https://fbstw.link/52Fubon\n\n⚡️影片段落這邊找⚡️\n0:00 引言\n0:19 什麼是ETF？\n1:43 ETF種類介紹\n2:49 ETF三大優點\n4:31 ETF兩大風險\n5:24 如何選擇ETF？\n6:19 費用率是重點\n7:33 富證定期定額平台\n\n相關影音：\nhttps://www.youtube.com/watch?v=jxA36lPoO8Y\nhttps://www.youtube.com/watch?v=9LUZhji-2m0\nhttps://www.youtube.com/watch?v=vaQgGarGWH4\nhttps://www.youtube.com/watch?v=8olXZOM6Cvk\n\n#etf #市值型 #高股息 #高股息ETF #富邦證券 #富邦投信 #定期定額\n#etf投資 #優點 #風險 #股市 #股票 #投資\n\n🎬訂閱富邦證券Youtube頻道、隨時掌握投資訊息\nYoutube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON",
+    "duration": 507,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi_webp/zp6Ye6JXd8g/maxresdefault.webp",
+    "title": "什麼是ETF？ 3大優點 2大風險 一次告訴你！｜徹底研究ETF 01 ｜輕鬆投資必知指南 EP34  Ft.富邦投信 @FubonAssetManagement",
+    "view_count": 17116
+  },
+  "zxnOR2UQkm4": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "量子計算學者 Scott Aaronson 是德州大學奧斯汀分校量子資訊中心主任，也在 OpenAI 做過兩年 AI 安全研究。他在 The Pretrained Pod 談到 Anthropic 的 AI 找到的攻擊加密量子演算法時說，加密靠的難題從來沒人證明過真的難，只是頂尖數學家想了很多年都找不到更好的解法；可是人類花了一百多年證不出的黎曼猜想，一個內部的 Claude 模型在 Levent Alpoge 帶領下幾個月就證出來。他認為，現有加密要在這些比人還會證明定理的 AI 面前全部毫髮無傷，那才是奇蹟。\n\n影片來源：https://www.youtube.com/watch?v=Kz4X-1Yu40g",
+    "duration": 92,
+    "tags": [
+      "AI",
+      "AI 大人說",
+      "Anthropic",
+      "Claude",
+      "NIST",
+      "Scott Aaronson",
+      "Shorts",
+      "密碼學",
+      "抗量子加密",
+      "量子電腦"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zxnOR2UQkm4/maxresdefault.jpg",
+    "title": "量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts",
+    "view_count": 220
   },
   "zzJ9kingh6M": {
     "channel_name": "AI 101",

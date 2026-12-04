@@ -29,8 +29,10 @@
 | --- | --- |
 | [富邦證券突破 50 萬訂閱！投資 Q&A](fubonsec_TxAC4sh8V8s_keyframes.md) | 2026-12-03 |
 | [雙展看AI趨勢：六大受惠產業出列｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP101 eT富攻略](fubonsec_ZnDHMO-T0ps_keyframes.md) | 2026-12-03 |
+| [退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4](fubonsec_q5d4vIAdOiQ_keyframes.md) | 2026-12-02 |
 | [上萬顆GPU如何一起運算？看懂AI資料中心的光通訊需求｜復華投信洪詩婷專訪](fubonsec_MvIc6EVn8fg_keyframes.md) | 2026-11-30 |
 | [50兆蒸發後， AI基本面變了嗎？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 100 感謝富邦說趨勢好朋友的陪伴](fubonsec_9II8T1wh1ks_keyframes.md) | 2026-11-27 |
+| [ETF質押、溢價追買有哪些風險？從過度槓桿到當沖的投資誤區｜周冠男專訪 EP3](fubonsec_xcPGM8M-lfs_keyframes.md) | 2026-11-25 |
 | [高股息、主動式ETF、正二怎麼看？解析ETF投資五大迷思｜周冠男專訪 EP2](fubonsec_h3T83DLWRgY_keyframes.md) | 2026-11-20 |
 | [等跌深才買反而少賺?破解逢低加碼迷思與資產配置｜周冠男專訪 EP1](fubonsec_6hvj7CioqMQ_keyframes.md) | 2026-11-18 |
 | [一朝紅轉藍，誰是贏家？  民主黨上台後的產業與台股新變局｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 99](fubonsec_djOqiWstlTY_keyframes.md) | 2026-11-13 |
@@ -63,10 +65,7 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [同樣是IC設計為何差很大？一個觀念看懂財報差異｜張明輝專訪 第2集](fubonsec_QARtGjnhz0s_keyframes.md) | 2026-07-10 |
-| [巴菲特帶路 外資回流日股的3個原因｜富邦Global Sight EP7 王捷民 資深協理](fubonsec_P6C1HNP_tS8_keyframes.md) | 2026-07-03 |
-| [AI PRO 操作攻略   《預收款券》](fubonsec_TolpQfRrm54_keyframes.md) | 2026-06-01 |
-| [AI時代的程式交易-實戰階段1](fubonsec_VCV974MQkHs_keyframes.md) | 2026-05-19 |
-| [CPO產業加速成形：晶片到晶片傳輸的關鍵變革｜《富邦說趨勢》 EP 78](fubonsec__yeaQJkPYcU_keyframes.md) | 2026-04-29 |
-| [成長放緩下的新亮點 資金為何重新看好德國？ \| 富邦Global Sight EP3](fubonsec_PgsNcz3E0kg_keyframes.md) | 2026-04-08 |
-| [你買的是一籃子股票 還是一檔權值股？市值型ETF還能分散風險嗎?｜股添樂專訪 第3集](fubonsec_RWpblleS_Pc_keyframes.md) | 2026-04-03 |
+| [巨頭瘋狂集資 天才大舉做空:AI 的冰火之歌｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 90](fubonsec_sbj5LhCdiUk_keyframes.md) | 2026-06-29 |
+| [AI產業進入新一輪發展，投資方向該如何掌握？｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP 89 eT富攻略](fubonsec_vwgqQ6X8qH4_keyframes.md) | 2026-06-26 |
+| [什麼是ETF？ 3大優點 2大風險 一次告訴你！｜徹底研究ETF 01 ｜輕鬆投資必知指南 EP34  Ft.富邦投信 @FubonAssetManagement](fubonsec_zp6Ye6JXd8g_keyframes.md) | 2024-09-25 |
+| [半導體終極解決方案? 先進封裝產業商機全解 I 富邦說趨勢 EP13](fubonsec_lUnlX6vSgXY_keyframes.md) | 2022-08-17 |

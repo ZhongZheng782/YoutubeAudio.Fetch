@@ -9,12 +9,144 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-IGJBn1bAjI_keyframes/ai-note-101_-IGJBn1bAjI_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-IGJBn1bAjI_keyframes/ai-note-101_-IGJBn1bAjI_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_5cu8Phs8bHE</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=5cu8Phs8bHE</link>
+      <description>&lt;p&gt;原素材（The Pretrained Pod，53 分 54 秒）：https://www.youtube.com/watch?v=Kz4X-1Yu40g&lt;br/&gt;&lt;br/&gt;「AI 破解加密」的傳言，跟你的信用卡現在會不會被盜，是兩件要分清楚的事。&lt;br/&gt;量子計算學者 Scott Aaronson 在 The Pretrained Pod 講清楚 Anthropic 的量子演算法究竟影響了什麼。&lt;br/&gt;他從 Shor 演算法、量子電腦的規模，談到美國抗量子加密標準為了效率加入的結構。&lt;br/&gt;演算法常數大到目前不實用，他仍擔心只靠常數撐著的安全，並澄清這不是現行加密的立即危險。&lt;br/&gt;最後他用資安找漏洞、搶時間修補的競賽，說明自己對密碼學未來的判斷。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Peter Shor：Peter Shor 2017 Dirac Medal Award Ceremony.png © International Centre for Theoretical Physics（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png&lt;br/&gt;・NIST：NIST logo.svg © Vectorization:  Eyrian~commonswiki（Public domain）｜https://commons.wikimedia.org/wiki/File:NIST_logo.svg&lt;br/&gt;・Levent Alpöge：Levent Alpöge 2024 MFO.jpg © Marlene Ruf（CC BY-SA 2.0 de）｜https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 加密炸彈傳言從哪來&lt;br/&gt;00:50 Shor 演算法與量子電腦的規模&lt;br/&gt;02:15 抗量子標準為了效率做的取捨&lt;br/&gt;04:47 銀河級常數為何仍讓他擔心&lt;br/&gt;07:37 澄清沒有立即危險，仍收到罵信&lt;br/&gt;08:16 AI 改變了對數學難題的信心&lt;br/&gt;10:28 密碼學可能變成補洞競賽&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg" alt="【AI 101】量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（The Pretrained Pod，53 分 54 秒）：https://www.youtube.com/watch?v=Kz4X-1Yu40g&lt;br/&gt;&lt;br/&gt;「AI 破解加密」的傳言，跟你的信用卡現在會不會被盜，是兩件要分清楚的事。&lt;br/&gt;量子計算學者 Scott Aaronson 在 The Pretrained Pod 講清楚 Anthropic 的量子演算法究竟影響了什麼。&lt;br/&gt;他從 Shor 演算法、量子電腦的規模，談到美國抗量子加密標準為了效率加入的結構。&lt;br/&gt;演算法常數大到目前不實用，他仍擔心只靠常數撐著的安全，並澄清這不是現行加密的立即危險。&lt;br/&gt;最後他用資安找漏洞、搶時間修補的競賽，說明自己對密碼學未來的判斷。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Peter Shor：Peter Shor 2017 Dirac Medal Award Ceremony.png © International Centre for Theoretical Physics（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png&lt;br/&gt;・NIST：NIST logo.svg © Vectorization:  Eyrian~commonswiki（Public domain）｜https://commons.wikimedia.org/wiki/File:NIST_logo.svg&lt;br/&gt;・Levent Alpöge：Levent Alpöge 2024 MFO.jpg © Marlene Ruf（CC BY-SA 2.0 de）｜https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 加密炸彈傳言從哪來&lt;br/&gt;00:50 Shor 演算法與量子電腦的規模&lt;br/&gt;02:15 抗量子標準為了效率做的取捨&lt;br/&gt;04:47 銀河級常數為何仍讓他擔心&lt;br/&gt;07:37 澄清沒有立即危險，仍收到罵信&lt;br/&gt;08:16 AI 改變了對數學難題的信心&lt;br/&gt;10:28 密碼學可能變成補洞競賽&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg" alt="【AI 101】量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_5cu8Phs8bHE.m4a" type="audio/mp4" length="25725872"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（The Pretrained Pod，53 分 54 秒）：https://www.youtube.com/watch?v=Kz4X-1Yu40g
+
+「AI 破解加密」的傳言，跟你的信用卡現在會不會被盜，是兩件要分清楚的事。
+量子計算學者 Scott Aaronson 在 The Pretrained Pod 講清楚 Anthropic 的量子演算法究竟影響了什麼。
+他從 Shor 演算法、量子電腦的規模，談到美國抗量子加密標準為了效率加入的結構。
+演算法常數大到目前不實用，他仍擔心只靠常數撐著的安全，並澄清這不是現行加密的立即危險。
+最後他用資安找漏洞、搶時間修補的競賽，說明自己對密碼學未來的判斷。
+
+圖片署名：
+・Peter Shor：Peter Shor 2017 Dirac Medal Award Ceremony.png © International Centre for Theoretical Physics（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Peter_Shor_2017_Dirac_Medal_Award_Ceremony.png
+・NIST：NIST logo.svg © Vectorization:  Eyrian~commonswiki（Public domain）｜https://commons.wikimedia.org/wiki/File:NIST_logo.svg
+・Levent Alpöge：Levent Alpöge 2024 MFO.jpg © Marlene Ruf（CC BY-SA 2.0 de）｜https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg
+
+章節
+00:00 加密炸彈傳言從哪來
+00:50 Shor 演算法與量子電腦的規模
+02:15 抗量子標準為了效率做的取捨
+04:47 銀河級常數為何仍讓他擔心
+07:37 澄清沒有立即危險，仍收到罵信
+08:16 AI 改變了對數學難題的信心
+10:28 密碼學可能變成補洞競賽</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:38</itunes:duration>
+      <itunes:keywords>AI, AI 大人說, Anthropic, Claude, NIST, Scott Aaronson, 密碼學, 抗量子加密, 量子電腦</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg"/>
+      <media:community><media:statistics views="741"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_5cu8Phs8bHE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_SZpngEv5mEg</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=SZpngEv5mEg</link>
+      <description>&lt;p&gt;劍橋大學數學教授 Hannah Fry 在 podcast《The Rest Is Science》跟 Vsauce 主持人 Michael Stevens 談 AI 證出黎曼猜想之後，數學家還剩什麼。她說，數學界一直容許不問用途的基礎研究，其中一小部分最後成了世界運作的根本：密碼學建立在數論上，有些代數是量子物理的核心，有些是 AI 本身運作的核心。如果應用那一塊 AI 都能做了，數學家個人還是會找到樂趣，就像西洋棋手、圍棋棋手，還有相機發明以後的藝術家；但她擔心的是，圍棋和西洋棋本來就是休閒娛樂，數學卻一直是推動經濟的根本動力。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=kXMGtFHSnDQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_SZpngEv5mEg_keyframes/ai-note-101_SZpngEv5mEg_000013.jpg" alt="【AI 101】劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;劍橋大學數學教授 Hannah Fry 在 podcast《The Rest Is Science》跟 Vsauce 主持人 Michael Stevens 談 AI 證出黎曼猜想之後，數學家還剩什麼。她說，數學界一直容許不問用途的基礎研究，其中一小部分最後成了世界運作的根本：密碼學建立在數論上，有些代數是量子物理的核心，有些是 AI 本身運作的核心。如果應用那一塊 AI 都能做了，數學家個人還是會找到樂趣，就像西洋棋手、圍棋棋手，還有相機發明以後的藝術家；但她擔心的是，圍棋和西洋棋本來就是休閒娛樂，數學卻一直是推動經濟的根本動力。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=kXMGtFHSnDQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_SZpngEv5mEg_keyframes/ai-note-101_SZpngEv5mEg_000013.jpg" alt="【AI 101】劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_SZpngEv5mEg.m4a" type="audio/mp4" length="4236525"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>劍橋大學數學教授 Hannah Fry 在 podcast《The Rest Is Science》跟 Vsauce 主持人 Michael Stevens 談 AI 證出黎曼猜想之後，數學家還剩什麼。她說，數學界一直容許不問用途的基礎研究，其中一小部分最後成了世界運作的根本：密碼學建立在數論上，有些代數是量子物理的核心，有些是 AI 本身運作的核心。如果應用那一塊 AI 都能做了，數學家個人還是會找到樂趣，就像西洋棋手、圍棋棋手，還有相機發明以後的藝術家；但她擔心的是，圍棋和西洋棋本來就是休閒娛樂，數學卻一直是推動經濟的根本動力。
+
+影片來源：https://www.youtube.com/watch?v=kXMGtFHSnDQ</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:05</itunes:duration>
+      <itunes:keywords>AI 101, AI 數學, Hannah Fry, Michael Stevens, Riemann hypothesis, The Rest Is Science, Vsauce, 人工智慧, 數學家, 黎曼猜想</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_SZpngEv5mEg_keyframes/ai-note-101_SZpngEv5mEg_000013.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_SZpngEv5mEg_keyframes/ai-note-101_SZpngEv5mEg_000013.jpg"/>
+      <media:community><media:statistics views="480"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_SZpngEv5mEg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_zxnOR2UQkm4</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=zxnOR2UQkm4</link>
+      <description>&lt;p&gt;量子計算學者 Scott Aaronson 是德州大學奧斯汀分校量子資訊中心主任，也在 OpenAI 做過兩年 AI 安全研究。他在 The Pretrained Pod 談到 Anthropic 的 AI 找到的攻擊加密量子演算法時說，加密靠的難題從來沒人證明過真的難，只是頂尖數學家想了很多年都找不到更好的解法；可是人類花了一百多年證不出的黎曼猜想，一個內部的 Claude 模型在 Levent Alpoge 帶領下幾個月就證出來。他認為，現有加密要在這些比人還會證明定理的 AI 面前全部毫髮無傷，那才是奇蹟。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Kz4X-1Yu40g&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_zxnOR2UQkm4_keyframes/ai-note-101_zxnOR2UQkm4_000019.jpg" alt="【AI 101】量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;量子計算學者 Scott Aaronson 是德州大學奧斯汀分校量子資訊中心主任，也在 OpenAI 做過兩年 AI 安全研究。他在 The Pretrained Pod 談到 Anthropic 的 AI 找到的攻擊加密量子演算法時說，加密靠的難題從來沒人證明過真的難，只是頂尖數學家想了很多年都找不到更好的解法；可是人類花了一百多年證不出的黎曼猜想，一個內部的 Claude 模型在 Levent Alpoge 帶領下幾個月就證出來。他認為，現有加密要在這些比人還會證明定理的 AI 面前全部毫髮無傷，那才是奇蹟。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Kz4X-1Yu40g&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_zxnOR2UQkm4_keyframes/ai-note-101_zxnOR2UQkm4_000019.jpg" alt="【AI 101】量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_zxnOR2UQkm4.m4a" type="audio/mp4" length="3104750"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>量子計算學者 Scott Aaronson 是德州大學奧斯汀分校量子資訊中心主任，也在 OpenAI 做過兩年 AI 安全研究。他在 The Pretrained Pod 談到 Anthropic 的 AI 找到的攻擊加密量子演算法時說，加密靠的難題從來沒人證明過真的難，只是頂尖數學家想了很多年都找不到更好的解法；可是人類花了一百多年證不出的黎曼猜想，一個內部的 Claude 模型在 Levent Alpoge 帶領下幾個月就證出來。他認為，現有加密要在這些比人還會證明定理的 AI 面前全部毫髮無傷，那才是奇蹟。
+
+影片來源：https://www.youtube.com/watch?v=Kz4X-1Yu40g</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:32</itunes:duration>
+      <itunes:keywords>AI, AI 大人說, Anthropic, Claude, NIST, Scott Aaronson, Shorts, 密碼學, 抗量子加密, 量子電腦</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_zxnOR2UQkm4_keyframes/ai-note-101_zxnOR2UQkm4_000019.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_zxnOR2UQkm4_keyframes/ai-note-101_zxnOR2UQkm4_000019.jpg"/>
+      <media:community><media:statistics views="220"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_zxnOR2UQkm4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【游庭皓的財經皓角】2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】</title>
+      <guid isPermaLink="false">yutinghaofinance_7FXOUkCMzDQ</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=7FXOUkCMzDQ</link>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：讓AI為你投資&lt;br/&gt;作者： 簡憶茹  &lt;br/&gt;出版社：天下文化  &lt;br/&gt;出版日期：2026/11/30&lt;br/&gt;https://reurl.cc/qozyNq&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:00 兩黨圍攻&lt;br/&gt;04:50 Megaspeed疑雲&lt;br/&gt;06:50 愛情時間軸&lt;br/&gt;09:10 法務長證詞&lt;br/&gt;11:00 Jensen聽證&lt;br/&gt;13:20 東亞漏洞補足&lt;br/&gt;15:30 台灣人半導體&lt;br/&gt;18:40 流動性告急&lt;br/&gt;23:50 名目與體感經濟&lt;br/&gt;27:00 比特幣風暴&lt;br/&gt;29:00 資安風暴&lt;br/&gt;32:50 讓AI為你投資&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/7FXOUkCMzDQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：讓AI為你投資&lt;br/&gt;作者： 簡憶茹  &lt;br/&gt;出版社：天下文化  &lt;br/&gt;出版日期：2026/11/30&lt;br/&gt;https://reurl.cc/qozyNq&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:00 兩黨圍攻&lt;br/&gt;04:50 Megaspeed疑雲&lt;br/&gt;06:50 愛情時間軸&lt;br/&gt;09:10 法務長證詞&lt;br/&gt;11:00 Jensen聽證&lt;br/&gt;13:20 東亞漏洞補足&lt;br/&gt;15:30 台灣人半導體&lt;br/&gt;18:40 流動性告急&lt;br/&gt;23:50 名目與體感經濟&lt;br/&gt;27:00 比特幣風暴&lt;br/&gt;29:00 資安風暴&lt;br/&gt;32:50 讓AI為你投資&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/7FXOUkCMzDQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_7FXOUkCMzDQ.m4a" type="audio/mp4" length="74628708"/>
+      <itunes:author>游庭皓的財經皓角</itunes:author>
+      <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
+參加財經皓角總經訂閱：
+財經皓角會員 https://yutinghao.finance 
+
+我的粉絲專頁 https://reurl.cc/n563rd
+網站參加會員手冊 https://reurl.cc/rvvqAr
+如有疑問，歡迎來信 jackieyutw@gmail.com
+""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)
+
+書名：讓AI為你投資
+作者： 簡憶茹  
+出版社：天下文化  
+出版日期：2026/11/30
+https://reurl.cc/qozyNq
+(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)
+(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)
+
+00:00 市場總覽
+02:00 兩黨圍攻
+04:50 Megaspeed疑雲
+06:50 愛情時間軸
+09:10 法務長證詞
+11:00 Jensen聽證
+13:20 東亞漏洞補足
+15:30 台灣人半導體
+18:40 流動性告急
+23:50 名目與體感經濟
+27:00 比特幣風暴
+29:00 資安風暴
+32:50 讓AI為你投資
+
+《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。
+
+免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:36:10</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/7FXOUkCMzDQ/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/7FXOUkCMzDQ/maxresdefault.jpg"/>
+      <media:community><media:statistics views="66767"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_7FXOUkCMzDQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】費爾茲獎得主吳寶珠說，以後招人面試得更嚴：用 AI 生出一千篇論文卻不懂的人，問三個問題就露餡 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_-IGJBn1bAjI</guid>
@@ -98,6 +230,48 @@
       <media:community><media:statistics views="136"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_Ak33q5_Z6VY.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】Salesforce每股獲利贏預期20%，股價盤後還跌10%，問題出在下一季營收差了1%【AI新聞快報 2026/12/04】</title>
+      <guid isPermaLink="false">ai-note-101_BoxKpMqY_p4</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=BoxKpMqY_p4</link>
+      <description>&lt;p&gt;Salesforce一邊購買Claude服務，一邊投資Anthropic，還把企業產品接進Claude。合作越深，AI能否取代現成軟體的疑問也越大。最新財報的營收與獲利超出預期，後續展望卻低於市場期待，新聞稿也少了上一季列出的Agentforce年化經常性收入。當AI代理工作量增加，Salesforce能把多少用量轉成持續收入，成了接下來的關鍵。&lt;br/&gt;&lt;br/&gt;片中照片：Dario Amodei © TechCrunch（CC BY 2.0）／Marc Benioff © Salesforce.（CC BY-SA 2.0）／Robin Washington（Stanford Law School Conferences - Stanford University：https://conferences.law.stanford.edu/directorscollege2022/speakers/robin-washington/）&lt;br/&gt;&lt;br/&gt;00:00 夥伴也是威脅&lt;br/&gt;01:57 付錢又投資&lt;br/&gt;03:32 入口交給誰&lt;br/&gt;05:13 財報贏了股價跌&lt;br/&gt;06:14 忙了收入呢&lt;br/&gt;07:45 用量變收入&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・cnbc.com｜https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html&lt;br/&gt;・siliconangle.com｜https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/&lt;br/&gt;・tradingview.com｜https://www.tradingview.com/news/stocktwits:9cf10b334094b:0-salesforce-stopped-sharing-agentforce-revenue-here-s-why/&lt;br/&gt;・zh.wikipedia.org｜https://zh.wikipedia.org/wiki/Salesforce&lt;br/&gt;・youtube.com｜https://www.youtube.com/watch?v=qoUhsZKy39M&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx&lt;br/&gt;・docs.publicnow.com｜https://docs.publicnow.com/viewDoc?hash_primary=9A5BDC2A9D397531D32E7247B536ABF626FD85A2&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx&lt;br/&gt;・streetinsider.com｜https://www.streetinsider.com/dr/news.php?id=26983984&lt;br/&gt;・darioamodei.com｜https://darioamodei.com/post/we-must-pace-the-frontier-part-2&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx&lt;br/&gt;・salesforce.com｜https://www.salesforce.com/news/stories/agents-pricing-packaging-update/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_BoxKpMqY_p4_keyframes/ai-note-101_BoxKpMqY_p4_000005.jpg" alt="【AI 101】Salesforce每股獲利贏預期20%，股價盤後還跌10%，問題出在下一季營收差了1%【AI新聞快報 2026/12/04】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Salesforce一邊購買Claude服務，一邊投資Anthropic，還把企業產品接進Claude。合作越深，AI能否取代現成軟體的疑問也越大。最新財報的營收與獲利超出預期，後續展望卻低於市場期待，新聞稿也少了上一季列出的Agentforce年化經常性收入。當AI代理工作量增加，Salesforce能把多少用量轉成持續收入，成了接下來的關鍵。&lt;br/&gt;&lt;br/&gt;片中照片：Dario Amodei © TechCrunch（CC BY 2.0）／Marc Benioff © Salesforce.（CC BY-SA 2.0）／Robin Washington（Stanford Law School Conferences - Stanford University：https://conferences.law.stanford.edu/directorscollege2022/speakers/robin-washington/）&lt;br/&gt;&lt;br/&gt;00:00 夥伴也是威脅&lt;br/&gt;01:57 付錢又投資&lt;br/&gt;03:32 入口交給誰&lt;br/&gt;05:13 財報贏了股價跌&lt;br/&gt;06:14 忙了收入呢&lt;br/&gt;07:45 用量變收入&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・cnbc.com｜https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html&lt;br/&gt;・siliconangle.com｜https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/&lt;br/&gt;・tradingview.com｜https://www.tradingview.com/news/stocktwits:9cf10b334094b:0-salesforce-stopped-sharing-agentforce-revenue-here-s-why/&lt;br/&gt;・zh.wikipedia.org｜https://zh.wikipedia.org/wiki/Salesforce&lt;br/&gt;・youtube.com｜https://www.youtube.com/watch?v=qoUhsZKy39M&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx&lt;br/&gt;・docs.publicnow.com｜https://docs.publicnow.com/viewDoc?hash_primary=9A5BDC2A9D397531D32E7247B536ABF626FD85A2&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx&lt;br/&gt;・streetinsider.com｜https://www.streetinsider.com/dr/news.php?id=26983984&lt;br/&gt;・darioamodei.com｜https://darioamodei.com/post/we-must-pace-the-frontier-part-2&lt;br/&gt;・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx&lt;br/&gt;・salesforce.com｜https://www.salesforce.com/news/stories/agents-pricing-packaging-update/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_BoxKpMqY_p4_keyframes/ai-note-101_BoxKpMqY_p4_000005.jpg" alt="【AI 101】Salesforce每股獲利贏預期20%，股價盤後還跌10%，問題出在下一季營收差了1%【AI新聞快報 2026/12/04】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_BoxKpMqY_p4.m4a" type="audio/mp4" length="16959429"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Salesforce一邊購買Claude服務，一邊投資Anthropic，還把企業產品接進Claude。合作越深，AI能否取代現成軟體的疑問也越大。最新財報的營收與獲利超出預期，後續展望卻低於市場期待，新聞稿也少了上一季列出的Agentforce年化經常性收入。當AI代理工作量增加，Salesforce能把多少用量轉成持續收入，成了接下來的關鍵。
+
+片中照片：Dario Amodei © TechCrunch（CC BY 2.0）／Marc Benioff © Salesforce.（CC BY-SA 2.0）／Robin Washington（Stanford Law School Conferences - Stanford University：https://conferences.law.stanford.edu/directorscollege2022/speakers/robin-washington/）
+
+00:00 夥伴也是威脅
+01:57 付錢又投資
+03:32 入口交給誰
+05:13 財報贏了股價跌
+06:14 忙了收入呢
+07:45 用量變收入
+
+資料來源：
+・cnbc.com｜https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html
+・siliconangle.com｜https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/
+・tradingview.com｜https://www.tradingview.com/news/stocktwits:9cf10b334094b:0-salesforce-stopped-sharing-agentforce-revenue-here-s-why/
+・zh.wikipedia.org｜https://zh.wikipedia.org/wiki/Salesforce
+・youtube.com｜https://www.youtube.com/watch?v=qoUhsZKy39M
+・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-and-Anthropic-Announce-Claudeforce-The-1-AI-Meets-the-1-AI-CRM/default.aspx
+・docs.publicnow.com｜https://docs.publicnow.com/viewDoc?hash_primary=9A5BDC2A9D397531D32E7247B536ABF626FD85A2
+・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Second-Quarter-Fiscal-2027-Results/default.aspx
+・streetinsider.com｜https://www.streetinsider.com/dr/news.php?id=26983984
+・darioamodei.com｜https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+・investor.salesforce.com｜https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx
+・salesforce.com｜https://www.salesforce.com/news/stories/agents-pricing-packaging-update/</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:25</itunes:duration>
+      <itunes:keywords>AI代理, AI新聞, Agentforce, Anthropic, Claude, Salesforce, 企業軟體, 財報</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_BoxKpMqY_p4_keyframes/ai-note-101_BoxKpMqY_p4_000005.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_BoxKpMqY_p4_keyframes/ai-note-101_BoxKpMqY_p4_000005.jpg"/>
+      <media:community><media:statistics views="618"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_BoxKpMqY_p4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】輝達執行長黃仁勳在美國參議院宣誓作證：議員問他相不相信晶片正被偷運，他說很遺憾，他相信，漏洞出在一路轉手和雲端出租 【AI 大人說】</title>
@@ -524,8 +698,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">fubonsec_q5d4vIAdOiQ</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=q5d4vIAdOiQ</link>
-      <description>&lt;p&gt;退休後，手上的資產該怎麼配置、生活費又該怎麼提領？如果退休初期遇到市場下跌，還能照原本的方式花錢嗎？從每月支出出發，如何評估自己需要準備多少退休金？&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，分享退休股債配置與4%提領法則的規劃思路，討論通膨調整、全球分散及市場下跌時的支出安排，也談到高股息ETF、市值型ETF與REITs，從現金流需求與風險承受能力，思考退休後如何使用資產並持續投資。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:39 本集內容&lt;br/&gt;01:05 退休資產怎麼配&lt;br/&gt;03:53 遇到空頭怎麼辦&lt;br/&gt;05:05 退休金現金留一定靠配息嗎&lt;br/&gt;07:00 REITs如何參與房地產&lt;br/&gt;08:05 退休金要準備多少&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #退休理財 #退休金 #資產配置 #股債配置 #4趴法則 #現金流 #分散投資 #REITs&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/q5d4vIAdOiQ/maxresdefault.webp" alt="【富邦證券】退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;退休後，手上的資產該怎麼配置、生活費又該怎麼提領？如果退休初期遇到市場下跌，還能照原本的方式花錢嗎？從每月支出出發，如何評估自己需要準備多少退休金？&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，分享退休股債配置與4%提領法則的規劃思路，討論通膨調整、全球分散及市場下跌時的支出安排，也談到高股息ETF、市值型ETF與REITs，從現金流需求與風險承受能力，思考退休後如何使用資產並持續投資。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:39 本集內容&lt;br/&gt;01:05 退休資產怎麼配&lt;br/&gt;03:53 遇到空頭怎麼辦&lt;br/&gt;05:05 退休金現金留一定靠配息嗎&lt;br/&gt;07:00 REITs如何參與房地產&lt;br/&gt;08:05 退休金要準備多少&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #退休理財 #退休金 #資產配置 #股債配置 #4趴法則 #現金流 #分散投資 #REITs&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/q5d4vIAdOiQ/maxresdefault.webp" alt="【富邦證券】退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;退休後，手上的資產該怎麼配置、生活費又該怎麼提領？如果退休初期遇到市場下跌，還能照原本的方式花錢嗎？從每月支出出發，如何評估自己需要準備多少退休金？&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，分享退休股債配置與4%提領法則的規劃思路，討論通膨調整、全球分散及市場下跌時的支出安排，也談到高股息ETF、市值型ETF與REITs，從現金流需求與風險承受能力，思考退休後如何使用資產並持續投資。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:39 本集內容&lt;br/&gt;01:05 退休資產怎麼配&lt;br/&gt;03:53 遇到空頭怎麼辦&lt;br/&gt;05:05 退休金現金留一定靠配息嗎&lt;br/&gt;07:00 REITs如何參與房地產&lt;br/&gt;08:05 退休金要準備多少&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #退休理財 #退休金 #資產配置 #股債配置 #4趴法則 #現金流 #分散投資 #REITs&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_q5d4vIAdOiQ_keyframes/fubonsec_q5d4vIAdOiQ_000004.jpg" alt="【富邦證券】退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;退休後，手上的資產該怎麼配置、生活費又該怎麼提領？如果退休初期遇到市場下跌，還能照原本的方式花錢嗎？從每月支出出發，如何評估自己需要準備多少退休金？&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，分享退休股債配置與4%提領法則的規劃思路，討論通膨調整、全球分散及市場下跌時的支出安排，也談到高股息ETF、市值型ETF與REITs，從現金流需求與風險承受能力，思考退休後如何使用資產並持續投資。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:39 本集內容&lt;br/&gt;01:05 退休資產怎麼配&lt;br/&gt;03:53 遇到空頭怎麼辦&lt;br/&gt;05:05 退休金現金留一定靠配息嗎&lt;br/&gt;07:00 REITs如何參與房地產&lt;br/&gt;08:05 退休金要準備多少&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #退休理財 #退休金 #資產配置 #股債配置 #4趴法則 #現金流 #分散投資 #REITs&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_q5d4vIAdOiQ_keyframes/fubonsec_q5d4vIAdOiQ_000004.jpg" alt="【富邦證券】退休金要準備多少？從4%提領法則到股債配置的規劃思路｜周冠男專訪 EP4" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/fubonsec_q5d4vIAdOiQ.m4a" type="audio/mp4" length="22177945"/>
       <itunes:author>富邦證券</itunes:author>
       <itunes:summary>退休後，手上的資產該怎麼配置、生活費又該怎麼提領？如果退休初期遇到市場下跌，還能照原本的方式花錢嗎？從每月支出出發，如何評估自己需要準備多少退休金？
@@ -559,8 +733,8 @@ LINE 搜尋：富邦FUBON
 服務專線：0800-073-588 / 02-8178-3018</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:10:34</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/q5d4vIAdOiQ/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/q5d4vIAdOiQ/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_q5d4vIAdOiQ_keyframes/fubonsec_q5d4vIAdOiQ_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_q5d4vIAdOiQ_keyframes/fubonsec_q5d4vIAdOiQ_000004.jpg"/>
       <media:community><media:statistics views="2808"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/fubonsec/transcripts/fubonsec_q5d4vIAdOiQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1708,8 +1882,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">fubonsec_xcPGM8M-lfs</guid>
       <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=xcPGM8M-lfs</link>
-      <description>&lt;p&gt;⚠️ 本影片錄製時，信用交易擔保維持率最低標準為130%。因應臺灣證券交易所公告，自115年11月24日起已調降至120%，相關資訊請以最新規定為準。&lt;br/&gt;&lt;br/&gt;短線賺到錢，就能辭職當全職操盤手？借錢投資、ETF質押與追買熱門ETF，又有哪些容易忽略的風險？當交易帶來的刺激感蓋過風險判斷，我們可能正在高估自己的投資能力。&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，從辭職操盤、過度槓桿、熱門ETF短線交易及當沖四個行為誤區出發，討論還款與被迫出場的風險、ETF溢價，以及投資人容易記住獲利卻淡忘虧損的心理，提醒投資人區分短期運氣與長期能力，回到投資紀律與風險管理。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:34 本集內容&lt;br/&gt;00:59 賺錢就能辭職操盤嗎&lt;br/&gt;02:53 過度槓桿有哪些風險&lt;br/&gt;06:20 熱門ETF議價怎麼看&lt;br/&gt;08:46 為何明知風險仍做當沖&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #投資心理 #過度自信 #ETF質押 #槓桿風險 #ETF溢價 #當沖 #投資紀律&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/xcPGM8M-lfs/maxresdefault.webp" alt="【富邦證券】ETF質押、溢價追買有哪些風險？從過度槓桿到當沖的投資誤區｜周冠男專訪 EP3" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;⚠️ 本影片錄製時，信用交易擔保維持率最低標準為130%。因應臺灣證券交易所公告，自115年11月24日起已調降至120%，相關資訊請以最新規定為準。&lt;br/&gt;&lt;br/&gt;短線賺到錢，就能辭職當全職操盤手？借錢投資、ETF質押與追買熱門ETF，又有哪些容易忽略的風險？當交易帶來的刺激感蓋過風險判斷，我們可能正在高估自己的投資能力。&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，從辭職操盤、過度槓桿、熱門ETF短線交易及當沖四個行為誤區出發，討論還款與被迫出場的風險、ETF溢價，以及投資人容易記住獲利卻淡忘虧損的心理，提醒投資人區分短期運氣與長期能力，回到投資紀律與風險管理。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:34 本集內容&lt;br/&gt;00:59 賺錢就能辭職操盤嗎&lt;br/&gt;02:53 過度槓桿有哪些風險&lt;br/&gt;06:20 熱門ETF議價怎麼看&lt;br/&gt;08:46 為何明知風險仍做當沖&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #投資心理 #過度自信 #ETF質押 #槓桿風險 #ETF溢價 #當沖 #投資紀律&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/xcPGM8M-lfs/maxresdefault.webp" alt="【富邦證券】ETF質押、溢價追買有哪些風險？從過度槓桿到當沖的投資誤區｜周冠男專訪 EP3" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;⚠️ 本影片錄製時，信用交易擔保維持率最低標準為130%。因應臺灣證券交易所公告，自115年11月24日起已調降至120%，相關資訊請以最新規定為準。&lt;br/&gt;&lt;br/&gt;短線賺到錢，就能辭職當全職操盤手？借錢投資、ETF質押與追買熱門ETF，又有哪些容易忽略的風險？當交易帶來的刺激感蓋過風險判斷，我們可能正在高估自己的投資能力。&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，從辭職操盤、過度槓桿、熱門ETF短線交易及當沖四個行為誤區出發，討論還款與被迫出場的風險、ETF溢價，以及投資人容易記住獲利卻淡忘虧損的心理，提醒投資人區分短期運氣與長期能力，回到投資紀律與風險管理。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:34 本集內容&lt;br/&gt;00:59 賺錢就能辭職操盤嗎&lt;br/&gt;02:53 過度槓桿有哪些風險&lt;br/&gt;06:20 熱門ETF議價怎麼看&lt;br/&gt;08:46 為何明知風險仍做當沖&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #投資心理 #過度自信 #ETF質押 #槓桿風險 #ETF溢價 #當沖 #投資紀律&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_xcPGM8M-lfs_keyframes/fubonsec_xcPGM8M-lfs_000102.jpg" alt="【富邦證券】ETF質押、溢價追買有哪些風險？從過度槓桿到當沖的投資誤區｜周冠男專訪 EP3" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;⚠️ 本影片錄製時，信用交易擔保維持率最低標準為130%。因應臺灣證券交易所公告，自115年11月24日起已調降至120%，相關資訊請以最新規定為準。&lt;br/&gt;&lt;br/&gt;短線賺到錢，就能辭職當全職操盤手？借錢投資、ETF質押與追買熱門ETF，又有哪些容易忽略的風險？當交易帶來的刺激感蓋過風險判斷，我們可能正在高估自己的投資能力。&lt;br/&gt;本集邀請國立政治大學財務管理學系周冠男教授，從辭職操盤、過度槓桿、熱門ETF短線交易及當沖四個行為誤區出發，討論還款與被迫出場的風險、ETF溢價，以及投資人容易記住獲利卻淡忘虧損的心理，提醒投資人區分短期運氣與長期能力，回到投資紀律與風險管理。&lt;br/&gt;&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 精采預告&lt;br/&gt;00:34 本集內容&lt;br/&gt;00:59 賺錢就能辭職操盤嗎&lt;br/&gt;02:53 過度槓桿有哪些風險&lt;br/&gt;06:20 熱門ETF議價怎麼看&lt;br/&gt;08:46 為何明知風險仍做當沖&lt;br/&gt;&lt;br/&gt;#富邦證券 #富投學苑 #周冠男 #投資心理 #過度自信 #ETF質押 #槓桿風險 #ETF溢價 #當沖 #投資紀律&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_xcPGM8M-lfs_keyframes/fubonsec_xcPGM8M-lfs_000102.jpg" alt="【富邦證券】ETF質押、溢價追買有哪些風險？從過度槓桿到當沖的投資誤區｜周冠男專訪 EP3" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/fubonsec_xcPGM8M-lfs.m4a" type="audio/mp4" length="24408477"/>
       <itunes:author>富邦證券</itunes:author>
       <itunes:summary>⚠️ 本影片錄製時，信用交易擔保維持率最低標準為130%。因應臺灣證券交易所公告，自115年11月24日起已調降至120%，相關資訊請以最新規定為準。
@@ -1744,8 +1918,8 @@ LINE 搜尋：富邦FUBON
 服務專線：0800-073-588 / 02-8178-3018</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:11:31</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/xcPGM8M-lfs/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/xcPGM8M-lfs/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_xcPGM8M-lfs_keyframes/fubonsec_xcPGM8M-lfs_000102.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/fubonsec/fubonsec_xcPGM8M-lfs_keyframes/fubonsec_xcPGM8M-lfs_000102.jpg"/>
       <media:community><media:statistics views="79891"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/fubonsec/transcripts/fubonsec_xcPGM8M-lfs.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>

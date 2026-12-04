@@ -80,3 +80,7 @@
 | [前沿系統：AI 產業的真實運轉｜Stanford 公開課｜CS153｜上集](jimainotebook_N1eF7fCm_Hk_keyframes.md) | 2026-09-07 |
 | [電腦如何理解人類語言？ 從 Embedding 說起](jimainotebook_ata4dmLP5IU_keyframes.md) | 2026-09-02 |
 | [從零開始訓練一個大型語言模型 ｜ Stanford 公開課 ｜中集](jimainotebook_ddTy5Fra4-4_keyframes.md) | 2026-08-30 |
+| [每家公司都該有一顆自己的大腦 : YC 總裁講座](jimainotebook_-N8u52bRbG8_keyframes.md) | 2026-07-24 |
+| [DeepSeek 拒絕給 Nvidia 早期最佳化：CUDA 護城河繼續崩 \| Jim AI Notebook](jimainotebook_-iH9VdAKdfA_keyframes.md) | 2026-05-01 |
+| [Musk 把 Altman 告上法庭：要把 OpenAI 變回非營利 \| Jim AI Notebook](jimainotebook_0ymnbrwY2AQ_keyframes.md) | 2026-05-01 |
+| [Google PaperOrchestra：五個AI Agent幫你寫論文，40分鐘搞定 \| Jim AI Notebook](jimainotebook_0iFfqc0Y8qA_keyframes.md) | 2026-04-14 |

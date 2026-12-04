@@ -13,10 +13,14 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】](ai-note-101_5cu8Phs8bHE_keyframes.md) | 2026-12-04 |
+| [劍橋數學教授 Hannah Fry 說，下棋本來就是娛樂，數學卻是推動經濟的引擎，AI 證出黎曼猜想後她擔心的就是這個 #Shorts](ai-note-101_SZpngEv5mEg_keyframes.md) | 2026-12-04 |
+| [量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts](ai-note-101_zxnOR2UQkm4_keyframes.md) | 2026-12-04 |
 | [費爾茲獎得主吳寶珠說，以後招人面試得更嚴：用 AI 生出一千篇論文卻不懂的人，問三個問題就露餡 #Shorts](ai-note-101_-IGJBn1bAjI_keyframes.md) | 2026-12-03 |
 | [KAIST 腦科學家 Jaeseung Jeong 說，稅務師榜首靠 AI 考滿分，證明排名考試的第一名現在是 ChatGPT、Gemini、Claude #Shorts](ai-note-101_-hwhBDzXLTs_keyframes.md) | 2026-12-03 |
 | [OpenAI 一次丟出 722 篇 AI 數學成果，英國數學科學院院長 Alison Etheridge 說是公關噱頭，等於叫數學家當僕人收拾 #Shorts](ai-note-101_5p_XUZiaVgE_keyframes.md) | 2026-12-03 |
 | [馬斯克說，美國宣布的晶圓廠全蓋好也只有亞洲一成，台灣那一帶的地緣風險哪天成真，美國可能幾乎沒晶片 #Shorts](ai-note-101_Ak33q5_Z6VY_keyframes.md) | 2026-12-03 |
+| [Salesforce每股獲利贏預期20%，股價盤後還跌10%，問題出在下一季營收差了1%【AI新聞快報 2026/12/04】](ai-note-101_BoxKpMqY_p4_keyframes.md) | 2026-12-03 |
 | [輝達執行長黃仁勳在美國參議院宣誓作證：議員問他相不相信晶片正被偷運，他說很遺憾，他相信，漏洞出在一路轉手和雲端出租 【AI 大人說】](ai-note-101_Cbz-lrgZ5es_keyframes.md) | 2026-12-03 |
 | [前白宮 AI 主管 David Sacks 說，Anthropic 遊說的監管門檻只有現在前沿的 1%，負擔全落在新創 #Shorts](ai-note-101_OaTnwdsFi-Y_keyframes.md) | 2026-12-03 |
 | [輝達執行長黃仁勳在美國參議院說，中國公司遠端使用新加坡的晶片，跟真的拿到手基本上沒有差別 #Shorts](ai-note-101_YAYFqdiidJY_keyframes.md) | 2026-12-03 |
