@@ -292,26 +292,6 @@
     "title": "賴清德總統看失聯移工問題",
     "view_count": 21062
   },
-  "19FnVUg8nYU": {
-    "categories": [
-      "Science & Technology"
-    ],
-    "channel_name": "Jim AI Notebook",
-    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
-    "date": "2026-04-17",
-    "description": "Nature 最新研究：GPT-4o、Gemini、Grok 3 可自主越獄，成功率 97%。AI 安全護欄從根本上不夠用。\n\nNature 論文\nhttps://www.nature.com/articles/s41467-026-69010-1\n\nVentureBeat 報導\nhttps://venturebeat.com/security/red-teaming-llms-harsh-truth-ai-security-arms-race/\n\n---\nJim AI Notebook | Note the Future\n\n#AI安全 #越獄 #Jailbreak #GPT4o #Nature",
-    "duration": 185,
-    "tags": [
-      "AI 安全",
-      "GPT-4o",
-      "Jailbreak",
-      "Jim AI Notebook",
-      "Nature"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi/19FnVUg8nYU/maxresdefault.jpg",
-    "title": "AI 自己越獄自己：97% 成功率，安全護欄還有用嗎？| Jim AI Notebook",
-    "view_count": 66
-  },
   "1ENAGYabp4s": {
     "categories": [
       "Education"
@@ -486,52 +466,6 @@
     "thumbnail": "https://i.ytimg.com/vi/25RLYNdqvjs/maxresdefault.jpg",
     "title": "耶魯天文課：我們怎麼知道黑洞真的存在？從愛因斯坦到第一張黑洞照片｜中集",
     "view_count": 452
-  },
-  "2AFkG_u4cPo": {
-    "categories": [
-      "Science & Technology"
-    ],
-    "channel_name": "Jim AI Notebook",
-    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
-    "date": "2026-08-14",
-    "description": "⏱ 章節\n00:00 開場：7 行的檔案，21 萬顆星\n00:57 什麼是 Agent Skill：一個資料夾，三層載入\n03:57 先給答案：五種類型，六條規律\n06:04 規律一：description 決定它會不會被叫出來\n09:04 規律二：正文寫短，細節和腳本放外面\n12:42 規律三：先寫清楚不做什麼，再堵住捷徑\n14:58 行為型 skill 怎麼寫（grill-me、TDD）\n20:11 品味型 skill：用角色和反例教審美\n21:17 實測統計：38 支知名 skill 量出來的結果\n23:24 趨勢：這一年 skill 的寫法怎麼變\n24:38 怎麼測一支 skill 到底有沒有用\n\n大家好，我是 Jim，這裡是 AI Notebook。今天這支影片只回答一個問題，一支好的 skill 到底要怎麼設計。你電腦裡的 AI，其實是可以被你教的。教的方法不是打一長串指令，是給它一個資料夾，資料夾裡放一份說明書，AI 覺得這件事用得上，才自己翻開來看。這種資料夾有一個名字，叫 skill。現在全世界最紅的一支 skill，整份檔案只有七行。七行，收到了二十一萬顆星星。那是 GitHub 上的收藏數。同一時間，另一種做法叫 MCP，做同一件事，花掉的字數是它的三十二倍，而字數在這裡是要付錢的。所以問題來了，同樣是教 AI 做事，為什麼有人七行就成，有人寫了五百行還是沒被理睬。為了回答\n\n📎 資料來源\n• Agent Skills overview — Claude Docs https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview\n• Skill authoring best practices — Claude Docs https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices\n• Equipping agents for the real world with Agent Skills — Anthropic Engineering https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills\n• anthropics/skills — the official skill repository (pdf, skill-creator, webapp-testing, frontend-design) https://github.com/anthropics/skills\n• Agent Skills — the open specification https://agentskills.io\n• Simon Willison — Claude Skills are awesome, maybe a bigger deal than MCP https://simonwillison.net/2025/Oct/16/claude-skills/\n• Jesse Vincent — Superpowers (announcement post) https://blog.fsck.com/2025/10/09/superpowers/\n• obra/superpowers — TDD, systematic-debugging, verification-before-completion https://github.com/obra/superpowers\n• mattpocock/skills — grill-me and grilling https://github.com/mattpocock/skills\n• kepano/obsidian-skills — obsidian-markdown and obsidian-bases https://github.com/kepano/obsidian-skills\n• andrej-karpathy-skills — the behavioural guidelines file https://github.com/multica-ai/andrej-karpathy-skills\n• OthmanAdi/planning-with-files — hook-enforced planning skill https://github.com/OthmanAdi/planning-with-files\n• SkillsBench — benchmarking agent skills (arXiv) https://arxiv.org/pdf/2606.11435\n• Evaluating Agent Skills with MLflow https://mlflow.org/blog/evaluating-skills-mlflow/\n• anthropics/skills #1447 — the 2026-07-16 rewrite of the docx / pptx / xlsx skills https://github.com/anthropics/skills/pull/1447\n• obra/superpowers 9c9547c (2025-10-16) — 「Now that skills are a first-class thing in Claude Code, restore them to the primary plugin」 https://github.com/obra/superpowers/commit/9c9547cc042d05906d0eb26506f275ff6c82f679\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #AISkill #AgentSkills #ClaudeCode #MCP #提示詞工程 #AINotebook",
-    "duration": 1664,
-    "tags": [
-      "AI",
-      "AINotebook",
-      "AISkill",
-      "AgentSkills",
-      "ClaudeCode",
-      "Jim AI Notebook",
-      "MCP",
-      "提示詞工程"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi_webp/2AFkG_u4cPo/maxresdefault.webp",
-    "title": "如何設計一個好的 AI Skill ？ 整理 6 條共同規律",
-    "view_count": 12104
-  },
-  "2UYRqQvagrk": {
-    "categories": [
-      "Science & Technology"
-    ],
-    "channel_name": "Jim AI Notebook",
-    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
-    "date": "2026-07-31",
-    "description": "大家好，我是 Jim，這裡是 AI Notebook。七月二十八號的凌晨，一份文件在網路上換了版本號。沒有發表會，沒有宣傳影片，只有一頁改動清單。可是從那一刻起，全世界成千上萬個正在運作的 AI 工具接口，全部進入倒數計時。那份文件的名字叫 MCP，中文是模型上下文協議，你現在可以先把它想成 AI 世界的萬用轉接頭。維護它的人這次沒有加新功能，而是把最底層的運作方式整個重蓋，還順手替三個大家用得很習慣的功能貼上退場公告。官方自己的形容是，遠端連線上線以來最大的一次改動。問題來了，一個已經被全世界用得好好的東西，為什麼要在這個時候，把地基重新換掉？\n\n📎 資料來源\n• MCP 規格 2026-07-28 版 — 官方改動清單 (Changelog) https://modelcontextprotocol.io/specification/2026-07-28/changelog\n• MCP 2026-07-28 正式版發布公告 — 官方部落格 https://blog.modelcontextprotocol.io/posts/2026-07-28/\n• MCP 2026-07-28 Release Candidate 說明 — 官方部落格 https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/\n• Model Context Protocol prepares to break with its stateful past — The Register https://www.theregister.com/devops/2026/07/23/model-context-protocol-prepares-to-break-with-its-stateful-past/5276722\n• MCP Release Candidate Rewrite — The New Stack https://thenewstack.io/mcp-release-candidate-rewrite/\n• MCP 2026-07-28: What's Changing and How to Migrate — Agentic AI Foundation https://aaif.io/blog/mcp-2026-07-28-whats-changing-and-how-to-migrate\n• MCP 加入 Agentic AI Foundation — 官方公告 (2025-12-09) https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/\n• Linux Foundation Announces the Formation of the Agentic AI Foundation https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation\n• OpenAI, Anthropic and Block join new Linux Foundation effort — TechCrunch https://techcrunch.com/2025/12/09/openai-anthropic-and-block-join-new-linux-foundation-effort-to-standardize-the-ai-agent-era/\n• MCP 2025-11-25 規格更新解析 — WorkOS https://workos.com/blog/mcp-2025-11-25-spec-update\n• MCP 採用數據統計 2026 — Digital Applied https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#MCP #AI #ModelContextProtocol #AI代理 #開放標準 #Anthropic #AINotebook",
-    "duration": 953,
-    "tags": [
-      "AI",
-      "AINotebook",
-      "AI代理",
-      "Anthropic",
-      "Jim AI Notebook",
-      "MCP",
-      "ModelContextProtocol",
-      "開放標準"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi/2UYRqQvagrk/maxresdefault.jpg",
-    "title": "MCP史上最大改版：Agentic世代的到來",
-    "view_count": 23037
   },
   "2fnAlL99ayg": {
     "categories": [
@@ -983,30 +917,6 @@
     "thumbnail": "https://i.ytimg.com/vi/4IUvlEFoDK8/maxresdefault.jpg",
     "title": "AI 教父 Hinton 給 Dario 打勇氣 A+：說要放慢，大概會傷到 Anthropic 上市 【AI 大人說】",
     "view_count": 20553
-  },
-  "4PiYpwilywI": {
-    "categories": [
-      "Science & Technology"
-    ],
-    "channel_name": "Jim AI Notebook",
-    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
-    "date": "2026-06-11",
-    "description": "大家好、我是 Jim、這裡是 AI Notebook。先讓我問你一件事 — 如果有一個 AI、能把你公司原本要花 2 個月才能做完的程式遷移、一個下午就做完、你會覺得這個 AI 等級是什麼？如果它還能純粹靠看遊戲畫面、不用任何輔助工具、把一款電玩通關呢？這支模型 6 月 9 號剛上線、叫 Claude Fable five、是 Anthropic 史上最強的公眾模型。今天我不跟你列一堆 benchmark 數字、那種誰看都頭痛。我們從三件事切進去 — 為什麼這次叫「神話級」、Anthropic 怎麼解決強模型加安全的衝突、跟你接下來該不該把 API 從 Opus 切過去。準備好、進故事。\n\n📎 資料來源\n• Claude Fable 5 and Claude Mythos 5 (Anthropic, 2026/6/9) https://www.anthropic.com/news/claude-fable-5-mythos-5\n• Initial impressions of Claude Fable 5 (Simon Willison) https://simonwillison.net/2026/Jun/9/claude-fable-5/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #Anthropic #Claude #Fable5 #Mythos5 #ClaudeFable5 #AISafety #AIRouting",
-    "duration": 457,
-    "tags": [
-      "AI",
-      "AIRouting",
-      "AISafety",
-      "Anthropic",
-      "Claude",
-      "ClaudeFable5",
-      "Fable5",
-      "Jim AI Notebook",
-      "Mythos5"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi_webp/4PiYpwilywI/maxresdefault.webp",
-    "title": "神話級AI降臨：Fable 5",
-    "view_count": 375
   },
   "4T18lB7pbI0": {
     "channel_name": "財訊",
