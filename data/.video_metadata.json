@@ -3214,32 +3214,6 @@
     "title": "富邦006208啟動一拆七 降至一張3萬元甜甜價",
     "view_count": 13813
   },
-  "GHWckrzW-jc": {
-    "categories": [
-      "Science & Technology"
-    ],
-    "channel_name": "Jim AI Notebook",
-    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
-    "date": "2026-05-31",
-    "description": "大家好，我是 Jim，這裡是 AI Notebook。用一首歌的時間，帶你看懂 AI 圈最重要的事。Anthropic 上週發 Claude Opus 4.8、同天還發了一個工程上更勁爆的東西 — Dynamic Workflows in Claude Code。它讓 Claude Code 第一次能同時跑成千上百個 agent、把過去做不到的大型任務變成可能。最有名的例子 — Bun runtime 的作者用它在 11 天內把整個 runtime 從 Zig 改寫成 Rust、75 萬行 code、test suite 99.8% 仍綠。今天 12 段拆完 — 為什麼以前做不到、新做法怎麼運\n\n📎 資料來源\n• Anthropic Ships Claude Opus 4.8 Alongside Dynamic Workflows (MarkTechPost) https://www.marktechpost.com/2026/05/28/anthropic-ships-claude-opus-4-8-alongside-dynamic-workflows-and-cheaper-fast-mode-with-workflows-capped-at-1000-subagents/\n• Claude Code Dynamic Workflows: Scripts Replace Context Windows (TechTimes) https://www.techtimes.com/articles/317363/20260529/claude-code-dynamic-workflows-scripts-replace-context-windows-ultracode-automates-orchestration.htm\n• Anthropic releases Opus 4.8 with new dynamic workflow tool (TechCrunch) https://techcrunch.com/2026/05/28/anthropic-releases-opus-4-8-with-new-dynamic-workflow-tool/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#Anthropic #ClaudeCode #DynamicWorkflows #AIAgent #Ultracode #Bun #AIRefactor #AgentOrchestration #AICoding #Opus48",
-    "duration": 668,
-    "tags": [
-      "AIAgent",
-      "AICoding",
-      "AIRefactor",
-      "AgentOrchestration",
-      "Anthropic",
-      "Bun",
-      "ClaudeCode",
-      "DynamicWorkflows",
-      "Jim AI Notebook",
-      "Opus48",
-      "Ultracode"
-    ],
-    "thumbnail": "https://i.ytimg.com/vi_webp/GHWckrzW-jc/maxresdefault.webp",
-    "title": "Claude Code 同時跑 1000 個 agent：Dynamic Workflows",
-    "view_count": 216
-  },
   "GIVExayTQwM": {
     "channel_name": "財訊",
     "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
