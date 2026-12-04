@@ -1,0 +1,35 @@
+[METADATA]
+Source: ai-note-101_G-vXqsxtLaw_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Jane Fraser
+(00:12.559) >> trusting our technology considering the
+(00:14.400) FAA went down and so did Apple and JP
+(00:17.520) Morgan experienced problem. Should we go
+(00:19.199) buy gold bar?
+(00:20.305) >> [clears throat]
+(00:20.400) >> the volume of changes, the patches that
+(00:25.279) is going through the world's tech stack
+(00:27.599) at the same time is, you know, five
+(00:30.800) tenfold what we've ever seen before. And
+(00:34.715) [snorts] you know, it shouldn't be a
+(00:36.079) complete surprise to anyone that that
+(00:38.320) doesn't always go well, but it doesn't
+(00:40.719) mean it's a disaster. Um, so what we're
+(00:44.719) seeing is, and we should be expecting
+(00:47.120) for a while, some more downtime, some
+(00:49.760) more outages in different areas as we
+(00:52.239) upgrade the tech stacks to the latest
+(00:54.800) versions of different releases to
+(00:57.199) putting the patches to the
+(00:58.399) vulnerabilities. And at the end of the
+(01:00.640) day, it will make us all a lot um more
+(01:04.400) resilient. And that's going to be very
+(01:05.760) important because these models are
+(01:07.040) powerful and in bad actors hands, they
+(01:09.360) can be a problem. But we shouldn't be
+(01:11.200) surprised this is happening. When the
+(01:13.520) models, the really powerful models came
+(01:15.840) out 6 months ago, we knew that this was
+(01:18.640) likely to happen just given the volume
+(01:20.720) of changes.

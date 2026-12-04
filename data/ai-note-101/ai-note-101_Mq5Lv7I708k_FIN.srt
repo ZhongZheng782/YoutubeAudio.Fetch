@@ -1,0 +1,29 @@
+[METADATA]
+Source: ai-note-101_Mq5Lv7I708k_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Michael symbolist
+(00:06.480) diary of a CEO.
+(00:15.440) >> Which part of it?
+(00:17.039) >> The thing about AI that's that's
+(00:19.600) different is
+(00:21.760) when the cost of being wrong is
+(00:23.920) extremely low, you can you can then the
+(00:27.279) blue shading makes sense. But when the
+(00:29.840) cost of being wrong, you we can't hand
+(00:32.160) over the air traffic control systems
+(00:34.160) anytime soon. Women should not be
+(00:36.320) relying on AI models to interpret their
+(00:38.640) mammogs because doctors plus mamograms
+(00:41.760) still radically outperform any AI system
+(00:44.000) on its own. So whenever the cost of
+(00:45.760) being wrong is too high from a social
+(00:48.480) co, you know, costbenefit perspective, I
+(00:50.879) think this transition is going to take a
+(00:52.239) lot longer. Now, in healthc care claims
+(00:54.640) processing and drafting of legal
+(00:56.879) documents and all of that kind of stuff
+(00:58.640) where people can after the fact edit it
+(01:01.039) and massage it and fix the mistakes,
+(01:03.359) then maybe this happens a little bit
+(01:04.720) faster.

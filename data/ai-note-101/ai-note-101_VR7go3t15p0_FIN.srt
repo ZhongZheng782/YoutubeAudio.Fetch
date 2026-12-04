@@ -1,0 +1,52 @@
+[METADATA]
+Source: ai-note-101_VR7go3t15p0_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Andy,
+(00:08.400) sciences
+(00:20.720) and often people will point to the
+(00:22.480) results in mathematics as examples of
+(00:25.439) recursive self-improvement or explosive
+(00:27.199) takeoffs in an area of science. The
+(00:29.439) reason why we have gotten solutions to
+(00:31.279) things like Navier Stokes is because
+(00:33.120) mathematics is easy to verify. So if you
+(00:36.000) want to um assess whether or not a proof
+(00:38.800) is correct or incorrect, there's a very
+(00:40.640) si simple computational check that you
+(00:42.559) can do that. I think what's
+(00:44.160) underappreciated is that most of science
+(00:47.120) is not easily verifiable. And indeed
+(00:49.200) that's like built into the bet that
+(00:50.559) we're making is that if you make science
+(00:52.000) verifiable at scale, you'll be able to
+(00:54.160) get these rapid improvements in
+(00:55.920) capabilities. Without that, you're
+(00:58.239) really stuck reasoning about things on
+(01:00.239) the margin of science. So things that
+(01:02.079) large language models already know. Um
+(01:04.559) they'll be able to help human scientists
+(01:06.799) understand those areas more quickly. Um
+(01:09.840) but they're not going to be able to move
+(01:11.360) into kind of the dark matter of science.
+(01:13.119) There are things that are just
+(01:14.080) fundamentally unknowable from the
+(01:15.680) literature. You know, I've been an
+(01:17.280) academic for over a decade. Um I hate to
+(01:20.159) burst anyone's bubble who hasn't been
+(01:22.080) deep in the the literature. There's a
+(01:24.240) lot of things in there that are wrong.
+(01:25.439) there are a lot of things in there that
+(01:26.560) are misleading. Uh when you write a
+(01:28.479) paper, you actually optimize for
+(01:30.479) acceptance and publication versus clear
+(01:32.479) communication of exactly what was done.
+(01:34.640) >> And so I think that I and most people
+(01:36.640) who have been in science for a while are
+(01:38.159) deeply skeptical that you're going to be
+(01:40.159) able to do very very you know big jumps
+(01:43.200) um in terms of scientific reasoning
+(01:44.640) without the ability to do the
+(01:45.759) experiments. And there's just going to
+(01:47.520) be a lot of work that has to be done to
+(01:49.840) be able to make that scale up.

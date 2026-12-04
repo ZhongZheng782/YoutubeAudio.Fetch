@@ -1,0 +1,52 @@
+[METADATA]
+Source: ai-note-101_YZk5bR07UAo_youtube-transcript-auto
+Language: en
+---
+(00:01.040) As with the modern
+(00:15.040) I think ultimately this business is
+(00:17.279) going to become a business with two or
+(00:19.760) three big players in it. And with
+(00:22.080) Enthropic, I see it as one of the
+(00:24.320) players. It's the most focus of the eye
+(00:26.480) companies in terms of saying, look, we
+(00:28.080) have, you know, we're we're building
+(00:29.760) things for enterprises. This isn't a
+(00:32.239) neat thing that you're going to have on
+(00:33.760) Zoom or some add-ons. And I have a
+(00:35.440) feeling that once you get your feet into
+(00:38.800) a company, let's say you're you're
+(00:40.559) selling replacements for bankers and
+(00:44.000) Goldman Sachs invites you into the
+(00:46.160) company and the way you train is you
+(00:48.480) give the agent access to data as a bank
+(00:52.000) and you know access to bankers and it
+(00:55.199) learns from them. It's I think being the
+(00:58.399) first player here will give anthropic
+(01:00.719) and that's inherent in my story. I could
+(01:03.440) be very wrong. Maybe this is the kind of
+(01:05.840) business where companies are going to
+(01:07.439) essentially use agents, not give them
+(01:09.760) access to data, proprietary data. But
+(01:12.880) you need some stickiness in this model.
+(01:14.960) And I'm assuming that stickiness will
+(01:16.720) develop. And that stickiness is two side
+(01:18.400) effects. One is it becomes much more
+(01:20.960) difficult for later players to come in
+(01:22.799) and underpric you because you're too
+(01:24.799) immersed in the company. I mean that's
+(01:27.520) partly why if you make yourself you know
+(01:30.000) when you look at Palenter and the
+(01:31.360) government it's once you get to become
+(01:33.600) part of that system it's very difficult
+(01:36.400) to think of how are you going to switch
+(01:38.560) >> so I have a you know my gut feeling is
+(01:40.799) you're going to end up with two or you
+(01:42.079) know two maybe three companies in the
+(01:43.840) space with lots of stickiness in their
+(01:46.000) models
+(01:47.600) I think there are lots of risks lots of
+(01:49.439) disruption risk that you have to face
+(01:51.360) along the way so it's the way I would
+(01:54.720) describe the 1.4 475 trillion is it's my
+(01:57.600) optimist hat is firmly on and you need
+(01:59.840) it to stay on for this to work.
