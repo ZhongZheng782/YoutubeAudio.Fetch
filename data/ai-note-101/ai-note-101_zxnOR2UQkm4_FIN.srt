@@ -1,0 +1,33 @@
+[METADATA]
+Source: ai-note-101_zxnOR2UQkm4_youtube-transcript-auto
+Language: en
+---
+(00:00.160) Scott Aronson
+(00:10.559) the pre-trained partic
+(00:19.439) it would be astonishing [snorts] if this
+(00:21.520) were the last uh uh uh cryp analysis you
+(00:25.600) know algorithm that that these newly
+(00:28.400) superhuman AIs would discover you know
+(00:31.119) we we we base cryptography on these hard
+(00:33.760) problems and you know and and and why do
+(00:36.320) we think the problems are hard you know
+(00:38.079) we can't prove that any of them are hard
+(00:40.000) right we can't even prove that p is not
+(00:42.559) equal to np well we say you know we
+(00:45.280) think that they're hard because all
+(00:46.879) these really great mathematicians spent
+(00:49.120) all these years thinking about them and
+(00:51.200) this was the best algorithm that they
+(00:52.960) could find okay but you know ma ma human
+(00:57.120) mathematicians also spent more than a
+(00:59.199) centur trying to prove the remon
+(01:01.039) hypothesis. they couldn't do it right
+(01:03.920) you know an internal you know claude
+(01:06.400) model just did it you know with guided
+(01:08.560) by levent alpagay in a matter of a few
+(01:11.360) months okay so you know we are now in a
+(01:14.560) new world we now have superhuman
+(01:17.280) theoremroving entities and you know I
+(01:20.880) think it would be a miracle if all of
+(01:23.119) our cryptography were to survive the
+(01:25.920) onslaught of those entities unscathed

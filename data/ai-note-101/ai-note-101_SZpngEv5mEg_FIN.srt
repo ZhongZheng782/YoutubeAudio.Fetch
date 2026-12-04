@@ -1,0 +1,53 @@
+[METADATA]
+Source: ai-note-101_SZpngEv5mEg_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Hannah,
+(00:10.800) Michael Stevens.
+(00:13.840) So, you were saying that it's it's kind
+(00:16.240) of like mathematicians are becoming the
+(00:18.880) Latin department. What they're doing is
+(00:21.680) they're communicating with each other
+(00:24.720) and with other humans results that
+(00:27.840) they're not producing. But it's like if
+(00:30.560) the only end goal is human enjoyment,
+(00:34.000) then it's an then then they're an
+(00:35.360) orchestra, you know.
+(00:36.320) >> Now, I don't think there's anything
+(00:37.600) wrong with Latin departments or
+(00:39.120) orchestras. No.
+(00:40.320) >> But at the moment, mathematicians are
+(00:42.960) different than Latin departments and
+(00:45.360) orchestras. Exactly. Because
+(00:47.280) >> because and this has always been the
+(00:49.039) argument is that there are some
+(00:51.920) situations in which you you allow for
+(00:55.120) blue sky research. You allow the
+(00:57.199) mathematicians to explore these kind of
+(00:59.039) crazy uncharted territories with their
+(01:02.640) like big mathematical ideas and
+(01:04.559) eventually sometimes some of them end up
+(01:06.960) becoming incredibly fundamentally
+(01:09.200) important to the way that everything
+(01:10.640) works. Cryptography as an example,
+(01:13.200) right? Fundamentally based on number
+(01:15.200) theory. You know, there is certain types
+(01:17.360) of algebra that are the absolute core of
+(01:19.600) quantum physics. Other types of algebra
+(01:21.680) the core of how AI itself works. But I
+(01:24.720) think the problem is is that if now the
+(01:27.360) application side of it is like AI can do
+(01:31.360) that bit. I I still think mathematicians
+(01:33.439) as individuals will have will find
+(01:35.360) purpose and value and joy in all of
+(01:37.040) this. You know chess players did go
+(01:39.600) players did
+(01:40.880) >> artists did with the creation of the the
+(01:42.799) camp. But my worry is that go and chess
+(01:47.200) were already recreational activities you
+(01:50.079) know and maths
+(01:52.240) wasn't
+(01:53.119) >> right. maths was a fundamental driver of
+(01:56.880) economic value.
+(01:58.320) >> Right? And so that is where I am
+(02:00.640) concerned.
