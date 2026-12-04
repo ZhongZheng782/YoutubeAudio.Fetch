@@ -65,7 +65,3 @@
 | [破解股市利空虛實：台股已從反彈走向反轉？｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 91](fubonsec_-KLEA_c88xI_keyframes.md) | 2026-08-07 |
 | [富邦證券授信開戶四合一](fubonsec_mhIgas9TsMU_keyframes.md) | 2026-08-06 |
 | [AI投資新選擇！KOSPI 50如何一次掌握韓國50大企業？\| 富邦Global Sight EP10](fubonsec_ehESBhQSWyM_keyframes.md) | 2026-08-05 |
-| [巨頭瘋狂集資 天才大舉做空:AI 的冰火之歌｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 90](fubonsec_sbj5LhCdiUk_keyframes.md) | 2026-06-29 |
-| [AI產業進入新一輪發展，投資方向該如何掌握？｜富邦投顧 陶治瑋 副總《富邦說趨勢》 EP 89 eT富攻略](fubonsec_vwgqQ6X8qH4_keyframes.md) | 2026-06-26 |
-| [什麼是ETF？ 3大優點 2大風險 一次告訴你！｜徹底研究ETF 01 ｜輕鬆投資必知指南 EP34  Ft.富邦投信 @FubonAssetManagement](fubonsec_zp6Ye6JXd8g_keyframes.md) | 2024-09-25 |
-| [半導體終極解決方案? 先進封裝產業商機全解 I 富邦說趨勢 EP13](fubonsec_lUnlX6vSgXY_keyframes.md) | 2022-08-17 |

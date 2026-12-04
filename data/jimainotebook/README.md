@@ -15,6 +15,10 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI 會讓上班族變窮，還是變有錢？｜諾貝爾得主 Acemoglu](jimainotebook_8Vr8v-IuGYQ_keyframes.md) | 2026-11-23 |
+| [黎曼猜想有答案了嗎？同一天兩份證明](jimainotebook_9xxqIVr8uqo_keyframes.md) | 2026-11-22 |
+| [韋伯拍到的小紅點，到底是什麼？](jimainotebook_8gaCQvka-_c_keyframes.md) | 2026-11-21 |
+| [兩千年前的孫子，算對了幾題？](jimainotebook_560B-9Sua7s_keyframes.md) | 2026-11-13 |
 | [誰決定了紐約長什麼樣子？｜Robert Caro](jimainotebook_JtQDKcQfdKs_keyframes.md) | 2026-11-10 |
 | [台積電，為什麼也做不出夠多的晶片？｜Intel 技術長 × Dwarkesh](jimainotebook_dgrSyztWz1w_keyframes.md) | 2026-11-10 |
 | [李飛飛問 Jeff Dean：AI 會一路加速到停不下來嗎？｜演講訪談系列](jimainotebook_q5m0XsqgzrE_keyframes.md) | 2026-11-09 |
@@ -80,7 +84,7 @@
 | [前沿系統：AI 產業的真實運轉｜Stanford 公開課｜CS153｜上集](jimainotebook_N1eF7fCm_Hk_keyframes.md) | 2026-09-07 |
 | [電腦如何理解人類語言？ 從 Embedding 說起](jimainotebook_ata4dmLP5IU_keyframes.md) | 2026-09-02 |
 | [從零開始訓練一個大型語言模型 ｜ Stanford 公開課 ｜中集](jimainotebook_ddTy5Fra4-4_keyframes.md) | 2026-08-30 |
-| [每家公司都該有一顆自己的大腦 : YC 總裁講座](jimainotebook_-N8u52bRbG8_keyframes.md) | 2026-07-24 |
-| [DeepSeek 拒絕給 Nvidia 早期最佳化：CUDA 護城河繼續崩 \| Jim AI Notebook](jimainotebook_-iH9VdAKdfA_keyframes.md) | 2026-05-01 |
-| [Musk 把 Altman 告上法庭：要把 OpenAI 變回非營利 \| Jim AI Notebook](jimainotebook_0ymnbrwY2AQ_keyframes.md) | 2026-05-01 |
-| [Google PaperOrchestra：五個AI Agent幫你寫論文，40分鐘搞定 \| Jim AI Notebook](jimainotebook_0iFfqc0Y8qA_keyframes.md) | 2026-04-14 |
+| [如何設計一個好的 AI Skill ？ 整理 6 條共同規律](jimainotebook_2AFkG_u4cPo_keyframes.md) | 2026-08-14 |
+| [MCP史上最大改版：Agentic世代的到來](jimainotebook_2UYRqQvagrk_keyframes.md) | 2026-07-31 |
+| [神話級AI降臨：Fable 5](jimainotebook_4PiYpwilywI_keyframes.md) | 2026-06-11 |
+| [AI 自己越獄自己：97% 成功率，安全護欄還有用嗎？\| Jim AI Notebook](jimainotebook_19FnVUg8nYU_keyframes.md) | 2026-04-17 |

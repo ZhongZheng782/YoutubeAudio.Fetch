@@ -292,6 +292,26 @@
     "title": "賴清德總統看失聯移工問題",
     "view_count": 21062
   },
+  "19FnVUg8nYU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-04-17",
+    "description": "Nature 最新研究：GPT-4o、Gemini、Grok 3 可自主越獄，成功率 97%。AI 安全護欄從根本上不夠用。\n\nNature 論文\nhttps://www.nature.com/articles/s41467-026-69010-1\n\nVentureBeat 報導\nhttps://venturebeat.com/security/red-teaming-llms-harsh-truth-ai-security-arms-race/\n\n---\nJim AI Notebook | Note the Future\n\n#AI安全 #越獄 #Jailbreak #GPT4o #Nature",
+    "duration": 185,
+    "tags": [
+      "AI 安全",
+      "GPT-4o",
+      "Jailbreak",
+      "Jim AI Notebook",
+      "Nature"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/19FnVUg8nYU/maxresdefault.jpg",
+    "title": "AI 自己越獄自己：97% 成功率，安全護欄還有用嗎？| Jim AI Notebook",
+    "view_count": 66
+  },
   "1ENAGYabp4s": {
     "categories": [
       "Education"
@@ -466,6 +486,52 @@
     "thumbnail": "https://i.ytimg.com/vi/25RLYNdqvjs/maxresdefault.jpg",
     "title": "耶魯天文課：我們怎麼知道黑洞真的存在？從愛因斯坦到第一張黑洞照片｜中集",
     "view_count": 452
+  },
+  "2AFkG_u4cPo": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-08-14",
+    "description": "⏱ 章節\n00:00 開場：7 行的檔案，21 萬顆星\n00:57 什麼是 Agent Skill：一個資料夾，三層載入\n03:57 先給答案：五種類型，六條規律\n06:04 規律一：description 決定它會不會被叫出來\n09:04 規律二：正文寫短，細節和腳本放外面\n12:42 規律三：先寫清楚不做什麼，再堵住捷徑\n14:58 行為型 skill 怎麼寫（grill-me、TDD）\n20:11 品味型 skill：用角色和反例教審美\n21:17 實測統計：38 支知名 skill 量出來的結果\n23:24 趨勢：這一年 skill 的寫法怎麼變\n24:38 怎麼測一支 skill 到底有沒有用\n\n大家好，我是 Jim，這裡是 AI Notebook。今天這支影片只回答一個問題，一支好的 skill 到底要怎麼設計。你電腦裡的 AI，其實是可以被你教的。教的方法不是打一長串指令，是給它一個資料夾，資料夾裡放一份說明書，AI 覺得這件事用得上，才自己翻開來看。這種資料夾有一個名字，叫 skill。現在全世界最紅的一支 skill，整份檔案只有七行。七行，收到了二十一萬顆星星。那是 GitHub 上的收藏數。同一時間，另一種做法叫 MCP，做同一件事，花掉的字數是它的三十二倍，而字數在這裡是要付錢的。所以問題來了，同樣是教 AI 做事，為什麼有人七行就成，有人寫了五百行還是沒被理睬。為了回答\n\n📎 資料來源\n• Agent Skills overview — Claude Docs https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview\n• Skill authoring best practices — Claude Docs https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices\n• Equipping agents for the real world with Agent Skills — Anthropic Engineering https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills\n• anthropics/skills — the official skill repository (pdf, skill-creator, webapp-testing, frontend-design) https://github.com/anthropics/skills\n• Agent Skills — the open specification https://agentskills.io\n• Simon Willison — Claude Skills are awesome, maybe a bigger deal than MCP https://simonwillison.net/2025/Oct/16/claude-skills/\n• Jesse Vincent — Superpowers (announcement post) https://blog.fsck.com/2025/10/09/superpowers/\n• obra/superpowers — TDD, systematic-debugging, verification-before-completion https://github.com/obra/superpowers\n• mattpocock/skills — grill-me and grilling https://github.com/mattpocock/skills\n• kepano/obsidian-skills — obsidian-markdown and obsidian-bases https://github.com/kepano/obsidian-skills\n• andrej-karpathy-skills — the behavioural guidelines file https://github.com/multica-ai/andrej-karpathy-skills\n• OthmanAdi/planning-with-files — hook-enforced planning skill https://github.com/OthmanAdi/planning-with-files\n• SkillsBench — benchmarking agent skills (arXiv) https://arxiv.org/pdf/2606.11435\n• Evaluating Agent Skills with MLflow https://mlflow.org/blog/evaluating-skills-mlflow/\n• anthropics/skills #1447 — the 2026-07-16 rewrite of the docx / pptx / xlsx skills https://github.com/anthropics/skills/pull/1447\n• obra/superpowers 9c9547c (2025-10-16) — 「Now that skills are a first-class thing in Claude Code, restore them to the primary plugin」 https://github.com/obra/superpowers/commit/9c9547cc042d05906d0eb26506f275ff6c82f679\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #AISkill #AgentSkills #ClaudeCode #MCP #提示詞工程 #AINotebook",
+    "duration": 1664,
+    "tags": [
+      "AI",
+      "AINotebook",
+      "AISkill",
+      "AgentSkills",
+      "ClaudeCode",
+      "Jim AI Notebook",
+      "MCP",
+      "提示詞工程"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/2AFkG_u4cPo/maxresdefault.webp",
+    "title": "如何設計一個好的 AI Skill ？ 整理 6 條共同規律",
+    "view_count": 12104
+  },
+  "2UYRqQvagrk": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-07-31",
+    "description": "大家好，我是 Jim，這裡是 AI Notebook。七月二十八號的凌晨，一份文件在網路上換了版本號。沒有發表會，沒有宣傳影片，只有一頁改動清單。可是從那一刻起，全世界成千上萬個正在運作的 AI 工具接口，全部進入倒數計時。那份文件的名字叫 MCP，中文是模型上下文協議，你現在可以先把它想成 AI 世界的萬用轉接頭。維護它的人這次沒有加新功能，而是把最底層的運作方式整個重蓋，還順手替三個大家用得很習慣的功能貼上退場公告。官方自己的形容是，遠端連線上線以來最大的一次改動。問題來了，一個已經被全世界用得好好的東西，為什麼要在這個時候，把地基重新換掉？\n\n📎 資料來源\n• MCP 規格 2026-07-28 版 — 官方改動清單 (Changelog) https://modelcontextprotocol.io/specification/2026-07-28/changelog\n• MCP 2026-07-28 正式版發布公告 — 官方部落格 https://blog.modelcontextprotocol.io/posts/2026-07-28/\n• MCP 2026-07-28 Release Candidate 說明 — 官方部落格 https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/\n• Model Context Protocol prepares to break with its stateful past — The Register https://www.theregister.com/devops/2026/07/23/model-context-protocol-prepares-to-break-with-its-stateful-past/5276722\n• MCP Release Candidate Rewrite — The New Stack https://thenewstack.io/mcp-release-candidate-rewrite/\n• MCP 2026-07-28: What's Changing and How to Migrate — Agentic AI Foundation https://aaif.io/blog/mcp-2026-07-28-whats-changing-and-how-to-migrate\n• MCP 加入 Agentic AI Foundation — 官方公告 (2025-12-09) https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/\n• Linux Foundation Announces the Formation of the Agentic AI Foundation https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation\n• OpenAI, Anthropic and Block join new Linux Foundation effort — TechCrunch https://techcrunch.com/2025/12/09/openai-anthropic-and-block-join-new-linux-foundation-effort-to-standardize-the-ai-agent-era/\n• MCP 2025-11-25 規格更新解析 — WorkOS https://workos.com/blog/mcp-2025-11-25-spec-update\n• MCP 採用數據統計 2026 — Digital Applied https://www.digitalapplied.com/blog/mcp-adoption-statistics-2026-model-context-protocol\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#MCP #AI #ModelContextProtocol #AI代理 #開放標準 #Anthropic #AINotebook",
+    "duration": 953,
+    "tags": [
+      "AI",
+      "AINotebook",
+      "AI代理",
+      "Anthropic",
+      "Jim AI Notebook",
+      "MCP",
+      "ModelContextProtocol",
+      "開放標準"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/2UYRqQvagrk/maxresdefault.jpg",
+    "title": "MCP史上最大改版：Agentic世代的到來",
+    "view_count": 23037
   },
   "2fnAlL99ayg": {
     "categories": [
@@ -917,6 +983,30 @@
     "thumbnail": "https://i.ytimg.com/vi/4IUvlEFoDK8/maxresdefault.jpg",
     "title": "AI 教父 Hinton 給 Dario 打勇氣 A+：說要放慢，大概會傷到 Anthropic 上市 【AI 大人說】",
     "view_count": 20553
+  },
+  "4PiYpwilywI": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-06-11",
+    "description": "大家好、我是 Jim、這裡是 AI Notebook。先讓我問你一件事 — 如果有一個 AI、能把你公司原本要花 2 個月才能做完的程式遷移、一個下午就做完、你會覺得這個 AI 等級是什麼？如果它還能純粹靠看遊戲畫面、不用任何輔助工具、把一款電玩通關呢？這支模型 6 月 9 號剛上線、叫 Claude Fable five、是 Anthropic 史上最強的公眾模型。今天我不跟你列一堆 benchmark 數字、那種誰看都頭痛。我們從三件事切進去 — 為什麼這次叫「神話級」、Anthropic 怎麼解決強模型加安全的衝突、跟你接下來該不該把 API 從 Opus 切過去。準備好、進故事。\n\n📎 資料來源\n• Claude Fable 5 and Claude Mythos 5 (Anthropic, 2026/6/9) https://www.anthropic.com/news/claude-fable-5-mythos-5\n• Initial impressions of Claude Fable 5 (Simon Willison) https://simonwillison.net/2026/Jun/9/claude-fable-5/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI #Anthropic #Claude #Fable5 #Mythos5 #ClaudeFable5 #AISafety #AIRouting",
+    "duration": 457,
+    "tags": [
+      "AI",
+      "AIRouting",
+      "AISafety",
+      "Anthropic",
+      "Claude",
+      "ClaudeFable5",
+      "Fable5",
+      "Jim AI Notebook",
+      "Mythos5"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/4PiYpwilywI/maxresdefault.webp",
+    "title": "神話級AI降臨：Fable 5",
+    "view_count": 375
   },
   "4T18lB7pbI0": {
     "channel_name": "財訊",
@@ -2231,6 +2321,20 @@
     "date": "2026-09-09",
     "title": "Meta 兩個月前拿走你的 IG 照片，現在 Meta 要你的信箱和信用卡【AI新聞快報 2026/09/10】"
   },
+  "BDWdYECPUhg": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "Smart智富月刊",
+    "channel_url": "https://www.youtube.com/channel/UC26mgnC13yyRANhG8bEf26g",
+    "date": "2026-12-04",
+    "description": "AI股跌深就能買？產業隊長：EPS打8折，保留安全邊際！\n\n#AI #本益比 #安全邊際\n#台股 #股票 #產業隊長 #張捷\n#商周 #Smart #理財佑佑班 #林帝佑",
+    "duration": 27,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/BDWdYECPUhg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&rs=AOn4CLC8fI40L5waMHHUa1TJ7_ZvA3Y1cw",
+    "title": "AI股跌深就能買？產業隊長：EPS打8折，保留安全邊際！",
+    "view_count": 723
+  },
   "BFZr4JV04LU": {
     "categories": [
       "Education"
@@ -2367,6 +2471,37 @@
     "title": "股市過熱怎麼看？三大關鍵指標一次掌握｜富邦投顧 陶治瑋 副總 王啓東 襄理《富邦說趨勢》 EP 94",
     "view_count": 70259
   },
+  "CF03ac9lfN0": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Scott Aaronson（史考特・艾倫森）是德州大學奧斯汀分校量子資訊中心主任、量子計算理論權威，也在 OpenAI 做過兩年 AI 安全研究。2026 年 11 月他上 Robert Wright 的 Podcast《Nonzero》時說，三十年前理論就證明量子電腦破得了現在的加密，但當年要求兩個量子位元的操作準到 99.9999%，實際上能做到 50% 就可以登上《自然》期刊。這一年 Quantinuum、QuEra、Google 的系統都做到大約 99.9%，最新的糾錯碼也應付得了這個準確率，而且開始用 AI 幫忙設計，現在只差規模。他轉述今年的估計：大約三萬個實體量子位元，就足以破解比特幣。他也說自己預測時程沒什麼準頭，以上是他的看法與他轉述的估計。\n\n影片來源：https://www.youtube.com/watch?v=C4xrZCZfmMc",
+    "duration": 129,
+    "tags": [
+      "AI 大人說",
+      "Bitcoin",
+      "Google",
+      "Nonzero",
+      "QuEra",
+      "Quantinuum",
+      "Scott Aaronson",
+      "Shorts",
+      "加密",
+      "抗量子加密",
+      "比特幣",
+      "艾倫森",
+      "量子位元",
+      "量子糾錯",
+      "量子計算",
+      "量子電腦"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/CF03ac9lfN0/maxresdefault.jpg",
+    "title": "量子計算權威艾倫森說，三萬個量子位元就夠破解比特幣，現在只差把機器做大 #Shorts",
+    "view_count": 392
+  },
   "CNlu1dCzAO4": {
     "categories": [
       "Education"
@@ -2404,6 +2539,20 @@
     "thumbnail": "https://i.ytimg.com/vi/Cbz-lrgZ5es/maxresdefault.jpg",
     "title": "輝達執行長黃仁勳在美國參議院宣誓作證：議員問他相不相信晶片正被偷運，他說很遺憾，他相信，漏洞出在一路轉手和雲端出租 【AI 大人說】",
     "view_count": 396
+  },
+  "CcVkfVaw_1Y": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2026-12-04",
+    "description": "#富邦證券 #富投學苑  #投資趨勢 #投資競賽 #投資 #學生 #實境節目 \n\n🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息\nYouTube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON\n看更多財經知識：https://pse.is/8nshnk\n連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz\n想看更多請上富投學苑：https://pse.is/8nshue\n \n富邦綜合證券股份有限公司\n許可證字號：112年金管證總字第0020號\n總公司地址：台北市大安區仁愛路四段169號3、4樓\n服務專線：0800-073-588 / 02-8178-3018",
+    "duration": 35,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/CcVkfVaw_1Y/maxresdefault.jpg",
+    "title": "《考股學家》 預告片EP2 - 選手篇",
+    "view_count": 271
   },
   "CjDnERMo6Yk": {
     "categories": [
@@ -2455,6 +2604,20 @@
     "thumbnail": "https://i.ytimg.com/vi/CzfczJVW3rg/maxresdefault.jpg",
     "title": "賴清德總統談年輕人困境",
     "view_count": 17393
+  },
+  "D7nE3YZ_GZU": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2026-12-04",
+    "description": "#富邦證券 #富投學苑  #投資趨勢 #投資競賽 #投資 #學生 #實境節目 \n\n🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息\nYouTube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON\n看更多財經知識：https://pse.is/8nshnk\n連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz\n想看更多請上富投學苑：https://pse.is/8nshue\n \n富邦綜合證券股份有限公司\n許可證字號：112年金管證總字第0020號\n總公司地址：台北市大安區仁愛路四段169號3、4樓\n服務專線：0800-073-588 / 02-8178-3018",
+    "duration": 31,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/D7nE3YZ_GZU/maxresdefault.jpg",
+    "title": "《考股學家》 預告片EP1 - 12/18 正式開播!",
+    "view_count": 799
   },
   "D8Sa0aw7GTo": {
     "categories": [
@@ -3062,6 +3225,32 @@
     "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
     "date": "2026-09-14",
     "title": "2026/9/14(一)油價破百!升息箭在弦上?中期選舉倒數 美債撐得住?【早晨財經速解讀】"
+  },
+  "G-vXqsxtLaw": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "花旗集團執行長 Jane Fraser 11 月中在華府的 Bloomberg Newsmakers 活動上，被主持人 Lisa Abramowicz 問到：那一週美國聯邦航空總署、蘋果、摩根大通接連當機，是不是該去買金條？她說先退一步看：現在全世界科技系統同時在跑的變更與修補，是以前的五到十倍，過程不一定順利，但不代表是災難；接下來一陣子還會有更多停機，因為大家在把系統升到最新版、幫漏洞打修補。她也提醒這些 AI 模型落到壞人手裡會出問題，而那批真正強大的模型半年前推出時，光看要改的量，就知道會這樣。\n\n影片來源：https://www.youtube.com/watch?v=rDvWeQvTmAo",
+    "duration": 86,
+    "tags": [
+      "AI 101",
+      "AI 模型",
+      "Bloomberg",
+      "Citi",
+      "Jane Fraser",
+      "人工智慧",
+      "漏洞修補",
+      "當機",
+      "花旗",
+      "資安",
+      "銀行"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/G-vXqsxtLaw/maxresdefault.jpg",
+    "title": "花旗執行長 Jane Fraser：強大 AI 模型出來後，全球系統修補量暴增五到十倍，當機還會再多一陣子 #Shorts",
+    "view_count": 217
   },
   "GAN2V1h_sXo": {
     "categories": [
@@ -4187,6 +4376,31 @@
     "thumbnail": "https://i.ytimg.com/vi/MkUNKKCzuC0/maxresdefault.jpg",
     "title": "遇到外星人，人類該先開槍嗎？｜黑暗森林法則",
     "view_count": 11773
+  },
+  "Mq5Lv7I708k": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Michael Cembalest 是摩根大通資產與財富管理的市場與投資策略主席，在金融業 38 年。他上 The Diary Of A CEO 時，主持人拿出 Anthropic 估計 AI 能做多少辦公室工作的那張圖，他覺得那張圖有點誇張。他的看法是要看做錯的代價：航空管制、乳房攝影判讀這種錯不起的，轉變會慢很多；醫療保險理賠、法律文件草稿這種人可以事後修改的，才可能快一點。\n\n影片來源：https://www.youtube.com/watch?v=H09zz0PMOIQ",
+    "duration": 69,
+    "tags": [
+      "AI",
+      "AI 101",
+      "AI 取代工作",
+      "Anthropic",
+      "JPMorgan",
+      "Michael Cembalest",
+      "The Diary Of A CEO",
+      "人工智慧",
+      "工作",
+      "摩根大通"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Mq5Lv7I708k/maxresdefault.jpg",
+    "title": "摩根大通投資策略主席 Michael Cembalest 認為，AI 會先取代做錯還能事後修正的工作，航管這種錯不起的會慢很多 #Shorts",
+    "view_count": 160
   },
   "MvIc6EVn8fg": {
     "categories": [
@@ -5561,6 +5775,37 @@
     "title": "不用訓練，AI 模型的權重直接用 AI 生成",
     "view_count": 523
   },
+  "U1R9-fgN6SU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Kang Sung-tae（강성태）是韓國知名的讀書法達人，經營讀書網站「공신닷컴」，공신就是「讀書之神」的意思。2026 年 11 月他上韓國 CBS 電台節目《박성태의 뉴스쇼》談 AI 考試作弊，也講到自己早在 2020 年、比 ChatGPT 問世早兩年就用上 GPT，第一次用就整晚沒睡，後來開始懷疑考試和讀書的意義，覺得自己沒資格再叫學生讀書，一度決定退休。主持人問他，AI 時代讀書還有什麼意義。他說，以前只要不是國王或貴族，大家都要做體力活，工業革命之後，體力活變成了運動，不是為了糊口，反而是花錢為了健康和樂趣去做。他認為，讀書和現在的知識工作，也會因為 AI 革命變成運動。\n\n影片來源：https://www.youtube.com/watch?v=wIFMuYJhYzg",
+    "duration": 49,
+    "tags": [
+      "AI 大人說",
+      "AI 教育",
+      "AI 時代",
+      "CBS",
+      "GPT",
+      "Kang Sung-tae",
+      "Shorts",
+      "人工智慧",
+      "工業革命",
+      "知識工作",
+      "讀書之神",
+      "讀書法",
+      "韓國",
+      "강성태",
+      "공신닷컴",
+      "박성태의 뉴스쇼"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/U1R9-fgN6SU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYSBlKDkwDw==&rs=AOn4CLBlAuqsCnEmqb9jHGlW7vVerXLBRw",
+    "title": "韓國讀書法達人 Kang Sung-tae 認為，工業革命讓體力活變成運動，AI 也會讓讀書變成運動 #Shorts",
+    "view_count": 1131
+  },
   "U1rRnRWnMz8": {
     "categories": [
       "People & Blogs"
@@ -5724,6 +5969,32 @@
     "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
     "date": "2026-10-07",
     "title": "拒絕進入大語言紅海 資策會押注實體 AI｜#財訊不漏接 EP056 #財訊podcast #LLM #資策會"
+  },
+  "VR7go3t15p0": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Andy Beam 當過哈佛醫學院教授、研究醫療 AI，2018 年參與創辦的 Generate Biomedicines 用 AI 設計出的分子已經進到三期臨床，現在是 AI 新創 Lila Sciences 的技術長，公司一半做大型語言模型、一半做機器人自動化實驗室。2026 年他在赫爾辛基 Slush 新創大會接受《財星》AI 記者 Beatrice Nolan 訪問，被問到 AI 會自己改進自己、在科學上爆發起飛的說法。他說大家常拿數學當例子，但 AI 解得出 Navier-Stokes 這類難題，是因為證明一驗就知道對錯；大部分科學沒那麼容易驗證，文獻裡又有很多錯的、會誤導人的東西，寫論文追求的是被接受，所以沒有做實驗的能力，科學推理跳不了大步。\n\n影片來源：https://www.youtube.com/watch?v=i0RdXdBFajc",
+    "duration": 114,
+    "tags": [
+      "AI 大人說",
+      "AI 數學",
+      "AI 科學",
+      "Andy Beam",
+      "Fortune",
+      "Lila Sciences",
+      "Navier-Stokes",
+      "Shorts",
+      "Slush",
+      "人工智慧",
+      "自動化實驗室"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/VR7go3t15p0/maxresdefault.jpg",
+    "title": "前哈佛醫學院教授 Andy Beam：數學好驗證，AI 才解得出來；大部分科學不行，論文還很多是錯的 #Shorts",
+    "view_count": 793
   },
   "Vgi26nHgnpM": {
     "categories": [
@@ -5891,6 +6162,30 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/W_cLHLRD1m8/maxresdefault.webp",
     "title": "你的股票最後會留給誰？律師揭存股族最容易忽略的財產傳承觀念｜蘇家宏專訪 EP1",
     "view_count": 35015
+  },
+  "Wrpip45jeeY": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Max Tegmark（泰格馬克）是 MIT 物理教授，在 MIT 做了十年 AI 研究，也是《Life 3.0》的作者、未來生命研究所共同創辦人。2026 年 11 月 Anthropic 上市隔天，他接受英國獨立媒體 Novara Media 訪問時說，從 1950 年代到四年前，AI 一直被吹過頭，從那之後反而被低估：四年前 ChatGPT 才讓機器能好好講話，兩年前還會算錯基本數學題，去年拿下國際數學奧林匹亞金牌，今年解掉一大堆有名的數學難題，多到很多人開始退出數學博士班。以上是他個人的看法。\n\n影片來源：https://www.youtube.com/watch?v=J9WpNdQYYoo",
+    "duration": 52,
+    "tags": [
+      "AI",
+      "AI大人說",
+      "AI數學",
+      "Anthropic",
+      "ChatGPT",
+      "MIT",
+      "Max Tegmark",
+      "國際數學奧林匹亞",
+      "泰格馬克"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Wrpip45jeeY/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYTCBTKGUwDw==&rs=AOn4CLBlOgKT-fP9gkUwi337AEs7K8z63w",
+    "title": "MIT 物理教授泰格馬克：AI 被高估了七十年，這四年反而被低估，數學博士生已經開始退學 #Shorts",
+    "view_count": 357
   },
   "Wvz5biIJOac": {
     "categories": [
@@ -6328,6 +6623,35 @@
     "thumbnail": "https://i.ytimg.com/vi/YW45Sh0V1r8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&rs=AOn4CLCEJBwRTwXY9qWS9S2_jkAspKpE_w",
     "title": "獨家》一封停產訊息 揭露欣興全球產能大調整計畫",
     "view_count": 30710
+  },
+  "YZk5bR07UAo": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-04",
+    "description": "Aswath Damodaran 是紐約大學史登商學院的財務學教授，教公司理財和估值，人稱估值教父，常在部落格公開替大公司估值。2026 年 11 月 Anthropic 上市前一晚，他上財經節目《Prof G Markets》，主持人問他：Anthropic 營收要做到一兆美元，一堆條件得同時成立，他憑什麼看好。他說 AI 這門生意最後只會剩兩三家，Anthropic 是最專注做企業生意的一家。假設高盛請 AI 代理進公司，讓它碰銀行的資料、跟銀行員學，它就黏住了，後來的對手很難再用低價搶走，就像 Palantir 跟政府的關係。他也承認自己可能大錯特錯，他算出的 1.475 兆美元，是樂觀帽戴得很牢才成立的數字。\n\n影片來源：https://www.youtube.com/watch?v=IgvDUUn3uuE",
+    "duration": 125,
+    "tags": [
+      "AI 代理",
+      "AI 大人說",
+      "Anthropic",
+      "Aswath Damodaran",
+      "Claude",
+      "IPO",
+      "Palantir",
+      "Prof G Markets",
+      "Shorts",
+      "上市",
+      "企業 AI",
+      "估值",
+      "估值教父",
+      "高盛"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/YZk5bR07UAo/maxresdefault.jpg",
+    "title": "估值教父 Damodaran 說，Anthropic 值 1.475 兆美元，靠的是 AI 代理進了公司就很難換掉 #Shorts",
+    "view_count": 218
   },
   "YgRTpD7ftmc": {
     "categories": [
@@ -8427,6 +8751,20 @@
     "thumbnail": "https://i.ytimg.com/vi/hXyLkaZpeo8/maxresdefault.jpg",
     "title": "「接下來三年我什麼都不做也行」Kevin Buzzard 在牛津這樣講，會議結束隔天 Anthropic 公布 Claude 證完費馬最後定理 【AI 大人說】",
     "view_count": 5534
+  },
+  "hY3aFKysc6o": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "富邦證券",
+    "channel_url": "https://www.youtube.com/channel/UC-3CRxWiPbnjwOyuA2yDFUQ",
+    "date": "2026-12-04",
+    "description": "#富邦證券 #富投學苑  #投資趨勢 #投資競賽 #投資 #學生 #實境節目  \n\n🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息\nYouTube頻道：https://www.youtube.com/@fubonsec\nFacebook粉絲頁：https://m.facebook.com/fubon.sec/\nLINE 搜尋：富邦FUBON\n看更多財經知識：https://pse.is/8nshnk\n連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz\n想看更多請上富投學苑：https://pse.is/8nshue\n \n富邦綜合證券股份有限公司\n許可證字號：112年金管證總字第0020號\n總公司地址：台北市大安區仁愛路四段169號3、4樓\n服務專線：0800-073-588 / 02-8178-3018",
+    "duration": 31,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/hY3aFKysc6o/maxresdefault.jpg",
+    "title": "《考股學家》 預告片EP3 - 使者篇",
+    "view_count": 164
   },
   "hhtF-Z5lQpo": {
     "categories": [
