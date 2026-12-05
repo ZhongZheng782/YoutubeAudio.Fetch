@@ -39,6 +39,15 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |
+| [【會員影片節選】股市震盪中迎慢牛 股債急殺後的配置策略｜ #產業投資通 EP09](wealth1974_6qBsR-e9Ufw_keyframes.md) | 2026-12-03 |
+| [記憶體不漲價 客戶反而怕缺貨｜#聽了財知道 EP390 精彩片段](wealth1974_86P0TYzdyLM_keyframes.md) | 2026-12-02 |
+| [美國嚴格管制 恐逼出中國 AI 自研生態系｜#聽了財知道 EP389 精彩片段](wealth1974_3mNC-LZbz1Y_keyframes.md) | 2026-11-27 |
+| [本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記](wealth1974_A6l4Pi4rMaM_keyframes.md) | 2026-11-24 |
+| [沈伯洋引用道德經回應下流說法｜#老謝開講 EP301 精彩片段](wealth1974_6vkApHIhr5g_keyframes.md) | 2026-11-15 |
+| [0050 ETF vs 連結型基金怎麼選？不配息竟然輸給配息！｜#財訊不漏接 EP067 #財訊podcast #0050](wealth1974_37oALFcXPMk_keyframes.md) | 2026-11-14 |
+| [中間選民將成為台北市長當選的關鍵｜#老謝開講 EP301 精彩片段](wealth1974_44dKwiO8Ar8_keyframes.md) | 2026-11-14 |
+| [中國股市低迷 券商盼不到春天｜#投資IN總經 EP102 #財訊 #中國](wealth1974_7my5jfRAQ_o_keyframes.md) | 2026-11-12 |
 | [都更進度愈推愈卡關 原因出在哪？｜#聽了財知道 EP385 #都更](wealth1974_3qWLXsuoAFo_keyframes.md) | 2026-11-11 |
 | [從全聯到關渡醫院 4 個案例看懂兆元熟齡新商機｜#財訊不漏接 EP066 #財訊podcast #關渡醫院 #幸福經濟學](wealth1974_IFZo0l1cTIc_keyframes.md) | 2026-11-11 |
 | [實現在地安老新增雙重解方！50億預算修補老屋 V.S. 自主更新全案管理｜【第八屆】都更+危老博覽會趨勢論壇二](wealth1974_YSzEeYK9hUk_keyframes.md) | 2026-11-11 |
