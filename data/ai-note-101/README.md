@@ -24,6 +24,7 @@
 | [前哈佛醫學院教授 Andy Beam：數學好驗證，AI 才解得出來；大部分科學不行，論文還很多是錯的 #Shorts](ai-note-101_VR7go3t15p0_keyframes.md) | 2026-12-04 |
 | [MIT 物理教授泰格馬克：AI 被高估了七十年，這四年反而被低估，數學博士生已經開始退學 #Shorts](ai-note-101_Wrpip45jeeY_keyframes.md) | 2026-12-04 |
 | [估值教父 Damodaran 說，Anthropic 值 1.475 兆美元，靠的是 AI 代理進了公司就很難換掉 #Shorts](ai-note-101_YZk5bR07UAo_keyframes.md) | 2026-12-04 |
+| [OpenAI新旗艦Astra推出後，客戶錢包沒打開，拿真實工作來考還輸Claude 17分【AI新聞快報 2026/12/05】](ai-note-101_lcvvX2jzrE0_keyframes.md) | 2026-12-04 |
 | [Anthropic 副資安長 Jason Clinton 預言：開放權重模型 3～6 個月追上 Mythos，演講後不到兩個月 GLM-5.3 就逼近了 【AI 攻防：駭客大會現場】](ai-note-101_p4atwqQeIPI_keyframes.md) | 2026-12-04 |
 | [量子計算學者 Scott Aaronson：人類百年證不出的黎曼猜想，Claude 幾個月就證出來，現有加密要全部毫髮無傷才是奇蹟 #Shorts](ai-note-101_zxnOR2UQkm4_keyframes.md) | 2026-12-04 |
 | [費爾茲獎得主吳寶珠說，以後招人面試得更嚴：用 AI 生出一千篇論文卻不懂的人，問三個問題就露餡 #Shorts](ai-note-101_-IGJBn1bAjI_keyframes.md) | 2026-12-03 |
