@@ -23,12 +23,14 @@
 
 | 影片 | 日期 |
 | --- | --- |
-| [Taiwan Stocks Close Up, but Individual Stocks Are in the Red! A 198-Point Surge in the Final Auct...](https://www.youtube.com/watch?v=3c6kmQax2KU) | 2026-11-27 |
+| [Highlights: Chen Sung-hsing: The #GOP seems to be covering it up...【Money Talks】12/01/2026](https://www.youtube.com/watch?v=M6Cv-PZheyg) | 2026-12-01 |
+| [台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後](themarketmemo_3c6kmQax2KU_keyframes.md) | 2026-11-27 |
 | [買台積電還是0050？前政大校長揭散戶「常見錯誤」｜周行一、王志郁｜【富足今周起】EP62精華](https://www.youtube.com/watch?v=c4QUXoO_Oz4) | 2026-11-06 |
-| ["Money Deployment" Lu Yan-Li ft. 2025XXXX](https://www.youtube.com/watch?v=IOtTfjQg0TE) | 2026-11-04 |
+| [【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104](themarketmemo_IOtTfjQg0TE_keyframes.md) | 2026-11-04 |
 | [為什麼事後都懂，當下卻沒想到？人的盲點來自「模型太少」，換個角度，才看得見經驗之外的答案｜經理人讀書會《思維模型》](https://www.youtube.com/watch?v=w3baNc7NVeU) | 2026-11-04 |
+| [哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課](https://www.youtube.com/watch?v=QvV953p4C0s) | 2026-11-04 |
 | [The Prisoner's Dilemma of Human Nature: Should You Forgive or Retaliate After Being Wronged? An E...](https://www.youtube.com/watch?v=rgS5mC9lyCw) | 2026-11-03 |
-| [The New AI Agent Game: Chien Li-feng on the Five Global Revolutions](https://www.youtube.com/watch?v=8D50gBPUPwI) | 2026-10-30 |
+| [AI Agent新賽局 簡立峰：全球掀五變革](themarketmemo_8D50gBPUPwI_keyframes.md) | 2026-10-30 |
 | [越跌越買的數學｜補倉｜攤低成本｜炒股｜交易](https://www.youtube.com/watch?v=ZGWWNPQRyNI) | 2026-10-30 |
 | [AI威力堪比核彈？為何矽谷大佬一邊砸錢發展，又警告它會毀滅人類？\| 思想實驗室 Video Podcast ep115：ft.前LINE台灣總經理 陶韻智](themarketmemo_6OvEjZsRl4Q_keyframes.md) | 2026-09-03 |
 | [破解投資圈「窮人思維模式」](themarketmemo_tNzUUET5opY_keyframes.md) | 2026-01-16 |

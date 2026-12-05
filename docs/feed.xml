@@ -9,12 +9,138 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_cvyDfDku1rU</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=cvyDfDku1rU</link>
+      <description>&lt;p&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=37aSK6Flmes&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg" alt="【AI 101】圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=37aSK6Flmes&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg" alt="【AI 101】圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_cvyDfDku1rU.m4a" type="audio/mp4" length="3310408"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。
+
+影片來源：https://www.youtube.com/watch?v=37aSK6Flmes</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:36</itunes:duration>
+      <itunes:keywords>AI, CUDA, Dave Patterson, David Patterson, GPU, Intel, NVIDIA, Shorts, 人工智慧, 輝達</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
+      <media:community><media:statistics views="108"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_cvyDfDku1rU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_s7Uq5Pv03v4</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=s7Uq5Pv03v4</link>
+      <description>&lt;p&gt;原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes&lt;br/&gt;&lt;br/&gt;Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。&lt;br/&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。&lt;br/&gt;他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。&lt;br/&gt;柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。&lt;br/&gt;同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。&lt;br/&gt;Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg&lt;br/&gt;・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Intel 自己出錢的實驗室，早就提醒過它&lt;br/&gt;00:33 晶片撞上耗電的牆&lt;br/&gt;01:44 Intel 當成小眾，黃仁勳投資軟體&lt;br/&gt;05:27 Intel 當年錯過的機會&lt;br/&gt;06:00 現在才追 GPU，晚了十五年&lt;br/&gt;06:24 缺的不是情報，是對方向的判斷&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg" alt="【AI 101】圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes&lt;br/&gt;&lt;br/&gt;Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。&lt;br/&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。&lt;br/&gt;他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。&lt;br/&gt;柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。&lt;br/&gt;同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。&lt;br/&gt;Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg&lt;br/&gt;・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Intel 自己出錢的實驗室，早就提醒過它&lt;br/&gt;00:33 晶片撞上耗電的牆&lt;br/&gt;01:44 Intel 當成小眾，黃仁勳投資軟體&lt;br/&gt;05:27 Intel 當年錯過的機會&lt;br/&gt;06:00 現在才追 GPU，晚了十五年&lt;br/&gt;06:24 缺的不是情報，是對方向的判斷&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg" alt="【AI 101】圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_s7Uq5Pv03v4.m4a" type="audio/mp4" length="15122580"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes
+
+Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。
+圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。
+他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。
+柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。
+同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。
+Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。
+
+圖片署名：
+・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg
+・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg
+
+章節
+00:00 Intel 自己出錢的實驗室，早就提醒過它
+00:33 晶片撞上耗電的牆
+01:44 Intel 當成小眾，黃仁勳投資軟體
+05:27 Intel 當年錯過的機會
+06:00 現在才追 GPU，晚了十五年
+06:24 缺的不是情報，是對方向的判斷</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:07:14</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 大人說, CUDA, Dave Patterson, David Patterson, GPU, Intel, NVIDIA, RISC, 人工智慧, 柏克萊, 輝達</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg"/>
+      <media:community><media:statistics views="146"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_s7Uq5Pv03v4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【LEI】中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？</title>
+      <guid isPermaLink="false">themarketmemo_adZAcsyYelU</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=adZAcsyYelU</link>
+      <description>&lt;p&gt;老雷｜投資人：https://youtu.be/DRiYHzY83T0&lt;br/&gt;—————&lt;br/&gt;交易筆記：https://www.patreon.com/themarketmemo &lt;br/&gt;—————&lt;br/&gt;我在投資上追求兩個目標：&lt;br/&gt;1. 尋找市場規律，因為規律可以重複利用。&lt;br/&gt;2. 賺最容易賺到的錢，讓錢為我工作。&lt;br/&gt;如果你的目標與我相同，那麼我的經驗和思考就可以為你所用了。&lt;br/&gt;—————&lt;br/&gt;賺最容易賺到的錢：&lt;br/&gt;1. 選一個好市場：https://youtu.be/uub5UpvxVY0 &lt;br/&gt;2. 優勝劣汰機制：https://youtu.be/Cu6t6Dx2y40 &lt;br/&gt;3. 不必躲避下跌：https://youtu.be/lM17HIDrHhI &lt;br/&gt;4. 利用人性之極：https://youtu.be/9_0RKCJjDSo &lt;br/&gt;5. 長期持續投入：https://youtu.be/R4VcrUMbNuI &lt;br/&gt;&lt;br/&gt;讓投資更簡單：&lt;br/&gt;1. 5只ETF永不賣出：https://youtu.be/9x_-TKx3FJM  &lt;br/&gt;2. 美股ETF投資指南：https://youtu.be/I-nOadTzguc &lt;br/&gt;3. 在正確的時間做正確的事情：https://youtu.be/mp6NCL0NDa8&lt;br/&gt;4. 投資美股必備數據：https://youtu.be/rKds985t1tc &lt;br/&gt;&lt;br/&gt;讓交易更簡單：&lt;br/&gt;1. 價量時空，交易的四大要素：https://youtu.be/K2OiWFYyP7Y &lt;br/&gt;2. 趨勢的五種類型及應對策略：https://youtu.be/MTmz6OLCykc &lt;br/&gt;3. 趨勢轉折與發展的關鍵步驟：https://youtu.be/TM74mQAXpW0 &lt;br/&gt;4. 計畫你的交易，交易你的計劃：https://youtu.be/hHja2ZvEAlA &lt;br/&gt;5. 一份交易流程表：https://youtu.be/Fu9cGGTK-cc &lt;br/&gt;&lt;br/&gt;一些重要概念：&lt;br/&gt;1. 理解均線：https://youtu.be/Pe04VShLE1g &lt;br/&gt;2. 抵扣價原理：https://youtu.be/K2OiWFYyP7Y?si=yT5dTUGuikOVHahR&amp;amp;t=446&lt;br/&gt;3. 頂底構造：https://youtu.be/IBuazwelwLg &lt;br/&gt;4. 關鍵性波動：https://youtu.be/7NkwlH6NOk8 &lt;br/&gt;5. 週期擴散原理：https://youtu.be/6im4G4Y4yyo &lt;br/&gt;6. 理解籌碼：https://youtu.be/XEOnZLQme8g &lt;br/&gt;7. 模糊正確：https://youtu.be/4HTnAyS3TO0 &lt;br/&gt;&lt;br/&gt;投資/交易心理：&lt;br/&gt;1. 投資心理學：https://youtu.be/Yqn0lv9ymLk &lt;br/&gt;2. 反身性原理：https://youtu.be/nZeeAk4BDkk &lt;br/&gt;3. 擇時的代價：https://youtu.be/lM17HIDrHhI &lt;br/&gt;4. 安全邊際：https://youtu.be/AJ4K8xTkUN4 &lt;br/&gt;5. 最容易虧錢的兩類人：https://youtu.be/9tmsutSyL30 &lt;br/&gt;6. 投資最重要的事：https://youtu.be/4bjyqSjhSBw &lt;br/&gt;7. 像專業人士一樣思考：https://youtu.be/0BGFbtxmBxY &lt;br/&gt;8. 有些股票不能投：https://youtu.be/vh5BMSBs0P4?si=FIwe07zgloNX1yUY &lt;br/&gt;—————&lt;br/&gt;本頻道內容非投資建議｜DISCLAIMER: I am not a financial advisor or CPA. This content is for educational and entertainment purposes only and should not be taken as legal, tax, investment, financial, or other advice. Nothing here constitutes a solicitation, endorsement, or offer to buy or sell any securities or financial instruments. Investing of any kind involves risk, and all investment decisions are solely your responsibility. The information provided is general in nature, not tailored to your individual circumstances, and may become outdated over time. You are strongly encouraged to conduct your own research and assess the risks and rewards of any information provided before making any decisions. Please consult your own legal, tax, investment, and financial advisors. I am merely sharing my personal opinions, and there is no guarantee of profit or protection against loss.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/adZAcsyYelU/maxresdefault.jpg" alt="【LEI】中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;老雷｜投資人：https://youtu.be/DRiYHzY83T0&lt;br/&gt;—————&lt;br/&gt;交易筆記：https://www.patreon.com/themarketmemo &lt;br/&gt;—————&lt;br/&gt;我在投資上追求兩個目標：&lt;br/&gt;1. 尋找市場規律，因為規律可以重複利用。&lt;br/&gt;2. 賺最容易賺到的錢，讓錢為我工作。&lt;br/&gt;如果你的目標與我相同，那麼我的經驗和思考就可以為你所用了。&lt;br/&gt;—————&lt;br/&gt;賺最容易賺到的錢：&lt;br/&gt;1. 選一個好市場：https://youtu.be/uub5UpvxVY0 &lt;br/&gt;2. 優勝劣汰機制：https://youtu.be/Cu6t6Dx2y40 &lt;br/&gt;3. 不必躲避下跌：https://youtu.be/lM17HIDrHhI &lt;br/&gt;4. 利用人性之極：https://youtu.be/9_0RKCJjDSo &lt;br/&gt;5. 長期持續投入：https://youtu.be/R4VcrUMbNuI &lt;br/&gt;&lt;br/&gt;讓投資更簡單：&lt;br/&gt;1. 5只ETF永不賣出：https://youtu.be/9x_-TKx3FJM  &lt;br/&gt;2. 美股ETF投資指南：https://youtu.be/I-nOadTzguc &lt;br/&gt;3. 在正確的時間做正確的事情：https://youtu.be/mp6NCL0NDa8&lt;br/&gt;4. 投資美股必備數據：https://youtu.be/rKds985t1tc &lt;br/&gt;&lt;br/&gt;讓交易更簡單：&lt;br/&gt;1. 價量時空，交易的四大要素：https://youtu.be/K2OiWFYyP7Y &lt;br/&gt;2. 趨勢的五種類型及應對策略：https://youtu.be/MTmz6OLCykc &lt;br/&gt;3. 趨勢轉折與發展的關鍵步驟：https://youtu.be/TM74mQAXpW0 &lt;br/&gt;4. 計畫你的交易，交易你的計劃：https://youtu.be/hHja2ZvEAlA &lt;br/&gt;5. 一份交易流程表：https://youtu.be/Fu9cGGTK-cc &lt;br/&gt;&lt;br/&gt;一些重要概念：&lt;br/&gt;1. 理解均線：https://youtu.be/Pe04VShLE1g &lt;br/&gt;2. 抵扣價原理：https://youtu.be/K2OiWFYyP7Y?si=yT5dTUGuikOVHahR&amp;amp;t=446&lt;br/&gt;3. 頂底構造：https://youtu.be/IBuazwelwLg &lt;br/&gt;4. 關鍵性波動：https://youtu.be/7NkwlH6NOk8 &lt;br/&gt;5. 週期擴散原理：https://youtu.be/6im4G4Y4yyo &lt;br/&gt;6. 理解籌碼：https://youtu.be/XEOnZLQme8g &lt;br/&gt;7. 模糊正確：https://youtu.be/4HTnAyS3TO0 &lt;br/&gt;&lt;br/&gt;投資/交易心理：&lt;br/&gt;1. 投資心理學：https://youtu.be/Yqn0lv9ymLk &lt;br/&gt;2. 反身性原理：https://youtu.be/nZeeAk4BDkk &lt;br/&gt;3. 擇時的代價：https://youtu.be/lM17HIDrHhI &lt;br/&gt;4. 安全邊際：https://youtu.be/AJ4K8xTkUN4 &lt;br/&gt;5. 最容易虧錢的兩類人：https://youtu.be/9tmsutSyL30 &lt;br/&gt;6. 投資最重要的事：https://youtu.be/4bjyqSjhSBw &lt;br/&gt;7. 像專業人士一樣思考：https://youtu.be/0BGFbtxmBxY &lt;br/&gt;8. 有些股票不能投：https://youtu.be/vh5BMSBs0P4?si=FIwe07zgloNX1yUY &lt;br/&gt;—————&lt;br/&gt;本頻道內容非投資建議｜DISCLAIMER: I am not a financial advisor or CPA. This content is for educational and entertainment purposes only and should not be taken as legal, tax, investment, financial, or other advice. Nothing here constitutes a solicitation, endorsement, or offer to buy or sell any securities or financial instruments. Investing of any kind involves risk, and all investment decisions are solely your responsibility. The information provided is general in nature, not tailored to your individual circumstances, and may become outdated over time. You are strongly encouraged to conduct your own research and assess the risks and rewards of any information provided before making any decisions. Please consult your own legal, tax, investment, and financial advisors. I am merely sharing my personal opinions, and there is no guarantee of profit or protection against loss.&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/adZAcsyYelU/maxresdefault.jpg" alt="【LEI】中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_adZAcsyYelU.m4a" type="audio/mp4" length="16401712"/>
+      <itunes:author>LEI</itunes:author>
+      <itunes:summary>老雷｜投資人：https://youtu.be/DRiYHzY83T0
+—————
+交易筆記：https://www.patreon.com/themarketmemo 
+—————
+我在投資上追求兩個目標：
+1. 尋找市場規律，因為規律可以重複利用。
+2. 賺最容易賺到的錢，讓錢為我工作。
+如果你的目標與我相同，那麼我的經驗和思考就可以為你所用了。
+—————
+賺最容易賺到的錢：
+1. 選一個好市場：https://youtu.be/uub5UpvxVY0 
+2. 優勝劣汰機制：https://youtu.be/Cu6t6Dx2y40 
+3. 不必躲避下跌：https://youtu.be/lM17HIDrHhI 
+4. 利用人性之極：https://youtu.be/9_0RKCJjDSo 
+5. 長期持續投入：https://youtu.be/R4VcrUMbNuI 
+
+讓投資更簡單：
+1. 5只ETF永不賣出：https://youtu.be/9x_-TKx3FJM  
+2. 美股ETF投資指南：https://youtu.be/I-nOadTzguc 
+3. 在正確的時間做正確的事情：https://youtu.be/mp6NCL0NDa8
+4. 投資美股必備數據：https://youtu.be/rKds985t1tc 
+
+讓交易更簡單：
+1. 價量時空，交易的四大要素：https://youtu.be/K2OiWFYyP7Y 
+2. 趨勢的五種類型及應對策略：https://youtu.be/MTmz6OLCykc 
+3. 趨勢轉折與發展的關鍵步驟：https://youtu.be/TM74mQAXpW0 
+4. 計畫你的交易，交易你的計劃：https://youtu.be/hHja2ZvEAlA 
+5. 一份交易流程表：https://youtu.be/Fu9cGGTK-cc 
+
+一些重要概念：
+1. 理解均線：https://youtu.be/Pe04VShLE1g 
+2. 抵扣價原理：https://youtu.be/K2OiWFYyP7Y?si=yT5dTUGuikOVHahR&amp;t=446
+3. 頂底構造：https://youtu.be/IBuazwelwLg 
+4. 關鍵性波動：https://youtu.be/7NkwlH6NOk8 
+5. 週期擴散原理：https://youtu.be/6im4G4Y4yyo 
+6. 理解籌碼：https://youtu.be/XEOnZLQme8g 
+7. 模糊正確：https://youtu.be/4HTnAyS3TO0 
+
+投資/交易心理：
+1. 投資心理學：https://youtu.be/Yqn0lv9ymLk 
+2. 反身性原理：https://youtu.be/nZeeAk4BDkk 
+3. 擇時的代價：https://youtu.be/lM17HIDrHhI 
+4. 安全邊際：https://youtu.be/AJ4K8xTkUN4 
+5. 最容易虧錢的兩類人：https://youtu.be/9tmsutSyL30 
+6. 投資最重要的事：https://youtu.be/4bjyqSjhSBw 
+7. 像專業人士一樣思考：https://youtu.be/0BGFbtxmBxY 
+8. 有些股票不能投：https://youtu.be/vh5BMSBs0P4?si=FIwe07zgloNX1yUY 
+—————
+本頻道內容非投資建議｜DISCLAIMER: I am not a financial advisor or CPA. This content is for educational and entertainment purposes only and should not be taken as legal, tax, investment, financial, or other advice. Nothing here constitutes a solicitation, endorsement, or offer to buy or sell any securities or financial instruments. Investing of any kind involves risk, and all investment decisions are solely your responsibility. The information provided is general in nature, not tailored to your individual circumstances, and may become outdated over time. You are strongly encouraged to conduct your own research and assess the risks and rewards of any information provided before making any decisions. Please consult your own legal, tax, investment, and financial advisors. I am merely sharing my personal opinions, and there is no guarantee of profit or protection against loss.</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:08:16</itunes:duration>
+      <itunes:keywords>投資, 股票, 美股, market memo</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/adZAcsyYelU/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/adZAcsyYelU/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1828"/></media:community>
+      <media:category>People &amp; Blogs</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_adZAcsyYelU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】</title>
       <guid isPermaLink="false">ai-note-101_5cu8Phs8bHE</guid>
@@ -1204,8 +1330,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">smartmonthly-bw_bFUD8rqkuHw</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=bFUD8rqkuHw</link>
-      <description>&lt;p&gt;融資單日大減逾10%！年底作帳行情拚4萬5,000點？&lt;br/&gt;&lt;br/&gt;#融資 #籌碼 #跌深反彈 #年底作帳行情&lt;br/&gt;#台股 #股票 #產業隊長 #張捷&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/bFUD8rqkuHw/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&amp;amp;rs=AOn4CLCXvU7IT6did_WYlAAo0IgUKDGBww" alt="【Smart智富月刊】融資單日大減逾10%！年底作帳行情拚4萬5,000點？" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;融資單日大減逾10%！年底作帳行情拚4萬5,000點？&lt;br/&gt;&lt;br/&gt;#融資 #籌碼 #跌深反彈 #年底作帳行情&lt;br/&gt;#台股 #股票 #產業隊長 #張捷&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/bFUD8rqkuHw/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&amp;amp;rs=AOn4CLCXvU7IT6did_WYlAAo0IgUKDGBww" alt="【Smart智富月刊】融資單日大減逾10%！年底作帳行情拚4萬5,000點？" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;融資單日大減逾10%！年底作帳行情拚4萬5,000點？&lt;br/&gt;&lt;br/&gt;#融資 #籌碼 #跌深反彈 #年底作帳行情&lt;br/&gt;#台股 #股票 #產業隊長 #張捷&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_bFUD8rqkuHw_keyframes/smartmonthly-bw_bFUD8rqkuHw_000003.jpg" alt="【Smart智富月刊】融資單日大減逾10%！年底作帳行情拚4萬5,000點？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;融資單日大減逾10%！年底作帳行情拚4萬5,000點？&lt;br/&gt;&lt;br/&gt;#融資 #籌碼 #跌深反彈 #年底作帳行情&lt;br/&gt;#台股 #股票 #產業隊長 #張捷&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_bFUD8rqkuHw_keyframes/smartmonthly-bw_bFUD8rqkuHw_000003.jpg" alt="【Smart智富月刊】融資單日大減逾10%！年底作帳行情拚4萬5,000點？" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_bFUD8rqkuHw.m4a" type="audio/mp4" length="1731549"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>融資單日大減逾10%！年底作帳行情拚4萬5,000點？
@@ -1215,8 +1341,8 @@ LINE 搜尋：富邦FUBON
 #商周 #Smart #理財佑佑班 #林帝佑</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:36</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/bFUD8rqkuHw/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&amp;rs=AOn4CLCXvU7IT6did_WYlAAo0IgUKDGBww"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/bFUD8rqkuHw/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBHKH8wDw==&amp;rs=AOn4CLCXvU7IT6did_WYlAAo0IgUKDGBww"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_bFUD8rqkuHw_keyframes/smartmonthly-bw_bFUD8rqkuHw_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_bFUD8rqkuHw_keyframes/smartmonthly-bw_bFUD8rqkuHw_000003.jpg"/>
       <media:community><media:statistics views="780"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_bFUD8rqkuHw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1226,15 +1352,15 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">smartmonthly-bw_otWaUFdQC7g</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=otWaUFdQC7g</link>
-      <description>&lt;p&gt;高股息ETF一直是投資人關注的焦點，這次00919群益台灣精選高息公告最新配息，每股1.25元，單次殖利率4.32%。究竟這次配息有哪些值得留意的地方？透過3個問題，帶你快速掌握！&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/otWaUFdQC7g/maxresdefault.jpg" alt="【Smart智富月刊】Smart智富 ETF快問快答｜00919最新配息解析" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;高股息ETF一直是投資人關注的焦點，這次00919群益台灣精選高息公告最新配息，每股1.25元，單次殖利率4.32%。究竟這次配息有哪些值得留意的地方？透過3個問題，帶你快速掌握！&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/otWaUFdQC7g/maxresdefault.jpg" alt="【Smart智富月刊】Smart智富 ETF快問快答｜00919最新配息解析" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;高股息ETF一直是投資人關注的焦點，這次00919群益台灣精選高息公告最新配息，每股1.25元，單次殖利率4.32%。究竟這次配息有哪些值得留意的地方？透過3個問題，帶你快速掌握！&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_otWaUFdQC7g_keyframes/smartmonthly-bw_otWaUFdQC7g_000002.jpg" alt="【Smart智富月刊】Smart智富 ETF快問快答｜00919最新配息解析" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;高股息ETF一直是投資人關注的焦點，這次00919群益台灣精選高息公告最新配息，每股1.25元，單次殖利率4.32%。究竟這次配息有哪些值得留意的地方？透過3個問題，帶你快速掌握！&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_otWaUFdQC7g_keyframes/smartmonthly-bw_otWaUFdQC7g_000002.jpg" alt="【Smart智富月刊】Smart智富 ETF快問快答｜00919最新配息解析" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_otWaUFdQC7g.m4a" type="audio/mp4" length="2899560"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>高股息ETF一直是投資人關注的焦點，這次00919群益台灣精選高息公告最新配息，每股1.25元，單次殖利率4.32%。究竟這次配息有哪些值得留意的地方？透過3個問題，帶你快速掌握！</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:05</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/otWaUFdQC7g/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/otWaUFdQC7g/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_otWaUFdQC7g_keyframes/smartmonthly-bw_otWaUFdQC7g_000002.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_otWaUFdQC7g_keyframes/smartmonthly-bw_otWaUFdQC7g_000002.jpg"/>
       <media:community><media:statistics views="478"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_otWaUFdQC7g.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1278,6 +1404,43 @@ LINE 搜尋：富邦FUBON
       <media:community><media:statistics views="223861"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_H41ltS9C5_0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【年代向錢看】精彩片段》陳松興:#共和黨 似乎刻意在掩飾...【年代向錢看】2026.12.01</title>
+      <guid isPermaLink="false">themarketmemo_M6Cv-PZheyg</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=M6Cv-PZheyg</link>
+      <description>&lt;p&gt;#國會 &lt;br/&gt;#聽證會 &lt;br/&gt;#美國&lt;br/&gt;#輝達&lt;br/&gt;&lt;br/&gt;------------------------------&lt;br/&gt;「年代電視」是完全數位化的電視新聞台，提供全方位即時報導，以及現場直播。現在您可以透過年代新聞APP，隨時隨地收看即時新聞與節目。&lt;br/&gt;&lt;br/&gt;瀏覽【年代電視】官網：&lt;br/&gt;https://reurl.cc/Vaa9yA&lt;br/&gt;按讚【年代電視】Facebook 大事搶先看：&lt;br/&gt;https://reurl.cc/EKKAOv&lt;br/&gt;訂閱【年代電視】Youtube 看更多直播：&lt;br/&gt;https://reurl.cc/zyyV2N&lt;br/&gt;下載【年代電視】APP：&lt;br/&gt;iOS平台：&lt;br/&gt;https://reurl.cc/yy1x2M&lt;br/&gt;Android平台：&lt;br/&gt;https://reurl.cc/ZnaYDW&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/M6Cv-PZheyg/maxresdefault.jpg" alt="【年代向錢看】精彩片段》陳松興:#共和黨 似乎刻意在掩飾...【年代向錢看】2026.12.01" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#國會 &lt;br/&gt;#聽證會 &lt;br/&gt;#美國&lt;br/&gt;#輝達&lt;br/&gt;&lt;br/&gt;------------------------------&lt;br/&gt;「年代電視」是完全數位化的電視新聞台，提供全方位即時報導，以及現場直播。現在您可以透過年代新聞APP，隨時隨地收看即時新聞與節目。&lt;br/&gt;&lt;br/&gt;瀏覽【年代電視】官網：&lt;br/&gt;https://reurl.cc/Vaa9yA&lt;br/&gt;按讚【年代電視】Facebook 大事搶先看：&lt;br/&gt;https://reurl.cc/EKKAOv&lt;br/&gt;訂閱【年代電視】Youtube 看更多直播：&lt;br/&gt;https://reurl.cc/zyyV2N&lt;br/&gt;下載【年代電視】APP：&lt;br/&gt;iOS平台：&lt;br/&gt;https://reurl.cc/yy1x2M&lt;br/&gt;Android平台：&lt;br/&gt;https://reurl.cc/ZnaYDW&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/M6Cv-PZheyg/maxresdefault.jpg" alt="【年代向錢看】精彩片段》陳松興:#共和黨 似乎刻意在掩飾...【年代向錢看】2026.12.01" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_M6Cv-PZheyg.m4a" type="audio/mp4" length="30098176"/>
+      <itunes:author>年代向錢看</itunes:author>
+      <itunes:summary>#國會 
+#聽證會 
+#美國
+#輝達
+
+------------------------------
+「年代電視」是完全數位化的電視新聞台，提供全方位即時報導，以及現場直播。現在您可以透過年代新聞APP，隨時隨地收看即時新聞與節目。
+
+瀏覽【年代電視】官網：
+https://reurl.cc/Vaa9yA
+按讚【年代電視】Facebook 大事搶先看：
+https://reurl.cc/EKKAOv
+訂閱【年代電視】Youtube 看更多直播：
+https://reurl.cc/zyyV2N
+下載【年代電視】APP：
+iOS平台：
+https://reurl.cc/yy1x2M
+Android平台：
+https://reurl.cc/ZnaYDW</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:15:03</itunes:duration>
+      <itunes:keywords>年代, 年代新聞, 年代向錢看, 陳凝觀, 唯一支持正版年代向錢看官方獨立頻道, 輝達, 聽證會</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/M6Cv-PZheyg/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/M6Cv-PZheyg/maxresdefault.jpg"/>
+      <media:community><media:statistics views="33914"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_M6Cv-PZheyg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【LEI】海外華人投資美股ETF，選擇美元計價還是本地貨幣計價比較好？</title>
@@ -1512,8 +1675,8 @@ https://reurl.cc/OvQZGA
       <guid isPermaLink="false">smartmonthly-bw_i3XfRLsX_F0</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=i3XfRLsX_F0</link>
-      <description>&lt;p&gt;#第一金全球加密科技ETF #009838 #加密科技&lt;br/&gt;&lt;br/&gt;🚀 加密科技不只是比特幣！從穩定幣、區塊鏈到資產代幣化，全球金融產業正迎來新一波科技變革。這股趨勢將如何改變未來金融市場？投資人又該如何掌握加密科技商機？ &lt;br/&gt;&lt;br/&gt;本集《Smart投資教室》特別邀請 政大數位金融創新實驗室執行長 謝明華教授，帶大家深入了解加密科技的發展趨勢，解析穩定幣、資產代幣化及區塊鏈如何重塑金融產業，並開箱全新主題式ETF——第一金全球加密科技ETF（009838），一次掌握全球加密科技產業鏈的投資機會！ &lt;br/&gt;&lt;br/&gt;【第一金投信行銷資訊】&lt;br/&gt;&lt;br/&gt;00:00 加密科技是泡沫，還是下一波金融革命？ &lt;br/&gt;03:00 穩定幣為何成為全球金融機構布局的新焦點？ &lt;br/&gt;05:30 全球金融機構如何搶攻加密科技商機？ &lt;br/&gt;08:00 什麼是資產代幣化？未來金融交易將如何改變？ &lt;br/&gt;12:30 加密科技未來十年發展趨勢與投資機會 &lt;br/&gt;13:00 第一金全球加密科技ETF（009838）選股策略與產業布局解析 &lt;br/&gt;&lt;br/&gt;🚀了解更多第一金全球加密科技ETF(009838)：https://reurl.cc/5XYl2R &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。 &lt;br/&gt;&lt;br/&gt;【ETF風險聲明】第一金投信獨立經營管理。本基金經金管會或其指定機構同意生效，惟不表示本基金絕無風險。本基金不適合無法承擔相關風險之投資人。基金經理公司以往之經理績效不保證基金之最低投資收益；基金經理公司除盡善良管理人之注意義務外，不負責本基金之盈虧，亦不保證最低之收益，投資人申購前應詳閱基金公開說明書。有關基金應負擔之費用及基金之相關投資風險已揭露於基金之公開說明書中，基金經理公司及各銷售機構備有公開說明書，歡迎索取，或自行至基金經理公司官網（www.fsitc.com.tw）或公開資訊觀測站（mops.twse.com.tw）下載。本基金自成立日起，運用基金資產進行投資組合佈局，基金投資組合成分價格波動會影響基金淨值表現。投資人於成立日(不含當日)前參與申購所買入的每受益權單位之發行價格，不等同於本基金掛牌上市之價格，參與申購投資人需自行承擔基金成立日起自上市日止期間之淨資產價格波動所生折/溢價的風險。本基金受益憑證上市後之買賣成交價格無升降幅度限制，並應依臺灣證交所有關規定辦理。本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。另應注意，本基金僅接受現金申購及現金買回申請。本基金需負擔之相關費用，包括每日進行部位調整產生之交易價格差異與交易費用及基金其他必要之費用（如經理費、保管費、上市費等），將影響基金追踨表現。資料提及之經濟走勢預測不必然代表該基金之績效，基金投資風險請詳閱基金公開說明書。投資人因不同時間進場，將有不同之投資績效，過去之績效亦不代表未來績效之保證。資料提及之企業、指數或投資標的，僅為舉例說明之用，不代表任何投資之推薦。投資人申購本基金係持有基金受益憑證，而非所提及之投資資產或標的。基金風險報酬等級，參酌投信投顧公會分類標準，由低至高分為RR1~RR5等五個等級。此分類係基於一般市況反映市場價格波動風險，無法涵蓋所有風險，不宜作為投資唯一依據，投資人仍應注意所投資基金之個別風險，並考量個人風險承擔能力、資金可運用期間等，始為投資判斷。本基金之標的指數為「NYSE TIP全球加密科技指數（NYSE TIP Global Crypto Technology Index）」，該指數為客製化指數，與傳統指數間之差異可能會導致指數型商品在持有成分股配置上偏重於例如特定主題、性質、大小規模等之股票，使該指數型商品績效表現未必適宜與傳統指數之表現比較等相關風險，經理公司不保證該指數績效在任何時候的表現均優於市場行情，在某些市場環境下，指數績效亦可能落後市值加權指數或其他績效指標，且持續時間未知。本基金為追蹤客製化指數之基金，相較於追蹤市值加權指數之基金，可能有相當比例投資於市值較小之公司。客製化指數與傳統指數之差異及差異導致之風險，請詳閱本基金公開說明書。本基金無受存款保險、保險安定基金或其其他相關保護機制之保障，投資人須自負盈虧，最大損失可能為全部本金。基金配息率不代表基金報酬率，且過去配息率不代表未來配息率，基金淨值可能因市場因素而上下波動。任何涉及由本金支出的部份，可能導致原始投資金額減損。&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#第一金全球加密科技ETF #009838 #加密科技 #區塊鏈 #比特幣 #穩定幣 #資產代幣化 #ETF #Smart投資教室 #第一金投信&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/i3XfRLsX_F0/maxresdefault.webp" alt="【Smart智富月刊】聽到「加密」只想到比特幣？其實「上鏈」才是真正的趨勢！它會是網路、AI之後的下一波革命嗎？｜詹璇依、國立政治大學數位金融創新實驗室執行長謝明華｜Smart投資教室" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#第一金全球加密科技ETF #009838 #加密科技&lt;br/&gt;&lt;br/&gt;🚀 加密科技不只是比特幣！從穩定幣、區塊鏈到資產代幣化，全球金融產業正迎來新一波科技變革。這股趨勢將如何改變未來金融市場？投資人又該如何掌握加密科技商機？ &lt;br/&gt;&lt;br/&gt;本集《Smart投資教室》特別邀請 政大數位金融創新實驗室執行長 謝明華教授，帶大家深入了解加密科技的發展趨勢，解析穩定幣、資產代幣化及區塊鏈如何重塑金融產業，並開箱全新主題式ETF——第一金全球加密科技ETF（009838），一次掌握全球加密科技產業鏈的投資機會！ &lt;br/&gt;&lt;br/&gt;【第一金投信行銷資訊】&lt;br/&gt;&lt;br/&gt;00:00 加密科技是泡沫，還是下一波金融革命？ &lt;br/&gt;03:00 穩定幣為何成為全球金融機構布局的新焦點？ &lt;br/&gt;05:30 全球金融機構如何搶攻加密科技商機？ &lt;br/&gt;08:00 什麼是資產代幣化？未來金融交易將如何改變？ &lt;br/&gt;12:30 加密科技未來十年發展趨勢與投資機會 &lt;br/&gt;13:00 第一金全球加密科技ETF（009838）選股策略與產業布局解析 &lt;br/&gt;&lt;br/&gt;🚀了解更多第一金全球加密科技ETF(009838)：https://reurl.cc/5XYl2R &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。 &lt;br/&gt;&lt;br/&gt;【ETF風險聲明】第一金投信獨立經營管理。本基金經金管會或其指定機構同意生效，惟不表示本基金絕無風險。本基金不適合無法承擔相關風險之投資人。基金經理公司以往之經理績效不保證基金之最低投資收益；基金經理公司除盡善良管理人之注意義務外，不負責本基金之盈虧，亦不保證最低之收益，投資人申購前應詳閱基金公開說明書。有關基金應負擔之費用及基金之相關投資風險已揭露於基金之公開說明書中，基金經理公司及各銷售機構備有公開說明書，歡迎索取，或自行至基金經理公司官網（www.fsitc.com.tw）或公開資訊觀測站（mops.twse.com.tw）下載。本基金自成立日起，運用基金資產進行投資組合佈局，基金投資組合成分價格波動會影響基金淨值表現。投資人於成立日(不含當日)前參與申購所買入的每受益權單位之發行價格，不等同於本基金掛牌上市之價格，參與申購投資人需自行承擔基金成立日起自上市日止期間之淨資產價格波動所生折/溢價的風險。本基金受益憑證上市後之買賣成交價格無升降幅度限制，並應依臺灣證交所有關規定辦理。本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。另應注意，本基金僅接受現金申購及現金買回申請。本基金需負擔之相關費用，包括每日進行部位調整產生之交易價格差異與交易費用及基金其他必要之費用（如經理費、保管費、上市費等），將影響基金追踨表現。資料提及之經濟走勢預測不必然代表該基金之績效，基金投資風險請詳閱基金公開說明書。投資人因不同時間進場，將有不同之投資績效，過去之績效亦不代表未來績效之保證。資料提及之企業、指數或投資標的，僅為舉例說明之用，不代表任何投資之推薦。投資人申購本基金係持有基金受益憑證，而非所提及之投資資產或標的。基金風險報酬等級，參酌投信投顧公會分類標準，由低至高分為RR1~RR5等五個等級。此分類係基於一般市況反映市場價格波動風險，無法涵蓋所有風險，不宜作為投資唯一依據，投資人仍應注意所投資基金之個別風險，並考量個人風險承擔能力、資金可運用期間等，始為投資判斷。本基金之標的指數為「NYSE TIP全球加密科技指數（NYSE TIP Global Crypto Technology Index）」，該指數為客製化指數，與傳統指數間之差異可能會導致指數型商品在持有成分股配置上偏重於例如特定主題、性質、大小規模等之股票，使該指數型商品績效表現未必適宜與傳統指數之表現比較等相關風險，經理公司不保證該指數績效在任何時候的表現均優於市場行情，在某些市場環境下，指數績效亦可能落後市值加權指數或其他績效指標，且持續時間未知。本基金為追蹤客製化指數之基金，相較於追蹤市值加權指數之基金，可能有相當比例投資於市值較小之公司。客製化指數與傳統指數之差異及差異導致之風險，請詳閱本基金公開說明書。本基金無受存款保險、保險安定基金或其其他相關保護機制之保障，投資人須自負盈虧，最大損失可能為全部本金。基金配息率不代表基金報酬率，且過去配息率不代表未來配息率，基金淨值可能因市場因素而上下波動。任何涉及由本金支出的部份，可能導致原始投資金額減損。&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#第一金全球加密科技ETF #009838 #加密科技 #區塊鏈 #比特幣 #穩定幣 #資產代幣化 #ETF #Smart投資教室 #第一金投信&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/i3XfRLsX_F0/maxresdefault.webp" alt="【Smart智富月刊】聽到「加密」只想到比特幣？其實「上鏈」才是真正的趨勢！它會是網路、AI之後的下一波革命嗎？｜詹璇依、國立政治大學數位金融創新實驗室執行長謝明華｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;#第一金全球加密科技ETF #009838 #加密科技&lt;br/&gt;&lt;br/&gt;🚀 加密科技不只是比特幣！從穩定幣、區塊鏈到資產代幣化，全球金融產業正迎來新一波科技變革。這股趨勢將如何改變未來金融市場？投資人又該如何掌握加密科技商機？ &lt;br/&gt;&lt;br/&gt;本集《Smart投資教室》特別邀請 政大數位金融創新實驗室執行長 謝明華教授，帶大家深入了解加密科技的發展趨勢，解析穩定幣、資產代幣化及區塊鏈如何重塑金融產業，並開箱全新主題式ETF——第一金全球加密科技ETF（009838），一次掌握全球加密科技產業鏈的投資機會！ &lt;br/&gt;&lt;br/&gt;【第一金投信行銷資訊】&lt;br/&gt;&lt;br/&gt;00:00 加密科技是泡沫，還是下一波金融革命？ &lt;br/&gt;03:00 穩定幣為何成為全球金融機構布局的新焦點？ &lt;br/&gt;05:30 全球金融機構如何搶攻加密科技商機？ &lt;br/&gt;08:00 什麼是資產代幣化？未來金融交易將如何改變？ &lt;br/&gt;12:30 加密科技未來十年發展趨勢與投資機會 &lt;br/&gt;13:00 第一金全球加密科技ETF（009838）選股策略與產業布局解析 &lt;br/&gt;&lt;br/&gt;🚀了解更多第一金全球加密科技ETF(009838)：https://reurl.cc/5XYl2R &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。 &lt;br/&gt;&lt;br/&gt;【ETF風險聲明】第一金投信獨立經營管理。本基金經金管會或其指定機構同意生效，惟不表示本基金絕無風險。本基金不適合無法承擔相關風險之投資人。基金經理公司以往之經理績效不保證基金之最低投資收益；基金經理公司除盡善良管理人之注意義務外，不負責本基金之盈虧，亦不保證最低之收益，投資人申購前應詳閱基金公開說明書。有關基金應負擔之費用及基金之相關投資風險已揭露於基金之公開說明書中，基金經理公司及各銷售機構備有公開說明書，歡迎索取，或自行至基金經理公司官網（www.fsitc.com.tw）或公開資訊觀測站（mops.twse.com.tw）下載。本基金自成立日起，運用基金資產進行投資組合佈局，基金投資組合成分價格波動會影響基金淨值表現。投資人於成立日(不含當日)前參與申購所買入的每受益權單位之發行價格，不等同於本基金掛牌上市之價格，參與申購投資人需自行承擔基金成立日起自上市日止期間之淨資產價格波動所生折/溢價的風險。本基金受益憑證上市後之買賣成交價格無升降幅度限制，並應依臺灣證交所有關規定辦理。本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。另應注意，本基金僅接受現金申購及現金買回申請。本基金需負擔之相關費用，包括每日進行部位調整產生之交易價格差異與交易費用及基金其他必要之費用（如經理費、保管費、上市費等），將影響基金追踨表現。資料提及之經濟走勢預測不必然代表該基金之績效，基金投資風險請詳閱基金公開說明書。投資人因不同時間進場，將有不同之投資績效，過去之績效亦不代表未來績效之保證。資料提及之企業、指數或投資標的，僅為舉例說明之用，不代表任何投資之推薦。投資人申購本基金係持有基金受益憑證，而非所提及之投資資產或標的。基金風險報酬等級，參酌投信投顧公會分類標準，由低至高分為RR1~RR5等五個等級。此分類係基於一般市況反映市場價格波動風險，無法涵蓋所有風險，不宜作為投資唯一依據，投資人仍應注意所投資基金之個別風險，並考量個人風險承擔能力、資金可運用期間等，始為投資判斷。本基金之標的指數為「NYSE TIP全球加密科技指數（NYSE TIP Global Crypto Technology Index）」，該指數為客製化指數，與傳統指數間之差異可能會導致指數型商品在持有成分股配置上偏重於例如特定主題、性質、大小規模等之股票，使該指數型商品績效表現未必適宜與傳統指數之表現比較等相關風險，經理公司不保證該指數績效在任何時候的表現均優於市場行情，在某些市場環境下，指數績效亦可能落後市值加權指數或其他績效指標，且持續時間未知。本基金為追蹤客製化指數之基金，相較於追蹤市值加權指數之基金，可能有相當比例投資於市值較小之公司。客製化指數與傳統指數之差異及差異導致之風險，請詳閱本基金公開說明書。本基金無受存款保險、保險安定基金或其其他相關保護機制之保障，投資人須自負盈虧，最大損失可能為全部本金。基金配息率不代表基金報酬率，且過去配息率不代表未來配息率，基金淨值可能因市場因素而上下波動。任何涉及由本金支出的部份，可能導致原始投資金額減損。&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#第一金全球加密科技ETF #009838 #加密科技 #區塊鏈 #比特幣 #穩定幣 #資產代幣化 #ETF #Smart投資教室 #第一金投信&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_i3XfRLsX_F0_keyframes/smartmonthly-bw_i3XfRLsX_F0_000034.jpg" alt="【Smart智富月刊】聽到「加密」只想到比特幣？其實「上鏈」才是真正的趨勢！它會是網路、AI之後的下一波革命嗎？｜詹璇依、國立政治大學數位金融創新實驗室執行長謝明華｜Smart投資教室" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#第一金全球加密科技ETF #009838 #加密科技&lt;br/&gt;&lt;br/&gt;🚀 加密科技不只是比特幣！從穩定幣、區塊鏈到資產代幣化，全球金融產業正迎來新一波科技變革。這股趨勢將如何改變未來金融市場？投資人又該如何掌握加密科技商機？ &lt;br/&gt;&lt;br/&gt;本集《Smart投資教室》特別邀請 政大數位金融創新實驗室執行長 謝明華教授，帶大家深入了解加密科技的發展趨勢，解析穩定幣、資產代幣化及區塊鏈如何重塑金融產業，並開箱全新主題式ETF——第一金全球加密科技ETF（009838），一次掌握全球加密科技產業鏈的投資機會！ &lt;br/&gt;&lt;br/&gt;【第一金投信行銷資訊】&lt;br/&gt;&lt;br/&gt;00:00 加密科技是泡沫，還是下一波金融革命？ &lt;br/&gt;03:00 穩定幣為何成為全球金融機構布局的新焦點？ &lt;br/&gt;05:30 全球金融機構如何搶攻加密科技商機？ &lt;br/&gt;08:00 什麼是資產代幣化？未來金融交易將如何改變？ &lt;br/&gt;12:30 加密科技未來十年發展趨勢與投資機會 &lt;br/&gt;13:00 第一金全球加密科技ETF（009838）選股策略與產業布局解析 &lt;br/&gt;&lt;br/&gt;🚀了解更多第一金全球加密科技ETF(009838)：https://reurl.cc/5XYl2R &lt;br/&gt;&lt;br/&gt;&lt;br/&gt;本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。 &lt;br/&gt;&lt;br/&gt;【ETF風險聲明】第一金投信獨立經營管理。本基金經金管會或其指定機構同意生效，惟不表示本基金絕無風險。本基金不適合無法承擔相關風險之投資人。基金經理公司以往之經理績效不保證基金之最低投資收益；基金經理公司除盡善良管理人之注意義務外，不負責本基金之盈虧，亦不保證最低之收益，投資人申購前應詳閱基金公開說明書。有關基金應負擔之費用及基金之相關投資風險已揭露於基金之公開說明書中，基金經理公司及各銷售機構備有公開說明書，歡迎索取，或自行至基金經理公司官網（www.fsitc.com.tw）或公開資訊觀測站（mops.twse.com.tw）下載。本基金自成立日起，運用基金資產進行投資組合佈局，基金投資組合成分價格波動會影響基金淨值表現。投資人於成立日(不含當日)前參與申購所買入的每受益權單位之發行價格，不等同於本基金掛牌上市之價格，參與申購投資人需自行承擔基金成立日起自上市日止期間之淨資產價格波動所生折/溢價的風險。本基金受益憑證上市後之買賣成交價格無升降幅度限制，並應依臺灣證交所有關規定辦理。本基金自成立日起至上市日前(不含當日)，經理公司不接受本基金受益權單位數之申購或買回。另應注意，本基金僅接受現金申購及現金買回申請。本基金需負擔之相關費用，包括每日進行部位調整產生之交易價格差異與交易費用及基金其他必要之費用（如經理費、保管費、上市費等），將影響基金追踨表現。資料提及之經濟走勢預測不必然代表該基金之績效，基金投資風險請詳閱基金公開說明書。投資人因不同時間進場，將有不同之投資績效，過去之績效亦不代表未來績效之保證。資料提及之企業、指數或投資標的，僅為舉例說明之用，不代表任何投資之推薦。投資人申購本基金係持有基金受益憑證，而非所提及之投資資產或標的。基金風險報酬等級，參酌投信投顧公會分類標準，由低至高分為RR1~RR5等五個等級。此分類係基於一般市況反映市場價格波動風險，無法涵蓋所有風險，不宜作為投資唯一依據，投資人仍應注意所投資基金之個別風險，並考量個人風險承擔能力、資金可運用期間等，始為投資判斷。本基金之標的指數為「NYSE TIP全球加密科技指數（NYSE TIP Global Crypto Technology Index）」，該指數為客製化指數，與傳統指數間之差異可能會導致指數型商品在持有成分股配置上偏重於例如特定主題、性質、大小規模等之股票，使該指數型商品績效表現未必適宜與傳統指數之表現比較等相關風險，經理公司不保證該指數績效在任何時候的表現均優於市場行情，在某些市場環境下，指數績效亦可能落後市值加權指數或其他績效指標，且持續時間未知。本基金為追蹤客製化指數之基金，相較於追蹤市值加權指數之基金，可能有相當比例投資於市值較小之公司。客製化指數與傳統指數之差異及差異導致之風險，請詳閱本基金公開說明書。本基金無受存款保險、保險安定基金或其其他相關保護機制之保障，投資人須自負盈虧，最大損失可能為全部本金。基金配息率不代表基金報酬率，且過去配息率不代表未來配息率，基金淨值可能因市場因素而上下波動。任何涉及由本金支出的部份，可能導致原始投資金額減損。&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#第一金全球加密科技ETF #009838 #加密科技 #區塊鏈 #比特幣 #穩定幣 #資產代幣化 #ETF #Smart投資教室 #第一金投信&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_i3XfRLsX_F0_keyframes/smartmonthly-bw_i3XfRLsX_F0_000034.jpg" alt="【Smart智富月刊】聽到「加密」只想到比特幣？其實「上鏈」才是真正的趨勢！它會是網路、AI之後的下一波革命嗎？｜詹璇依、國立政治大學數位金融創新實驗室執行長謝明華｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_i3XfRLsX_F0.m4a" type="audio/mp4" length="50719246"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>#第一金全球加密科技ETF #009838 #加密科技
@@ -1542,8 +1705,8 @@ https://reurl.cc/OvQZGA
 #第一金全球加密科技ETF #009838 #加密科技 #區塊鏈 #比特幣 #穩定幣 #資產代幣化 #ETF #Smart投資教室 #第一金投信</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:18:13</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/i3XfRLsX_F0/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/i3XfRLsX_F0/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_i3XfRLsX_F0_keyframes/smartmonthly-bw_i3XfRLsX_F0_000034.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_i3XfRLsX_F0_keyframes/smartmonthly-bw_i3XfRLsX_F0_000034.jpg"/>
       <media:community><media:statistics views="1554"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_i3XfRLsX_F0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1866,8 +2029,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">themarketmemo_3c6kmQax2KU</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=3c6kmQax2KU</link>
-      <description>&lt;p&gt;11/27 台股加權指數收在 39,308 點，漲 156 點，但櫃買指數跌了 1.4%，上市、上櫃都是下跌家數多，是一個「指數收紅、多數股票在跌」的盤。&lt;br/&gt;&lt;br/&gt;美國感恩節休市，唯一的新消息是輝達暫停對馬來西亞、新加坡、泰國、印尼出貨 AI 伺服器。這件事對台灣的伺服器代工廠影響有多大？為什麼緯穎還能漲 6%？&lt;br/&gt;&lt;br/&gt;今天的指數到 13:29 還在平盤下，是靠最後一盤拉上 198 點才收紅，盤中高點又在年線附近被壓回。昨天漲停的電路板、記憶體、低軌衛星股，今天走勢開始分歧。&lt;br/&gt;&lt;br/&gt;外資今天賣超 296 億，已經連續 10 個交易日賣超；台積電先止跌，但外資在台積電還是賣超。新台幣收 32.935 元，連 2 天守在 33 元以內。美股週五半天盤要到下週一台股才反應，下週一還有黃仁勳到美國國會作證。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #伺服器 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/3c6kmQax2KU/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;11/27 台股加權指數收在 39,308 點，漲 156 點，但櫃買指數跌了 1.4%，上市、上櫃都是下跌家數多，是一個「指數收紅、多數股票在跌」的盤。&lt;br/&gt;&lt;br/&gt;美國感恩節休市，唯一的新消息是輝達暫停對馬來西亞、新加坡、泰國、印尼出貨 AI 伺服器。這件事對台灣的伺服器代工廠影響有多大？為什麼緯穎還能漲 6%？&lt;br/&gt;&lt;br/&gt;今天的指數到 13:29 還在平盤下，是靠最後一盤拉上 198 點才收紅，盤中高點又在年線附近被壓回。昨天漲停的電路板、記憶體、低軌衛星股，今天走勢開始分歧。&lt;br/&gt;&lt;br/&gt;外資今天賣超 296 億，已經連續 10 個交易日賣超；台積電先止跌，但外資在台積電還是賣超。新台幣收 32.935 元，連 2 天守在 33 元以內。美股週五半天盤要到下週一台股才反應，下週一還有黃仁勳到美國國會作證。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #伺服器 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/3c6kmQax2KU/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;11/27 台股加權指數收在 39,308 點，漲 156 點，但櫃買指數跌了 1.4%，上市、上櫃都是下跌家數多，是一個「指數收紅、多數股票在跌」的盤。&lt;br/&gt;&lt;br/&gt;美國感恩節休市，唯一的新消息是輝達暫停對馬來西亞、新加坡、泰國、印尼出貨 AI 伺服器。這件事對台灣的伺服器代工廠影響有多大？為什麼緯穎還能漲 6%？&lt;br/&gt;&lt;br/&gt;今天的指數到 13:29 還在平盤下，是靠最後一盤拉上 198 點才收紅，盤中高點又在年線附近被壓回。昨天漲停的電路板、記憶體、低軌衛星股，今天走勢開始分歧。&lt;br/&gt;&lt;br/&gt;外資今天賣超 296 億，已經連續 10 個交易日賣超；台積電先止跌，但外資在台積電還是賣超。新台幣收 32.935 元，連 2 天守在 33 元以內。美股週五半天盤要到下週一台股才反應，下週一還有黃仁勳到美國國會作證。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #伺服器 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_3c6kmQax2KU_keyframes/themarketmemo_3c6kmQax2KU_000002.jpg" alt="【晨星 DayStar Brilliant】台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;11/27 台股加權指數收在 39,308 點，漲 156 點，但櫃買指數跌了 1.4%，上市、上櫃都是下跌家數多，是一個「指數收紅、多數股票在跌」的盤。&lt;br/&gt;&lt;br/&gt;美國感恩節休市，唯一的新消息是輝達暫停對馬來西亞、新加坡、泰國、印尼出貨 AI 伺服器。這件事對台灣的伺服器代工廠影響有多大？為什麼緯穎還能漲 6%？&lt;br/&gt;&lt;br/&gt;今天的指數到 13:29 還在平盤下，是靠最後一盤拉上 198 點才收紅，盤中高點又在年線附近被壓回。昨天漲停的電路板、記憶體、低軌衛星股，今天走勢開始分歧。&lt;br/&gt;&lt;br/&gt;外資今天賣超 296 億，已經連續 10 個交易日賣超；台積電先止跌，但外資在台積電還是賣超。新台幣收 32.935 元，連 2 天守在 33 元以內。美股週五半天盤要到下週一台股才反應，下週一還有黃仁勳到美國國會作證。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #伺服器 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_3c6kmQax2KU_keyframes/themarketmemo_3c6kmQax2KU_000002.jpg" alt="【晨星 DayStar Brilliant】台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_3c6kmQax2KU.m4a" type="audio/mp4" length="30501462"/>
       <itunes:author>晨星 DayStar Brilliant</itunes:author>
       <itunes:summary>11/27 台股加權指數收在 39,308 點，漲 156 點，但櫃買指數跌了 1.4%，上市、上櫃都是下跌家數多，是一個「指數收紅、多數股票在跌」的盤。
@@ -1882,8 +2045,8 @@ LINE 搜尋：富邦FUBON
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:15:02</itunes:duration>
       <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/3c6kmQax2KU/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/3c6kmQax2KU/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_3c6kmQax2KU_keyframes/themarketmemo_3c6kmQax2KU_000002.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_3c6kmQax2KU_keyframes/themarketmemo_3c6kmQax2KU_000002.jpg"/>
       <media:community><media:statistics views="66661"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_3c6kmQax2KU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2515,8 +2678,8 @@ Robert J. Shiller, Financial Markets (2011) (Yale University: Open Yale Courses)
       <guid isPermaLink="false">smartmonthly-bw_kCkplwywjpQ</guid>
       <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=kCkplwywjpQ</link>
-      <description>&lt;p&gt;面對台灣邁入超高齡社會、少子化趨勢，退休後的二、三十年該怎麼準備？光靠傳統儲蓄或單一保障已經不夠了！本集《Smart投資教室》特別邀請到安達人壽總經理 張志杰 Jack，從宏觀大環境切入，解析近年討論度爆表的「分紅保單」究竟在紅什麼？以及安達人壽如何透過穩健的財務體質，實現保戶最關心的分紅目標。 精彩內容請看影片🎬&lt;br/&gt; &lt;br/&gt;0:55 高齡少子化+AI來襲，財務規劃最大挑戰是什麼？&lt;br/&gt;3:05 最常忽略的財務盲點有3不！&lt;br/&gt;4:47 為什麼「分紅保單」近年成為市場熱門關鍵字？&lt;br/&gt;8:56 分紅保單琳琅滿目，為什麼要選擇安達人壽？&lt;br/&gt;10:43 保戶最怕看得到吃不到？安達人壽AA級信評實力與集團230年歷史揭密&lt;br/&gt;13:23選保險公司的隱藏指標：預先為客戶設想未來&lt;br/&gt;16:09 影片三大重點快速了解&lt;br/&gt; &lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;【最新評等資訊｜2026.11.23】&lt;br/&gt;安達人壽獲惠譽國際信評（Fitch Ratings）最新信用評等由 AA- 升至 AA，評等展望維持「穩定」，展現穩健的經營實力。 &lt;br/&gt; &lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb&lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI&lt;br/&gt;#高齡化 #少子化 #資產累積&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/kCkplwywjpQ/maxresdefault.webp" alt="【Smart智富月刊】長壽時代財務危機！高齡少子化衝擊下，如何用分紅保單兼顧保障與資產累積？｜雪寶、安達人壽總經理張志杰｜Smart投資教室" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;面對台灣邁入超高齡社會、少子化趨勢，退休後的二、三十年該怎麼準備？光靠傳統儲蓄或單一保障已經不夠了！本集《Smart投資教室》特別邀請到安達人壽總經理 張志杰 Jack，從宏觀大環境切入，解析近年討論度爆表的「分紅保單」究竟在紅什麼？以及安達人壽如何透過穩健的財務體質，實現保戶最關心的分紅目標。 精彩內容請看影片🎬&lt;br/&gt; &lt;br/&gt;0:55 高齡少子化+AI來襲，財務規劃最大挑戰是什麼？&lt;br/&gt;3:05 最常忽略的財務盲點有3不！&lt;br/&gt;4:47 為什麼「分紅保單」近年成為市場熱門關鍵字？&lt;br/&gt;8:56 分紅保單琳琅滿目，為什麼要選擇安達人壽？&lt;br/&gt;10:43 保戶最怕看得到吃不到？安達人壽AA級信評實力與集團230年歷史揭密&lt;br/&gt;13:23選保險公司的隱藏指標：預先為客戶設想未來&lt;br/&gt;16:09 影片三大重點快速了解&lt;br/&gt; &lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;【最新評等資訊｜2026.11.23】&lt;br/&gt;安達人壽獲惠譽國際信評（Fitch Ratings）最新信用評等由 AA- 升至 AA，評等展望維持「穩定」，展現穩健的經營實力。 &lt;br/&gt; &lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb&lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI&lt;br/&gt;#高齡化 #少子化 #資產累積&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/kCkplwywjpQ/maxresdefault.webp" alt="【Smart智富月刊】長壽時代財務危機！高齡少子化衝擊下，如何用分紅保單兼顧保障與資產累積？｜雪寶、安達人壽總經理張志杰｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;面對台灣邁入超高齡社會、少子化趨勢，退休後的二、三十年該怎麼準備？光靠傳統儲蓄或單一保障已經不夠了！本集《Smart投資教室》特別邀請到安達人壽總經理 張志杰 Jack，從宏觀大環境切入，解析近年討論度爆表的「分紅保單」究竟在紅什麼？以及安達人壽如何透過穩健的財務體質，實現保戶最關心的分紅目標。 精彩內容請看影片🎬&lt;br/&gt; &lt;br/&gt;0:55 高齡少子化+AI來襲，財務規劃最大挑戰是什麼？&lt;br/&gt;3:05 最常忽略的財務盲點有3不！&lt;br/&gt;4:47 為什麼「分紅保單」近年成為市場熱門關鍵字？&lt;br/&gt;8:56 分紅保單琳琅滿目，為什麼要選擇安達人壽？&lt;br/&gt;10:43 保戶最怕看得到吃不到？安達人壽AA級信評實力與集團230年歷史揭密&lt;br/&gt;13:23選保險公司的隱藏指標：預先為客戶設想未來&lt;br/&gt;16:09 影片三大重點快速了解&lt;br/&gt; &lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;【最新評等資訊｜2026.11.23】&lt;br/&gt;安達人壽獲惠譽國際信評（Fitch Ratings）最新信用評等由 AA- 升至 AA，評等展望維持「穩定」，展現穩健的經營實力。 &lt;br/&gt; &lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb&lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI&lt;br/&gt;#高齡化 #少子化 #資產累積&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_kCkplwywjpQ_keyframes/smartmonthly-bw_kCkplwywjpQ_000003.jpg" alt="【Smart智富月刊】長壽時代財務危機！高齡少子化衝擊下，如何用分紅保單兼顧保障與資產累積？｜雪寶、安達人壽總經理張志杰｜Smart投資教室" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;面對台灣邁入超高齡社會、少子化趨勢，退休後的二、三十年該怎麼準備？光靠傳統儲蓄或單一保障已經不夠了！本集《Smart投資教室》特別邀請到安達人壽總經理 張志杰 Jack，從宏觀大環境切入，解析近年討論度爆表的「分紅保單」究竟在紅什麼？以及安達人壽如何透過穩健的財務體質，實現保戶最關心的分紅目標。 精彩內容請看影片🎬&lt;br/&gt; &lt;br/&gt;0:55 高齡少子化+AI來襲，財務規劃最大挑戰是什麼？&lt;br/&gt;3:05 最常忽略的財務盲點有3不！&lt;br/&gt;4:47 為什麼「分紅保單」近年成為市場熱門關鍵字？&lt;br/&gt;8:56 分紅保單琳琅滿目，為什麼要選擇安達人壽？&lt;br/&gt;10:43 保戶最怕看得到吃不到？安達人壽AA級信評實力與集團230年歷史揭密&lt;br/&gt;13:23選保險公司的隱藏指標：預先為客戶設想未來&lt;br/&gt;16:09 影片三大重點快速了解&lt;br/&gt; &lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;【最新評等資訊｜2026.11.23】&lt;br/&gt;安達人壽獲惠譽國際信評（Fitch Ratings）最新信用評等由 AA- 升至 AA，評等展望維持「穩定」，展現穩健的經營實力。 &lt;br/&gt; &lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb&lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI&lt;br/&gt;#高齡化 #少子化 #資產累積&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_kCkplwywjpQ_keyframes/smartmonthly-bw_kCkplwywjpQ_000003.jpg" alt="【Smart智富月刊】長壽時代財務危機！高齡少子化衝擊下，如何用分紅保單兼顧保障與資產累積？｜雪寶、安達人壽總經理張志杰｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_kCkplwywjpQ.m4a" type="audio/mp4" length="41256617"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>面對台灣邁入超高齡社會、少子化趨勢，退休後的二、三十年該怎麼準備？光靠傳統儲蓄或單一保障已經不夠了！本集《Smart投資教室》特別邀請到安達人壽總經理 張志杰 Jack，從宏觀大環境切入，解析近年討論度爆表的「分紅保單」究竟在紅什麼？以及安達人壽如何透過穩健的財務體質，實現保戶最關心的分紅目標。 精彩內容請看影片🎬
@@ -2546,8 +2709,8 @@ Robert J. Shiller, Financial Markets (2011) (Yale University: Open Yale Courses)
 #雪寶 #商周 #Smart智富 #投資教室</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:17:10</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/kCkplwywjpQ/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/kCkplwywjpQ/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_kCkplwywjpQ_keyframes/smartmonthly-bw_kCkplwywjpQ_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_kCkplwywjpQ_keyframes/smartmonthly-bw_kCkplwywjpQ_000003.jpg"/>
       <media:community><media:statistics views="1989"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_kCkplwywjpQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2982,8 +3145,8 @@ AI 會讓上班族變窮，還是變有錢？這一集整理 2024 年諾貝爾�
       <guid isPermaLink="false">smartmonthly-bw_SGwb3ZMx8lM</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=SGwb3ZMx8lM</link>
-      <description>&lt;p&gt;台股從近5萬點高峰一路跌到3萬6，跌幅逼近28%！&lt;br/&gt;&lt;br/&gt;個股腰斬、膝蓋斬比比皆是🐂 &lt;br/&gt;股海老牛提醒：跌深不代表真便宜，小心買到「價值陷阱」！&lt;br/&gt;關鍵是公司獲利有沒有跟著變差 好公司股價打折可以分批布局，但別急著猜底 &lt;br/&gt;🎬 哪些股票值得撿便宜、哪些該避開？來聽老牛怎麼說&lt;br/&gt;&lt;br/&gt;📅 12/9（三）股海老牛《2027 STEAK投資攻略》&lt;br/&gt;實體、直播同步開課！ &lt;br/&gt;🎟️ 超早鳥優惠價899元，倒數1周截止！ &lt;br/&gt;👉 實體班：https://pse.is/9t5mvp &lt;br/&gt;👉 直播班：https://pse.is/9t5msx&lt;br/&gt;#股海老牛 #台股 #價值投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/SGwb3ZMx8lM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLAllbBmm1qhzBmCBnHn3Bsb1nDdmg" alt="【Smart智富月刊】台股跌到3萬6，個股慘跌6成！該撿便宜了嗎？" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;台股從近5萬點高峰一路跌到3萬6，跌幅逼近28%！&lt;br/&gt;&lt;br/&gt;個股腰斬、膝蓋斬比比皆是🐂 &lt;br/&gt;股海老牛提醒：跌深不代表真便宜，小心買到「價值陷阱」！&lt;br/&gt;關鍵是公司獲利有沒有跟著變差 好公司股價打折可以分批布局，但別急著猜底 &lt;br/&gt;🎬 哪些股票值得撿便宜、哪些該避開？來聽老牛怎麼說&lt;br/&gt;&lt;br/&gt;📅 12/9（三）股海老牛《2027 STEAK投資攻略》&lt;br/&gt;實體、直播同步開課！ &lt;br/&gt;🎟️ 超早鳥優惠價899元，倒數1周截止！ &lt;br/&gt;👉 實體班：https://pse.is/9t5mvp &lt;br/&gt;👉 直播班：https://pse.is/9t5msx&lt;br/&gt;#股海老牛 #台股 #價值投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/SGwb3ZMx8lM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLAllbBmm1qhzBmCBnHn3Bsb1nDdmg" alt="【Smart智富月刊】台股跌到3萬6，個股慘跌6成！該撿便宜了嗎？" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;台股從近5萬點高峰一路跌到3萬6，跌幅逼近28%！&lt;br/&gt;&lt;br/&gt;個股腰斬、膝蓋斬比比皆是🐂 &lt;br/&gt;股海老牛提醒：跌深不代表真便宜，小心買到「價值陷阱」！&lt;br/&gt;關鍵是公司獲利有沒有跟著變差 好公司股價打折可以分批布局，但別急著猜底 &lt;br/&gt;🎬 哪些股票值得撿便宜、哪些該避開？來聽老牛怎麼說&lt;br/&gt;&lt;br/&gt;📅 12/9（三）股海老牛《2027 STEAK投資攻略》&lt;br/&gt;實體、直播同步開課！ &lt;br/&gt;🎟️ 超早鳥優惠價899元，倒數1周截止！ &lt;br/&gt;👉 實體班：https://pse.is/9t5mvp &lt;br/&gt;👉 直播班：https://pse.is/9t5msx&lt;br/&gt;#股海老牛 #台股 #價值投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_SGwb3ZMx8lM_keyframes/smartmonthly-bw_SGwb3ZMx8lM_000016.jpg" alt="【Smart智富月刊】台股跌到3萬6，個股慘跌6成！該撿便宜了嗎？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;台股從近5萬點高峰一路跌到3萬6，跌幅逼近28%！&lt;br/&gt;&lt;br/&gt;個股腰斬、膝蓋斬比比皆是🐂 &lt;br/&gt;股海老牛提醒：跌深不代表真便宜，小心買到「價值陷阱」！&lt;br/&gt;關鍵是公司獲利有沒有跟著變差 好公司股價打折可以分批布局，但別急著猜底 &lt;br/&gt;🎬 哪些股票值得撿便宜、哪些該避開？來聽老牛怎麼說&lt;br/&gt;&lt;br/&gt;📅 12/9（三）股海老牛《2027 STEAK投資攻略》&lt;br/&gt;實體、直播同步開課！ &lt;br/&gt;🎟️ 超早鳥優惠價899元，倒數1周截止！ &lt;br/&gt;👉 實體班：https://pse.is/9t5mvp &lt;br/&gt;👉 直播班：https://pse.is/9t5msx&lt;br/&gt;#股海老牛 #台股 #價值投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_SGwb3ZMx8lM_keyframes/smartmonthly-bw_SGwb3ZMx8lM_000016.jpg" alt="【Smart智富月刊】台股跌到3萬6，個股慘跌6成！該撿便宜了嗎？" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_SGwb3ZMx8lM.m4a" type="audio/mp4" length="2424372"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>台股從近5萬點高峰一路跌到3萬6，跌幅逼近28%！
@@ -3001,8 +3164,8 @@ AI 會讓上班族變窮，還是變有錢？這一集整理 2024 年諾貝爾�
 #股海老牛 #台股 #價值投資</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:54</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/SGwb3ZMx8lM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLAllbBmm1qhzBmCBnHn3Bsb1nDdmg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/SGwb3ZMx8lM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLAllbBmm1qhzBmCBnHn3Bsb1nDdmg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_SGwb3ZMx8lM_keyframes/smartmonthly-bw_SGwb3ZMx8lM_000016.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_SGwb3ZMx8lM_keyframes/smartmonthly-bw_SGwb3ZMx8lM_000016.jpg"/>
       <media:community><media:statistics views="40580"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_SGwb3ZMx8lM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -4233,8 +4396,8 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">smartmonthly-bw_nhjzzZwhNa0</guid>
       <pubDate>Wed, 18 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=nhjzzZwhNa0</link>
-      <description>&lt;p&gt;今年7月爆發毒油事件，讓沙拉油價格再度成為關注焦點。雖然近期價格略有回落，但相較過去幾年仍處於高檔。有趣的是，作為沙拉油主要原料的黃豆，國際期貨價格卻在連跌3年後，今年才逐漸回升。當民生物價居高不下，黃豆是否也能成為投資布局的新選擇？&lt;br/&gt;&lt;br/&gt;本集特別介紹台股掛牌的黃豆期貨ETF——00693U 期街口S&amp;amp;P黃豆，帶你一次掌握黃豆投資的三大理由、期貨ETF運作機制及投資時不可忽略的風險，學會運用「小比重、波段做、有紀律」的原則，建立更有策略的資產配置觀念！ &lt;br/&gt;&lt;br/&gt;⏱ 高光時碼&lt;br/&gt;00:00:00 沙拉油價格居高不下，黃豆有投資機會嗎？&lt;br/&gt;00:03:40 美中關稅政策，如何牽動黃豆行情&lt;br/&gt;00:11:00 全球黃豆供需趨勢，未來價格怎麼看？&lt;br/&gt;00:17:25 為什麼要投資黃豆？解析三大投資理由&lt;br/&gt;00:20:12 投資人如何參與黃豆行情？期街口S&amp;amp;P黃豆00693U ETF介紹&lt;br/&gt;&lt;br/&gt;#ETF #投資理財 #台股 #黃豆 #00693U &lt;br/&gt;#原物料 #資產配置 #美中貿易 #凱基期貨&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/nhjzzZwhNa0/maxresdefault.jpg" alt="【Smart智富月刊】沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今年7月爆發毒油事件，讓沙拉油價格再度成為關注焦點。雖然近期價格略有回落，但相較過去幾年仍處於高檔。有趣的是，作為沙拉油主要原料的黃豆，國際期貨價格卻在連跌3年後，今年才逐漸回升。當民生物價居高不下，黃豆是否也能成為投資布局的新選擇？&lt;br/&gt;&lt;br/&gt;本集特別介紹台股掛牌的黃豆期貨ETF——00693U 期街口S&amp;amp;P黃豆，帶你一次掌握黃豆投資的三大理由、期貨ETF運作機制及投資時不可忽略的風險，學會運用「小比重、波段做、有紀律」的原則，建立更有策略的資產配置觀念！ &lt;br/&gt;&lt;br/&gt;⏱ 高光時碼&lt;br/&gt;00:00:00 沙拉油價格居高不下，黃豆有投資機會嗎？&lt;br/&gt;00:03:40 美中關稅政策，如何牽動黃豆行情&lt;br/&gt;00:11:00 全球黃豆供需趨勢，未來價格怎麼看？&lt;br/&gt;00:17:25 為什麼要投資黃豆？解析三大投資理由&lt;br/&gt;00:20:12 投資人如何參與黃豆行情？期街口S&amp;amp;P黃豆00693U ETF介紹&lt;br/&gt;&lt;br/&gt;#ETF #投資理財 #台股 #黃豆 #00693U &lt;br/&gt;#原物料 #資產配置 #美中貿易 #凱基期貨&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/nhjzzZwhNa0/maxresdefault.jpg" alt="【Smart智富月刊】沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;今年7月爆發毒油事件，讓沙拉油價格再度成為關注焦點。雖然近期價格略有回落，但相較過去幾年仍處於高檔。有趣的是，作為沙拉油主要原料的黃豆，國際期貨價格卻在連跌3年後，今年才逐漸回升。當民生物價居高不下，黃豆是否也能成為投資布局的新選擇？&lt;br/&gt;&lt;br/&gt;本集特別介紹台股掛牌的黃豆期貨ETF——00693U 期街口S&amp;amp;P黃豆，帶你一次掌握黃豆投資的三大理由、期貨ETF運作機制及投資時不可忽略的風險，學會運用「小比重、波段做、有紀律」的原則，建立更有策略的資產配置觀念！ &lt;br/&gt;&lt;br/&gt;⏱ 高光時碼&lt;br/&gt;00:00:00 沙拉油價格居高不下，黃豆有投資機會嗎？&lt;br/&gt;00:03:40 美中關稅政策，如何牽動黃豆行情&lt;br/&gt;00:11:00 全球黃豆供需趨勢，未來價格怎麼看？&lt;br/&gt;00:17:25 為什麼要投資黃豆？解析三大投資理由&lt;br/&gt;00:20:12 投資人如何參與黃豆行情？期街口S&amp;amp;P黃豆00693U ETF介紹&lt;br/&gt;&lt;br/&gt;#ETF #投資理財 #台股 #黃豆 #00693U &lt;br/&gt;#原物料 #資產配置 #美中貿易 #凱基期貨&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_nhjzzZwhNa0_keyframes/smartmonthly-bw_nhjzzZwhNa0_000100.jpg" alt="【Smart智富月刊】沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今年7月爆發毒油事件，讓沙拉油價格再度成為關注焦點。雖然近期價格略有回落，但相較過去幾年仍處於高檔。有趣的是，作為沙拉油主要原料的黃豆，國際期貨價格卻在連跌3年後，今年才逐漸回升。當民生物價居高不下，黃豆是否也能成為投資布局的新選擇？&lt;br/&gt;&lt;br/&gt;本集特別介紹台股掛牌的黃豆期貨ETF——00693U 期街口S&amp;amp;P黃豆，帶你一次掌握黃豆投資的三大理由、期貨ETF運作機制及投資時不可忽略的風險，學會運用「小比重、波段做、有紀律」的原則，建立更有策略的資產配置觀念！ &lt;br/&gt;&lt;br/&gt;⏱ 高光時碼&lt;br/&gt;00:00:00 沙拉油價格居高不下，黃豆有投資機會嗎？&lt;br/&gt;00:03:40 美中關稅政策，如何牽動黃豆行情&lt;br/&gt;00:11:00 全球黃豆供需趨勢，未來價格怎麼看？&lt;br/&gt;00:17:25 為什麼要投資黃豆？解析三大投資理由&lt;br/&gt;00:20:12 投資人如何參與黃豆行情？期街口S&amp;amp;P黃豆00693U ETF介紹&lt;br/&gt;&lt;br/&gt;#ETF #投資理財 #台股 #黃豆 #00693U &lt;br/&gt;#原物料 #資產配置 #美中貿易 #凱基期貨&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_nhjzzZwhNa0_keyframes/smartmonthly-bw_nhjzzZwhNa0_000100.jpg" alt="【Smart智富月刊】沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_nhjzzZwhNa0.m4a" type="audio/mp4" length="58846091"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>今年7月爆發毒油事件，讓沙拉油價格再度成為關注焦點。雖然近期價格略有回落，但相較過去幾年仍處於高檔。有趣的是，作為沙拉油主要原料的黃豆，國際期貨價格卻在連跌3年後，今年才逐漸回升。當民生物價居高不下，黃豆是否也能成為投資布局的新選擇？
@@ -4252,8 +4415,8 @@ Jim AI Notebook | Note the Future
 #原物料 #資產配置 #美中貿易 #凱基期貨</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:30:11</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/nhjzzZwhNa0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/nhjzzZwhNa0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_nhjzzZwhNa0_keyframes/smartmonthly-bw_nhjzzZwhNa0_000100.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_nhjzzZwhNa0_keyframes/smartmonthly-bw_nhjzzZwhNa0_000100.jpg"/>
       <media:community><media:statistics views="59932"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_nhjzzZwhNa0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -6901,8 +7064,8 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">themarketmemo_IOtTfjQg0TE</guid>
       <pubDate>Wed, 04 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=IOtTfjQg0TE</link>
-      <description>&lt;p&gt;這邊接著看👉 &lt;br/&gt;https://youtu.be/5riE-6-dlSY?si=PdugblhhLOrX28Ks&amp;amp;t=689&lt;br/&gt;績優股遇上基本面亂流，持股該如何重新配置？蔡明翰分析台達電重挫後能否續抱。&lt;br/&gt;&lt;br/&gt;🎬2026/11/2錄影 📺2026/11/3首播&lt;br/&gt;⏰每週二,四晚上八點 首播來簽到&lt;br/&gt;💰本節目內容僅供參考，投資人應獨立判斷，審慎評估並自負投資風險&lt;br/&gt;&lt;br/&gt;💡延伸看更多💡&lt;br/&gt;回顧明哲看台達電遭到錯殺了嗎？  👉 https://youtu.be/QmBZNnOcDBE&lt;br/&gt;台積電跌到2330夠甜了？👉 https://youtu.be/bVp8f3CFBi4&lt;br/&gt;&lt;br/&gt;🔍鈔錢資源區🔍&lt;br/&gt;FB私訊免費圖卡》https://facebook.com/CTSFeatured&lt;br/&gt;加會員看專訪》https://ftcts.psee.io/MF_MBJoin&lt;br/&gt;Apple Podcast》https://pse.is/MoneyFirst_AP&lt;br/&gt;&lt;br/&gt;#台達電 #績優股 #基本面 #投資配置 #套牢 #蔡明翰 #盧燕俐 #鈔錢部署 #超前部署&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/IOtTfjQg0TE/maxresdefault.webp" alt="【鈔錢部署–華視優選】【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;這邊接著看👉 &lt;br/&gt;https://youtu.be/5riE-6-dlSY?si=PdugblhhLOrX28Ks&amp;amp;t=689&lt;br/&gt;績優股遇上基本面亂流，持股該如何重新配置？蔡明翰分析台達電重挫後能否續抱。&lt;br/&gt;&lt;br/&gt;🎬2026/11/2錄影 📺2026/11/3首播&lt;br/&gt;⏰每週二,四晚上八點 首播來簽到&lt;br/&gt;💰本節目內容僅供參考，投資人應獨立判斷，審慎評估並自負投資風險&lt;br/&gt;&lt;br/&gt;💡延伸看更多💡&lt;br/&gt;回顧明哲看台達電遭到錯殺了嗎？  👉 https://youtu.be/QmBZNnOcDBE&lt;br/&gt;台積電跌到2330夠甜了？👉 https://youtu.be/bVp8f3CFBi4&lt;br/&gt;&lt;br/&gt;🔍鈔錢資源區🔍&lt;br/&gt;FB私訊免費圖卡》https://facebook.com/CTSFeatured&lt;br/&gt;加會員看專訪》https://ftcts.psee.io/MF_MBJoin&lt;br/&gt;Apple Podcast》https://pse.is/MoneyFirst_AP&lt;br/&gt;&lt;br/&gt;#台達電 #績優股 #基本面 #投資配置 #套牢 #蔡明翰 #盧燕俐 #鈔錢部署 #超前部署&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/IOtTfjQg0TE/maxresdefault.webp" alt="【鈔錢部署–華視優選】【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;這邊接著看👉 &lt;br/&gt;https://youtu.be/5riE-6-dlSY?si=PdugblhhLOrX28Ks&amp;amp;t=689&lt;br/&gt;績優股遇上基本面亂流，持股該如何重新配置？蔡明翰分析台達電重挫後能否續抱。&lt;br/&gt;&lt;br/&gt;🎬2026/11/2錄影 📺2026/11/3首播&lt;br/&gt;⏰每週二,四晚上八點 首播來簽到&lt;br/&gt;💰本節目內容僅供參考，投資人應獨立判斷，審慎評估並自負投資風險&lt;br/&gt;&lt;br/&gt;💡延伸看更多💡&lt;br/&gt;回顧明哲看台達電遭到錯殺了嗎？  👉 https://youtu.be/QmBZNnOcDBE&lt;br/&gt;台積電跌到2330夠甜了？👉 https://youtu.be/bVp8f3CFBi4&lt;br/&gt;&lt;br/&gt;🔍鈔錢資源區🔍&lt;br/&gt;FB私訊免費圖卡》https://facebook.com/CTSFeatured&lt;br/&gt;加會員看專訪》https://ftcts.psee.io/MF_MBJoin&lt;br/&gt;Apple Podcast》https://pse.is/MoneyFirst_AP&lt;br/&gt;&lt;br/&gt;#台達電 #績優股 #基本面 #投資配置 #套牢 #蔡明翰 #盧燕俐 #鈔錢部署 #超前部署&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_IOtTfjQg0TE_keyframes/themarketmemo_IOtTfjQg0TE_000033.jpg" alt="【鈔錢部署–華視優選】【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;這邊接著看👉 &lt;br/&gt;https://youtu.be/5riE-6-dlSY?si=PdugblhhLOrX28Ks&amp;amp;t=689&lt;br/&gt;績優股遇上基本面亂流，持股該如何重新配置？蔡明翰分析台達電重挫後能否續抱。&lt;br/&gt;&lt;br/&gt;🎬2026/11/2錄影 📺2026/11/3首播&lt;br/&gt;⏰每週二,四晚上八點 首播來簽到&lt;br/&gt;💰本節目內容僅供參考，投資人應獨立判斷，審慎評估並自負投資風險&lt;br/&gt;&lt;br/&gt;💡延伸看更多💡&lt;br/&gt;回顧明哲看台達電遭到錯殺了嗎？  👉 https://youtu.be/QmBZNnOcDBE&lt;br/&gt;台積電跌到2330夠甜了？👉 https://youtu.be/bVp8f3CFBi4&lt;br/&gt;&lt;br/&gt;🔍鈔錢資源區🔍&lt;br/&gt;FB私訊免費圖卡》https://facebook.com/CTSFeatured&lt;br/&gt;加會員看專訪》https://ftcts.psee.io/MF_MBJoin&lt;br/&gt;Apple Podcast》https://pse.is/MoneyFirst_AP&lt;br/&gt;&lt;br/&gt;#台達電 #績優股 #基本面 #投資配置 #套牢 #蔡明翰 #盧燕俐 #鈔錢部署 #超前部署&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_IOtTfjQg0TE_keyframes/themarketmemo_IOtTfjQg0TE_000033.jpg" alt="【鈔錢部署–華視優選】【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_IOtTfjQg0TE.m4a" type="audio/mp4" length="17574177"/>
       <itunes:author>鈔錢部署–華視優選</itunes:author>
       <itunes:summary>這邊接著看👉 
@@ -6926,11 +7089,44 @@ Apple Podcast》https://pse.is/MoneyFirst_AP
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:08:53</itunes:duration>
       <itunes:keywords>鈔錢部署, 投資, 理財, 台達電, 績優股, 基本面, 基本面分析, 投資配置, 持股健檢, 套牢, 忘掉成本, 台股, 投資策略, 蔡明翰, 盧燕俐, 超前部署</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi_webp/IOtTfjQg0TE/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/IOtTfjQg0TE/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_IOtTfjQg0TE_keyframes/themarketmemo_IOtTfjQg0TE_000033.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_IOtTfjQg0TE_keyframes/themarketmemo_IOtTfjQg0TE_000033.jpg"/>
       <media:community><media:statistics views="125331"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_IOtTfjQg0TE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI狂想曲】哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課</title>
+      <guid isPermaLink="false">themarketmemo_QvV953p4C0s</guid>
+      <pubDate>Wed, 04 Nov 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=QvV953p4C0s</link>
+      <description>&lt;p&gt;這是全世界被看過最多次的哲學課之一。哈佛教授桑德爾用電車、天橋上的胖子、器官移植，還有 1884 年一件真實的船難吃人案，讓學生發現自己的道德直覺會互相打架。 這集照課堂的順序一支看完，每個思考實驗都先讓你自己選，再聽學生怎麼答、教授怎麼追問。 我們也補上 MIT「道德機器」實驗和德國的自駕車準則：這些選擇被寫進演算法以後，原則該由誰來決定？&lt;br/&gt;&lt;br/&gt;【章節】&lt;br/&gt;0:00 開場&lt;br/&gt;0:18 電車難題：一換五&lt;br/&gt;4:47 算結果，還是守底線&lt;br/&gt;7:16 哲學的兩個警告&lt;br/&gt;9:57 木犀草號：真實的審判&lt;br/&gt;&lt;br/&gt;【原始來源】&lt;br/&gt;Justice: What's The Right Thing To Do? Episode 01 "THE MORAL SIDE OF MURDER"｜Harvard University&lt;br/&gt;https://www.youtube.com/watch?v=kBdfcR-8hEY&lt;br/&gt;&lt;br/&gt;本影片為評論與教育用途，引用片段版權屬原作者所有；觀點部分為本頻道個人見解。&lt;br/&gt;&lt;br/&gt;#桑德爾 #MichaelSandel #哈佛正義課 #電車難題 #正義一場思辨之旅&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QvV953p4C0s/maxresdefault.jpg" alt="【AI狂想曲】哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;這是全世界被看過最多次的哲學課之一。哈佛教授桑德爾用電車、天橋上的胖子、器官移植，還有 1884 年一件真實的船難吃人案，讓學生發現自己的道德直覺會互相打架。 這集照課堂的順序一支看完，每個思考實驗都先讓你自己選，再聽學生怎麼答、教授怎麼追問。 我們也補上 MIT「道德機器」實驗和德國的自駕車準則：這些選擇被寫進演算法以後，原則該由誰來決定？&lt;br/&gt;&lt;br/&gt;【章節】&lt;br/&gt;0:00 開場&lt;br/&gt;0:18 電車難題：一換五&lt;br/&gt;4:47 算結果，還是守底線&lt;br/&gt;7:16 哲學的兩個警告&lt;br/&gt;9:57 木犀草號：真實的審判&lt;br/&gt;&lt;br/&gt;【原始來源】&lt;br/&gt;Justice: What's The Right Thing To Do? Episode 01 "THE MORAL SIDE OF MURDER"｜Harvard University&lt;br/&gt;https://www.youtube.com/watch?v=kBdfcR-8hEY&lt;br/&gt;&lt;br/&gt;本影片為評論與教育用途，引用片段版權屬原作者所有；觀點部分為本頻道個人見解。&lt;br/&gt;&lt;br/&gt;#桑德爾 #MichaelSandel #哈佛正義課 #電車難題 #正義一場思辨之旅&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QvV953p4C0s/maxresdefault.jpg" alt="【AI狂想曲】哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_QvV953p4C0s.m4a" type="audio/mp4" length="39549914"/>
+      <itunes:author>AI狂想曲</itunes:author>
+      <itunes:summary>這是全世界被看過最多次的哲學課之一。哈佛教授桑德爾用電車、天橋上的胖子、器官移植，還有 1884 年一件真實的船難吃人案，讓學生發現自己的道德直覺會互相打架。 這集照課堂的順序一支看完，每個思考實驗都先讓你自己選，再聽學生怎麼答、教授怎麼追問。 我們也補上 MIT「道德機器」實驗和德國的自駕車準則：這些選擇被寫進演算法以後，原則該由誰來決定？
+
+【章節】
+0:00 開場
+0:18 電車難題：一換五
+4:47 算結果，還是守底線
+7:16 哲學的兩個警告
+9:57 木犀草號：真實的審判
+
+【原始來源】
+Justice: What's The Right Thing To Do? Episode 01 "THE MORAL SIDE OF MURDER"｜Harvard University
+https://www.youtube.com/watch?v=kBdfcR-8hEY
+
+本影片為評論與教育用途，引用片段版權屬原作者所有；觀點部分為本頻道個人見解。
+
+#桑德爾 #MichaelSandel #哈佛正義課 #電車難題 #正義一場思辨之旅</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:15:52</itunes:duration>
+      <itunes:keywords>AI 倫理, Michael Sandel, Moral Machine, 名校公開課, 哈佛正義課, 哲學入門, 康德, 效益主義, 桑德爾, 正義一場思辨之旅, 自駕車倫理, 電車難題</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/QvV953p4C0s/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/QvV953p4C0s/maxresdefault.jpg"/>
+      <media:community><media:statistics views="251308"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
       <title>【經理人】為什麼事後都懂，當下卻沒想到？人的盲點來自「模型太少」，換個角度，才看得見經驗之外的答案｜經理人讀書會《思維模型》</title>
@@ -7753,8 +7949,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">themarketmemo_8D50gBPUPwI</guid>
       <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=8D50gBPUPwI</link>
-      <description>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/8D50gBPUPwI/maxresdefault.jpg" alt="【經濟日報EDN】AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/8D50gBPUPwI/maxresdefault.jpg" alt="【經濟日報EDN】AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg" alt="【經濟日報EDN】AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg" alt="【經濟日報EDN】AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_8D50gBPUPwI.m4a" type="audio/mp4" length="81799108"/>
       <itunes:author>經濟日報EDN</itunes:author>
       <itunes:summary>經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。
@@ -7781,8 +7977,8 @@ https://open.firstory.me/user/ednpodcast
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:40:54</itunes:duration>
       <itunes:keywords>經濟日報, 台股, 股市, 美股, 國際, 產業, 證券, 兩岸, 金融, 期貨, 理財, 房市, 台積電, 電動車</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/8D50gBPUPwI/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/8D50gBPUPwI/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg"/>
       <media:community><media:statistics views="300754"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_8D50gBPUPwI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -16184,8 +16380,8 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">smartmonthly-bw_tXL2WNfNb_8</guid>
       <pubDate>Thu, 24 Sep 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=tXL2WNfNb_8</link>
-      <description>&lt;p&gt;創新高能追嗎？小心假突破、追強不追高&lt;br/&gt;&lt;br/&gt;#技術分析 #創新高 #假突破&lt;br/&gt;#台股 #股票 #K線 #王子縈&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/tXL2WNfNb_8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBJKH8wDw==&amp;amp;rs=AOn4CLBgTQbyhJC3byF_gM3RR9bW5gFgIw" alt="【Smart智富月刊】創新高能追嗎？小心假突破、追強不追高" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;創新高能追嗎？小心假突破、追強不追高&lt;br/&gt;&lt;br/&gt;#技術分析 #創新高 #假突破&lt;br/&gt;#台股 #股票 #K線 #王子縈&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/tXL2WNfNb_8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBJKH8wDw==&amp;amp;rs=AOn4CLBgTQbyhJC3byF_gM3RR9bW5gFgIw" alt="【Smart智富月刊】創新高能追嗎？小心假突破、追強不追高" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;創新高能追嗎？小心假突破、追強不追高&lt;br/&gt;&lt;br/&gt;#技術分析 #創新高 #假突破&lt;br/&gt;#台股 #股票 #K線 #王子縈&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_tXL2WNfNb_8_keyframes/smartmonthly-bw_tXL2WNfNb_8_000000.jpg" alt="【Smart智富月刊】創新高能追嗎？小心假突破、追強不追高" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;創新高能追嗎？小心假突破、追強不追高&lt;br/&gt;&lt;br/&gt;#技術分析 #創新高 #假突破&lt;br/&gt;#台股 #股票 #K線 #王子縈&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_tXL2WNfNb_8_keyframes/smartmonthly-bw_tXL2WNfNb_8_000000.jpg" alt="【Smart智富月刊】創新高能追嗎？小心假突破、追強不追高" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_tXL2WNfNb_8.m4a" type="audio/mp4" length="1023080"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>創新高能追嗎？小心假突破、追強不追高
@@ -16195,8 +16391,8 @@ Jim AI Notebook | Note the Future
 #商周 #Smart #理財佑佑班 #林帝佑</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:23</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/tXL2WNfNb_8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBJKH8wDw==&amp;rs=AOn4CLBgTQbyhJC3byF_gM3RR9bW5gFgIw"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/tXL2WNfNb_8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYKyBJKH8wDw==&amp;rs=AOn4CLBgTQbyhJC3byF_gM3RR9bW5gFgIw"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_tXL2WNfNb_8_keyframes/smartmonthly-bw_tXL2WNfNb_8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_tXL2WNfNb_8_keyframes/smartmonthly-bw_tXL2WNfNb_8_000000.jpg"/>
       <media:community><media:statistics views="5147"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_tXL2WNfNb_8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -18570,8 +18766,8 @@ https://reurl.cc/OvQZGA
       <guid isPermaLink="false">smartmonthly-bw_Qi141TTuYGQ</guid>
       <pubDate>Tue, 25 Aug 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=Qi141TTuYGQ</link>
-      <description>&lt;p&gt;盛富老師曝「跨國護城河選股秘訣」！&lt;br/&gt;帶你挖掘日本賺錢又便宜的優質資產！&lt;br/&gt;跟著股神布署百年財閥&lt;br/&gt; https://lihi1.me/cVkbQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Qi141TTuYGQ/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRiBSKHIwDw==&amp;amp;rs=AOn4CLCVzApyOeKDpYPvk2O60BV0znct6A" alt="【Smart智富月刊】大盤狂震！巴菲特重金加碼這資產？" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;盛富老師曝「跨國護城河選股秘訣」！&lt;br/&gt;帶你挖掘日本賺錢又便宜的優質資產！&lt;br/&gt;跟著股神布署百年財閥&lt;br/&gt; https://lihi1.me/cVkbQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Qi141TTuYGQ/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRiBSKHIwDw==&amp;amp;rs=AOn4CLCVzApyOeKDpYPvk2O60BV0znct6A" alt="【Smart智富月刊】大盤狂震！巴菲特重金加碼這資產？" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;盛富老師曝「跨國護城河選股秘訣」！&lt;br/&gt;帶你挖掘日本賺錢又便宜的優質資產！&lt;br/&gt;跟著股神布署百年財閥&lt;br/&gt; https://lihi1.me/cVkbQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_Qi141TTuYGQ_keyframes/smartmonthly-bw_Qi141TTuYGQ_000006.jpg" alt="【Smart智富月刊】大盤狂震！巴菲特重金加碼這資產？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;盛富老師曝「跨國護城河選股秘訣」！&lt;br/&gt;帶你挖掘日本賺錢又便宜的優質資產！&lt;br/&gt;跟著股神布署百年財閥&lt;br/&gt; https://lihi1.me/cVkbQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_Qi141TTuYGQ_keyframes/smartmonthly-bw_Qi141TTuYGQ_000006.jpg" alt="【Smart智富月刊】大盤狂震！巴菲特重金加碼這資產？" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_Qi141TTuYGQ.m4a" type="audio/mp4" length="1652304"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>盛富老師曝「跨國護城河選股秘訣」！
@@ -18580,8 +18776,8 @@ https://reurl.cc/OvQZGA
  https://lihi1.me/cVkbQ</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:36</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/Qi141TTuYGQ/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRiBSKHIwDw==&amp;rs=AOn4CLCVzApyOeKDpYPvk2O60BV0znct6A"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/Qi141TTuYGQ/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRiBSKHIwDw==&amp;rs=AOn4CLCVzApyOeKDpYPvk2O60BV0znct6A"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_Qi141TTuYGQ_keyframes/smartmonthly-bw_Qi141TTuYGQ_000006.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_Qi141TTuYGQ_keyframes/smartmonthly-bw_Qi141TTuYGQ_000006.jpg"/>
       <media:community><media:statistics views="1203"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_Qi141TTuYGQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -19306,8 +19502,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">smartmonthly-bw_PVS6Oa1QM50</guid>
       <pubDate>Tue, 11 Aug 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=PVS6Oa1QM50</link>
-      <description>&lt;p&gt;「四貸同堂」話題再起，借錢投資到底行不行？&lt;br/&gt;資深分析師威良老師提醒，槓桿沒有絕對對錯，關鍵在3件事：&lt;br/&gt;運用時機｜投資標的｜策略計畫&lt;br/&gt;別讓槓桿放大風險，先想清楚什麼時候出手、錢該放哪裡。&lt;br/&gt;想了解更多威良老師的投資思維？&lt;br/&gt;8/22【333飆股心法講座】&lt;br/&gt;輸入【333】現折 $100&lt;br/&gt;&lt;br/&gt;實體班 👉 https://pse.is/96hf6z&lt;br/&gt;直播班 👉 https://pse.is/96hf8y&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PVS6Oa1QM50/maxresdefault.jpg" alt="【Smart智富月刊】你有借錢買股票嗎？" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;「四貸同堂」話題再起，借錢投資到底行不行？&lt;br/&gt;資深分析師威良老師提醒，槓桿沒有絕對對錯，關鍵在3件事：&lt;br/&gt;運用時機｜投資標的｜策略計畫&lt;br/&gt;別讓槓桿放大風險，先想清楚什麼時候出手、錢該放哪裡。&lt;br/&gt;想了解更多威良老師的投資思維？&lt;br/&gt;8/22【333飆股心法講座】&lt;br/&gt;輸入【333】現折 $100&lt;br/&gt;&lt;br/&gt;實體班 👉 https://pse.is/96hf6z&lt;br/&gt;直播班 👉 https://pse.is/96hf8y&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PVS6Oa1QM50/maxresdefault.jpg" alt="【Smart智富月刊】你有借錢買股票嗎？" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;「四貸同堂」話題再起，借錢投資到底行不行？&lt;br/&gt;資深分析師威良老師提醒，槓桿沒有絕對對錯，關鍵在3件事：&lt;br/&gt;運用時機｜投資標的｜策略計畫&lt;br/&gt;別讓槓桿放大風險，先想清楚什麼時候出手、錢該放哪裡。&lt;br/&gt;想了解更多威良老師的投資思維？&lt;br/&gt;8/22【333飆股心法講座】&lt;br/&gt;輸入【333】現折 $100&lt;br/&gt;&lt;br/&gt;實體班 👉 https://pse.is/96hf6z&lt;br/&gt;直播班 👉 https://pse.is/96hf8y&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_PVS6Oa1QM50_keyframes/smartmonthly-bw_PVS6Oa1QM50_000003.jpg" alt="【Smart智富月刊】你有借錢買股票嗎？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;「四貸同堂」話題再起，借錢投資到底行不行？&lt;br/&gt;資深分析師威良老師提醒，槓桿沒有絕對對錯，關鍵在3件事：&lt;br/&gt;運用時機｜投資標的｜策略計畫&lt;br/&gt;別讓槓桿放大風險，先想清楚什麼時候出手、錢該放哪裡。&lt;br/&gt;想了解更多威良老師的投資思維？&lt;br/&gt;8/22【333飆股心法講座】&lt;br/&gt;輸入【333】現折 $100&lt;br/&gt;&lt;br/&gt;實體班 👉 https://pse.is/96hf6z&lt;br/&gt;直播班 👉 https://pse.is/96hf8y&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_PVS6Oa1QM50_keyframes/smartmonthly-bw_PVS6Oa1QM50_000003.jpg" alt="【Smart智富月刊】你有借錢買股票嗎？" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_PVS6Oa1QM50.m4a" type="audio/mp4" length="3385426"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>「四貸同堂」話題再起，借錢投資到底行不行？
@@ -19322,8 +19518,8 @@ LINE 搜尋：富邦FUBON
 直播班 👉 https://pse.is/96hf8y</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:05</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/PVS6Oa1QM50/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/PVS6Oa1QM50/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_PVS6Oa1QM50_keyframes/smartmonthly-bw_PVS6Oa1QM50_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_PVS6Oa1QM50_keyframes/smartmonthly-bw_PVS6Oa1QM50_000003.jpg"/>
       <media:community><media:statistics views="2626"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_PVS6Oa1QM50.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>

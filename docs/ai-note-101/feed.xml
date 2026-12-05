@@ -9,12 +9,71 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_5cu8Phs8bHE_keyframes/ai-note-101_5cu8Phs8bHE_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_cvyDfDku1rU</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=cvyDfDku1rU</link>
+      <description>&lt;p&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=37aSK6Flmes&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg" alt="圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=37aSK6Flmes&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg" alt="圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_cvyDfDku1rU.m4a" type="audio/mp4" length="3310408"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>圖靈獎得主、RISC 開創者之一 Dave Patterson 在 ElephantScale《The AI Exchange》專訪中回憶：他主持、Intel 贊助的柏克萊 PAR 實驗室，早就把 GPU 讓一堆應用程式大幅加速的成果拿給 Intel 看，Intel 卻認為那只是繪圖用的小眾市場。同一段時間，黃仁勳投資專屬的程式語言、編譯器和函式庫，要把 GPU 帶進一般運算。
+
+影片來源：https://www.youtube.com/watch?v=37aSK6Flmes</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:36</itunes:duration>
+      <itunes:keywords>AI, CUDA, Dave Patterson, David Patterson, GPU, Intel, NVIDIA, Shorts, 人工智慧, 輝達</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
+      <media:community><media:statistics views="108"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_cvyDfDku1rU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_s7Uq5Pv03v4</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=s7Uq5Pv03v4</link>
+      <description>&lt;p&gt;原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes&lt;br/&gt;&lt;br/&gt;Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。&lt;br/&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。&lt;br/&gt;他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。&lt;br/&gt;柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。&lt;br/&gt;同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。&lt;br/&gt;Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg&lt;br/&gt;・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Intel 自己出錢的實驗室，早就提醒過它&lt;br/&gt;00:33 晶片撞上耗電的牆&lt;br/&gt;01:44 Intel 當成小眾，黃仁勳投資軟體&lt;br/&gt;05:27 Intel 當年錯過的機會&lt;br/&gt;06:00 現在才追 GPU，晚了十五年&lt;br/&gt;06:24 缺的不是情報，是對方向的判斷&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg" alt="圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes&lt;br/&gt;&lt;br/&gt;Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。&lt;br/&gt;圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。&lt;br/&gt;他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。&lt;br/&gt;柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。&lt;br/&gt;同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。&lt;br/&gt;Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg&lt;br/&gt;・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Intel 自己出錢的實驗室，早就提醒過它&lt;br/&gt;00:33 晶片撞上耗電的牆&lt;br/&gt;01:44 Intel 當成小眾，黃仁勳投資軟體&lt;br/&gt;05:27 Intel 當年錯過的機會&lt;br/&gt;06:00 現在才追 GPU，晚了十五年&lt;br/&gt;06:24 缺的不是情報，是對方向的判斷&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg" alt="圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_s7Uq5Pv03v4.m4a" type="audio/mp4" length="15122580"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（ElephantScale《The AI Exchange》Dave Patterson 專訪，46 分 54 秒）：https://www.youtube.com/watch?v=37aSK6Flmes
+
+Intel 出錢贊助的實驗室，早就把 GPU 的潛力拿給它看過。
+圖靈獎得主、RISC 開創者之一 Dave Patterson，在 ElephantScale《The AI Exchange》回顧這段親身經歷。
+他從晶片的耗電限制講起，解釋電腦為什麼被迫走向多核心。
+柏克萊 PAR 實驗室做出 GPU 加速成果，Intel 卻把它當成繪圖的小眾市場。
+同一段時間，黃仁勳投資程式語言、編譯器和函式庫，讓 GPU 能做一般運算。
+Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。
+
+圖片署名：
+・Robert Dennard：Robert Dennard.jpg © Fred Holland（CC BY-SA 3.0）｜https://commons.wikimedia.org/wiki/File:Robert_Dennard.jpg
+・CUDA：Nvidia CUDA Logo.jpg © Nvidia（Apache License 2.0）｜https://commons.wikimedia.org/wiki/File:Nvidia_CUDA_Logo.jpg
+
+章節
+00:00 Intel 自己出錢的實驗室，早就提醒過它
+00:33 晶片撞上耗電的牆
+01:44 Intel 當成小眾，黃仁勳投資軟體
+05:27 Intel 當年錯過的機會
+06:00 現在才追 GPU，晚了十五年
+06:24 缺的不是情報，是對方向的判斷</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:07:14</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 大人說, CUDA, Dave Patterson, David Patterson, GPU, Intel, NVIDIA, RISC, 人工智慧, 柏克萊, 輝達</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_s7Uq5Pv03v4_keyframes/ai-note-101_s7Uq5Pv03v4_000000.jpg"/>
+      <media:community><media:statistics views="146"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_s7Uq5Pv03v4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】</title>
       <guid isPermaLink="false">ai-note-101_5cu8Phs8bHE</guid>

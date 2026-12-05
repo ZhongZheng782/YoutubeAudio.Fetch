@@ -19,12 +19,18 @@
 | --- | --- |
 | [AI股跌深就能買？產業隊長：EPS打8折，保留安全邊際！](smartmonthly-bw_BDWdYECPUhg_keyframes.md) | 2026-12-04 |
 | [加密科技勢不可擋立刻開箱009838](smartmonthly-bw_12S-IFNvq3o_keyframes.md) | 2026-12-02 |
+| [融資單日大減逾10%！年底作帳行情拚4萬5,000點？](smartmonthly-bw_bFUD8rqkuHw_keyframes.md) | 2026-12-02 |
+| [Smart智富 ETF快問快答｜00919最新配息解析](smartmonthly-bw_otWaUFdQC7g_keyframes.md) | 2026-12-02 |
 | [好股票總是抱不住？小心3大賣股心魔！](smartmonthly-bw_07DUA7Hqw54_keyframes.md) | 2026-11-30 |
 | [台股融資大洗盤，年底作帳行情可期？產業隊長看好ASIC、散熱、CCL｜張捷、佑佑｜理財佑佑班](smartmonthly-bw_2kRdZh7cNbw_keyframes.md) | 2026-11-30 |
+| [聽到「加密」只想到比特幣？其實「上鏈」才是真正的趨勢！它會是網路、AI之後的下一波革命嗎？｜詹璇依、國立政治大學數位金融創新實驗室執行長謝明華｜Smart投資教室](smartmonthly-bw_i3XfRLsX_F0_keyframes.md) | 2026-11-30 |
 | [黃仁勳回歸！台股35000點是底？破年線0050如何加碼？3種策略23年回測，最高達6138萬！｜峰哥｜Smart智富．投資的一千零一夜260](smartmonthly-bw_5cgRS0u8sJs_keyframes.md) | 2026-11-28 |
 | [只買台股跟美股，你可能錯過了一整片森林！｜詹璇依、摩根資產管理產品策略部副總經理黃百嵩Jerry｜Smart投資教室](smartmonthly-bw_CNlu1dCzAO4_keyframes.md) | 2026-11-26 |
+| [長壽時代財務危機！高齡少子化衝擊下，如何用分紅保單兼顧保障與資產累積？｜雪寶、安達人壽總經理張志杰｜Smart投資教室](smartmonthly-bw_kCkplwywjpQ_keyframes.md) | 2026-11-25 |
+| [台股跌到3萬6，個股慘跌6成！該撿便宜了嗎？](smartmonthly-bw_SGwb3ZMx8lM_keyframes.md) | 2026-11-23 |
 | [台股暴跌、股魚破年線進場加碼。國安基金救市勝率88.88%，但根據歷史紀錄，短線仍可能再跌20%？除了台積電、國安基金最常買哪些股票？｜峰哥ft. 股魚｜Smart智富．投資的一千零一夜259](smartmonthly-bw_JYujIJ2H0rk_keyframes.md) | 2026-11-21 |
 | [台股急跌萬點反彈超震盪！0050、高股息怎麼配？｜曾仲葳、股海老牛｜Smart投資教室](smartmonthly-bw_490t0Y7pFFU_keyframes.md) | 2026-11-19 |
+| [沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF](smartmonthly-bw_nhjzzZwhNa0_keyframes.md) | 2026-11-18 |
 | [AI大逃殺！誰會先倒下？投資人必懂3大危機。台積電、聯發科、鴻海，誰能挺住風雨。｜峰哥｜Smart智富．投資的一千零一夜258](smartmonthly-bw_D_fOr-qRSTU_keyframes.md) | 2026-11-07 |
 | [這商品 如何影響俄烏戰爭走向與法國街頭暴動？新一波的全球物價上漲又要來了嗎？對台股有什麼影響？｜峰哥｜Smart智富．投資的一千零一夜257](smartmonthly-bw_alErGNq0cck_keyframes.md) | 2026-10-31 |
 | [AI漲多該減碼？高殖利率股、現金比重該拉高？分散配置降風險！](smartmonthly-bw_0xed_EbG4r4_keyframes.md) | 2026-10-24 |
@@ -45,6 +51,7 @@
 | [爆量長紅就是主力進場？別太興奮！高檔爆量可能在誘多](smartmonthly-bw_GsF3X2dCXkI_keyframes.md) | 2026-09-26 |
 | [FED還會升息幾次？利率會升到多高？台股何時可能反轉？造成通膨失控的潛在危機是什麼？｜峰哥｜Smart智富．投資的一千零一夜252](smartmonthly-bw_V35DrgT3U7w_keyframes.md) | 2026-09-26 |
 | [韓國就是狂，8月出口年增近70%，營業利益上攻1,000兆韓圜，三星獲利比肩輝達｜仲葳｜Smart投資教室](smartmonthly-bw_pItgJoTM7DA_keyframes.md) | 2026-09-25 |
+| [創新高能追嗎？小心假突破、追強不追高](smartmonthly-bw_tXL2WNfNb_8_keyframes.md) | 2026-09-24 |
 | [台股創新高就能追？別急！追強不追高，慎防假突破｜王子縈、佑佑｜理財佑佑班](smartmonthly-bw_tFVq0jnAq0M_keyframes.md) | 2026-09-22 |
 | [台股還能投資？AI商機多點開花，市值型ETF 2.0掌握「現任＋下任」核心｜璇依、峰哥｜人人都能學會ETF](smartmonthly-bw_Q6T7rLcSbds_keyframes.md) | 2026-09-21 |
 | [台股5萬點只是前菜？杜金龍：這波牛市末升段上看8萬點！台積電有機會漲到哪裡？杜大師解密台積電、聯發科與鴻海實戰操作心法！｜峰哥ft. 杜金龍｜Smart智富．投資的一千零一夜251](smartmonthly-bw_LKAYiw41EZg_keyframes.md) | 2026-09-19 |
@@ -58,10 +65,12 @@
 | [股票跌破支撐該跑？好公司可能反而是加碼時機！](smartmonthly-bw_1x55clsx0I0_keyframes.md) | 2026-08-27 |
 | [去唐吉訶德爆買？不如買它的股票！](smartmonthly-bw_K3NB2aa69R0_keyframes.md) | 2026-08-27 |
 | [好公司跌破支撐該跑還是加碼？別無腦加！先看估值，跌深不等於便宜｜雷浩斯、佑佑｜理財佑佑班](smartmonthly-bw_QDPTr7wipx8_keyframes.md) | 2026-08-25 |
+| [大盤狂震！巴菲特重金加碼這資產？](smartmonthly-bw_Qi141TTuYGQ_keyframes.md) | 2026-08-25 |
 | [客戶叫我「土下座」！雪寶揭外匯交易職涯最震撼的一天。國外旅遊遇搶，雪寶竟然這樣回搶匪？雪寶最想問峰哥的兩個理財問題是什麼？｜峰哥ft. 雪寶｜Smart智富．投資的一千零一夜247](smartmonthly-bw_WzJjPd3iG0M_keyframes.md) | 2026-08-22 |
 | [連味精都能壟斷AI！看懂日企憑什麼掌控全球命脈？｜曾仲葳、CFP®國際理財顧問吳盛富｜Smart投資教室](smartmonthly-bw__FsaTDrvsms_keyframes.md) | 2026-08-18 |
 | [這一波是0050漲得多，還是主動式ETF反彈快？](smartmonthly-bw_PHCZOl-6KlE_keyframes.md) | 2026-08-16 |
 | [高檔賣7成、低檔全買回，投資達人雷浩斯持股衝95%，他看好那些標的?｜峰哥ft. 雷浩斯｜Smart智富．投資的一千零一夜246](smartmonthly-bw_5wLmS5-slJY_keyframes.md) | 2026-08-15 |
+| [你有借錢買股票嗎？](smartmonthly-bw_PVS6Oa1QM50_keyframes.md) | 2026-08-11 |
 | [日圓甜甜價沒了，28年首見！美日聯手救日圓，下一場股災要來了？新台幣怎沒跟著日圓升值？｜峰哥｜Smart智富．投資的一千零一夜245](smartmonthly-bw_-3z0BSuQ9p8_keyframes.md) | 2026-08-08 |
 | [當沖是無本生意？只交割價差，小心低估風險！](smartmonthly-bw_LrHH58wRlKc_keyframes.md) | 2026-08-08 |
 | [台積電反彈了，該逃嗎?](smartmonthly-bw_O_Kmu5ZXFyY_keyframes.md) | 2026-08-06 |

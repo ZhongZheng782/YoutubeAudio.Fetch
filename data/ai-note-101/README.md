@@ -13,6 +13,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts](ai-note-101_cvyDfDku1rU_keyframes.md) | 2026-12-05 |
+| [圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】](ai-note-101_s7Uq5Pv03v4_keyframes.md) | 2026-12-05 |
 | [量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】](ai-note-101_5cu8Phs8bHE_keyframes.md) | 2026-12-04 |
 | [量子計算權威艾倫森說，三萬個量子位元就夠破解比特幣，現在只差把機器做大 #Shorts](ai-note-101_CF03ac9lfN0_keyframes.md) | 2026-12-04 |
 | [芬蘭總統 Stubb 說，烏克蘭四年半前一架無人機都沒生產，今年產能一千萬架，歐洲買的是數據和量產能力 #Shorts](ai-note-101_CQ6Lufzcjy4_keyframes.md) | 2026-12-04 |
