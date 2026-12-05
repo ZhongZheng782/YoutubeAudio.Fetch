@@ -306,6 +306,36 @@
     "title": "財金教授也認錯！50歲後放棄選股改用ETF資產配置｜張森林專訪 EP1",
     "view_count": 90040
   },
+  "1F-wLanH98A": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-05",
+    "description": "0:00 OpenAI 公開內部的困惑度曲線\n1:01 AI 其實是一台壓縮器\n2:00 困惑度是什麼\n3:37 一條線上的能力階梯：從 ChatGPT 到數學\n4:42 考題會過時，這條線不會\n5:05 AI 參與自己的開發\n5:44 數學突破與 2027年的預測\n6:52 0.68–0.7 的區間與共同上限提議\n7:56 四個難題與結論\n\n2026年11月22日，OpenAI 首席科學家 Jakub Pachocki 發表〈Perplexity and Intelligence〉，公開了 OpenAI 內部追蹤好幾年的一條線：模型在內部程式碼庫上的困惑度。文章說，AI 的智慧主要來自訓練一台「壓縮器」，而困惑度就是追蹤它進步的指標；線往下走，能力一級一級出現：約 0.99 能流暢對話、約 0.91 會用思考鏈、0.8 以下資安和數學出現大轉變、約 0.76 開始解出數學難題。文章也預期最快 2027年可能出現預訓練突破的雪崩，並提議各家用困惑度等指標訂共同的安全上限，同時承認這把尺有四個難題。這一集照原文的順序一段一段讀。\n\n【聲明】本片與 OpenAI、Anthropic 均無業配、贊助或合作關係。片中圖表依 OpenAI 原文公開數據重畫（數字照原文，著作權屬 OpenAI）；文章頁為本頻道重新排版的摘錄，不是 OpenAI 官方畫面。「千禧年大獎數學難題」只出現在原文圖的里程碑標籤，原文正文沒有說是哪一題；「2027年」與「0.68–0.7」是作者的推測與外推，不是測到的結果。片中標「補充」的地方（猜下一句的筆記比喻、困惑度＝在幾個選項之間猶豫的白話講法、隨機密碼的例子、Dario Amodei 的回應）不是原文內容；標「我們的理解」的地方是本頻道的解讀。片中 2D／3D 動畫為示意；實拍穿插畫面為情境示意（不是 OpenAI 的設施或人員）。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📊 圖表：依 OpenAI〈Perplexity and Intelligence〉原文圖 Base model log-perplexity（Internal OpenAI codebase）的公開數據重畫（短段評論引用，著作權屬 OpenAI） https://openai.com/index/perplexity-and-intelligence/\n\n🎞 實拍素材（片中穿插，已壓暗調色裁切）\n• “Modular Supercomputing Facility B-roll” by NASA Ames Research Center, public domain (NASA) https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb\n• “Hunt and peck typing — Monkeytype benchmark” by C40115, CC BY 4.0, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Hunt_and_peck_typing_%E2%80%94_Monkeytype_benchmark.webm\n• “Sailors take petty officer first class advancement exam” by U.S. Navy (Seaman Kaden Brennan), public domain, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Sailors_take_petty_officer_first_class_advancement_exam_(991715).webm\n• “Avalanche on the Pobeda peak” by One half 3544, CC BY 4.0, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Avalanche_on_the_Pobeda_peak.webm\n• “Sailors take Chief Petty Officer advancement exam on Diego Garcia” by U.S. Navy (Seaman Kobie Binette), public domain, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Sailors_take_Chief_Petty_Officer_advancement_exam_on_Diego_Garcia_(989711).webm\n• “2018 Korea Open 남자 100m 결승 김국영” by 대한육상연맹, CC BY 3.0, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:2018_Korea_Open_%EB%82%A8%EC%9E%90_100m_%EA%B2%B0%EC%8A%B9_%EA%B9%80%EA%B5%AD%EC%98%81.webm\n• “Corda pass, Santo Antão” by Patrick Savalle, CC BY 3.0, via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Corda_pass,_Santo_Ant%C3%A3o.webm\n\n📎 資料來源\n• OpenAI：Perplexity and Intelligence（Jakub Pachocki，2026年11月22日） https://openai.com/index/perplexity-and-intelligence/\n• OpenAI：An Alien Mind（原文引用） https://openai.com/index/an-alien-mind/\n• Dario Amodei：We Must Pace the Frontier, Part 2（2026年11月30日，補充） https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n\n#OpenAI #AI #JimAINotebook",
+    "duration": 614,
+    "tags": [
+      "AI 能力",
+      "AI 規範",
+      "AI安全",
+      "AI進展",
+      "JakubPachocki",
+      "JimAINotebook",
+      "OpenAI",
+      "OpenAI 首席科學家",
+      "Perplexity",
+      "Perplexity and Intelligence",
+      "yt:cc=on",
+      "交叉熵",
+      "困惑度",
+      "大型語言模型",
+      "預訓練"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/1F-wLanH98A/maxresdefault_en.jpg",
+    "title": "OpenAI 怎麼知道 AI 變聰明了？",
+    "view_count": 1574
+  },
   "1SLc_XA1OuA": {
     "categories": [
       "Science & Technology"
@@ -4337,6 +4367,20 @@
     "title": "提出「監控資本主義」的哈佛教授 Shoshana Zuboff 說，她定位追蹤全關，手機還是知道她在哪 #Shorts",
     "view_count": 429
   },
+  "MiJlNB-hjOg": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "Smart智富月刊",
+    "channel_url": "https://www.youtube.com/channel/UC26mgnC13yyRANhG8bEf26g",
+    "date": "2026-12-05",
+    "description": "本集重點\n🔹台股正式V轉或將陷入震盪？\n🔹2027年股市行情規畫？\n🔹股災後反彈，杜金龍個人操作\n🔹杜金龍續買台積電、聯發科？\n🔹台達電股價慘崩，後勢如何？\n🔹鴻海應如何觀察？\n🔹股市震盪該如何操作？\n\n＊本集影片錄影時間為2026年12月1日\n\n\n峰哥唯一粉專 ：峰哥的投資思考筆記\n⚠️峰哥沒有開立社團，請勿受騙⚠️\n👉 https://www.facebook.com/ThinkingofFeng\n\n#杜金龍 #波浪理論 #台積電 #聯發科 #台達電 #鴻海 #國安基金 #台股 #年線 #ASIC #逢高減碼 #作帳行情 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜",
+    "duration": 1411,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi_webp/MiJlNB-hjOg/maxresdefault.webp",
+    "title": "杜金龍：股災買到99.9%，2027台股上看53000點、台積電挑戰3000元！聯發科、台達電、鴻海，下一波該如何操作？｜峰哥ft. 杜金龍｜Smart智富．投資的一千零一夜261",
+    "view_count": 47775
+  },
   "MkUNKKCzuC0": {
     "categories": [
       "Science & Technology"
@@ -5178,6 +5222,44 @@
     "title": "好公司跌破支撐該跑還是加碼？別無腦加！先看估值，跌深不等於便宜｜雷浩斯、佑佑｜理財佑佑班",
     "view_count": 9290
   },
+  "QRvi3kRVKBE": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-05",
+    "description": "#老謝開講 #謝金河 #財訊\n\n黃欽勇問黃仁勳，有什麼話想帶給台灣？他只回了一個字：「Energy」。這集《老謝開講》，我們邀請到 DIGITIMES 董事長黃欽勇，從 AI 資料中心的用電挑戰談起，拆解韓國記憶體與台灣先進封裝、伺服器製造如何分工，也談台灣在 AI 應用上的機會。\n\n《各節重點》\n＊黃仁勳的能源提醒\n＊台灣如何與日歐設備、材料廠深化合作？\n＊從記憶體到先進封裝，台韓如何分工？\n＊從智慧眼鏡到智慧製造，台灣的機會在哪？\n\n★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。\n\n製作｜財訊雙週刊\n來賓｜DIGITIMES 董事長黃欽勇\n攝影｜吳匡庭 吳尚哲\n剪輯｜吳匡庭\n後製｜吳雨軒\n錄影日期｜2026.11.27",
+    "duration": 2446,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "老謝開講",
+      "謝金河",
+      "黃欽勇",
+      "DIGITIMES",
+      "黃仁勳",
+      "Jensen Huang",
+      "輝達",
+      "NVIDIA",
+      "AI供應鏈",
+      "台灣半導體",
+      "台積電",
+      "台韓半導體",
+      "韓國AI",
+      "AI伺服器",
+      "AI資料中心",
+      "AI用電",
+      "先進封裝",
+      "HBM",
+      "智慧製造",
+      "AI應用"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/QRvi3kRVKBE/maxresdefault.jpg",
+    "title": "黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇",
+    "view_count": 12928
+  },
   "QTbV-t_srdY": {
     "categories": [
       "Science & Technology"
@@ -5202,6 +5284,31 @@
     "thumbnail": "https://i.ytimg.com/vi/QTbV-t_srdY/maxresdefault.jpg",
     "title": "AI 會毀滅世界嗎？AI 教科書作者 Stuart Russell 對上 LSTM 發明人 Schmidhuber，真的吵起來 【AI 大人說】",
     "view_count": 304
+  },
+  "Q_ivCtPm4dU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-05",
+    "description": "研究 Ramanujan 的數學家 Ken Ono，在倫敦數學科學研究所的對談中，回顧自己和一批同行拿錢替 AI 數學測驗 FrontierMath 出 AI 解不出來的題目，當時還想著賺到的錢要帶全家去夏威夷；等到題目不再那麼好出，他一度差點不做數學，不知道還能給學生什麼。他說，一篇論文大概 80 到 90% 用的是同行都會的技巧，想通之後，他把力氣放在有創意的最後 10%，AI 夠強了以後，反而讓他能把時間全花在這些問題上。\n\n影片來源：https://www.youtube.com/watch?v=m_3qW6XCx8I",
+    "duration": 123,
+    "tags": [
+      "AI 大人說",
+      "AI 與工作",
+      "AI101",
+      "ChatGPT",
+      "FrontierMath",
+      "Ken Ono",
+      "Ramanujan",
+      "Shorts",
+      "人工智慧",
+      "數學"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Q_ivCtPm4dU/maxresdefault.jpg",
+    "title": "研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts",
+    "view_count": 385
   },
   "QfvviTQtcHQ": {
     "channel_name": "AI 101",
@@ -5951,6 +6058,30 @@
     "thumbnail": "https://i.ytimg.com/vi/Ulz539c38mw/maxresdefault.jpg",
     "title": "2026/9/18(五)台灣央行 為何不升息?第2戶貸款回7成 房市底部到了?【早晨財經速解讀】",
     "view_count": 304128
+  },
+  "Uz1HiKBYLgI": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-05",
+    "description": "Sebastian Mallaby 是財經作家、美國外交關係協會資深研究員，寫了 AlphaGo 之父 Demis Hassabis 的傳記《The Infinity Machine》，跟他本人談了 30 小時。Hassabis 今年 8 月卸下 Google DeepMind 執行長，官方說法是他自己不想再管公司。Mallaby 在 Andrew Keen 的訪談節目 Keen On America 上講了另一面：Google 共同創辦人 Sergey Brin 2015 年左右就不太管公司，ChatGPT 推出後回鍋，到 Google DeepMind 跟年輕研究員一起寫程式，又是握有超級投票權的創辦人，董事會得聽他的。Hassabis 人在倫敦，熬到凌晨四點管加州山景城的團隊，五點他睡著後，Brin 就跳出來說要反過來做。Mallaby 認為這種拉扯，大概是 Hassabis 決定不再這樣過日子的原因之一。以上是 Mallaby 的說法，Google 與 Hassabis 都沒有證實。\n\n影片來源：https://www.youtube.com/watch?v=B14CQ7J-XVQ",
+    "duration": 124,
+    "tags": [
+      "AI",
+      "AI大人說",
+      "AlphaGo",
+      "DeepMind",
+      "Demis Hassabis",
+      "Gemini",
+      "Google",
+      "Sebastian Mallaby",
+      "Sergey Brin"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Uz1HiKBYLgI/maxresdefault.jpg",
+    "title": "Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts",
+    "view_count": 1895
   },
   "V35DrgT3U7w": {
     "categories": [
@@ -11791,6 +11922,31 @@
     "thumbnail": "https://i.ytimg.com/vi/wnZ0rILKHcU/maxresdefault.jpg",
     "title": "當 AI 凌駕人類之上：我們該追求超級 AI，還是分散式智慧？｜Sam Altman（OpenAI）｜演講訪談系列",
     "view_count": 151
+  },
+  "xGSflLYXc5I": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-05",
+    "description": "原素材（London Institute for Mathematical Sciences｜Meet Ken Ono，1:14:38）：https://www.youtube.com/watch?v=m_3qW6XCx8I\n\nAI 做得到論文的八、九成，數學家還能把力氣放在哪裡。\n研究 Ramanujan 的數學家 Ken Ono 說，看到模型解得動難題後，他曾經投履歷想離開數學。\n在倫敦數學科學研究所這場對談中，他談起柏克萊學生的追問，以及自己兒女對未來工作的擔心。\n從替 FrontierMath 出題、領獎金，到把時間留給有創意的最後一成，他重新找到工作的重心。\n他也分享晚上用 ChatGPT 探索陌生領域的做法，並用樂團指揮比喻人與 AI 的合作。\n\n圖片署名：\n・Ramanujan：Srinivasa Ramanujan - OPC - 2 (cleaned).jpg © Konrad Jacobs（Public domain）｜https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_2_%28cleaned%29.jpg\n・衛報：The Guardian 2018.svg © Asvensson（Public domain）｜https://commons.wikimedia.org/wiki/File:The_Guardian_2018.svg\n\n章節\n00:00 開場：57 歲投履歷\n01:24 學生與家人的工作焦慮\n02:18 他差點離開數學\n03:07 替 AI 出題，重新看待最後一成\n05:46 躺在床上用 ChatGPT 探索\n06:36 與 AI 合作，成為樂團指揮",
+    "duration": 532,
+    "tags": [
+      "AI 大人說",
+      "AI 與工作",
+      "AI101",
+      "ChatGPT",
+      "FrontierMath",
+      "Ken Ono",
+      "London Institute for Mathematical Sciences",
+      "Ramanujan",
+      "人工智慧",
+      "數學"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/xGSflLYXc5I/maxresdefault.jpg",
+    "title": "拉馬努金專家 Ken Ono：替 FrontierMath 出的難題，沒公開的模型解得動，他差點離開數學；後來他把時間全挪到論文最後那一成，說很解放 【AI 大人說】",
+    "view_count": 452
   },
   "xMlSBKB3o0w": {
     "categories": [

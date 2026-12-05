@@ -23,15 +23,20 @@
 
 | 影片 | 日期 |
 | --- | --- |
-| [Highlights: Chen Sung-hsing: The #GOP seems to be covering it up...【Money Talks】12/01/2026](https://www.youtube.com/watch?v=M6Cv-PZheyg) | 2026-12-01 |
+| [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](themarketmemo_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
+| [中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？](themarketmemo_adZAcsyYelU_keyframes.md) | 2026-12-05 |
+| [普通投資者（散戶）的優勢是什麼？](themarketmemo_PxsLbouxejg_keyframes.md) | 2026-12-03 |
+| [精彩片段》陳松興:#共和黨 似乎刻意在掩飾...【年代向錢看】2026.12.01](themarketmemo_M6Cv-PZheyg_keyframes.md) | 2026-12-01 |
+| [海外華人投資美股ETF，選擇美元計價還是本地貨幣計價比較好？](themarketmemo_R_9MRo1QQ80_keyframes.md) | 2026-12-01 |
+| [靠信仰做投資，能不能實現財富自由？](themarketmemo_NprSekVQ-aQ_keyframes.md) | 2026-11-28 |
 | [台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後](themarketmemo_3c6kmQax2KU_keyframes.md) | 2026-11-27 |
-| [買台積電還是0050？前政大校長揭散戶「常見錯誤」｜周行一、王志郁｜【富足今周起】EP62精華](https://www.youtube.com/watch?v=c4QUXoO_Oz4) | 2026-11-06 |
+| [買台積電還是0050？前政大校長揭散戶「常見錯誤」｜周行一、王志郁｜【富足今周起】EP62精華](themarketmemo_c4QUXoO_Oz4_keyframes.md) | 2026-11-06 |
 | [【精華】績優股倒一片怎配置？台達電跌慘能續抱？蔡明翰：先忘掉成本《鈔錢部署》盧燕俐 ft.蔡明翰 20261104](themarketmemo_IOtTfjQg0TE_keyframes.md) | 2026-11-04 |
+| [哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課](themarketmemo_QvV953p4C0s_keyframes.md) | 2026-11-04 |
 | [為什麼事後都懂，當下卻沒想到？人的盲點來自「模型太少」，換個角度，才看得見經驗之外的答案｜經理人讀書會《思維模型》](https://www.youtube.com/watch?v=w3baNc7NVeU) | 2026-11-04 |
-| [哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課](https://www.youtube.com/watch?v=QvV953p4C0s) | 2026-11-04 |
 | [The Prisoner's Dilemma of Human Nature: Should You Forgive or Retaliate After Being Wronged? An E...](https://www.youtube.com/watch?v=rgS5mC9lyCw) | 2026-11-03 |
 | [AI Agent新賽局 簡立峰：全球掀五變革](themarketmemo_8D50gBPUPwI_keyframes.md) | 2026-10-30 |
-| [越跌越買的數學｜補倉｜攤低成本｜炒股｜交易](https://www.youtube.com/watch?v=ZGWWNPQRyNI) | 2026-10-30 |
+| [越跌越買的數學｜補倉｜攤低成本｜炒股｜交易](themarketmemo_ZGWWNPQRyNI_keyframes.md) | 2026-10-30 |
 | [AI威力堪比核彈？為何矽谷大佬一邊砸錢發展，又警告它會毀滅人類？\| 思想實驗室 Video Podcast ep115：ft.前LINE台灣總經理 陶韻智](themarketmemo_6OvEjZsRl4Q_keyframes.md) | 2026-09-03 |
 | [破解投資圈「窮人思維模式」](themarketmemo_tNzUUET5opY_keyframes.md) | 2026-01-16 |
 | [全職投資人，需要具備哪些條件？](themarketmemo_hDOZ5n9PJFI_keyframes.md) | 2025-12-03 |

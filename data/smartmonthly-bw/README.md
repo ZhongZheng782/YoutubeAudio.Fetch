@@ -17,6 +17,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [杜金龍：股災買到99.9%，2027台股上看53000點、台積電挑戰3000元！聯發科、台達電、鴻海，下一波該如何操作？｜峰哥ft. 杜金龍｜Smart智富．投資的一千零一夜261](smartmonthly-bw_MiJlNB-hjOg_keyframes.md) | 2026-12-05 |
 | [AI股跌深就能買？產業隊長：EPS打8折，保留安全邊際！](smartmonthly-bw_BDWdYECPUhg_keyframes.md) | 2026-12-04 |
 | [加密科技勢不可擋立刻開箱009838](smartmonthly-bw_12S-IFNvq3o_keyframes.md) | 2026-12-02 |
 | [融資單日大減逾10%！年底作帳行情拚4萬5,000點？](smartmonthly-bw_bFUD8rqkuHw_keyframes.md) | 2026-12-02 |

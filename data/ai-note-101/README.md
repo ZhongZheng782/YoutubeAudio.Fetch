@@ -13,8 +13,11 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts](ai-note-101_Q_ivCtPm4dU_keyframes.md) | 2026-12-05 |
+| [Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts](ai-note-101_Uz1HiKBYLgI_keyframes.md) | 2026-12-05 |
 | [圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts](ai-note-101_cvyDfDku1rU_keyframes.md) | 2026-12-05 |
 | [圖靈獎得主 Dave Patterson：Intel 出錢的柏克萊實驗室早把 GPU 加速成果交給它，2012 年它還是輝達的 15 倍，現在倒過來 【AI 大人說】](ai-note-101_s7Uq5Pv03v4_keyframes.md) | 2026-12-05 |
+| [拉馬努金專家 Ken Ono：替 FrontierMath 出的難題，沒公開的模型解得動，他差點離開數學；後來他把時間全挪到論文最後那一成，說很解放 【AI 大人說】](ai-note-101_xGSflLYXc5I_keyframes.md) | 2026-12-05 |
 | [量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】](ai-note-101_5cu8Phs8bHE_keyframes.md) | 2026-12-04 |
 | [量子計算權威艾倫森說，三萬個量子位元就夠破解比特幣，現在只差把機器做大 #Shorts](ai-note-101_CF03ac9lfN0_keyframes.md) | 2026-12-04 |
 | [芬蘭總統 Stubb 說，烏克蘭四年半前一架無人機都沒生產，今年產能一千萬架，歐洲買的是數據和量產能力 #Shorts](ai-note-101_CQ6Lufzcjy4_keyframes.md) | 2026-12-04 |

@@ -9,12 +9,54 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_cvyDfDku1rU_keyframes/ai-note-101_cvyDfDku1rU_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_Q_ivCtPm4dU</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=Q_ivCtPm4dU</link>
+      <description>&lt;p&gt;研究 Ramanujan 的數學家 Ken Ono，在倫敦數學科學研究所的對談中，回顧自己和一批同行拿錢替 AI 數學測驗 FrontierMath 出 AI 解不出來的題目，當時還想著賺到的錢要帶全家去夏威夷；等到題目不再那麼好出，他一度差點不做數學，不知道還能給學生什麼。他說，一篇論文大概 80 到 90% 用的是同行都會的技巧，想通之後，他把力氣放在有創意的最後 10%，AI 夠強了以後，反而讓他能把時間全花在這些問題上。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=m_3qW6XCx8I&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg" alt="研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;研究 Ramanujan 的數學家 Ken Ono，在倫敦數學科學研究所的對談中，回顧自己和一批同行拿錢替 AI 數學測驗 FrontierMath 出 AI 解不出來的題目，當時還想著賺到的錢要帶全家去夏威夷；等到題目不再那麼好出，他一度差點不做數學，不知道還能給學生什麼。他說，一篇論文大概 80 到 90% 用的是同行都會的技巧，想通之後，他把力氣放在有創意的最後 10%，AI 夠強了以後，反而讓他能把時間全花在這些問題上。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=m_3qW6XCx8I&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg" alt="研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_Q_ivCtPm4dU.m4a" type="audio/mp4" length="4652025"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>研究 Ramanujan 的數學家 Ken Ono，在倫敦數學科學研究所的對談中，回顧自己和一批同行拿錢替 AI 數學測驗 FrontierMath 出 AI 解不出來的題目，當時還想著賺到的錢要帶全家去夏威夷；等到題目不再那麼好出，他一度差點不做數學，不知道還能給學生什麼。他說，一篇論文大概 80 到 90% 用的是同行都會的技巧，想通之後，他把力氣放在有創意的最後 10%，AI 夠強了以後，反而讓他能把時間全花在這些問題上。
+
+影片來源：https://www.youtube.com/watch?v=m_3qW6XCx8I</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:03</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 與工作, AI101, ChatGPT, FrontierMath, Ken Ono, Ramanujan, Shorts, 人工智慧, 數學</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Q_ivCtPm4dU_keyframes/ai-note-101_Q_ivCtPm4dU_000005.jpg"/>
+      <media:community><media:statistics views="385"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_Q_ivCtPm4dU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_Uz1HiKBYLgI</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=Uz1HiKBYLgI</link>
+      <description>&lt;p&gt;Sebastian Mallaby 是財經作家、美國外交關係協會資深研究員，寫了 AlphaGo 之父 Demis Hassabis 的傳記《The Infinity Machine》，跟他本人談了 30 小時。Hassabis 今年 8 月卸下 Google DeepMind 執行長，官方說法是他自己不想再管公司。Mallaby 在 Andrew Keen 的訪談節目 Keen On America 上講了另一面：Google 共同創辦人 Sergey Brin 2015 年左右就不太管公司，ChatGPT 推出後回鍋，到 Google DeepMind 跟年輕研究員一起寫程式，又是握有超級投票權的創辦人，董事會得聽他的。Hassabis 人在倫敦，熬到凌晨四點管加州山景城的團隊，五點他睡著後，Brin 就跳出來說要反過來做。Mallaby 認為這種拉扯，大概是 Hassabis 決定不再這樣過日子的原因之一。以上是 Mallaby 的說法，Google 與 Hassabis 都沒有證實。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=B14CQ7J-XVQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Uz1HiKBYLgI_keyframes/ai-note-101_Uz1HiKBYLgI_000000.jpg" alt="Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Sebastian Mallaby 是財經作家、美國外交關係協會資深研究員，寫了 AlphaGo 之父 Demis Hassabis 的傳記《The Infinity Machine》，跟他本人談了 30 小時。Hassabis 今年 8 月卸下 Google DeepMind 執行長，官方說法是他自己不想再管公司。Mallaby 在 Andrew Keen 的訪談節目 Keen On America 上講了另一面：Google 共同創辦人 Sergey Brin 2015 年左右就不太管公司，ChatGPT 推出後回鍋，到 Google DeepMind 跟年輕研究員一起寫程式，又是握有超級投票權的創辦人，董事會得聽他的。Hassabis 人在倫敦，熬到凌晨四點管加州山景城的團隊，五點他睡著後，Brin 就跳出來說要反過來做。Mallaby 認為這種拉扯，大概是 Hassabis 決定不再這樣過日子的原因之一。以上是 Mallaby 的說法，Google 與 Hassabis 都沒有證實。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=B14CQ7J-XVQ&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Uz1HiKBYLgI_keyframes/ai-note-101_Uz1HiKBYLgI_000000.jpg" alt="Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_Uz1HiKBYLgI.m4a" type="audio/mp4" length="3980319"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Sebastian Mallaby 是財經作家、美國外交關係協會資深研究員，寫了 AlphaGo 之父 Demis Hassabis 的傳記《The Infinity Machine》，跟他本人談了 30 小時。Hassabis 今年 8 月卸下 Google DeepMind 執行長，官方說法是他自己不想再管公司。Mallaby 在 Andrew Keen 的訪談節目 Keen On America 上講了另一面：Google 共同創辦人 Sergey Brin 2015 年左右就不太管公司，ChatGPT 推出後回鍋，到 Google DeepMind 跟年輕研究員一起寫程式，又是握有超級投票權的創辦人，董事會得聽他的。Hassabis 人在倫敦，熬到凌晨四點管加州山景城的團隊，五點他睡著後，Brin 就跳出來說要反過來做。Mallaby 認為這種拉扯，大概是 Hassabis 決定不再這樣過日子的原因之一。以上是 Mallaby 的說法，Google 與 Hassabis 都沒有證實。
+
+影片來源：https://www.youtube.com/watch?v=B14CQ7J-XVQ</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:04</itunes:duration>
+      <itunes:keywords>AI, AI大人說, AlphaGo, DeepMind, Demis Hassabis, Gemini, Google, Sebastian Mallaby, Sergey Brin</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Uz1HiKBYLgI_keyframes/ai-note-101_Uz1HiKBYLgI_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_Uz1HiKBYLgI_keyframes/ai-note-101_Uz1HiKBYLgI_000000.jpg"/>
+      <media:community><media:statistics views="1895"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_Uz1HiKBYLgI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>圖靈獎得主 Dave Patterson：Intel 贊助的實驗室早把 GPU 大幅加速的成果給它看，Intel 卻只當繪圖小眾 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_cvyDfDku1rU</guid>
@@ -73,6 +115,43 @@ Patterson 認為，等到 AI 起飛後才追趕，已經晚了很多年。
       <media:community><media:statistics views="146"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_s7Uq5Pv03v4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>拉馬努金專家 Ken Ono：替 FrontierMath 出的難題，沒公開的模型解得動，他差點離開數學；後來他把時間全挪到論文最後那一成，說很解放 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_xGSflLYXc5I</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=xGSflLYXc5I</link>
+      <description>&lt;p&gt;原素材（London Institute for Mathematical Sciences｜Meet Ken Ono，1:14:38）：https://www.youtube.com/watch?v=m_3qW6XCx8I&lt;br/&gt;&lt;br/&gt;AI 做得到論文的八、九成，數學家還能把力氣放在哪裡。&lt;br/&gt;研究 Ramanujan 的數學家 Ken Ono 說，看到模型解得動難題後，他曾經投履歷想離開數學。&lt;br/&gt;在倫敦數學科學研究所這場對談中，他談起柏克萊學生的追問，以及自己兒女對未來工作的擔心。&lt;br/&gt;從替 FrontierMath 出題、領獎金，到把時間留給有創意的最後一成，他重新找到工作的重心。&lt;br/&gt;他也分享晚上用 ChatGPT 探索陌生領域的做法，並用樂團指揮比喻人與 AI 的合作。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Ramanujan：Srinivasa Ramanujan - OPC - 2 (cleaned).jpg © Konrad Jacobs（Public domain）｜https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_2_%28cleaned%29.jpg&lt;br/&gt;・衛報：The Guardian 2018.svg © Asvensson（Public domain）｜https://commons.wikimedia.org/wiki/File:The_Guardian_2018.svg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：57 歲投履歷&lt;br/&gt;01:24 學生與家人的工作焦慮&lt;br/&gt;02:18 他差點離開數學&lt;br/&gt;03:07 替 AI 出題，重新看待最後一成&lt;br/&gt;05:46 躺在床上用 ChatGPT 探索&lt;br/&gt;06:36 與 AI 合作，成為樂團指揮&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_xGSflLYXc5I_keyframes/ai-note-101_xGSflLYXc5I_000000.jpg" alt="拉馬努金專家 Ken Ono：替 FrontierMath 出的難題，沒公開的模型解得動，他差點離開數學；後來他把時間全挪到論文最後那一成，說很解放 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（London Institute for Mathematical Sciences｜Meet Ken Ono，1:14:38）：https://www.youtube.com/watch?v=m_3qW6XCx8I&lt;br/&gt;&lt;br/&gt;AI 做得到論文的八、九成，數學家還能把力氣放在哪裡。&lt;br/&gt;研究 Ramanujan 的數學家 Ken Ono 說，看到模型解得動難題後，他曾經投履歷想離開數學。&lt;br/&gt;在倫敦數學科學研究所這場對談中，他談起柏克萊學生的追問，以及自己兒女對未來工作的擔心。&lt;br/&gt;從替 FrontierMath 出題、領獎金，到把時間留給有創意的最後一成，他重新找到工作的重心。&lt;br/&gt;他也分享晚上用 ChatGPT 探索陌生領域的做法，並用樂團指揮比喻人與 AI 的合作。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Ramanujan：Srinivasa Ramanujan - OPC - 2 (cleaned).jpg © Konrad Jacobs（Public domain）｜https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_2_%28cleaned%29.jpg&lt;br/&gt;・衛報：The Guardian 2018.svg © Asvensson（Public domain）｜https://commons.wikimedia.org/wiki/File:The_Guardian_2018.svg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：57 歲投履歷&lt;br/&gt;01:24 學生與家人的工作焦慮&lt;br/&gt;02:18 他差點離開數學&lt;br/&gt;03:07 替 AI 出題，重新看待最後一成&lt;br/&gt;05:46 躺在床上用 ChatGPT 探索&lt;br/&gt;06:36 與 AI 合作，成為樂團指揮&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_xGSflLYXc5I_keyframes/ai-note-101_xGSflLYXc5I_000000.jpg" alt="拉馬努金專家 Ken Ono：替 FrontierMath 出的難題，沒公開的模型解得動，他差點離開數學；後來他把時間全挪到論文最後那一成，說很解放 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_xGSflLYXc5I.m4a" type="audio/mp4" length="20337615"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（London Institute for Mathematical Sciences｜Meet Ken Ono，1:14:38）：https://www.youtube.com/watch?v=m_3qW6XCx8I
+
+AI 做得到論文的八、九成，數學家還能把力氣放在哪裡。
+研究 Ramanujan 的數學家 Ken Ono 說，看到模型解得動難題後，他曾經投履歷想離開數學。
+在倫敦數學科學研究所這場對談中，他談起柏克萊學生的追問，以及自己兒女對未來工作的擔心。
+從替 FrontierMath 出題、領獎金，到把時間留給有創意的最後一成，他重新找到工作的重心。
+他也分享晚上用 ChatGPT 探索陌生領域的做法，並用樂團指揮比喻人與 AI 的合作。
+
+圖片署名：
+・Ramanujan：Srinivasa Ramanujan - OPC - 2 (cleaned).jpg © Konrad Jacobs（Public domain）｜https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan_-_OPC_-_2_%28cleaned%29.jpg
+・衛報：The Guardian 2018.svg © Asvensson（Public domain）｜https://commons.wikimedia.org/wiki/File:The_Guardian_2018.svg
+
+章節
+00:00 開場：57 歲投履歷
+01:24 學生與家人的工作焦慮
+02:18 他差點離開數學
+03:07 替 AI 出題，重新看待最後一成
+05:46 躺在床上用 ChatGPT 探索
+06:36 與 AI 合作，成為樂團指揮</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 與工作, AI101, ChatGPT, FrontierMath, Ken Ono, London Institute for Mathematical Sciences, Ramanujan, 人工智慧, 數學</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_xGSflLYXc5I_keyframes/ai-note-101_xGSflLYXc5I_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_xGSflLYXc5I_keyframes/ai-note-101_xGSflLYXc5I_000000.jpg"/>
+      <media:community><media:statistics views="452"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_xGSflLYXc5I.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>量子計算學者 Scott Aaronson：AI 找到的量子演算法常數大到銀河級，今天跑不動；但美國新選的抗量子標準有一部分只剩常數撐著，他不敢用 【AI 大人說】</title>
