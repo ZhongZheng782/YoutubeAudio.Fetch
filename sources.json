@@ -92,7 +92,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "lcvvX2jzrE0"
+      "youtube_sync_cursor": "cvyDfDku1rU"
     },
     {
       "id": "jimainotebook",
@@ -134,7 +134,7 @@
           "id": "themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_channel_id": "UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_uploads_playlist_id": "UUZyTcQHJGKkGeotf0vWA7Rg",
-          "youtube_sync_cursor": "PxsLbouxejg",
+          "youtube_sync_cursor": "adZAcsyYelU",
           "youtube_sync_scope": "all"
         },
         {
@@ -244,6 +244,30 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCpbrtkuyHfDLy0FBrh4Qn6Q"
+        },
+        {
+          "channel_id": "UCBuHkb1AS_yRQ71meFNQ3VQ",
+          "channel_name": "年代向錢看",
+          "channel_url": "https://www.youtube.com/channel/UCBuHkb1AS_yRQ71meFNQ3VQ",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "M6Cv-PZheyg"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCBuHkb1AS_yRQ71meFNQ3VQ"
+        },
+        {
+          "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
+          "channel_name": "AI狂想曲",
+          "channel_url": "https://www.youtube.com/channel/UCNwfb__ilZwXo7-dQyFWFnQ",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "QvV953p4C0s"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCNwfb__ilZwXo7-dQyFWFnQ"
         }
       ],
       "videos": [
@@ -374,6 +398,22 @@
           "channel_name": "概率實驗室",
           "channel_id": "UCpbrtkuyHfDLy0FBrh4Qn6Q",
           "channel_url": "https://www.youtube.com/channel/UCpbrtkuyHfDLy0FBrh4Qn6Q"
+        },
+        {
+          "video_id": "M6Cv-PZheyg",
+          "title": "Highlights: Chen Sung-hsing: The #GOP seems to be covering it up...【Money Talks】12/01/2026",
+          "date": "2026-12-01",
+          "channel_name": "年代向錢看",
+          "channel_id": "UCBuHkb1AS_yRQ71meFNQ3VQ",
+          "channel_url": "https://www.youtube.com/channel/UCBuHkb1AS_yRQ71meFNQ3VQ"
+        },
+        {
+          "video_id": "QvV953p4C0s",
+          "title": "哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課",
+          "date": "2026-11-04",
+          "channel_name": "AI狂想曲",
+          "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
+          "channel_url": "https://www.youtube.com/channel/UCNwfb__ilZwXo7-dQyFWFnQ"
         }
       ]
     }
