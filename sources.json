@@ -46,7 +46,7 @@
       "youtube_sync_scope": "since_date:2026-08-01",
       "youtube_channel_id": "UC26mgnC13yyRANhG8bEf26g",
       "youtube_uploads_playlist_id": "UU26mgnC13yyRANhG8bEf26g",
-      "youtube_sync_cursor": "bFUD8rqkuHw"
+      "youtube_sync_cursor": "MiJlNB-hjOg"
     },
     {
       "id": "wealth1974",
@@ -92,7 +92,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "cvyDfDku1rU"
+      "youtube_sync_cursor": "xGSflLYXc5I"
     },
     {
       "id": "jimainotebook",
@@ -268,6 +268,18 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCNwfb__ilZwXo7-dQyFWFnQ"
+        },
+        {
+          "channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
+          "channel_name": "財訊",
+          "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "QRvi3kRVKBE"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCh2hilgoPIY-kiy1yFCc-xA"
         }
       ],
       "videos": [
@@ -414,6 +426,14 @@
           "channel_name": "AI狂想曲",
           "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
           "channel_url": "https://www.youtube.com/channel/UCNwfb__ilZwXo7-dQyFWFnQ"
+        },
+        {
+          "video_id": "QRvi3kRVKBE",
+          "title": "After the Jensen Huang Incident, Where Does Taiwan’s Winning Edge Lie? | #OldXieTalks EP305 #Weal...",
+          "date": "2026-12-05",
+          "channel_name": "財訊",
+          "channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
+          "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA"
         }
       ]
     }

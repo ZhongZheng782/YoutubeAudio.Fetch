@@ -1,0 +1,47 @@
+[METADATA]
+Source: ai-note-101_Uz1HiKBYLgI_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Sebastian Malib.
+(00:13.200) Um, what I think is true is that there
+(00:16.800) was a bit of a fight between him and
+(00:18.800) Sergey Brin, the co-founder of Alphabet.
+(00:22.960) >> And you know, Sergey Brin is um, you
+(00:26.320) know, a bit of a maverick, a bit of a
+(00:28.480) disruptor. he had co-founded Google um
+(00:32.640) you know back in 1998
+(00:35.280) and stuck around for a while um you know
+(00:38.480) and by about 2015
+(00:41.520) had essentially you know checked out and
+(00:44.320) then come chat GPT uh being released in
+(00:47.680) 2022 and this sort of big surge of
+(00:50.079) excitement about AI he comes back he
+(00:53.039) re-engages with Google and he says this
+(00:55.520) is the biggest technology of my lifetime
+(00:57.840) I want a part of
+(00:59.359) and he starts, you know, writing code
+(01:01.840) and sort of being in a cubicle next to
+(01:04.960) other young scientists at um Google
+(01:08.240) DeepMind working on AI. And the problem
+(01:11.119) is if you've got some guy who's down
+(01:13.119) with the people, you know, uh
+(01:15.200) shoulder-to-shoulder with the young
+(01:16.560) scientists and contributing in that way,
+(01:18.560) but who's also a founder of the company
+(01:20.960) and has super voting stock and therefore
+(01:23.360) the board has to sort of listen to him.
+(01:25.439) It's a bit of an awkward situation. And
+(01:27.439) so Demick would be on conference calls
+(01:30.799) in London trying to make um you know
+(01:33.520) management decisions about the direction
+(01:35.040) of Google Deep Mind. And he would stay
+(01:37.040) up till 4 in the morning London time to
+(01:38.960) be managing the teams in Mountain View.
+(01:42.159) And then you know maybe at 5 in the
+(01:45.280) morning by this point he's asleep you
+(01:47.600) know Sergey pops up and says you know
+(01:50.240) what I think we'll do the opposite. And
+(01:52.240) uh I think that tension
+(01:54.720) probably contributed to Demis' decision
+(01:57.439) that this is just not how I want to.
+(01:59.920) It's interesting.
