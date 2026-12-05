@@ -42,11 +42,23 @@
 | [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |
 | [【會員影片節選】股市震盪中迎慢牛 股債急殺後的配置策略｜ #產業投資通 EP09](wealth1974_6qBsR-e9Ufw_keyframes.md) | 2026-12-03 |
 | [記憶體不漲價 客戶反而怕缺貨｜#聽了財知道 EP390 精彩片段](wealth1974_86P0TYzdyLM_keyframes.md) | 2026-12-02 |
+| [富邦006208啟動一拆七 降至一張3萬元甜甜價](wealth1974_GAN2V1h_sXo_keyframes.md) | 2026-11-28 |
 | [美國嚴格管制 恐逼出中國 AI 自研生態系｜#聽了財知道 EP389 精彩片段](wealth1974_3mNC-LZbz1Y_keyframes.md) | 2026-11-27 |
+| [台泥法說 中國貢獻降至新低！歐洲才是小金雞 張安平：別再用銷售噸數定義水泥業](wealth1974_FXmd729AioE_keyframes.md) | 2026-11-27 |
+| [美中切割後 台灣供應鏈將會更有角色｜#老謝開講 EP303 #財訊](wealth1974_KT0Ggl7xs-c_keyframes.md) | 2026-11-27 |
+| [AI 泡沫？貨攬業者駁：我們真的在運這些貨｜#聽了財知道 EP389](wealth1974_DCVIwwwIsAU_keyframes.md) | 2026-11-25 |
 | [本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記](wealth1974_A6l4Pi4rMaM_keyframes.md) | 2026-11-24 |
+| [輝達後黃仁勳時代變數多？群聯潘健成強調：AI長期結構性需求未消失](wealth1974_NxVIj2tWC6k_keyframes.md) | 2026-11-22 |
+| [美光桃園勞資爭議難解 群聯潘健成「怕了！」不去桃園設研發據點了](wealth1974_L2-MdyfSKrk_keyframes.md) | 2026-11-21 |
+| [預售屋能砍到幾折？建商讓利方式一次看｜#聽了財知道 EP387 精彩片段](wealth1974_FbAho8kDxU0_keyframes.md) | 2026-11-20 |
+| [買營建股等領息？注意預售屋解約添變數！｜#聽了財知道 EP387 精彩片段](wealth1974_JeVrbsfo9J8_keyframes.md) | 2026-11-20 |
+| [預售屋掀起解約潮 營建股的新變數｜#聽了財知道 EP387 #房地產](wealth1974_AxzAEYkk_uE_keyframes.md) | 2026-11-18 |
+| [馬丁．沃夫：東亞的穩定 關鍵在中國｜#財訊不漏接 EP068 #財訊podcast #中國經濟 #川普](wealth1974_N3mLom7pnfE_keyframes.md) | 2026-11-18 |
+| [全美掀起健康革命 瘦瘦針衝擊各行各業｜#投資IN總經 EP103 #財訊](wealth1974_HxLSGHJzVQg_keyframes.md) | 2026-11-17 |
 | [沈伯洋引用道德經回應下流說法｜#老謝開講 EP301 精彩片段](wealth1974_6vkApHIhr5g_keyframes.md) | 2026-11-15 |
 | [0050 ETF vs 連結型基金怎麼選？不配息竟然輸給配息！｜#財訊不漏接 EP067 #財訊podcast #0050](wealth1974_37oALFcXPMk_keyframes.md) | 2026-11-14 |
 | [中間選民將成為台北市長當選的關鍵｜#老謝開講 EP301 精彩片段](wealth1974_44dKwiO8Ar8_keyframes.md) | 2026-11-14 |
+| [洋流是怎麼來的？ 沈伯洋是 AI 人｜#老謝開講 EP301 精彩片段](wealth1974_AoL8Ucss-XE_keyframes.md) | 2026-11-14 |
 | [中國股市低迷 券商盼不到春天｜#投資IN總經 EP102 #財訊 #中國](wealth1974_7my5jfRAQ_o_keyframes.md) | 2026-11-12 |
 | [都更進度愈推愈卡關 原因出在哪？｜#聽了財知道 EP385 #都更](wealth1974_3qWLXsuoAFo_keyframes.md) | 2026-11-11 |
 | [從全聯到關渡醫院 4 個案例看懂兆元熟齡新商機｜#財訊不漏接 EP066 #財訊podcast #關渡醫院 #幸福經濟學](wealth1974_IFZo0l1cTIc_keyframes.md) | 2026-11-11 |
