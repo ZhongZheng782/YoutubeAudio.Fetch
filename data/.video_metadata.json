@@ -424,6 +424,31 @@
     "title": "諾貝爾經濟學獎得主莫基爾說，他演講前被叮嚀別提 AI，因為之前提 AI 的講者被學生噓了 #Shorts",
     "view_count": 365
   },
+  "1qRX0YxfrmA": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-06",
+    "description": "原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo\n\nClaude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。\nAnthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。\n她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。\nAPI 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。\n片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。\n\n圖片署名：\n・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz\n\n章節\n00:00 Claude 已接手哪些環節\n00:41 SDK 升版本已能不經人審上線\n03:31 分類器決定要不要找人來看\n05:26 告警先交給 Claude 篩雜訊\n07:44 沒人看過的改動出事誰負責\n09:46 最後仍由懂系統的人出手修復",
+    "duration": 667,
+    "tags": [
+      "AI",
+      "AI agent",
+      "AI大人說",
+      "Anthropic",
+      "Claude",
+      "Gergely Orosz",
+      "Katelyn Lesse",
+      "The Pragmatic Engineer",
+      "程式審查",
+      "軟體工程"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1qRX0YxfrmA/maxresdefault.jpg",
+    "title": "Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】",
+    "view_count": 6170
+  },
   "1sF0MAzAn9k": {
     "categories": [
       "News & Politics"
@@ -520,6 +545,31 @@
     "thumbnail": "https://i.ytimg.com/vi/25RLYNdqvjs/maxresdefault.jpg",
     "title": "耶魯天文課：我們怎麼知道黑洞真的存在？從愛因斯坦到第一張黑洞照片｜中集",
     "view_count": 452
+  },
+  "265LTan3axg": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-06",
+    "description": "0:00 冷開場：一個說明年，一個說十五到二十年\n1:03 Daniel Kokotajlo（AI Futures Project）與 Ege Erdil（Google DeepMind）是誰\n2:46 超級智慧的機率：超過 50% 對大約 20%\n3:18 純軟體奇點：AI 自己做 AI 研究\n4:02 分歧一：AI 研究能不能自己加速？\n5:58 Ege Erdil：驗證成本，改考卷和開發新菜\n7:54 鋸齒狀的能力，和兩人對 2027 年的預測\n9:24 跟你的工作有什麼關係\n10:18 分歧二：AI 是真的老實，還是怕被抓？\n13:10 後代還是侵略者：權力集中\n14:35 分歧三：現在該放慢嗎？\n16:16 配速、中國和台灣的晶片\n17:45 1940 年的國會，和「我們沒有計畫」\n19:02 明年可以對答案\n\n超級智慧，會在幾年內突然爆發，還是要十幾年慢慢來？寫〈AI 2027〉的 Daniel Kokotajlo，和覺得要十五到二十年的 Ege Erdil，在 Dwarkesh Podcast 坐下來談。這一集把他們的三個分歧講清楚：AI 研究能不能自己加速、AI 是真的老實還是只是怕被抓、現在該不該放慢；也整理兩人都同意的事，和明年就能對答案的預測。片中不選邊，講者的預測與看法都標明是他們的意見。\n\n🎤 原片：Dwarkesh Podcast〈An honest conversation about what's happening in AI〉（podcast 標題：AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil，2026-11-27）https://www.youtube.com/watch?v=TbKkN1cesTo\n講者原聲為短段剪輯並加上中英字幕，用於評論與介紹：1:09:31.5–1:09:51.2、0:03:37.5–0:03:52.6、0:00:55.2–0:01:20.3、1:26:44.8–1:27:04.6、0:35:47.7–0:36:11.9、0:04:54.9–0:05:26.3、0:13:13.4–0:13:39.0 ＋ 0:13:43.0–0:13:45.3；介紹畫面 0:02:08–0:02:15、0:01:20–0:01:27、0:02:25–0:02:31。\n\n【利益揭露】主持人 Dwarkesh Patel 曾揭露自己是 Mechanize（Ege Erdil 共同創辦的公司）的天使投資人；本集 Ege Erdil 以 Google DeepMind 研究員身分受訪，發言是個人看法。\n【說明】預測都是講者自己的看法，不是事實；〈AI 2027〉是情境，不是預言。文件段落為本頻道重新排版的短句引用（評論與教育目的）。本頻道與 Anthropic、OpenAI、Google DeepMind、Mechanize、AI Futures Project、ASML、台積電及片中提到的其他公司或機構均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像授權（已調色裁切）\n• Saitō Takao (斎藤隆夫), 1937：House of Representatives Secretariat (衆議院事務局), via National Diet Library, Public domain ({{PD-Japan-oldphoto}})（Wikimedia Commons）\n• National Diet Building, Tokyo, 1930s (from Historical Ph：Unknown photographer, Public domain ({{PD-Japan-oldphoto}})（Wikimedia Commons）\n• Arrival of Cortés in Veracruz and Reception by Moctezuma：Unknown artist, Public domain ({{PD-Art}})（Wikimedia Commons）\n• RIAN archive 447414: Adjusting new equipment for nuclear：Petrouhyn / Петрухин (RIA Novosti), CC BY-SA 3.0（Wikimedia Commons）\n• Tripod Cauldron (Ding), Western Zhou dynasty, 11th c. BC：The Metropolitan Museum of Art, CC0 (Met Open Access)（Wikimedia Commons）\n• Extreme ultraviolet lithography tool (Engineering Test S：Lawrence Livermore National Laboratory, Public domain ({{PD-USGov-DOE}})（Wikimedia Commons）\n• TSMC Fab 12A, Hsinchu Science Park, at dusk：曾 成訓 (Flickr), CC BY 2.0（Wikimedia Commons）\n• US Capitol, west side：Martin Falbisoner, CC BY-SA 3.0（Wikimedia Commons）\n• Lower Manhattan (Financial District) from Jersey City, N：King of Hearts, CC BY-SA 4.0（Wikimedia Commons）\n• San Francisco skyline of April 2017 seen from Treasure I：Dllu, CC BY-SA 4.0（Wikimedia Commons）\n• Cooling towers of a nuclear power plant：Vsatinet, CC BY-SA 4.0（Wikimedia Commons）\n• Person Pouring Oil into the Pot：Antonius Ferret / Pexels\n• Stirring Tomato Sauce in Industrial Kitchen：Emre Beyhan / Pexels\n• A Person Stacking Folded Clothes：Nothing Ahead / Pexels\n• Person Holding Game Controller：VAZHNIK / Pexels\n• An Interviewer Talking to an Applicant：Tima Miroshnichenko / Pexels\n• A Plane Taking off from Alicante Airport：Toni.063371 - Antonio Sáez / Pexels\n• Programmer Typing Code in Modern Workspace：Jakub Zerdzicki / Pexels\n• Servers, Computers, IT：cipnt / Pixabay\n\n📎 資料來源\n• Dwarkesh Podcast｜AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil（逐字稿，2026-11-27） https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil\n• AI 2027（Kokotajlo、Alexander、Larsen、Lifland、Dean，2025-04） https://ai-2027.com/\n• AI Futures Project｜Grading AI 2027's 2025 Predictions（2026-02-12） https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions\n• AI Futures Project｜Q3.5 Timelines Update（2026-11-10） https://blog.aifutures.org/p/q35-timelines-update-looks-like-the\n• AI Futures Project｜Pacing AI via Compute Reallocation（2026-11-18） https://blog.aifutures.org/p/pacing-ai-via-compute-reallocation\n• AI Futures Project｜Senate Testimony Sept 2026（2026-09-30） https://blog.aifutures.org/p/senate-testimony-sept-2026\n• Dwarkesh Podcast｜AGI is still 30 years away — Ege Erdil & Tamay Besiroglu（2025-04-17） https://www.dwarkesh.com/p/ege-tamay\n• Mechanize｜Announcing Mechanize, Inc.（2025-04-17） https://www.mechanize.work/announcing-mechanize-inc/\n• OpenAI｜The Hugging Face incident and the road ahead（2026-08-26） https://openai.com/index/hugging-face-incident-and-the-road-ahead/\n• Dario Amodei｜We Must Pace the Frontier, Part 2（2026-11-30） https://darioamodei.com/\n• Lean（證明檢查程式） https://lean-lang.org/\n• 國立國會圖書館｜史料にみる日本の近代 4-10 反軍演説（齋藤隆夫，1940） https://www.ndl.go.jp/modern/cha4/description10.html\n• Fortune｜OpenAI AGI safety researchers exodus（2024-08-26） https://fortune.com/2024/08/26/openai-agi-safety-researchers-exodus/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI2027 #超級智慧 #DanielKokotajlo #EgeErdil #DwarkeshPodcast #AI安全 #智慧爆炸 #演講訪談系列 #JimAINotebook",
+    "duration": 1232,
+    "tags": [
+      "AI2027",
+      "AI安全",
+      "DanielKokotajlo",
+      "DwarkeshPodcast",
+      "EgeErdil",
+      "JimAINotebook",
+      "yt:cc=on",
+      "智慧爆炸",
+      "演講訪談系列",
+      "超級智慧"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/265LTan3axg/maxresdefault_en.jpg",
+    "title": "超級智慧，明年就來還是再等二十年？｜Daniel Kokotajlo × Ege Erdil",
+    "view_count": 822
   },
   "2fnAlL99ayg": {
     "categories": [
@@ -622,6 +672,20 @@
     "title": "28 位費爾茲得主聯署之後：AI 做數學，到底好不好？",
     "view_count": 10257
   },
+  "33j_zKDq1ZU": {
+    "categories": [
+      "People & Blogs"
+    ],
+    "channel_name": "X的財經筆記",
+    "channel_url": "https://www.youtube.com/channel/UCL4h5gpZdljd6cEPrvGRGzQ",
+    "date": "2025-11-19",
+    "description": "巴菲特1976年透露的“财富密码”\n\n系统解读：《巴菲特致股东的信》",
+    "duration": 135,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/33j_zKDq1ZU/maxresdefault.jpg",
+    "title": "真正厉害的投资者，都在经营一种“模式”  #巴菲特 #投資 #投資心法 #warrenbuffet #财商知识 #财商之道 #股票 #berkshirehathaway",
+    "view_count": 35
+  },
   "37oALFcXPMk": {
     "categories": [
       "News & Politics"
@@ -681,6 +745,20 @@
     "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
     "date": "2026-09-09",
     "title": "AlphaGo 之父為什麼刷掉祖克柏、拒絕馬斯克，把 DeepMind 賣給 Google【AI 大人說】"
+  },
+  "3Oj8MOnSmW8": {
+    "categories": [
+      "People & Blogs"
+    ],
+    "channel_name": "X的財經筆記",
+    "channel_url": "https://www.youtube.com/channel/UCL4h5gpZdljd6cEPrvGRGzQ",
+    "date": "2025-10-28",
+    "description": "1.核心策略：专找“打骨折”的好货\n2.仓位调整暴露聪明钱动向\n3.最反直觉的财富密码：盼跌\n4.普通人能抄作业的三条法则\n①永远别满仓\n留足现金，等恐慌时捡便宜\n②熊市别闲着\n把心仪已久的股票加入购物车，打折就买\n③目标务实\n不追求暴富，每年跑赢指数10%，长期就是赢家\n5.最后一句真心话\n巴菲特1957年的成功，可归结为九个字：\n在市场恐慌时保持理性\n当别人因为恐惧而抛售时，你要问问自己：这是危机，还是十年一遇的购物节？\n在投资世界里，最终赚大钱的，都是在别人卖出时买入，并愿意耐心等待的人。",
+    "duration": 531,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/3Oj8MOnSmW8/maxresdefault.jpg",
+    "title": "巴菲特1957年熊市赚25%的秘密！#巴菲特 #投資 #投資心法 #warrenbuffet #warrenbuffettquotes #valueinvesting",
+    "view_count": 41
   },
   "3W0ztOJVFYI": {
     "categories": [
@@ -1994,6 +2072,30 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/8xuiJiKAM4w/maxresdefault.webp",
     "title": "承受痛苦的能力，決定了你的財富上限！",
     "view_count": 244491
+  },
+  "98t2vVOaWmM": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-06",
+    "description": "全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。\n\n片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）\n\n00:00 只印一行也會中\n01:17 火警響了先衝出去\n03:10 退房後的便條\n04:56 二十年前就摸到\n06:01 三組人各自找到\n08:01 修補是人寫的\n09:18 你現在要做什麼\n\n資料來源：\n・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5\n・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w\n・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp\n・w3techs.com｜https://w3techs.com/technologies/details/pl-php\n・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/\n・calif.io｜https://calif.io/php2shell/\n・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce\n・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/\n・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/\n・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory\n・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7",
+    "duration": 658,
+    "tags": [
+      "AI",
+      "AI找漏洞",
+      "Gemini",
+      "OpenAI",
+      "PHP",
+      "PHP2Shell",
+      "WordPress",
+      "漏洞",
+      "資安"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/98t2vVOaWmM/maxresdefault.jpg",
+    "title": "PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】",
+    "view_count": 148
   },
   "9EGvruDQlPA": {
     "categories": [
@@ -4030,6 +4132,31 @@
     "thumbnail": "https://i.ytimg.com/vi/K3NB2aa69R0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLAur2FoH-P_MhpPBfNCNrAU8CZteA",
     "title": "去唐吉訶德爆買？不如買它的股票！",
     "view_count": 979
+  },
+  "K8U_zdMi_0U": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-06",
+    "description": "Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。\n\n影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo",
+    "duration": 81,
+    "tags": [
+      "AI",
+      "AI agent",
+      "Anthropic",
+      "Claude",
+      "Gergely Orosz",
+      "Katelyn Lesse",
+      "Shorts",
+      "The Pragmatic Engineer",
+      "程式審查",
+      "軟體工程"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/K8U_zdMi_0U/maxresdefault.jpg",
+    "title": "Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts",
+    "view_count": 1174
   },
   "KNWS5tp0HYc": {
     "categories": [
@@ -11791,6 +11918,51 @@
     "title": "「核鐘」誕生：比原子鐘更穩的時鐘，精準度極限背後的真正目的",
     "view_count": 125
   },
+  "vYkmjo1jaC8": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-02",
+    "description": "今年台股有一個傳產家族集團，13 家上市櫃公司加起來，市值首度衝上 1 兆元，它就是剛過 60 歲生日的華新麗華。一家電線電纜公司，是怎麼一路長成兆元集團的？\n\n《時間軸》\n00:00 開場 \n00:33 近期市場動態 \n03:25 60年老店再創高峰 華新麗華分業不分家 打造兆元版圖\n\n原文刊登於財訊雙週刊 777期\n文章連結 ：https://www.wealth.com.tw/articles/438f6cc4-8f72-4fc5-ae77-00a604e78ea3\n\n主持：吳匡庭\n來賓：陳雅潔\n錄音：吳匡庭\n成音：蔡克承\n錄音日期：2026.11.26",
+    "duration": 1308,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "華新麗華",
+      "焦廷標",
+      "焦佑鈞",
+      "焦佑倫",
+      "焦佑衡",
+      "焦佑麒",
+      "華邦電",
+      "華新科",
+      "瀚宇彩晶",
+      "電線電纜",
+      "記憶體",
+      "被動元件",
+      "面板產業",
+      "台電強韌電網",
+      "海底電纜",
+      "特殊鋼",
+      "不鏽鋼",
+      "鎳礦",
+      "海外併購",
+      "小型模組化反應爐",
+      "SMR",
+      "AI液冷",
+      "台股",
+      "美國301關稅",
+      "SpaceX",
+      "太空資料中心",
+      "陳雅潔"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/vYkmjo1jaC8/maxresdefault.jpg",
+    "title": "60年老店再創高峰 華新麗華分業不分家 打造兆元版圖｜#財訊不漏接 EP070 #財訊podcast #華新麗華 #華邦電",
+    "view_count": 8171
+  },
   "vZetC_HMbJA": {
     "categories": [
       "News & Politics"
@@ -12642,6 +12814,34 @@
     "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
     "date": "2026-10-05",
     "title": "AI 會殺死文學嗎？法蘭西公學院比較文學教授：機器寫給機器看的時代要來了｜William Marx【AI 大人說】"
+  },
+  "zbtpDpzI3Ts": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-02",
+    "description": "台灣製造的首款消費型外骨骼機器人登上全球群眾募資平台，福寶科技將多年深耕醫療復健的技術，化為走路、爬樓梯的助力，搶進熟齡族的日常生活。\n\n影片章節：\n00:00 本集三大重點\n00:24 外骨骼從醫療走進日常\n03:32 獨門運算速度拉開差距\n08:59 搶攻日歐高齡商機\n13:59 留言 QA\n\n\n歡迎成為《財訊》頻道的會員並獲得專屬福利：\nhttps://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join\n\n★ 完整文章連結：外骨骼機器人穿上身！走路、爬樓梯都省力　福寶科技搶攻熟齡商機，緯創、台杉、能率相繼投資\nhttps://www.wealth.com.tw/articles/fea421e7-22ec-4ecd-99c4-f4252ed4481d\n★ 打電話也可以訂財訊→(02)2551-5228 轉 10。\n★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。\n\n製作｜財訊雙週刊\n主持｜陳彥淳\n來賓｜李林璦\n企劃｜吳匡庭\n攝影｜吳匡庭\n剪輯｜吳尚哲\n後製｜吳尚哲\n錄製日期｜2026.11.19",
+    "duration": 973,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "聽了財知道",
+      "機器人",
+      "外骨骼",
+      "復健",
+      "膝蓋",
+      "無障礙",
+      "福寶科技",
+      "緯創",
+      "台杉",
+      "能率"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/zbtpDpzI3Ts/maxresdefault.webp",
+    "title": "每秒運算4萬次！台灣做的外骨骼機器人來了！｜#聽了財知道 EP391",
+    "view_count": 97701
   },
   "zfU6oHbS8s8": {
     "categories": [

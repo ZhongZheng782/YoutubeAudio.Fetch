@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [超級智慧，明年就來還是再等二十年？｜Daniel Kokotajlo × Ege Erdil](jimainotebook_265LTan3axg_keyframes.md) | 2026-12-06 |
 | [OpenAI 怎麼知道 AI 變聰明了？](jimainotebook_1F-wLanH98A_keyframes.md) | 2026-12-05 |
 | [馬斯克：歡迎來到奇點](jimainotebook_rd1FTbLtB3A_keyframes.md) | 2026-12-04 |
 | [以後還需要打開 App 嗎？](jimainotebook_xweQPF4-XHQ_keyframes.md) | 2026-11-26 |

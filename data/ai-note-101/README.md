@@ -13,6 +13,9 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】](ai-note-101_1qRX0YxfrmA_keyframes.md) | 2026-12-06 |
+| [PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】](ai-note-101_98t2vVOaWmM_keyframes.md) | 2026-12-06 |
+| [Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts](ai-note-101_K8U_zdMi_0U_keyframes.md) | 2026-12-06 |
 | [諾貝爾經濟學獎得主莫基爾說，他演講前被叮嚀別提 AI，因為之前提 AI 的講者被學生噓了 #Shorts](ai-note-101_1iFofmeO4S0_keyframes.md) | 2026-12-05 |
 | [研究 Ramanujan 的數學家 Ken Ono 替 AI 出難題領獎金，模型解得動之後，他差點不做數學 #Shorts](ai-note-101_Q_ivCtPm4dU_keyframes.md) | 2026-12-05 |
 | [Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts](ai-note-101_Uz1HiKBYLgI_keyframes.md) | 2026-12-05 |

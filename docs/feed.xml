@@ -9,12 +9,111 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1iFofmeO4S0_keyframes/ai-note-101_1iFofmeO4S0_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1iFofmeO4S0_keyframes/ai-note-101_1iFofmeO4S0_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_1qRX0YxfrmA</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=1qRX0YxfrmA</link>
+      <description>&lt;p&gt;原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;br/&gt;&lt;br/&gt;Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。&lt;br/&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。&lt;br/&gt;她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。&lt;br/&gt;API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。&lt;br/&gt;片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Claude 已接手哪些環節&lt;br/&gt;00:41 SDK 升版本已能不經人審上線&lt;br/&gt;03:31 分類器決定要不要找人來看&lt;br/&gt;05:26 告警先交給 Claude 篩雜訊&lt;br/&gt;07:44 沒人看過的改動出事誰負責&lt;br/&gt;09:46 最後仍由懂系統的人出手修復&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg" alt="【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;br/&gt;&lt;br/&gt;Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。&lt;br/&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。&lt;br/&gt;她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。&lt;br/&gt;API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。&lt;br/&gt;片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Claude 已接手哪些環節&lt;br/&gt;00:41 SDK 升版本已能不經人審上線&lt;br/&gt;03:31 分類器決定要不要找人來看&lt;br/&gt;05:26 告警先交給 Claude 篩雜訊&lt;br/&gt;07:44 沒人看過的改動出事誰負責&lt;br/&gt;09:46 最後仍由懂系統的人出手修復&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg" alt="【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_1qRX0YxfrmA.m4a" type="audio/mp4" length="23438925"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo
+
+Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。
+Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。
+她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。
+API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。
+片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。
+
+圖片署名：
+・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz
+
+章節
+00:00 Claude 已接手哪些環節
+00:41 SDK 升版本已能不經人審上線
+03:31 分類器決定要不要找人來看
+05:26 告警先交給 Claude 篩雜訊
+07:44 沒人看過的改動出事誰負責
+09:46 最後仍由懂系統的人出手修復</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:07</itunes:duration>
+      <itunes:keywords>AI, AI agent, AI大人說, Anthropic, Claude, Gergely Orosz, Katelyn Lesse, The Pragmatic Engineer, 程式審查, 軟體工程</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
+      <media:community><media:statistics views="6170"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_1qRX0YxfrmA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】</title>
+      <guid isPermaLink="false">ai-note-101_98t2vVOaWmM</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=98t2vVOaWmM</link>
+      <description>&lt;p&gt;全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。&lt;br/&gt;&lt;br/&gt;片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）&lt;br/&gt;&lt;br/&gt;00:00 只印一行也會中&lt;br/&gt;01:17 火警響了先衝出去&lt;br/&gt;03:10 退房後的便條&lt;br/&gt;04:56 二十年前就摸到&lt;br/&gt;06:01 三組人各自找到&lt;br/&gt;08:01 修補是人寫的&lt;br/&gt;09:18 你現在要做什麼&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/pl-php&lt;br/&gt;・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/&lt;br/&gt;・calif.io｜https://calif.io/php2shell/&lt;br/&gt;・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce&lt;br/&gt;・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/&lt;br/&gt;・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/&lt;br/&gt;・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg" alt="【AI 101】PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。&lt;br/&gt;&lt;br/&gt;片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）&lt;br/&gt;&lt;br/&gt;00:00 只印一行也會中&lt;br/&gt;01:17 火警響了先衝出去&lt;br/&gt;03:10 退房後的便條&lt;br/&gt;04:56 二十年前就摸到&lt;br/&gt;06:01 三組人各自找到&lt;br/&gt;08:01 修補是人寫的&lt;br/&gt;09:18 你現在要做什麼&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/pl-php&lt;br/&gt;・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/&lt;br/&gt;・calif.io｜https://calif.io/php2shell/&lt;br/&gt;・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce&lt;br/&gt;・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/&lt;br/&gt;・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/&lt;br/&gt;・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg" alt="【AI 101】PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_98t2vVOaWmM.m4a" type="audio/mp4" length="19633857"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。
+
+片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）
+
+00:00 只印一行也會中
+01:17 火警響了先衝出去
+03:10 退房後的便條
+04:56 二十年前就摸到
+06:01 三組人各自找到
+08:01 修補是人寫的
+09:18 你現在要做什麼
+
+資料來源：
+・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp
+・w3techs.com｜https://w3techs.com/technologies/details/pl-php
+・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
+・calif.io｜https://calif.io/php2shell/
+・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce
+・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/
+・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/
+・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:58</itunes:duration>
+      <itunes:keywords>AI, AI找漏洞, Gemini, OpenAI, PHP, PHP2Shell, WordPress, 漏洞, 資安</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg"/>
+      <media:community><media:statistics views="148"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_98t2vVOaWmM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_K8U_zdMi_0U</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=K8U_zdMi_0U</link>
+      <description>&lt;p&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg" alt="【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg" alt="【AI 101】Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_K8U_zdMi_0U.m4a" type="audio/mp4" length="2784833"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。
+
+影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:keywords>AI, AI agent, Anthropic, Claude, Gergely Orosz, Katelyn Lesse, Shorts, The Pragmatic Engineer, 程式審查, 軟體工程</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg"/>
+      <media:community><media:statistics views="1174"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_K8U_zdMi_0U.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】諾貝爾經濟學獎得主莫基爾說，他演講前被叮嚀別提 AI，因為之前提 AI 的講者被學生噓了 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_1iFofmeO4S0</guid>
@@ -3030,8 +3129,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">wealth1974_xwFtBOGWAks</guid>
       <pubDate>Wed, 25 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=xwFtBOGWAks</link>
-      <description>&lt;p&gt;#台積電 #劉德音&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/wkMI9jIL2cM&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/xwFtBOGWAks/maxresdefault.jpg" alt="【財訊】台積電領先關鍵？劉德音：料敵從寬｜#聽了財知道 EP388 精彩片段" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#台積電 #劉德音&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/wkMI9jIL2cM&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/xwFtBOGWAks/maxresdefault.jpg" alt="【財訊】台積電領先關鍵？劉德音：料敵從寬｜#聽了財知道 EP388 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;#台積電 #劉德音&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/wkMI9jIL2cM&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_xwFtBOGWAks_keyframes/wealth1974_xwFtBOGWAks_000000.jpg" alt="【財訊】台積電領先關鍵？劉德音：料敵從寬｜#聽了財知道 EP388 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#台積電 #劉德音&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/wkMI9jIL2cM&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_xwFtBOGWAks_keyframes/wealth1974_xwFtBOGWAks_000000.jpg" alt="【財訊】台積電領先關鍵？劉德音：料敵從寬｜#聽了財知道 EP388 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_xwFtBOGWAks.m4a" type="audio/mp4" length="1871810"/>
       <itunes:author>財訊</itunes:author>
       <itunes:summary>#台積電 #劉德音
@@ -3044,8 +3143,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:55</itunes:duration>
       <itunes:keywords>財訊, 財經, 投資, 房地產, 預售, 預售屋, 解約</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/xwFtBOGWAks/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/xwFtBOGWAks/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_xwFtBOGWAks_keyframes/wealth1974_xwFtBOGWAks_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_xwFtBOGWAks_keyframes/wealth1974_xwFtBOGWAks_000000.jpg"/>
       <media:community><media:statistics views="26687"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_xwFtBOGWAks.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -3387,8 +3486,8 @@ AI 會讓上班族變窮，還是變有錢？這一集整理 2024 年諾貝爾�
       <guid isPermaLink="false">wealth1974_wkMI9jIL2cM</guid>
       <pubDate>Mon, 23 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=wkMI9jIL2cM</link>
-      <description>&lt;p&gt;劉德音從台積電董事長退休後，不僅出任美光科技董事，也投入柏克萊智庫與矽谷創投，緊密參與科技產業發展；這一次他從美國視角回看台灣，提出全新觀察。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:32 退休 不退場的劉德音&lt;br/&gt;03:34 台積電領先 不是理所當然&lt;br/&gt;11:55 劉德音看記憶體與新興產業&lt;br/&gt;16:45 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt; &lt;br/&gt;★ 完整文章連結：劉德音：不要抱怨，抓緊技術就對了！一場演講　揭開半導體競賽殘酷真相&lt;br/&gt;https://www.wealth.com.tw/articles/b36d07f4-fc4b-48e1-916c-bbeb2b2c732b&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳彥淳&lt;br/&gt;來賓｜陳碧珠&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳尚哲 &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.11.19&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/wkMI9jIL2cM/maxresdefault.jpg" alt="【財訊】劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;劉德音從台積電董事長退休後，不僅出任美光科技董事，也投入柏克萊智庫與矽谷創投，緊密參與科技產業發展；這一次他從美國視角回看台灣，提出全新觀察。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:32 退休 不退場的劉德音&lt;br/&gt;03:34 台積電領先 不是理所當然&lt;br/&gt;11:55 劉德音看記憶體與新興產業&lt;br/&gt;16:45 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt; &lt;br/&gt;★ 完整文章連結：劉德音：不要抱怨，抓緊技術就對了！一場演講　揭開半導體競賽殘酷真相&lt;br/&gt;https://www.wealth.com.tw/articles/b36d07f4-fc4b-48e1-916c-bbeb2b2c732b&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳彥淳&lt;br/&gt;來賓｜陳碧珠&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳尚哲 &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.11.19&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/wkMI9jIL2cM/maxresdefault.jpg" alt="【財訊】劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;劉德音從台積電董事長退休後，不僅出任美光科技董事，也投入柏克萊智庫與矽谷創投，緊密參與科技產業發展；這一次他從美國視角回看台灣，提出全新觀察。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:32 退休 不退場的劉德音&lt;br/&gt;03:34 台積電領先 不是理所當然&lt;br/&gt;11:55 劉德音看記憶體與新興產業&lt;br/&gt;16:45 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt; &lt;br/&gt;★ 完整文章連結：劉德音：不要抱怨，抓緊技術就對了！一場演講　揭開半導體競賽殘酷真相&lt;br/&gt;https://www.wealth.com.tw/articles/b36d07f4-fc4b-48e1-916c-bbeb2b2c732b&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳彥淳&lt;br/&gt;來賓｜陳碧珠&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳尚哲 &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.11.19&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wkMI9jIL2cM_keyframes/wealth1974_wkMI9jIL2cM_000016.jpg" alt="【財訊】劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;劉德音從台積電董事長退休後，不僅出任美光科技董事，也投入柏克萊智庫與矽谷創投，緊密參與科技產業發展；這一次他從美國視角回看台灣，提出全新觀察。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:32 退休 不退場的劉德音&lt;br/&gt;03:34 台積電領先 不是理所當然&lt;br/&gt;11:55 劉德音看記憶體與新興產業&lt;br/&gt;16:45 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt; &lt;br/&gt;★ 完整文章連結：劉德音：不要抱怨，抓緊技術就對了！一場演講　揭開半導體競賽殘酷真相&lt;br/&gt;https://www.wealth.com.tw/articles/b36d07f4-fc4b-48e1-916c-bbeb2b2c732b&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳彥淳&lt;br/&gt;來賓｜陳碧珠&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳尚哲 &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.11.19&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wkMI9jIL2cM_keyframes/wealth1974_wkMI9jIL2cM_000016.jpg" alt="【財訊】劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_wkMI9jIL2cM.m4a" type="audio/mp4" length="35611705"/>
       <itunes:author>財訊</itunes:author>
       <itunes:summary>劉德音從台積電董事長退休後，不僅出任美光科技董事，也投入柏克萊智庫與矽谷創投，緊密參與科技產業發展；這一次他從美國視角回看台灣，提出全新觀察。
@@ -3419,8 +3518,8 @@ https://www.wealth.com.tw/articles/b36d07f4-fc4b-48e1-916c-bbeb2b2c732b
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:17:20</itunes:duration>
       <itunes:keywords>財訊, 財經, 投資, 台積電, 劉德音, 魏哲家, 美光, 半導體, 記憶體</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/wkMI9jIL2cM/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/wkMI9jIL2cM/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wkMI9jIL2cM_keyframes/wealth1974_wkMI9jIL2cM_000016.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wkMI9jIL2cM_keyframes/wealth1974_wkMI9jIL2cM_000016.jpg"/>
       <media:community><media:statistics views="375283"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_wkMI9jIL2cM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -5745,8 +5844,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">wealth1974_wjS_0IaOEUM</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=wjS_0IaOEUM</link>
-      <description>&lt;p&gt;#軟銀 #孫正義 #AI&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/7f4aafc9-3323-4c96-a852-4eeb28c69442&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/wjS_0IaOEUM/maxresdefault.jpg" alt="【財訊】軟銀上季虧損70億美元 資料中心專案採購計畫變更" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#軟銀 #孫正義 #AI&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/7f4aafc9-3323-4c96-a852-4eeb28c69442&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/wjS_0IaOEUM/maxresdefault.jpg" alt="【財訊】軟銀上季虧損70億美元 資料中心專案採購計畫變更" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;#軟銀 #孫正義 #AI&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/7f4aafc9-3323-4c96-a852-4eeb28c69442&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wjS_0IaOEUM_keyframes/wealth1974_wjS_0IaOEUM_000004.jpg" alt="【財訊】軟銀上季虧損70億美元 資料中心專案採購計畫變更" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#軟銀 #孫正義 #AI&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/7f4aafc9-3323-4c96-a852-4eeb28c69442&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wjS_0IaOEUM_keyframes/wealth1974_wjS_0IaOEUM_000004.jpg" alt="【財訊】軟銀上季虧損70億美元 資料中心專案採購計畫變更" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_wjS_0IaOEUM.m4a" type="audio/mp4" length="2030966"/>
       <itunes:author>財訊</itunes:author>
       <itunes:summary>#軟銀 #孫正義 #AI
@@ -5761,8 +5860,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:00</itunes:duration>
       <itunes:keywords>財訊, 財經, 投資, AI, 手機, 台積電, 股東會, anthropic, openai, 孫正義, 軟銀, 虧損</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/wjS_0IaOEUM/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/wjS_0IaOEUM/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wjS_0IaOEUM_keyframes/wealth1974_wjS_0IaOEUM_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_wjS_0IaOEUM_keyframes/wealth1974_wjS_0IaOEUM_000004.jpg"/>
       <media:community><media:statistics views="4528"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_wjS_0IaOEUM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -5959,8 +6058,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">wealth1974_ve5HbUqbGLI</guid>
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=ve5HbUqbGLI</link>
-      <description>&lt;p&gt;近兩年民眾對自主更新討論明顯升溫，中央修法程序也已啟動，進入大都更時代，「第八屆危老+都更博覽會」第三場趨勢論壇，以擴大自主都更實務解析為題，現場聚焦自主更新修法後的市場趨勢。&lt;br/&gt;&lt;br/&gt;論壇現場，中華民國都更危老重建協會理事長楊謙柔，以長年輔導自主更新的經驗，分享社區成功推動自主更新，應先整合共識、盤點需求，再尋找合適的專業夥伴，才能換回安全、便利且永續的居住家園。交流對談則由冠霖都市更新事業總經理林育全主持，邀請租賃住宅全聯會副理事長劉國基、低碳健康生活基金會執行長張水田、台灣建築安全履歷協會理事長戴雲發、歐亞不動產估價師事務所估價師謝宗廷，共同提出建言。&lt;br/&gt;&lt;br/&gt;了解更多：https://reurl.cc/KEYYLm 、 https://reurl.cc/27GGV9&lt;br/&gt;如有活動合作需求，請mail：ad@wealthgrp.com.tw&lt;br/&gt;或洽合作專線：02-25512561分機249&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ve5HbUqbGLI/maxresdefault.jpg" alt="【財訊】跨出自主都更成功的第一步，掌握搬遷安置、結構安全與權益分配等大小事｜【第八屆】都更+危老博覽會趨勢論壇三" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;近兩年民眾對自主更新討論明顯升溫，中央修法程序也已啟動，進入大都更時代，「第八屆危老+都更博覽會」第三場趨勢論壇，以擴大自主都更實務解析為題，現場聚焦自主更新修法後的市場趨勢。&lt;br/&gt;&lt;br/&gt;論壇現場，中華民國都更危老重建協會理事長楊謙柔，以長年輔導自主更新的經驗，分享社區成功推動自主更新，應先整合共識、盤點需求，再尋找合適的專業夥伴，才能換回安全、便利且永續的居住家園。交流對談則由冠霖都市更新事業總經理林育全主持，邀請租賃住宅全聯會副理事長劉國基、低碳健康生活基金會執行長張水田、台灣建築安全履歷協會理事長戴雲發、歐亞不動產估價師事務所估價師謝宗廷，共同提出建言。&lt;br/&gt;&lt;br/&gt;了解更多：https://reurl.cc/KEYYLm 、 https://reurl.cc/27GGV9&lt;br/&gt;如有活動合作需求，請mail：ad@wealthgrp.com.tw&lt;br/&gt;或洽合作專線：02-25512561分機249&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ve5HbUqbGLI/maxresdefault.jpg" alt="【財訊】跨出自主都更成功的第一步，掌握搬遷安置、結構安全與權益分配等大小事｜【第八屆】都更+危老博覽會趨勢論壇三" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;近兩年民眾對自主更新討論明顯升溫，中央修法程序也已啟動，進入大都更時代，「第八屆危老+都更博覽會」第三場趨勢論壇，以擴大自主都更實務解析為題，現場聚焦自主更新修法後的市場趨勢。&lt;br/&gt;&lt;br/&gt;論壇現場，中華民國都更危老重建協會理事長楊謙柔，以長年輔導自主更新的經驗，分享社區成功推動自主更新，應先整合共識、盤點需求，再尋找合適的專業夥伴，才能換回安全、便利且永續的居住家園。交流對談則由冠霖都市更新事業總經理林育全主持，邀請租賃住宅全聯會副理事長劉國基、低碳健康生活基金會執行長張水田、台灣建築安全履歷協會理事長戴雲發、歐亞不動產估價師事務所估價師謝宗廷，共同提出建言。&lt;br/&gt;&lt;br/&gt;了解更多：https://reurl.cc/KEYYLm 、 https://reurl.cc/27GGV9&lt;br/&gt;如有活動合作需求，請mail：ad@wealthgrp.com.tw&lt;br/&gt;或洽合作專線：02-25512561分機249&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_ve5HbUqbGLI_keyframes/wealth1974_ve5HbUqbGLI_000042.jpg" alt="【財訊】跨出自主都更成功的第一步，掌握搬遷安置、結構安全與權益分配等大小事｜【第八屆】都更+危老博覽會趨勢論壇三" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;近兩年民眾對自主更新討論明顯升溫，中央修法程序也已啟動，進入大都更時代，「第八屆危老+都更博覽會」第三場趨勢論壇，以擴大自主都更實務解析為題，現場聚焦自主更新修法後的市場趨勢。&lt;br/&gt;&lt;br/&gt;論壇現場，中華民國都更危老重建協會理事長楊謙柔，以長年輔導自主更新的經驗，分享社區成功推動自主更新，應先整合共識、盤點需求，再尋找合適的專業夥伴，才能換回安全、便利且永續的居住家園。交流對談則由冠霖都市更新事業總經理林育全主持，邀請租賃住宅全聯會副理事長劉國基、低碳健康生活基金會執行長張水田、台灣建築安全履歷協會理事長戴雲發、歐亞不動產估價師事務所估價師謝宗廷，共同提出建言。&lt;br/&gt;&lt;br/&gt;了解更多：https://reurl.cc/KEYYLm 、 https://reurl.cc/27GGV9&lt;br/&gt;如有活動合作需求，請mail：ad@wealthgrp.com.tw&lt;br/&gt;或洽合作專線：02-25512561分機249&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_ve5HbUqbGLI_keyframes/wealth1974_ve5HbUqbGLI_000042.jpg" alt="【財訊】跨出自主都更成功的第一步，掌握搬遷安置、結構安全與權益分配等大小事｜【第八屆】都更+危老博覽會趨勢論壇三" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_ve5HbUqbGLI.m4a" type="audio/mp4" length="70490513"/>
       <itunes:author>財訊</itunes:author>
       <itunes:summary>近兩年民眾對自主更新討論明顯升溫，中央修法程序也已啟動，進入大都更時代，「第八屆危老+都更博覽會」第三場趨勢論壇，以擴大自主都更實務解析為題，現場聚焦自主更新修法後的市場趨勢。
@@ -5976,8 +6075,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:28:51</itunes:duration>
       <itunes:keywords>財訊, 財經, 投資</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/ve5HbUqbGLI/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/ve5HbUqbGLI/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_ve5HbUqbGLI_keyframes/wealth1974_ve5HbUqbGLI_000042.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_ve5HbUqbGLI_keyframes/wealth1974_ve5HbUqbGLI_000042.jpg"/>
       <media:community><media:statistics views="1801"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_ve5HbUqbGLI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -19907,15 +20006,15 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">x_1zCwkg2vbWQ</guid>
       <pubDate>Fri, 07 Aug 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=1zCwkg2vbWQ</link>
-      <description>&lt;p&gt;【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1zCwkg2vbWQ/maxresdefault.jpg" alt="【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1zCwkg2vbWQ/maxresdefault.jpg" alt="【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_1zCwkg2vbWQ_keyframes/x_1zCwkg2vbWQ_000000.jpg" alt="【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_1zCwkg2vbWQ_keyframes/x_1zCwkg2vbWQ_000000.jpg" alt="【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/x_1zCwkg2vbWQ.m4a" type="audio/mp4" length="8088711"/>
       <itunes:author>X的財經筆記</itunes:author>
       <itunes:summary>【X的財經筆記】风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:53</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/1zCwkg2vbWQ/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/1zCwkg2vbWQ/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_1zCwkg2vbWQ_keyframes/x_1zCwkg2vbWQ_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_1zCwkg2vbWQ_keyframes/x_1zCwkg2vbWQ_000000.jpg"/>
       <media:community><media:statistics views="615"/></media:community>
       <media:category>People &amp; Blogs</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/x/transcripts/x_1zCwkg2vbWQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>

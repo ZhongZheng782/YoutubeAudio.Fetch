@@ -48,6 +48,8 @@
 | [《財訊》首屆幸福經濟學論壇登場　兆元幸福商機點燃產業新戰局｜論壇精華](wealth1974_v-7j1NET8qg_keyframes.md) | 2026-12-03 |
 | [記憶體不漲價 客戶反而怕缺貨｜#聽了財知道 EP390 精彩片段](wealth1974_86P0TYzdyLM_keyframes.md) | 2026-12-02 |
 | [巴菲特辭世》從11歲開始接觸股市到累積1600億美元財富](wealth1974_mbFruWU0NXY_keyframes.md) | 2026-12-02 |
+| [60年老店再創高峰 華新麗華分業不分家 打造兆元版圖｜#財訊不漏接 EP070 #財訊podcast #華新麗華 #華邦電](wealth1974_vYkmjo1jaC8_keyframes.md) | 2026-12-02 |
+| [每秒運算4萬次！台灣做的外骨骼機器人來了！｜#聽了財知道 EP391](wealth1974_zbtpDpzI3Ts_keyframes.md) | 2026-12-02 |
 | [當借錢不再便宜 資金成本將改變投資策略｜#投資IN總經 EP105](wealth1974_YUUbnxsPUp8_keyframes.md) | 2026-12-01 |
 | [2026九合一選舉結果出爐！](wealth1974_SEYe_Cq5DO4_keyframes.md) | 2026-11-29 |
 | [台股大漲又急跌 盤點近期股市的四波撞擊｜#老謝開講 EP303 精彩片段](wealth1974_tyUkdaf1ZMQ_keyframes.md) | 2026-11-29 |
@@ -65,7 +67,9 @@
 | [AI 泡沫？貨攬業者駁：我們真的在運這些貨｜#聽了財知道 EP389](wealth1974_DCVIwwwIsAU_keyframes.md) | 2026-11-25 |
 | [黃仁勳重返輝達擔任執行長](wealth1974_jo7K_Ees4wU_keyframes.md) | 2026-11-25 |
 | [Nike鎖定5運動領域 祭出3大策略](wealth1974_nnZHBPJqeWo_keyframes.md) | 2026-11-25 |
+| [台積電領先關鍵？劉德音：料敵從寬｜#聽了財知道 EP388 精彩片段](wealth1974_xwFtBOGWAks_keyframes.md) | 2026-11-25 |
 | [本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記](wealth1974_A6l4Pi4rMaM_keyframes.md) | 2026-11-24 |
+| [劉德音台大閉門演講 揭開半導體殘酷真相｜#聽了財知道 EP388 #劉德音](wealth1974_wkMI9jIL2cM_keyframes.md) | 2026-11-23 |
 | [輝達後黃仁勳時代變數多？群聯潘健成強調：AI長期結構性需求未消失](wealth1974_NxVIj2tWC6k_keyframes.md) | 2026-11-22 |
 | [美光桃園勞資爭議難解 群聯潘健成「怕了！」不去桃園設研發據點了](wealth1974_L2-MdyfSKrk_keyframes.md) | 2026-11-21 |
 | [黃仁勳 AI 風暴全解析｜#財訊不漏接 EP069 #財訊podcast #nvidia #黃仁勳](wealth1974_jYtuhAQxYBE_keyframes.md) | 2026-11-21 |
@@ -84,7 +88,9 @@
 | [中間選民將成為台北市長當選的關鍵｜#老謝開講 EP301 精彩片段](wealth1974_44dKwiO8Ar8_keyframes.md) | 2026-11-14 |
 | [洋流是怎麼來的？ 沈伯洋是 AI 人｜#老謝開講 EP301 精彩片段](wealth1974_AoL8Ucss-XE_keyframes.md) | 2026-11-14 |
 | [洋流席捲全台灣 台北市長選戰變天？｜#老謝開講 EP301 #財訊](wealth1974_hhtF-Z5lQpo_keyframes.md) | 2026-11-13 |
+| [軟銀上季虧損70億美元 資料中心專案採購計畫變更](wealth1974_wjS_0IaOEUM_keyframes.md) | 2026-11-13 |
 | [中國股市低迷 券商盼不到春天｜#投資IN總經 EP102 #財訊 #中國](wealth1974_7my5jfRAQ_o_keyframes.md) | 2026-11-12 |
+| [跨出自主都更成功的第一步，掌握搬遷安置、結構安全與權益分配等大小事｜【第八屆】都更+危老博覽會趨勢論壇三](wealth1974_ve5HbUqbGLI_keyframes.md) | 2026-11-12 |
 | [都更進度愈推愈卡關 原因出在哪？｜#聽了財知道 EP385 #都更](wealth1974_3qWLXsuoAFo_keyframes.md) | 2026-11-11 |
 | [從全聯到關渡醫院 4 個案例看懂兆元熟齡新商機｜#財訊不漏接 EP066 #財訊podcast #關渡醫院 #幸福經濟學](wealth1974_IFZo0l1cTIc_keyframes.md) | 2026-11-11 |
 | [實現在地安老新增雙重解方！50億預算修補老屋 V.S. 自主更新全案管理｜【第八屆】都更+危老博覽會趨勢論壇二](wealth1974_YSzEeYK9hUk_keyframes.md) | 2026-11-11 |

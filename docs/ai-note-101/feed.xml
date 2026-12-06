@@ -9,12 +9,111 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1iFofmeO4S0_keyframes/ai-note-101_1iFofmeO4S0_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1iFofmeO4S0_keyframes/ai-note-101_1iFofmeO4S0_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_1qRX0YxfrmA</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=1qRX0YxfrmA</link>
+      <description>&lt;p&gt;原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;br/&gt;&lt;br/&gt;Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。&lt;br/&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。&lt;br/&gt;她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。&lt;br/&gt;API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。&lt;br/&gt;片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Claude 已接手哪些環節&lt;br/&gt;00:41 SDK 升版本已能不經人審上線&lt;br/&gt;03:31 分類器決定要不要找人來看&lt;br/&gt;05:26 告警先交給 Claude 篩雜訊&lt;br/&gt;07:44 沒人看過的改動出事誰負責&lt;br/&gt;09:46 最後仍由懂系統的人出手修復&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg" alt="Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;br/&gt;&lt;br/&gt;Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。&lt;br/&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。&lt;br/&gt;她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。&lt;br/&gt;API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。&lt;br/&gt;片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Claude 已接手哪些環節&lt;br/&gt;00:41 SDK 升版本已能不經人審上線&lt;br/&gt;03:31 分類器決定要不要找人來看&lt;br/&gt;05:26 告警先交給 Claude 篩雜訊&lt;br/&gt;07:44 沒人看過的改動出事誰負責&lt;br/&gt;09:46 最後仍由懂系統的人出手修復&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg" alt="Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_1qRX0YxfrmA.m4a" type="audio/mp4" length="23438925"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（The Pragmatic Engineer，1 小時 50 分 45 秒）：https://www.youtube.com/watch?v=9oNvKMd7xJo
+
+Claude 寫好程式，再由另一個 Claude 判斷要不要找人審，一小部分改動已能直接上線。
+Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。
+她在 The Pragmatic Engineer 與 Gergely Orosz 對談，說明 SDK 升版本等機械化改動，如何經過分類器決定是否需要人審。
+API 值班告警也開始先由 Claude 篩雜訊，但高風險改動仍要人看，真的出事仍由擁有系統的團隊負責。
+片尾另介紹原訪談談到的 Rust 改寫與工程師面試調整。
+
+圖片署名：
+・Gergely Orosz：LeadDev｜https://leaddev.com/community/gergely-orosz
+
+章節
+00:00 Claude 已接手哪些環節
+00:41 SDK 升版本已能不經人審上線
+03:31 分類器決定要不要找人來看
+05:26 告警先交給 Claude 篩雜訊
+07:44 沒人看過的改動出事誰負責
+09:46 最後仍由懂系統的人出手修復</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:07</itunes:duration>
+      <itunes:keywords>AI, AI agent, AI大人說, Anthropic, Claude, Gergely Orosz, Katelyn Lesse, The Pragmatic Engineer, 程式審查, 軟體工程</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1qRX0YxfrmA_keyframes/ai-note-101_1qRX0YxfrmA_000013.jpg"/>
+      <media:community><media:statistics views="6170"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_1qRX0YxfrmA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】</title>
+      <guid isPermaLink="false">ai-note-101_98t2vVOaWmM</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=98t2vVOaWmM</link>
+      <description>&lt;p&gt;全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。&lt;br/&gt;&lt;br/&gt;片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）&lt;br/&gt;&lt;br/&gt;00:00 只印一行也會中&lt;br/&gt;01:17 火警響了先衝出去&lt;br/&gt;03:10 退房後的便條&lt;br/&gt;04:56 二十年前就摸到&lt;br/&gt;06:01 三組人各自找到&lt;br/&gt;08:01 修補是人寫的&lt;br/&gt;09:18 你現在要做什麼&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/pl-php&lt;br/&gt;・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/&lt;br/&gt;・calif.io｜https://calif.io/php2shell/&lt;br/&gt;・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce&lt;br/&gt;・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/&lt;br/&gt;・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/&lt;br/&gt;・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg" alt="PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。&lt;br/&gt;&lt;br/&gt;片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）&lt;br/&gt;&lt;br/&gt;00:00 只印一行也會中&lt;br/&gt;01:17 火警響了先衝出去&lt;br/&gt;03:10 退房後的便條&lt;br/&gt;04:56 二十年前就摸到&lt;br/&gt;06:01 三組人各自找到&lt;br/&gt;08:01 修補是人寫的&lt;br/&gt;09:18 你現在要做什麼&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/pl-php&lt;br/&gt;・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/&lt;br/&gt;・calif.io｜https://calif.io/php2shell/&lt;br/&gt;・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce&lt;br/&gt;・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/&lt;br/&gt;・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/&lt;br/&gt;・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory&lt;br/&gt;・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg" alt="PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_98t2vVOaWmM.m4a" type="audio/mp4" length="19633857"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>全世界將近七成網站用的 PHP，2026年10月21日修好兩個能讓人不登入就在伺服器上執行程式的漏洞（PHP2Shell，CVE-2026-109618／109619）。這支片講清楚洞在哪（記憶體爆掉時緊急跳出、沒收拾乾淨；請求結束後還留著指向舊記憶體的便條）、Calif、Wiz 和 OpenAI 三組人怎麼用 AI 各自找到、修補是 PHP 團隊的人寫的，以及網站主現在要做的唯一一件事：升級 PHP。
+
+片中照片：Apache HTTP Server © The Apache Software Foundation（Apache License 2.0）／WordPress © Official WordPress Logo（CC BY-SA 4.0）／PHP © Vincent Pontier（GPL）／Ilia Alshanetsky（ConFoo：https://confoo.ca/en/speaker/ilia-alshanetsky）／Stefan Esser（Medium：https://medium.com/ssd-secure-disclosure/know-your-community-stefan-esser-560050057eaf）
+
+00:00 只印一行也會中
+01:17 火警響了先衝出去
+03:10 退房後的便條
+04:56 二十年前就摸到
+06:01 三組人各自找到
+08:01 修補是人寫的
+09:18 你現在要做什麼
+
+資料來源：
+・php.net｜https://www.php.net/archive/2026.php#2026-10-21-5
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp
+・w3techs.com｜https://w3techs.com/technologies/details/pl-php
+・thephp.foundation｜https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/
+・calif.io｜https://calif.io/php2shell/
+・wiz.io｜https://www.wiz.io/blog/php2shell-php-rce
+・openai.com｜https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities/
+・aws.amazon.com｜https://aws.amazon.com/blogs/security/amazon-threat-intelligence-identifies-php2shell-exploitation-prior-to-public-disclosure-in-madpot/
+・ilia.ws｜https://ilia.ws/blog/php2shell-two-ways-php-corrupts-its-own-memory
+・github.com｜https://github.com/php/php-src/security/advisories/GHSA-g3vh-838c-65v7</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:58</itunes:duration>
+      <itunes:keywords>AI, AI找漏洞, Gemini, OpenAI, PHP, PHP2Shell, WordPress, 漏洞, 資安</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_98t2vVOaWmM_keyframes/ai-note-101_98t2vVOaWmM_000004.jpg"/>
+      <media:community><media:statistics views="148"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_98t2vVOaWmM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_K8U_zdMi_0U</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=K8U_zdMi_0U</link>
+      <description>&lt;p&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg" alt="Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg" alt="Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_K8U_zdMi_0U.m4a" type="audio/mp4" length="2784833"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Anthropic 平台工程負責人 Katelyn Lesse 的團隊管理 Claude API 及 Claude Code、Claude 桌面版背後的基礎設施。她在 The Pragmatic Engineer 與 Gergely Orosz 對談時說，每次出新的 API 版本或新模型都要發新版 SDK，升版本號這種固定套路的改動，現在由 Claude 開 PR，再由另一個 Claude 先審、評估風險；判定不必給人看的，就直接合併、部署上線，全程沒有人參與，風險較高的仍交給人審。
+
+影片來源：https://www.youtube.com/watch?v=9oNvKMd7xJo</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:21</itunes:duration>
+      <itunes:keywords>AI, AI agent, Anthropic, Claude, Gergely Orosz, Katelyn Lesse, Shorts, The Pragmatic Engineer, 程式審查, 軟體工程</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_K8U_zdMi_0U_keyframes/ai-note-101_K8U_zdMi_0U_000023.jpg"/>
+      <media:community><media:statistics views="1174"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_K8U_zdMi_0U.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>諾貝爾經濟學獎得主莫基爾說，他演講前被叮嚀別提 AI，因為之前提 AI 的講者被學生噓了 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_1iFofmeO4S0</guid>
