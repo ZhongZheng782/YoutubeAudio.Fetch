@@ -23,6 +23,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看](themarketmemo_ef0bouqaX-Y_keyframes.md) | 2026-12-06 |
 | [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](themarketmemo_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
 | [中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？](themarketmemo_adZAcsyYelU_keyframes.md) | 2026-12-05 |
 | [普通投資者（散戶）的優勢是什麼？](themarketmemo_PxsLbouxejg_keyframes.md) | 2026-12-03 |

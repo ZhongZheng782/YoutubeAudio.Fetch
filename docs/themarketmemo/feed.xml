@@ -1,20 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>財訊</title>
+    <title>晨星 DayStar Brilliant</title>
     <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     <atom:link href="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/feed.xml" rel="self" type="application/rss+xml"/>
     <language>zh-tw</language>
-    <itunes:author>財訊</itunes:author>
+    <itunes:author>晨星 DayStar Brilliant</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
-    <description>財訊 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_QRvi3kRVKBE_keyframes/themarketmemo_QRvi3kRVKBE_000008.jpg"/>
+    <description>晨星 DayStar Brilliant — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_QRvi3kRVKBE_keyframes/themarketmemo_QRvi3kRVKBE_000008.jpg</url>
-      <title>財訊</title>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg</url>
+      <title>晨星 DayStar Brilliant</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看</title>
+      <guid isPermaLink="false">themarketmemo_ef0bouqaX-Y</guid>
+      <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ef0bouqaX-Y</link>
+      <description>&lt;p&gt;星期五晚上的美股，那斯達克跌2.4%、費半重挫6.4%，輝達、博通、AMD都跌了大約8%。很多人第一個聯想是輝達又出事了，但我認為真正讓整條AI鏈一起倒下的，是OpenAI營收卡關的消息。&lt;br/&gt;&lt;br/&gt;這集跟大家聊：&lt;br/&gt;▸ 輝達延後交季報、承認內控缺失，為什麼這不算是新問題&lt;br/&gt;▸ OpenAI營收低於目標近兩成，為什麼亞股先跌、美股晚一天才反映&lt;br/&gt;▸ 非農轉負為什麼不是大跌主因&lt;br/&gt;▸ 比特幣今年腰斬，量子電腦到底威脅了什麼&lt;br/&gt;▸ 台指期夜盤守住4萬點，星期一台股怎麼看&lt;br/&gt;&lt;br/&gt;📌 補充說明&lt;br/&gt;影片中比特幣的部分有幾處講得比較簡化，完整補充請看置頂留言。&lt;br/&gt;&lt;br/&gt;如果你覺得今天的內容有幫助，記得按讚、訂閱，有任何問題也歡迎留言。&lt;br/&gt;&lt;br/&gt;#美股 #台股 #輝達 #OpenAI #比特幣 #費半 #台積電 #量子電腦 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg" alt="美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;星期五晚上的美股，那斯達克跌2.4%、費半重挫6.4%，輝達、博通、AMD都跌了大約8%。很多人第一個聯想是輝達又出事了，但我認為真正讓整條AI鏈一起倒下的，是OpenAI營收卡關的消息。&lt;br/&gt;&lt;br/&gt;這集跟大家聊：&lt;br/&gt;▸ 輝達延後交季報、承認內控缺失，為什麼這不算是新問題&lt;br/&gt;▸ OpenAI營收低於目標近兩成，為什麼亞股先跌、美股晚一天才反映&lt;br/&gt;▸ 非農轉負為什麼不是大跌主因&lt;br/&gt;▸ 比特幣今年腰斬，量子電腦到底威脅了什麼&lt;br/&gt;▸ 台指期夜盤守住4萬點，星期一台股怎麼看&lt;br/&gt;&lt;br/&gt;📌 補充說明&lt;br/&gt;影片中比特幣的部分有幾處講得比較簡化，完整補充請看置頂留言。&lt;br/&gt;&lt;br/&gt;如果你覺得今天的內容有幫助，記得按讚、訂閱，有任何問題也歡迎留言。&lt;br/&gt;&lt;br/&gt;#美股 #台股 #輝達 #OpenAI #比特幣 #費半 #台積電 #量子電腦 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg" alt="美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_ef0bouqaX-Y.m4a" type="audio/mp4" length="21379777"/>
+      <itunes:author>晨星 DayStar Brilliant</itunes:author>
+      <itunes:summary>星期五晚上的美股，那斯達克跌2.4%、費半重挫6.4%，輝達、博通、AMD都跌了大約8%。很多人第一個聯想是輝達又出事了，但我認為真正讓整條AI鏈一起倒下的，是OpenAI營收卡關的消息。
+
+這集跟大家聊：
+▸ 輝達延後交季報、承認內控缺失，為什麼這不算是新問題
+▸ OpenAI營收低於目標近兩成，為什麼亞股先跌、美股晚一天才反映
+▸ 非農轉負為什麼不是大跌主因
+▸ 比特幣今年腰斬，量子電腦到底威脅了什麼
+▸ 台指期夜盤守住4萬點，星期一台股怎麼看
+
+📌 補充說明
+影片中比特幣的部分有幾處講得比較簡化，完整補充請看置頂留言。
+
+如果你覺得今天的內容有幫助，記得按讚、訂閱，有任何問題也歡迎留言。
+
+#美股 #台股 #輝達 #OpenAI #比特幣 #費半 #台積電 #量子電腦 #小綾談世界財經</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:20</itunes:duration>
+      <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/themarketmemo/themarketmemo_ef0bouqaX-Y_keyframes/themarketmemo_ef0bouqaX-Y_000022.jpg"/>
+      <media:community><media:statistics views="5581"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/themarketmemo/transcripts/themarketmemo_ef0bouqaX-Y.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇</title>
       <guid isPermaLink="false">themarketmemo_QRvi3kRVKBE</guid>
