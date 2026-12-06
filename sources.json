@@ -92,7 +92,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "98t2vVOaWmM"
+      "youtube_sync_cursor": "1UzWX0RN4dM"
     },
     {
       "id": "jimainotebook",
@@ -228,7 +228,8 @@
           "fetch_limit": 5,
           "retention": "selected",
           "selected_video_ids": [
-            "3c6kmQax2KU"
+            "3c6kmQax2KU",
+            "ef0bouqaX-Y"
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ"
@@ -434,6 +435,14 @@
           "channel_name": "財訊",
           "channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
           "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA"
+        },
+        {
+          "video_id": "ef0bouqaX-Y",
+          "title": "The Real Reason for the U.S. Stock Market Plunge Isn't NVIDIA? OpenAI Is the Main Culprit | Bitco...",
+          "date": "2026-12-06",
+          "channel_name": "晨星 DayStar Brilliant",
+          "channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
+          "channel_url": "https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ"
         }
       ]
     }

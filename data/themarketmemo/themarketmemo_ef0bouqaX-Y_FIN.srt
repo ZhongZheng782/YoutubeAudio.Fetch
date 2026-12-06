@@ -1,0 +1,385 @@
+[METADATA]
+Source: themarketmemo_ef0bouqaX-Y_youtube-transcript-auto
+Language: en
+---
+(00:00.100) Hello everyone, welcome to Xiao Lin's
+(00:01.826) World Finance. Friday night's U.S. stock
+(00:03.576) market likely scared a lot of people
+(00:05.020) again. The Nasdaq fell 2.4%, the
+(00:07.228) semiconductor index plummeted 6.4%,
+(00:09.822) Nvidia dropped 7.8%, Broadcom fell about
+(00:12.776) 8%, and TSMC ADR dropped 4.7%. Taiwan
+(00:15.369) stocks already fell 1,079 points during
+(00:17.265) the day on Friday, closing at 20,963
+(00:19.018) points, so what many people want to know
+(00:20.961) now is whether the Taiwan market will
+(00:22.761) fall again on Monday? Let’s start by
+(00:24.530) explaining the U.S. stock market
+(00:25.838) performance on Friday. Although tech
+(00:27.463) stocks fell heavily, the Dow only fell
+(00:29.281) 0.8%, small-cap stocks in the Russell
+(00:31.053) 2000 only fell 0.2%, and defensive
+(00:32.683) sectors like healthcare, consumer
+(00:34.269) staples, and real estate actually rose.
+(00:36.188) To put it plainly, this isn't the kind
+(00:38.155) of "sell everything" crash that people
+(00:40.123) fear due to economic recession; rather,
+(00:42.141) capital is retreating from AI stocks and
+(00:44.209) hiding in safer places. I think many
+(00:46.072) people, seeing Nvidia fall nearly 8%,
+(00:47.835) immediately thought that something went
+(00:49.690) wrong with Nvidia again. Indeed, there
+(00:51.498) is news regarding Nvidia, but I don't
+(00:53.116) believe Friday's big drop was entirely
+(00:54.776) due to them. Alright, let's talk about
+(00:56.627) Nvidia first. We previously discussed
+(00:58.367) the Nvidia storm, and at the time I said
+(01:00.108) if there were delays in quarterly
+(01:01.553) reporting, we would need to re-evaluate
+(01:03.209) . This has now happened; Nvidia applied
+(01:05.162) to submit its report late, using the
+(01:06.924) five-day grace period allowed by
+(01:08.496) regulations. But we need to clarify one
+(01:10.377) thing first so everyone understands
+(01:11.990) where the problem lies this time. The
+(01:13.729) issue with Nvidia isn't that the
+(01:15.054) financial figures are wrong; Nvidia
+(01:16.499) stated that all previously released
+(01:17.944) financial data are completely accurate.
+(01:19.610) The problem lies with company executives
+(01:21.165) , including Jensen Huang himself, having
+(01:22.760) personal relationships that were not
+(01:24.199) disclosed according to company policy.
+(01:25.777) Nvidia has conflict-of-interest
+(01:27.127) disclosure rules; any special
+(01:28.393) relationships between executives and
+(01:29.955) vendor employees must be proactively
+(01:31.517) declared. Since these were not reported
+(01:33.212) , Nvidia admitted that the company has a
+(01:34.930) material weakness in internal controls—
+(01:36.648) the internal oversight system designed
+(01:38.282) to ensure executives have no conflicts
+(01:39.916) of interest and that shipments comply
+(01:41.508) with regulations. Next, let’s look at
+(01:43.262) the auditor's side. The accounting firm
+(01:45.029) PwC previously issued an opinion stating
+(01:46.778) that Nvidia's internal controls were
+(01:48.357) effective, but now Nvidia says that this
+(01:50.107) opinion can no longer be relied upon. I
+(01:51.874) believe the reason for this earnings
+(01:53.518) report delay is quite clear: any private
+(01:55.339) relationships not previously disclosed
+(01:57.072) in financial filings must be addressed
+(01:58.805) before the report can be submitted.
+(02:00.460) Internal control deficiencies must be
+(02:02.237) acknowledged, previous auditor opinions
+(02:04.108) retracted, and clear plans for
+(02:05.557) improvement documented in writing. To
+(02:07.380) put it bluntly, these issues were
+(02:08.878) already out in the open several weeks
+(02:10.552) ago. The controversy over executive
+(02:11.895) private relationships, Jensen Huang
+(02:13.133) stepping down and returning, and the
+(02:14.405) congressional investigation—everyone
+(02:15.745) already knew about these. If executives
+(02:17.268) have undisclosed relationships, there
+(02:18.796) are bound to be internal control gaps,
+(02:20.365) making the auditor's previous opinion on
+(02:22.014) internal control validity unsustainable
+(02:23.583) . This was almost expected; this time,
+(02:25.190) it feels more like Nvidia is officially
+(02:26.776) acknowledging it rather than some new
+(02:28.283) problem surfacing. If you look at the
+(02:30.175) market on Friday, Nvidia fell 7.8%,
+(02:32.219) Broadcom 7.8%, and AMD 8%. The three are
+(02:34.367) nearly identical. Broadcom and AMD don't
+(02:36.231) have internal control issues and still
+(02:38.047) dropped that much, which means the
+(02:39.677) sell-off on Friday was driven by the
+(02:41.400) entire AI sector. Nvidia's own news
+(02:43.212) didn't cause it to fall further; what
+(02:45.155) was truly specific to Nvidia was the
+(02:47.046) additional 3.7%drop in after-hours
+(02:48.836) trading. There is another matter related
+(02:50.940) to Taiwan: Reuters reported that Nvidia
+(02:52.934) is reviewing shipments of certain
+(02:54.629) regulated products in Taiwan to ensure
+(02:56.574) compliance with U.S. export controls.
+(02:58.519) The report didn't name any specific
+(03:00.093) Taiwanese companies. Furthermore,
+(03:01.636) reviewing shipments does not equal
+(03:03.166) wrongdoing by Taiwanese manufacturers.
+(03:04.928) You should keep this distinction in mind
+(03:06.448) when reading the news. So, just how
+(03:08.153) serious is this? I believe the most
+(03:09.901) likely outcome will be supplementary
+(03:11.219) disclosures and regulatory adjustments
+(03:12.608) rather than a restatement of financial
+(03:13.998) reports. However, if the five-day grace
+(03:15.587) period expires without a report
+(03:16.829) submission, or if the auditors resign,
+(03:18.344) that would be a problem on an entirely
+(03:19.859) different level. Also, Jensen Huang is
+(03:21.410) scheduled to appear before the House
+(03:22.806) Permanent Select Committee on
+(03:23.938) Intelligence for a closed-door hearing
+(03:25.409) on December 10th. That is the next
+(03:26.875) timeline to watch. Then there is OpenAI
+(03:28.803) . I believe this is the real reason why
+(03:30.851) the entire AI sector collapsed on Friday
+(03:32.847) . I mentioned in my video after Friday's
+(03:35.129) market close that Asian markets fell on
+(03:37.132) Friday due to the OpenAI news.
+(03:39.168) This news broke after the U.S. market
+(03:41.139) closed on Thursday, so Asian markets
+(03:43.059) reacted during the day on Friday, while
+(03:45.134) the U.S. markets reacted once they
+(03:46.950) officially opened. The Wall Street
+(03:48.638) Journal reported that OpenAI's
+(03:49.907) annualized revenue by the end of
+(03:51.257) November was $ 50 billion, showing
+(03:52.690) almost no growth over the past two
+(03:54.122) months and falling nearly 20%short of
+(03:55.677) internal targets. To be fair, this was a
+(03:57.577) failure to meet internal targets, not a
+(03:59.497) decline in revenue, nor an official
+(04:01.225) forecast downgrade. However, the problem
+(04:03.241) is that OpenAI has made computing power
+(04:05.154) commitments of roughly $ 750 billion, to
+(04:07.114) be used through 2030. The market is
+(04:08.836) worried that their biggest buyer is
+(04:10.557) hitting a revenue bottleneck, which
+(04:12.279) raises concerns about whether these
+(04:14.001) compute orders might shrink. That’s why
+(04:16.051) it wasn't just Nvidia falling; Broadcom
+(04:17.887) , Oracle, and the entire AI supply chain
+(04:19.816) were sold off together. Japan's SoftBank
+(04:21.795) surged 15%in early trading Friday, only
+(04:23.668) to close down 7%after the news broke.
+(04:25.500) Hong Kong AI hardware stocks also gave
+(04:26.992) back their early gains due to this news
+(04:28.522) and ended in the red. The Taiwan stock
+(04:30.108) market also opened high and trended
+(04:31.555) lower, turning negative after 10 a.m.
+(04:33.081) and eventually closing down over 1,000
+(04:34.648) points. So I believe that the Taiwan
+(04:36.093) stock market had already priced in a
+(04:37.449) portion of the OpenAI bad news during
+(04:38.842) the day on Friday. But how significant
+(04:40.371) was the impact of the non-farm payrolls
+(04:41.872) ? For November, the U.S. non-farm
+(04:43.222) employment report was expected to add
+(04:44.660) about 90,000 jobs, but instead, it
+(04:45.985) showed a decrease of 6,000. Additionally
+(04:47.564) , the figures for September and October
+(04:49.089) were revised downward by nearly 80,000
+(04:50.576) combined. The numbers were indeed quite
+(04:52.212) ugly. But I don't think non-farm
+(04:53.507) payrolls were the main reason for
+(04:54.762) Friday's plunge. The main reason remains
+(04:56.359) the OpenAI revenue bottleneck mentioned
+(04:57.871) earlier, which has the market doubting
+(04:59.345) whether AI investments will pay off,
+(05:00.743) causing the entire AI chain to be sold
+(05:02.216) off. Non-farm payrolls weren't released
+(05:03.939) until 9:30 p.m. Taiwan time, yet the
+(05:05.495) Nasdaq futures had already fallen by
+(05:07.050) more than 400 points before the
+(05:08.396) announcement. Furthermore, if everyone
+(05:10.028) were selling out of fear of an economic
+(05:11.605) recession, small-cap stocks should have
+(05:13.181) been the most sensitive. Yet, small-caps
+(05:14.987) only fell 0.2%, and homebuilder stocks
+(05:16.839) even rose due to the drop in bond yields
+(05:18.738) . So, the non-farm report is more like
+(05:20.315) background noise that adds an extra
+(05:21.706) layer of concern about the U.S. economy
+(05:23.213) , but it wasn't the main event on Friday
+(05:24.759) . In fact, the weakening of the report
+(05:26.387) pushed the 10-year Treasury yield back
+(05:27.956) toward 5%, which actually provided some
+(05:29.566) support for the stock market. Moving on
+(05:31.212) , I want to talk about Bitcoin, which
+(05:32.811) has been hit the hardest these past few
+(05:34.494) days. Bitcoin fell about 10%on Thursday
+(05:36.494) , another 14%on Friday, and about 5%
+(05:38.337) again on Saturday. It reached an
+(05:39.992) intraday low of around $ 41,000 on
+(05:41.576) Saturday, marking its lowest level since
+(05:43.432) January 2024. Since the beginning of the
+(05:45.374) year, Bitcoin has fallen by about half,
+(05:47.231) and compared to its high of around $
+(05:48.949) 126,000 in October 2025, it has dropped
+(05:50.806) by two-thirds. The trigger for this
+(05:52.507) event is the U.S. National Security
+(05:54.137) Agency, or NSA. The NSA has mandated
+(05:55.779) that operators of sensitive government
+(05:57.381) systems immediately accelerate their
+(05:58.901) transition to encryption methods
+(06:00.256) resistant to quantum computing. This
+(06:01.832) follows new findings from AI labs
+(06:03.210) suggesting that current encryption
+(06:04.628) systems could be compromised. Tech
+(06:06.123) giants including Amazon, Apple, Google,
+(06:07.875) Microsoft, and OpenAI have issued a
+(06:09.452) joint statement in support of this.
+(06:11.086) Those unfamiliar with cryptocurrency
+(06:12.382) might not know that Bitcoin relies on a
+(06:13.783) private key to prove that a specific
+(06:15.079) balance belongs to you. The market's
+(06:16.449) concern is that, in the future, a
+(06:17.665) sufficiently powerful quantum computer
+(06:19.059) could potentially reverse-engineer this
+(06:20.489) private key from public information.
+(06:21.877) However, it must be clarified that this
+(06:23.501) does not mean someone has created a
+(06:24.963) quantum computer capable of cracking
+(06:26.466) Bitcoin. There have been no actual
+(06:27.951) attacks to date, and U.S. cybersecurity
+(06:29.584) agencies have stated that this is not an
+(06:31.257) immediate, comprehensive threat. I
+(06:32.751) imagine many might wonder: doesn't
+(06:34.303) Bitcoin always claim to be more secure
+(06:36.032) because it's decentralized? We need to
+(06:37.718) distinguish between a couple of things
+(06:39.094) here. The threat posed by quantum
+(06:40.378) computing is a technical issue of
+(06:41.601) cryptography. The digital signatures
+(06:42.892) used by Bitcoin and the encryption used
+(06:44.152) for banking and online shopping share
+(06:45.348) the same underlying technology. The
+(06:46.557) difference lies in what happens after an
+(06:47.922) incident. When a bank faces an issue, it
+(06:49.580) can update its systems uniformly. If an
+(06:51.234) account is hacked, the funds can often
+(06:52.629) be tracked and frozen by following the
+(06:54.024) transaction trail. But for Bitcoin to
+(06:55.448) adopt a new signature method, developers
+(06:56.879) , miners, and exchanges worldwide would
+(06:58.311) all need to agree, and every user would
+(06:59.743) have to move their own coins to a new
+(07:01.103) address. Furthermore, although Bitcoin's
+(07:02.638) transaction history is visible on the
+(07:04.002) blockchain, once a transaction is
+(07:05.223) completed, no one can reverse it. If
+(07:06.622) coins are transferred away, they cannot
+(07:08.147) be recovered. The most problematic
+(07:09.603) aspect is that Satoshi Nakamoto is
+(07:11.037) estimated to hold about 1.1 million
+(07:12.513) Bitcoins. They haven't moved in over a
+(07:14.051) decade and are using an old format; if
+(07:15.489) the owner doesn't step forward to move
+(07:16.927) them, they can never be protected.
+(07:18.281) Therefore, I don't think Bitcoin is
+(07:19.921) insecure, but rather that it is "
+(07:21.424) relatively" secure. This statement must
+(07:23.168) now be qualified: the threat of quantum
+(07:24.726) computing truly extends beyond Bitcoin
+(07:26.244) and has made the global cybersecurity
+(07:27.724) community quite nervous. However, the
+(07:29.374) current market impact is mainly
+(07:30.888) concentrated in cryptocurrencies and
+(07:32.639) related stocks like Coinbase and
+(07:34.200) MicroStrategy, without spreading panic
+(07:36.046) across the entire stock market.
+(07:37.725) Additionally, Bitcoin's sharp decline
+(07:39.745) isn't entirely a quantum issue. U.S.
+(07:41.696) Bitcoin ETFs have seen about $ 5.2
+(07:43.113) billion in outflows over the past 13
+(07:44.611) trading days, and on Friday, a large
+(07:46.109) number of leveraged long positions were
+(07:47.729) liquidated, which is quite similar to
+(07:49.268) the margin financing issues we have
+(07:50.725) discussed before. Once the price dropped
+(07:52.432) to a certain level, selling pressure
+(07:53.910) from stop-losses and margin calls surged
+(07:55.548) simultaneously, further compounding the
+(07:57.146) decline. With the 10-year Treasury yield
+(07:59.043) still near 5%and the Fed still hiking
+(08:00.798) rates, Bitcoin pays no dividends, so its
+(08:02.691) opportunity cost is inherently high. How
+(08:04.626) will the Taiwan stock market perform on
+(08:06.346) Monday? Let's first look at the night
+(08:07.932) session of Taiwan index futures. The
+(08:09.433) night session closes at 5:00 AM Taiwan
+(08:10.779) time, which is close to the US market
+(08:12.090) close, so the night session has actually
+(08:13.506) already reflected Friday's massive
+(08:14.714) sell-off in the US. Intraday volatility
+(08:16.286) exceeded 800 points, eventually closing
+(08:17.918) up 16 points at 4,698, holding onto the
+(08:19.550) 40,000-point mark. However, note that
+(08:21.210) this level is still over 200 points
+(08:22.773) lower than Friday's spot market close.
+(08:24.524) Moreover, both electronics and
+(08:25.926) semiconductor futures closed down, so I
+(08:27.736) believe a lower opening for the Taiwan
+(08:29.501) market on Monday is unavoidable. But
+(08:31.239) another 1,000-point drop is unlikely,
+(08:33.049) because the Taiwan market already fell
+(08:34.906) over 1,000 points during the day on
+(08:36.620) Friday, and foreign investors sold a net
+(08:38.573) 41.2 billion, which essentially digested
+(08:40.526) some of the bad news in advance. A more
+(08:42.426) likely scenario is a minor dip of a few
+(08:43.995) hundred points followed by consolidation
+(08:45.565) , with 40,000 points being the next
+(08:46.977) support level to defend. As for TSMC,
+(08:48.613) although its ADR fell 4.7%, the price is
+(08:50.490) still relatively high compared to its
+(08:52.228) Taiwan stock price, so I think TSMC's
+(08:53.967) decline on Monday will be smaller than
+(08:55.752) its ADR's. What we need to be more
+(08:57.323) cautious about are groups directly
+(08:58.801) related to Nvidia and Broadcom, such as
+(09:00.490) AI servers, ASIC design services,
+(09:01.926) networking, and memory. I just mentioned
+(09:03.699) that Nvidia fell another 3.7%in
+(09:05.018) after-hours trading on Friday, a part
+(09:06.585) that the night session did not reflect.
+(09:08.294) Relatively resilient stocks may be
+(09:09.669) defensive ones like telecommunications
+(09:11.202) and finance; Chunghwa Telecom's ADR even
+(09:12.813) bucked the trend and rose on Friday.
+(09:14.328) However, if there is new bad news about
+(09:15.882) Nvidia before Monday's opening, or if
+(09:17.359) the Korean and Japanese markets continue
+(09:18.953) to plummet on Monday, and foreign
+(09:20.274) selling expands, then the 40,000-point
+(09:21.790) mark will be hard to defend and will
+(09:23.228) need to be reassessed. The highlight of
+(09:24.865) this coming week will be on Thursday. At
+(09:26.671) 3:00 AM Thursday Taiwan time, the Fed
+(09:28.266) will announce its interest rate decision
+(09:29.945) —the market expects another 25 basis
+(09:31.581) point hike—and Broadcom will release
+(09:33.218) earnings Thursday morning; this will be
+(09:34.897) the key to whether confidence in the AI
+(09:36.575) sector can stabilize. Therefore, from
+(09:38.186) Monday to Wednesday, the Taiwan stock
+(09:39.681) market is more likely to see a
+(09:40.901) wait-and-see, volatile trend. In summary
+(09:42.590) , I believe Friday's US stock slump was
+(09:44.384) mainly due to OpenAI's revenue outlook,
+(09:46.178) which dragged down the entire AI supply
+(09:47.971) chain. Nvidia's earnings delay just
+(09:49.613) added insult to injury on problems
+(09:51.148) everyone already knew about, rather than
+(09:52.947) pointing to major issues in the US
+(09:54.483) economy. As for Bitcoin, concerns over
+(09:56.127) quantum computing, combined with high
+(09:57.638) interest rates and leveraged
+(09:58.792) liquidations, have collectively cut its
+(10:00.383) value in half. There is a high chance
+(10:01.903) the Taiwan stock market will open lower
+(10:03.368) , but since it already fell on Friday, I
+(10:04.907) don't think it will drop another 1,000
+(10:06.372) points. You should still evaluate the
+(10:07.924) situation for yourselves. After the
+(10:09.390) market closes on Monday, I will provide
+(10:10.886) another update on the market trends. If
+(10:12.446) you found today's content helpful,
+(10:13.759) remember to like and subscribe. Feel
+(10:15.198) free to leave a comment if you have any
+(10:16.602) questions. I'll see you after the market
+(10:18.080) opens on Monday. Bye-bye. y
