@@ -39,13 +39,21 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](wealth1974_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
 | [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |
 | [【會員影片節選】股市震盪中迎慢牛 股債急殺後的配置策略｜ #產業投資通 EP09](wealth1974_6qBsR-e9Ufw_keyframes.md) | 2026-12-03 |
+| [「底片霸主」從半導體華麗轉身，連台積電都非它不可！](wealth1974_a3ZYPu4w9o0_keyframes.md) | 2026-12-03 |
 | [記憶體不漲價 客戶反而怕缺貨｜#聽了財知道 EP390 精彩片段](wealth1974_86P0TYzdyLM_keyframes.md) | 2026-12-02 |
+| [當借錢不再便宜 資金成本將改變投資策略｜#投資IN總經 EP105](wealth1974_YUUbnxsPUp8_keyframes.md) | 2026-12-01 |
+| [2026九合一選舉結果出爐！](wealth1974_SEYe_Cq5DO4_keyframes.md) | 2026-11-29 |
 | [富邦006208啟動一拆七 降至一張3萬元甜甜價](wealth1974_GAN2V1h_sXo_keyframes.md) | 2026-11-28 |
+| [美國加強監管晶片 台灣供應鏈更吃重｜#老謝開講 EP303 精彩片段](wealth1974_Xc3-MGdKUkE_keyframes.md) | 2026-11-28 |
+| [告別毛三到四的關鍵 在於黃仁勳撐起 AI 供應鏈｜#老謝開講 EP303 精彩片段](wealth1974_e-iT0meCaTQ_keyframes.md) | 2026-11-28 |
 | [美國嚴格管制 恐逼出中國 AI 自研生態系｜#聽了財知道 EP389 精彩片段](wealth1974_3mNC-LZbz1Y_keyframes.md) | 2026-11-27 |
 | [台泥法說 中國貢獻降至新低！歐洲才是小金雞 張安平：別再用銷售噸數定義水泥業](wealth1974_FXmd729AioE_keyframes.md) | 2026-11-27 |
 | [美中切割後 台灣供應鏈將會更有角色｜#老謝開講 EP303 #財訊](wealth1974_KT0Ggl7xs-c_keyframes.md) | 2026-11-27 |
+| [投票日還要上班？6種情境大解析](wealth1974_TdvMRpTrhLA_keyframes.md) | 2026-11-26 |
+| [台積電永遠在被追趕 客戶不可能單押一邊｜#聽了財知道 EP388 精彩片段](wealth1974_ZnUDOwIsY_I_keyframes.md) | 2026-11-26 |
 | [AI 泡沫？貨攬業者駁：我們真的在運這些貨｜#聽了財知道 EP389](wealth1974_DCVIwwwIsAU_keyframes.md) | 2026-11-25 |
 | [本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記](wealth1974_A6l4Pi4rMaM_keyframes.md) | 2026-11-24 |
 | [輝達後黃仁勳時代變數多？群聯潘健成強調：AI長期結構性需求未消失](wealth1974_NxVIj2tWC6k_keyframes.md) | 2026-11-22 |
@@ -55,10 +63,14 @@
 | [預售屋掀起解約潮 營建股的新變數｜#聽了財知道 EP387 #房地產](wealth1974_AxzAEYkk_uE_keyframes.md) | 2026-11-18 |
 | [馬丁．沃夫：東亞的穩定 關鍵在中國｜#財訊不漏接 EP068 #財訊podcast #中國經濟 #川普](wealth1974_N3mLom7pnfE_keyframes.md) | 2026-11-18 |
 | [全美掀起健康革命 瘦瘦針衝擊各行各業｜#投資IN總經 EP103 #財訊](wealth1974_HxLSGHJzVQg_keyframes.md) | 2026-11-17 |
+| [4 艘船買出大麻煩 森崴下市的背後真相｜#聽了財知道 EP386 精彩片段](wealth1974_USI2VWDZwco_keyframes.md) | 2026-11-17 |
+| [正崴財務風暴 郭台強面臨多重考驗｜#聽了財知道 EP386 #森崴能源 #郭台強](wealth1974_OSOnXmC-n1I_keyframes.md) | 2026-11-16 |
 | [沈伯洋引用道德經回應下流說法｜#老謝開講 EP301 精彩片段](wealth1974_6vkApHIhr5g_keyframes.md) | 2026-11-15 |
+| [孩子的第一桶金買什麼？0050、VOO奪台美股定期定額冠軍](wealth1974_P7wciTG1XUY_keyframes.md) | 2026-11-15 |
 | [0050 ETF vs 連結型基金怎麼選？不配息竟然輸給配息！｜#財訊不漏接 EP067 #財訊podcast #0050](wealth1974_37oALFcXPMk_keyframes.md) | 2026-11-14 |
 | [中間選民將成為台北市長當選的關鍵｜#老謝開講 EP301 精彩片段](wealth1974_44dKwiO8Ar8_keyframes.md) | 2026-11-14 |
 | [洋流是怎麼來的？ 沈伯洋是 AI 人｜#老謝開講 EP301 精彩片段](wealth1974_AoL8Ucss-XE_keyframes.md) | 2026-11-14 |
+| [洋流席捲全台灣 台北市長選戰變天？｜#老謝開講 EP301 #財訊](wealth1974_hhtF-Z5lQpo_keyframes.md) | 2026-11-13 |
 | [中國股市低迷 券商盼不到春天｜#投資IN總經 EP102 #財訊 #中國](wealth1974_7my5jfRAQ_o_keyframes.md) | 2026-11-12 |
 | [都更進度愈推愈卡關 原因出在哪？｜#聽了財知道 EP385 #都更](wealth1974_3qWLXsuoAFo_keyframes.md) | 2026-11-11 |
 | [從全聯到關渡醫院 4 個案例看懂兆元熟齡新商機｜#財訊不漏接 EP066 #財訊podcast #關渡醫院 #幸福經濟學](wealth1974_IFZo0l1cTIc_keyframes.md) | 2026-11-11 |
