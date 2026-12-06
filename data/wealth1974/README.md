@@ -41,25 +41,38 @@
 | --- | --- |
 | [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](wealth1974_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
 | [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |
+| [不到三公斤！外骨骼機器人穿上身，出國走得好輕鬆？｜#聽了財知道 EP391 精彩片段](wealth1974_hirZRnHonAM_keyframes.md) | 2026-12-04 |
 | [【會員影片節選】股市震盪中迎慢牛 股債急殺後的配置策略｜ #產業投資通 EP09](wealth1974_6qBsR-e9Ufw_keyframes.md) | 2026-12-03 |
 | [「底片霸主」從半導體華麗轉身，連台積電都非它不可！](wealth1974_a3ZYPu4w9o0_keyframes.md) | 2026-12-03 |
+| [外骨骼機器人的真正關鍵！不只是馬達有力而已？｜#聽了財知道 EP391 精彩片段](wealth1974_hrqcfphuxzY_keyframes.md) | 2026-12-03 |
+| [《財訊》首屆幸福經濟學論壇登場　兆元幸福商機點燃產業新戰局｜論壇精華](wealth1974_v-7j1NET8qg_keyframes.md) | 2026-12-03 |
 | [記憶體不漲價 客戶反而怕缺貨｜#聽了財知道 EP390 精彩片段](wealth1974_86P0TYzdyLM_keyframes.md) | 2026-12-02 |
+| [巴菲特辭世》從11歲開始接觸股市到累積1600億美元財富](wealth1974_mbFruWU0NXY_keyframes.md) | 2026-12-02 |
 | [當借錢不再便宜 資金成本將改變投資策略｜#投資IN總經 EP105](wealth1974_YUUbnxsPUp8_keyframes.md) | 2026-12-01 |
 | [2026九合一選舉結果出爐！](wealth1974_SEYe_Cq5DO4_keyframes.md) | 2026-11-29 |
+| [台股大漲又急跌 盤點近期股市的四波撞擊｜#老謝開講 EP303 精彩片段](wealth1974_tyUkdaf1ZMQ_keyframes.md) | 2026-11-29 |
 | [富邦006208啟動一拆七 降至一張3萬元甜甜價](wealth1974_GAN2V1h_sXo_keyframes.md) | 2026-11-28 |
 | [美國加強監管晶片 台灣供應鏈更吃重｜#老謝開講 EP303 精彩片段](wealth1974_Xc3-MGdKUkE_keyframes.md) | 2026-11-28 |
 | [告別毛三到四的關鍵 在於黃仁勳撐起 AI 供應鏈｜#老謝開講 EP303 精彩片段](wealth1974_e-iT0meCaTQ_keyframes.md) | 2026-11-28 |
 | [美國嚴格管制 恐逼出中國 AI 自研生態系｜#聽了財知道 EP389 精彩片段](wealth1974_3mNC-LZbz1Y_keyframes.md) | 2026-11-27 |
 | [台泥法說 中國貢獻降至新低！歐洲才是小金雞 張安平：別再用銷售噸數定義水泥業](wealth1974_FXmd729AioE_keyframes.md) | 2026-11-27 |
 | [美中切割後 台灣供應鏈將會更有角色｜#老謝開講 EP303 #財訊](wealth1974_KT0Ggl7xs-c_keyframes.md) | 2026-11-27 |
+| [通膨恐變得更難纏 促使聯準會加快升息步調？](wealth1974_lQxQhnl_DX8_keyframes.md) | 2026-11-27 |
 | [投票日還要上班？6種情境大解析](wealth1974_TdvMRpTrhLA_keyframes.md) | 2026-11-26 |
 | [台積電永遠在被追趕 客戶不可能單押一邊｜#聽了財知道 EP388 精彩片段](wealth1974_ZnUDOwIsY_I_keyframes.md) | 2026-11-26 |
+| [期中選舉恐讓 AI 減速 但美國敢停下來？｜#聽了財知道 EP389 精彩片段](wealth1974_qavmvqaBq48_keyframes.md) | 2026-11-26 |
+| [美國301調查報告出爐](wealth1974_uSkhIdC3oPw_keyframes.md) | 2026-11-26 |
 | [AI 泡沫？貨攬業者駁：我們真的在運這些貨｜#聽了財知道 EP389](wealth1974_DCVIwwwIsAU_keyframes.md) | 2026-11-25 |
+| [黃仁勳重返輝達擔任執行長](wealth1974_jo7K_Ees4wU_keyframes.md) | 2026-11-25 |
+| [Nike鎖定5運動領域 祭出3大策略](wealth1974_nnZHBPJqeWo_keyframes.md) | 2026-11-25 |
 | [本益成長比跌破一倍 愛榭克：把握難得投資契機｜#投資IN總經 EP104 #美股筆記](wealth1974_A6l4Pi4rMaM_keyframes.md) | 2026-11-24 |
 | [輝達後黃仁勳時代變數多？群聯潘健成強調：AI長期結構性需求未消失](wealth1974_NxVIj2tWC6k_keyframes.md) | 2026-11-22 |
 | [美光桃園勞資爭議難解 群聯潘健成「怕了！」不去桃園設研發據點了](wealth1974_L2-MdyfSKrk_keyframes.md) | 2026-11-21 |
+| [黃仁勳 AI 風暴全解析｜#財訊不漏接 EP069 #財訊podcast #nvidia #黃仁勳](wealth1974_jYtuhAQxYBE_keyframes.md) | 2026-11-21 |
 | [預售屋能砍到幾折？建商讓利方式一次看｜#聽了財知道 EP387 精彩片段](wealth1974_FbAho8kDxU0_keyframes.md) | 2026-11-20 |
 | [買營建股等領息？注意預售屋解約添變數！｜#聽了財知道 EP387 精彩片段](wealth1974_JeVrbsfo9J8_keyframes.md) | 2026-11-20 |
+| [都更地區增加到950公頃 鐵路地下化打造新都心｜#老謝開講 EP302 #財訊 feat. 桃園市都市發展局局長 江南志](wealth1974_nksZFmyZupU_keyframes.md) | 2026-11-20 |
+| [【會員影片節選】法人破兆賣超大逃殺 投資人目光轉向｜ #產業投資通 EP08](wealth1974_o-yHbkfVV_4_keyframes.md) | 2026-11-19 |
 | [預售屋掀起解約潮 營建股的新變數｜#聽了財知道 EP387 #房地產](wealth1974_AxzAEYkk_uE_keyframes.md) | 2026-11-18 |
 | [馬丁．沃夫：東亞的穩定 關鍵在中國｜#財訊不漏接 EP068 #財訊podcast #中國經濟 #川普](wealth1974_N3mLom7pnfE_keyframes.md) | 2026-11-18 |
 | [全美掀起健康革命 瘦瘦針衝擊各行各業｜#投資IN總經 EP103 #財訊](wealth1974_HxLSGHJzVQg_keyframes.md) | 2026-11-17 |
