@@ -1,0 +1,55 @@
+[METADATA]
+Source: ai-note-101_YZKWf0huGc4_youtube-transcript-auto
+Language: en
+---
+(00:09.360) Reed Hoffman the podcast
+(00:14.320) for instance while we think of you know
+(00:16.160) most systems as being dominated by these
+(00:17.760) highly centralized LLM models in China
+(00:20.480) they have that as we've seen they've
+(00:21.760) done a very good job doing that but
+(00:23.439) there are also advantages they have that
+(00:25.039) we don't have. I was out of Shenzhen uh
+(00:27.199) and I was seeing this thing they have
+(00:29.359) where you can get a a coffee a hot
+(00:31.199) coffee delivered by drone. Like you just
+(00:33.440) order on your phone, you sit there and
+(00:34.640) this thing comes down and delivers it
+(00:36.000) and it's hot and it's delicious.
+(00:38.000) >> Now they took a third of the city and
+(00:40.559) they wired it as like a special we're
+(00:42.160) talking these special zones like a
+(00:43.520) special drone zone. So they now have a
+(00:45.040) system where you could put a 100,000
+(00:46.800) drones in the air simultaneously in a
+(00:48.640) third of Shenzhen if you wanted to using
+(00:50.640) an AI air traffic control system. Now,
+(00:53.840) as you know, anybody's ever been in a
+(00:54.960) city knows like in New York City, if you
+(00:56.239) walk around the block, you can like get
+(00:58.000) hit by a gust of wind. So, in order to
+(01:00.879) build a coffee delivery system, it's
+(01:02.960) actually this drone system, right? They
+(01:04.720) had to instrument the city with sort of
+(01:06.880) micro weather stations about every 10 m.
+(01:10.000) So that creates an incredibly thick
+(01:12.880) information architecture and blanket a
+(01:15.040) sensor network there that gives a degree
+(01:18.159) of topological detail at the edge that
+(01:22.720) we just don't have that naturally is
+(01:24.960) going to produce a very different kind
+(01:26.320) of AI ecosystem. There were these kind
+(01:28.000) of three levers that you could use in
+(01:29.600) AI. One was compute, one was the people,
+(01:32.560) the engineers who came in and out and
+(01:34.159) the other was data. I think I'd like to
+(01:35.360) add a fourth one to that which is
+(01:36.720) deployment. Because deploying these
+(01:38.960) systems widely also has its I mean it's
+(01:41.280) just I don't think he meant it in this
+(01:42.640) context but it's Lenin's famous line
+(01:44.240) that quantity has its own quality and so
+(01:46.720) you get these things deployed everywhere
+(01:48.159) and it just changes the nature of the
+(01:49.759) game and so what you see in China is
+(01:52.000) just mass deploy
