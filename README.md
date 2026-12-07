@@ -30,6 +30,7 @@ whisper 轉錄 pipeline（`skill-mlx-api-server-whisper`），產出人工可校
 - [年代向錢看](data/themarketmemo/README.md)
 - [AI狂想曲](data/themarketmemo/README.md)
 - [財訊](data/themarketmemo/README.md)
+- [Youtube.Fetch](data/themarketmemo/README.md)
 
 ### Playlist
 
