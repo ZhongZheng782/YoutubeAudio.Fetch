@@ -1,0 +1,555 @@
+[METADATA]
+Source: themarketmemo_ANTk633bmGc_youtube-transcript-auto
+Language: en
+---
+(00:00.100) Hello everyone, welcome back to Lin
+(00:01.912) Tan's World Finance. These past few days
+(00:03.894) , the voices in the US regarding Jensen
+(00:05.737) Huang have become polarized to an
+(00:07.303) extreme degree. On one side, there are
+(00:09.194) those who speak for him, including Trump
+(00:11.153) and the US Attorney General. On the
+(00:12.919) other side are those who want him to
+(00:14.653) step down; congressmen are standing up
+(00:16.481) one after another, and shareholder
+(00:18.122) lawsuits are growing. Now, even
+(00:19.740) prediction markets are putting the
+(00:21.608) probability of Jensen Huang stepping
+(00:23.582) down at over 50%. The voices on both
+(00:25.652) sides are very loud, so in today's video
+(00:27.890) , I will discuss both sides, and at the
+(00:30.127) end, I'll share my own opinion. Let's
+(00:32.212) start with those speaking up for Jensen
+(00:33.883) Huang, and the loudest person on this
+(00:35.471) side is certainly Trump. Last Friday, US
+(00:37.369) time, the day after Jensen Huang
+(00:39.008) testified before the Senate Banking
+(00:40.797) Committee, Trump was asked by reporters
+(00:42.785) on the White House lawn whether Huang
+(00:44.674) could continue to lead.
+(00:46.376) Trump initially said this would largely
+(00:48.214) depend on the senators, and he told the
+(00:50.052) Republicans, "You do what you have to do
+(00:51.890) ."
+(00:53.026) Hearing this, many thought Trump was
+(00:54.883) letting go, but he immediately followed
+(00:56.892) up by saying he personally didn't want
+(00:58.851) to lose Babe Ruth; he wanted Babe Ruth
+(01:00.809) on his team. Babe Ruth is the most
+(01:02.600) famous player in American baseball
+(01:04.227) history. By using this metaphor, Trump
+(01:06.130) meant that Jensen Huang is the star
+(01:07.845) player in his heart and cannot be
+(01:09.465) replaced. He also stated that he hadn't
+(01:11.425) seen anything so far that would force
+(01:13.238) Jensen Huang to leave the company, and
+(01:15.098) certainly nothing criminal. Jensen Huang
+(01:17.304) made a mistake and apologized for it,
+(01:19.127) and they shouldn't keep asking him
+(01:20.806) questions. He has to go through this,
+(01:22.654) but at some point, he needs to go back
+(01:24.485) to making chips. Trump also mentioned
+(01:26.183) that Nvidia has a chip about to be
+(01:27.595) released that will be much better than
+(01:29.168) the current one, with an even better one
+(01:30.821) following it.
+(01:31.994) Then, he made a very heavy statement: if
+(01:34.138) you take him out, there won't be any
+(01:36.073) chips.
+(01:37.772) He even suggested that a company as
+(01:39.409) important as Nvidia could be finished in
+(01:41.275) a few years or even less without the
+(01:42.958) right leader.
+(01:44.485) That same day, CNN reporter Kaitlan
+(01:46.393) Collins pressed him, asking how he could
+(01:48.566) say Huang was exonerated when the
+(01:50.368) Justice Department hadn't even spoken to
+(01:52.541) him.
+(02:00.398) Trump answered her directly: "You're
+(02:02.343) very smart, but you're not a genius,
+(02:15.658) and you probably wouldn't know..."
+(02:32.499) He continued about how long they have
+(02:33.970) been working on this and that he would
+(02:35.480) hate to see what happens to the company
+(02:37.029) without him,
+(02:49.751) because he knows a lot about companies.
+(02:55.833) He spoke about the importance of the
+(02:57.288) company's work and how some people will
+(02:58.861) come around eventually.
+(03:10.468) Regarding the questioning of his
+(03:12.057) exoneration,
+(03:22.351) he
+(03:25.335) maintained
+(03:29.084) that
+(03:30.858) he
+(03:45.489) hadn't seen anything that would require
+(03:47.198) Huang to leave the company.
+(04:11.959) He reiterated that Huang made a mistake
+(04:13.912) , apologized, and that it's time for the
+(04:15.965) hearings to end so he can get back to
+(04:17.868) work.
+(04:29.286) He concluded by emphasizing that without
+(04:30.920) the right leader, such a powerful
+(04:32.276) company could be over very quickly.
+(04:47.592) >> After saying this, Trump boarded a
+(04:49.401) helicopter and headed to Arizona to
+(04:51.263) attend the groundbreaking ceremony for
+(04:53.280) TSMC's Phoenix plant. To be honest, the
+(04:55.480) scene was quite intriguing: one minute
+(04:57.595) the U.S. president is shielding Jensen
+(04:59.710) Huang, and the next stop is the TSMC
+(05:01.717) construction site. In Trump's mind,
+(05:03.876) Nvidia and American chip manufacturing
+(05:05.967) are tied together, which is why he
+(05:07.843) refuses to let go. However, Trump's
+(05:09.863) attitude hasn't remained completely
+(05:11.737) unchanged.
+(05:13.030) On the evening of the hearing, Trump
+(05:14.741) told The New York Times that he could
+(05:16.500) easily change his view of Jensen Huang,
+(05:18.350) and he also admitted he didn't watch the
+(05:20.247) entire hearing. Then, the next day, he
+(05:22.657) stood up to support Jensen Huang again.
+(05:24.869) Within 24 hours, his stance flip-flopped
+(05:26.841) , which is one of the reasons why the
+(05:28.715) outside world has been so nervous these
+(05:30.688) past few days. Truth be told, when Trump
+(05:32.741) supports you, it's a protective amulet,
+(05:34.683) but everyone knows this amulet could be
+(05:36.625) revoked at any time. Besides Trump,
+(05:38.434) another key figure is U.S. Attorney
+(05:40.204) General Blanche. On Sunday, U.S. time,
+(05:42.298) Blanche appeared on NBC's "Meet the
+(05:44.274) Press." The host's first question was: "
+(05:46.256) Having watched the hearing, do you
+(05:47.894) believe Jensen Huang broke any laws?"
+(05:49.726) Blanche replied, "No.""Based on the
+(05:51.734) hearing alone, no." He made it very
+(05:53.561) clear what the Department of Justice is
+(05:55.229) investigating. The DOJ does have several
+(05:57.088) investigations underway, but the targets
+(05:58.943) of these investigations are not Nvidia.
+(06:00.807) Nvidia sells its products to other
+(06:02.500) companies. If those companies want to
+(06:04.411) ship servers to China, they must lie to
+(06:06.378) Nvidia. So, there are false documents
+(06:08.357) and even completely fabricated
+(06:09.924) photographs used to trick Nvidia into
+(06:11.846) believing they are complying with U.S.
+(06:13.819) laws. Blanche’s point is that Nvidia is
+(06:15.810) more like the party being deceived in
+(06:17.539) these cases. The DOJ wants to ensure
+(06:19.308) Nvidia’s compliance program is solid,
+(06:21.179) rather than treating Nvidia as the
+(06:22.816) perpetrator. He said he has stated it
+(06:24.578) many times, and he would say it again
+(06:26.250) today: the DOJ has no evidence that
+(06:27.835) Nvidia has violated criminal law, and he
+(06:29.639) considers Nvidia a good corporate
+(06:31.135) citizen. The host then directly asked, "
+(06:32.909) Do you have any evidence that Jensen
+(06:34.486) Huang poses a national security risk?"
+(06:36.206) Blanche’s answer was only two words: "
+(06:38.102) No evidence." He added that if the
+(06:39.670) Department of Justice had evidence, it
+(06:41.252) would certainly move forward and not
+(06:42.753) just let it sit.
+(06:52.815) "Broke any law?
+(06:54.170) Not based on the hearing, and remember,
+(06:56.052) I've said this a lot over the couple of
+(06:57.935) weeks.
+(06:59.687) The Department of Justice investigates
+(07:01.731) and has multiple investigations going on
+(07:03.829) —not into Nvidia, because remember,
+(07:05.821) Nvidia sells its products to other
+(07:07.656) companies, and those companies have
+(07:09.544) obligations not to violate our laws,
+(07:11.484) including, for example, selling these
+(07:13.476) servers to China.
+(07:15.872) And what we investigate is, how are
+(07:17.521) these companies getting these servers to
+(07:19.401) China?
+(07:21.453) And to do that, they have to lie to
+(07:23.212) Nvidia, so there's false paperwork, and
+(07:25.166) you've seen there's photographs they
+(07:26.975) create that are completely fictitious,
+(07:28.880) claiming to Nvidia, 'We're complying
+(07:30.689) with US laws as you're telling us we
+(07:32.497) have to.'
+(07:35.244) And so, Nvidia is a key part of these
+(07:37.039) cases and these investigations because
+(07:38.881) they have to have a robust compliance
+(07:40.677) program in place to do everything they
+(07:42.519) can to stop it from happening.
+(07:45.480) And so we're going to continue to
+(07:46.996) investigate these cases.
+(07:49.903) We're going to continue to make sure
+(07:51.455) Nvidia is doing the right thing with
+(07:53.007) respect to their compliance program and
+(07:54.685) that they're not violating the laws
+(07:56.195) themselves.
+(07:58.579) I've said it repeatedly and I'll say it
+(08:00.256) again this morning.
+(08:02.290) We don't have evidence that Nvidia is
+(08:04.079) violating our criminal laws, and we do
+(08:05.915) view them as a good corporate citizen.
+(08:08.289) And what I mean by that is we expect our
+(08:10.923) US companies..."
+(08:18.831) Nvidia.
+(08:27.807) "You know, I'm trying to be as
+(08:29.239) forthcoming as possible within the
+(08:30.856) rubric of ongoing investigations, and so
+(08:32.750) I'm not going to talk about everything
+(08:34.552) we know about our investigations.
+(08:36.711) But if we had—if I had evidence, if the
+(08:39.271) Department of Justice had evidence..."
+(08:49.311) Now, speaking of the woman who had an
+(08:51.075) affair with Jensen Huang, the host asked
+(08:52.978) whether the U.S. government considers
+(08:54.743) her a Chinese intelligence operative.
+(08:56.561) Blanch said that to his knowledge, there
+(08:58.484) isn't; his understanding of the man
+(09:00.173) comes from newspapers, and government
+(09:01.956) officials cannot act based on a news
+(09:03.692) report. The host asked again, didn't
+(09:05.460) Secretary of State Rubio circulate a
+(09:07.169) memo within the government earlier this
+(09:09.017) year stating that he is a Chinese
+(09:10.587) intelligence agent? Blanch said he
+(09:12.280) wouldn't even confirm whether that memo
+(09:14.188) exists, as the government cannot govern
+(09:16.096) based on leaks.
+(09:18.288) I think this interview is the most
+(09:19.969) significant statement for Jensen Huang
+(09:21.842) so far, because this isn't Trump saying
+(09:23.764) who he likes, but the U.S. Attorney
+(09:25.493) General answering on national television
+(09:27.463) whether there is evidence.
+(09:30.456) Moreover, Blanch mentioned a detail that
+(09:32.547) I think is worth remembering: he said
+(09:34.486) Nvidia actually wants to install
+(09:36.169) trackers in every server so the
+(09:37.802) government knows exactly where each one
+(09:39.842) ends up, but current regulations don't
+(09:41.832) allow it; this shows Nvidia itself wants
+(09:43.924) to track the flow, but it's stuck on
+(09:45.811) regulations. This distinction is
+(09:47.674) important because a company wanting to
+(09:49.419) break the law versus a company being
+(09:51.074) deceived by a client are two completely
+(09:52.864) different things, which would lead to
+(09:54.564) very different assessments of Nvidia and
+(09:56.398) Jensen Huang. However, Blanch didn't
+(09:58.651) guarantee everything. He made it clear
+(10:01.003) that the investigation is ongoing, there
+(10:02.905) is a trial in May next year involving
+(10:04.667) one of the third-party companies, and 17
+(10:06.569) people have been indicted for such
+(10:08.192) smuggling activities over the past year
+(10:10.047) and a half. The host asked, "Will the
+(10:11.825) Department of Justice interview Jensen
+(10:13.575) Huang?" Blanch didn't answer directly,
+(10:15.448) only saying that whether to speak with a
+(10:17.376) certain person is up to the prosecutor,
+(10:19.257) and he won't tie the prosecutor's hands
+(10:21.091) . He also didn't rule out the woman or
+(10:22.916) the intelligence agent, only saying he
+(10:24.684) didn't confirm anything. The host asked
+(10:26.601) again, "Secretary of Energy Wright said
+(10:28.546) this whole thing might be a national
+(10:30.345) security failure, do you agree?"
+(10:32.420) Blanch said if all the allegations are
+(10:34.429) true, he would strongly agree, but he
+(10:36.388) doesn't accept them as facts; we have to
+(10:38.501) wait for the investigation to conclude,
+(10:40.562) so Blanch's words essentially mean that
+(10:42.623) as of today, there is no evidence, but
+(10:44.633) the door is not closed.
+(10:47.223) Next, on the other side, voices calling
+(10:49.291) for Jensen Huang to step down have
+(10:51.102) almost never stopped this past month.
+(10:53.757) Starting in November, Republican Senator
+(10:55.947) Cramer, outgoing Republican Congressman
+(10:58.085) Bacon, and Democratic congressmen have
+(11:00.169) all publicly called for Jensen Huang to
+(11:02.306) resign. After last week's hearing,
+(11:04.562) another key person joined: Democratic
+(11:06.545) Congressman Krishnamoorthi from Illinois
+(11:08.633) .
+(11:09.974) He is the ranking Democrat on the House
+(11:11.805) Select Committee on the CCP and also
+(11:13.499) serves on the Intelligence Committee.
+(11:16.005) On the show, he said Jensen Huang should
+(11:18.216) resign immediately, and if he refuses,
+(11:20.319) the board should fire him. "Well, I
+(11:22.501) think it was a couple things. One, uh,
+(11:24.838) his repeated kind of feigning of not
+(11:26.763) having knowledge, uh, with regard to
+(11:28.689) different subject matter.
+(11:30.738) You know, remember he said that he had
+(11:32.670) no knowledge of the Ministry of State
+(11:34.553) Security, uh, or even their interest in
+(11:36.535) his chips.
+(11:37.635) He had no knowledge of espionage in
+(11:39.582) Taiwan, uh, where he builds most of his
+(11:41.747) chips. Um, he's either a blithering
+(11:43.933) idiot or he's not being candid with
+(11:45.903) regard to his knowledge, and he might be
+(11:48.147) committing perjury."
+(11:54.651) His criticism centers on the
+(11:56.026) inconsistencies in Jensen Huang’s
+(11:57.734) statements regarding the chip flow,
+(11:59.443) which contrasts with Blanch’s angle.
+(12:01.814) Blanch is asking whether a crime was
+(12:03.689) committed, while the congressman is
+(12:05.513) asking whether you, as CEO, have managed
+(12:07.591) the company properly.
+(12:09.212) The former requires evidence, while for
+(12:11.179) the latter, a breakdown of trust is
+(12:12.950) enough.
+(12:14.009) For a CEO, that second question is
+(12:15.864) sometimes harder to overcome than the
+(12:17.879) first. In the same broadcast, another
+(12:19.967) bombshell dropped: CBS reported that
+(12:21.825) Secretary of Commerce Lutnick and his
+(12:23.734) deputies were accused of obstructing the
+(12:25.793) investigation into chip flows. Insiders
+(12:27.833) claim the case died within the
+(12:29.326) Department of Commerce, forcing
+(12:30.867) investigators to turn it over to the FBI
+(12:32.793) . Blanch was also asked about this
+(12:34.432) during her exclusive interview. Senator
+(12:36.283) Bennet said that he, along with the
+(12:37.864) Department of Defense and the State
+(12:39.445) Department, had urged the Department of
+(12:41.202) Commerce to blacklist the Singaporean
+(12:42.871) company MASB linked to that woman, but
+(12:44.584) it was delayed for four months. The host
+(12:46.454) asked if the Department of Justice is
+(12:48.177) investigating why Lutnick delayed it. He
+(12:50.112) said no; internal government discussions
+(12:52.247) taking weeks or months is normal
+(12:53.965) procedure, not a crime. But Congress
+(12:55.799) won’t see it that way. Some lawmakers
+(12:57.583) are already calling for Lutnick to step
+(12:59.429) down. Over the weekend, reports surfaced
+(13:01.703) that tech figures supporting Jensen
+(13:03.456) Huang are considering letting Lutnick
+(13:05.305) take the fall to divert congressional
+(13:07.155) fire away from Huang. Democratic
+(13:08.911) lawmakers also stated that there are
+(13:10.561) more hearings to come. Pay attention to
+(13:12.417) the timeline: on Thursday, December 10th
+(13:14.288) (US time), Jensen Huang will attend a
+(13:16.022) closed-door classified hearing with the
+(13:17.848) House Intelligence Committee, which is
+(13:19.627) the night of the 10th through early
+(13:21.270) morning of the 11th in Taiwan time.
+(13:22.968) Looking further ahead, in January, the
+(13:24.501) Democratic Party will control both
+(13:25.877) chambers of Congress, along with the
+(13:27.331) power to subpoena, hold hearings, and
+(13:28.825) demand documents. With that power in
+(13:30.358) Democratic hands, the pressure on Jensen
+(13:32.007) Huang from Congress will only increase,
+(13:33.616) not decrease, and the pressure from
+(13:35.064) shareholders is growing as well. On
+(13:36.588) November 9th, the first securities
+(13:38.177) class-action lawsuit was filed in a San
+(13:39.994) Jose federal court, accusing Nvidia and
+(13:41.810) Jensen Huang of concealing his
+(13:43.218) relationship with that woman and
+(13:44.717) misleading investors. The lawsuit also
+(13:46.555) cites Huang’s October 30th Bloomberg
+(13:48.353) interview, where he described their
+(13:50.014) interactions as normal and not unusual.
+(13:51.913) So far, Nvidia is already facing a
+(13:53.645) securities class action, shareholder
+(13:55.477) derivative lawsuits against the board, a
+(13:57.506) civil investigation by the SEC, and
+(13:59.288) scrutiny from several state attorneys
+(14:01.169) general, such as Missouri, which is
+(14:02.951) investigating whether state pension
+(14:04.733) funds suffered losses as a result. These
+(14:06.802) companies could drag this out for years
+(14:08.656) , and settlement costs and fines might
+(14:10.510) eventually become a burden for Nvidia.
+(14:12.598) Then there is what I think needs the
+(14:14.440) most attention these days: last Friday,
+(14:16.432) US time, Nvidia notified the US SEC that
+(14:18.473) it would delay filing its quarterly
+(14:20.266) report. The document mentions that the
+(14:22.038) board's investigation is still ongoing,
+(14:23.747) and its scope has expanded to include
+(14:25.369) Jensen Huang's relationships with
+(14:26.821) employees and potential violations of
+(14:28.444) export controls. Nvidia also admitted
+(14:30.155) that there are material weaknesses in
+(14:31.833) its internal control over financial
+(14:33.422) reporting, linked to undisclosed
+(14:34.879) relationships involving senior
+(14:36.248) executives, stating that even past audit
+(14:38.058) opinions should no longer be relied upon
+(14:39.824) . The document also mentions that Nvidia
+(14:41.979) is re-evaluating some of its controlled
+(14:43.890) products shipped from Taiwan. Following
+(14:46.087) this disclosure, Nvidia's stock fell
+(14:48.717) 7.81%last Friday to close at $ 138.81.
+(14:51.519) The gains seen last month when Jensen
+(14:53.361) Huang returned are now almost entirely
+(14:55.252) wiped out. Think about it: on Sunday,
+(14:57.108) the Attorney General said on TV that
+(14:58.850) there is no evidence that Jensen Huang
+(15:00.686) committed a crime and no evidence that
+(15:02.522) he is a national security risk. In
+(15:04.227) theory, this is a big positive for him,
+(15:06.160) but the market's concerns have not
+(15:07.852) disappeared. However, I believe what the
+(15:09.787) market fears now is not whether Jensen
+(15:11.534) Huang will be arrested, but rather what
+(15:13.326) kind of shape the company is in under
+(15:15.028) the current management. The Attorney
+(15:16.771) General can say Jensen Huang didn't
+(15:18.467) commit a crime, but he cannot vouch for
+(15:20.351) Nvidia's financial reports, nor can he
+(15:22.188) tell you what the board's investigation
+(15:24.072) will ultimately uncover. Until the
+(15:26.009) report is submitted, this is a question
+(15:28.019) without an answer, and what the market
+(15:29.979) hates most is not bad news, but a lack
+(15:31.939) of answers.
+(15:33.162) Next is the probability of Jensen Huang
+(15:35.200) stepping down. On the prediction market
+(15:37.727) Polymarket, the odds of him leaving
+(15:39.918) Nvidia before the end of 2027 reached 53
+(15:42.352) %as of December 5th, US time; before the
+(15:44.847) hearing, this number was only around 30
+(15:47.220) %. Then there is another prediction
+(15:49.092) market, Kalshi; when Nvidia first
+(15:50.793) started its internal investigation in
+(15:52.694) early November, the odds of him leaving
+(15:54.695) before 2027 were only 17%. After the
+(15:56.646) hearing, the odds of him stepping down
+(15:58.793) by March of next year jumped from 20%to
+(16:00.994) 33%. To be clear, prediction markets are
+(16:03.091) not polls or analyses; they are just a
+(16:05.015) group of people betting money. It cannot
+(16:07.088) tell you whether Jensen Huang will step
+(16:09.064) down, but it honestly reflects one thing
+(16:11.040) : confidence in Jensen Huang dropped
+(16:12.867) significantly after a single hearing. So
+(16:14.887) , moving on, I believe that in the short
+(16:16.779) term, Jensen Huang is likely to remain
+(16:18.579) in his position. The three parties that
+(16:20.328) currently hold the power to decide his
+(16:21.872) fate are all still on his side: Trump
+(16:23.376) has publicly backed him, the Attorney
+(16:24.880) General has publicly stated there is no
+(16:26.463) evidence, and Nvidia’s board brought him
+(16:28.165) back just last month; replacing him now
+(16:29.749) would be a self-inflicted blow to the
+(16:31.253) board’s credibility. Furthermore, after
+(16:33.103) returning home, Jensen Huang told
+(16:34.676) employees that the company does not need
+(16:36.574) a traditional succession plan. This
+(16:38.279) implies that Nvidia currently lacks a
+(16:39.920) candidate who could take over
+(16:41.217) immediately while keeping the ship
+(16:42.729) steady. However, I wouldn’t go so far as
+(16:44.634) to say he is out of the woods. I think
+(16:46.333) what might turn the situation around
+(16:47.776) isn't how harshly members of Congress
+(16:49.258) criticize him—as that noise has died
+(16:50.779) down quite a bit over the last month—
+(16:52.300) but rather the real key will be Nvidia’s
+(16:53.977) quarterly report. According to
+(16:55.334) regulations, Nvidia must submit its
+(16:56.981) quarterly report by Wednesday, December
+(16:58.811) 9th, US time, at the latest. If the
+(17:00.492) report is submitted on time and its
+(17:02.033) contents align with the testimony Jensen
+(17:03.787) Huang gave in Congress, then the
+(17:05.199) re-evaluation of the Taiwan project will
+(17:06.954) be merely procedural. In that case, I
+(17:08.657) believe the calls for his resignation
+(17:10.332) will gradually recede back to the level
+(17:12.094) of political rhetoric. The next factor
+(17:13.855) will be what members of Congress have to
+(17:15.629) say publicly following the closed-door
+(17:17.314) hearing on December 10th. Conversely, if
+(17:19.189) the quarterly report is delayed or if
+(17:20.948) the contents contradict Jensen Huang’s
+(17:22.845) testimony, it will no longer be just
+(17:24.557) about political pressure; it will
+(17:26.130) directly become the most damning
+(17:27.657) evidence in shareholder lawsuits. At
+(17:29.409) that point, it will be very difficult
+(17:31.003) for the board to protect him, and
+(17:32.430) Trump’s remark about being "very capable
+(17:34.233) of changing his mind" could very well
+(17:35.827) turn into reality. This is where I feel
+(17:37.506) I need to provide the strongest warning
+(17:39.035) : Nvidia itself admitted in filings that
+(17:40.642) it had significant deficiencies in
+(17:42.014) internal controls. This statement is
+(17:43.512) incredibly useful for the lawyers
+(17:44.819) representing the shareholders suing
+(17:46.203) Nvidia. What shareholder lawsuits need
+(17:47.702) to prove is whether the company misled
+(17:49.122) investors, and by the company admitting
+(17:50.579) that its management failed to exercise
+(17:52.000) proper oversight, it’s essentially
+(17:53.347) handing the plaintiffs a missing piece
+(17:54.768) of their puzzle. Therefore, I view the
+(17:56.431) quarterly report this Wednesday and the
+(17:58.213) closed-door hearing on Thursday, US time
+(17:59.995) , as the first major turning point in
+(18:01.687) the Jensen Huang saga. Although the
+(18:03.374) voices of Trump and the Attorney General
+(18:05.288) are positives for Jensen Huang, if,
+(18:06.968) following the hearing, more US lawmakers
+(18:08.882) tell the media that they believe Huang
+(18:10.702) is unfit and should step down—and if
+(18:12.523) those voices grow stronger—it adds to
+(18:14.390) the fact that the market has pushed the
+(18:16.257) probability of his departure next year
+(18:18.077) up to about 50 percent. With some
+(18:19.686) offering staunch support while others
+(18:21.343) demand his exit, this tug-of-war
+(18:22.781) atmosphere is likely to make the
+(18:24.219) volatility of the entire AI market even
+(18:25.963) more intense. The performance of the AI
+(18:27.801) supply chain stocks in the Taiwan market
+(18:29.648) today has actually already reflected
+(18:31.316) this; we will release another video
+(18:32.938) later to provide a detailed post-market
+(18:34.740) analysis for everyone. Finally, I want
+(18:36.672) to share some personal feelings. I have
+(18:38.924) always hoped that Jensen Huang would
+(18:40.784) continue to lead NVIDIA, as he has built
+(18:42.846) it from the ground up since 1993, and I
+(18:44.856) don't believe replacing him would make
+(18:46.817) this company better. But looking at the
+(18:48.805) past month or so, I also feel that
+(18:50.431) Jensen Huang really needs to properly
+(18:52.196) face this situation. He understands
+(18:53.832) chips very well, but he is clearly not
+(18:55.408) as familiar with handling political
+(18:56.864) venues. At last week's hearing, even the
+(18:58.504) Republican lawmakers who originally
+(18:59.875) supported him were dissatisfied. I hope
+(19:01.449) he clearly accounts for what needs to be
+(19:02.942) explained and submits the required
+(19:04.217) reports, so NVIDIA can quickly return to
+(19:05.710) its core AI business, as both NVIDIA
+(19:07.057) shareholders and the entire AI supply
+(19:08.441) chain are waiting for this matter to be
+(19:09.898) resolved. That is all for the latest
+(19:11.460) updates on Jensen Huang today. If you
+(19:13.129) enjoyed today's content, remember to
+(19:14.765) like and subscribe. You are also welcome
+(19:16.505) to leave a comment telling me whether
+(19:17.953) you think Jensen Huang will still be at
+(19:19.477) NVIDIA next year. I am Xiao Ling, and
+(19:21.084) I'll see you in the next video. Bye-bye
+(19:22.958) .
