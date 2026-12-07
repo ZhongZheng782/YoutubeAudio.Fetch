@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:15.920
+Len Adam RS
+
+00:00:15.920 --> 00:00:18.720
+I want to make clear I never believed
+
+00:00:18.720 --> 00:00:21.439
+it. All right, but that should be
+
+00:00:21.439 --> 00:00:23.600
+balanced against I never believed
+
+00:00:23.600 --> 00:00:26.240
+anybody would drop a proof of remon
+
+00:00:26.240 --> 00:00:30.400
+hypothesis either in in my lifetime. So
+
+00:00:30.400 --> 00:00:36.399
+uh but I still am leaning very
+
+00:00:36.399 --> 00:00:40.160
+uh solidly towards no I don't think RSA
+
+00:00:40.160 --> 00:00:44.239
+has been broken but could it be
+
+00:00:44.239 --> 00:00:47.440
+you know greater minds than I namely
+
+00:00:47.440 --> 00:00:52.320
+those Claude and Chad GPT might find a
+
+00:00:52.320 --> 00:00:56.960
+way the most direct way is that you
+
+00:00:56.960 --> 00:00:59.199
+produce what's called a polomial real
+
+00:00:59.199 --> 00:01:02.719
+time for integer factorization.
+
+00:01:02.719 --> 00:01:06.159
+Uh remember in school you were might
+
+00:01:06.159 --> 00:01:07.920
+have been presented with a number like
+
+00:01:07.920 --> 00:01:10.560
+15 and it was your job to factor it into
+
+00:01:10.560 --> 00:01:14.320
+3* 5.
+
+00:01:14.320 --> 00:01:16.560
+It turns out that when the number I
+
+00:01:16.560 --> 00:01:21.200
+present you is say 2,000 digits, really
+
+00:01:21.200 --> 00:01:25.040
+huge number, that's very hard to break
+
+00:01:25.040 --> 00:01:28.159
+it into its prime components.
+
+00:01:28.159 --> 00:01:33.600
+And RSA rests largely on the fact that
+
+00:01:33.600 --> 00:01:38.079
+we think there's no fast way to factor
+
+00:01:38.079 --> 00:01:40.880
+in general, no fast algorithm,
+
+00:01:40.880 --> 00:01:43.759
+>> but that's not proven. That's a
+
+00:01:43.759 --> 00:01:45.280
+hypothesis.
+
+00:01:45.280 --> 00:01:47.439
+>> Yes, it's been a hypothesis for a long
+
+00:01:47.439 --> 00:01:50.000
+time. It's definitely not proven. That
+
+00:01:50.000 --> 00:01:52.720
+could be what drops. If that drops an
+
+00:01:52.720 --> 00:01:54.880
+actual what's called polomial time
+
+00:01:54.880 --> 00:01:57.680
+algorithm for factoring,
+
+00:01:57.680 --> 00:02:01.680
+then RSA is likely dead.
