@@ -9,12 +9,88 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/1UzWX0RN4dM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBOKFMwDw==&amp;rs=AOn4CLB8-GM3r8ryx7BzAECJe0CD_DlG_A"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg"/>
     <image>
-      <url>https://i.ytimg.com/vi/1UzWX0RN4dM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBOKFMwDw==&amp;rs=AOn4CLB8-GM3r8ryx7BzAECJe0CD_DlG_A</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_edHMap1RFmw</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=edHMap1RFmw</link>
+      <description>&lt;p&gt;原素材（Plain English with Derek Thompson，76 分 33 秒）：https://www.youtube.com/watch?v=DEIxc0-tDuc&lt;br/&gt;&lt;br/&gt;銀行領不出錢、飛機停飛，先別急著認定是駭客攻擊。&lt;br/&gt;本片節錄 2026 年 11 月 19 日上架的 Podcast《Plain English》，Derek Thompson 訪問前《紐約時報》資安記者 Nicole Perlroth。&lt;br/&gt;她說，一週接連當機多半是各家趕修 AI 找到的漏洞，更新沒測好就上線；同時，真正的 AI 攻擊也在增加。&lt;br/&gt;她談到對陣痛期的悲觀預測，並建議一般人印出銀行交易明細與重要文件、備份，把最珍貴的資料多加幾道防護。&lt;br/&gt;航管、銀行與美國國家安全局當機是趕修補造成，屬於她的判斷，官方並未作出相同歸因；她也承認 2013 年曾有當機群聚，部分關注來自大家對 AI 特別敏感。&lt;br/&gt;節目後半主持人引述《紐約時報》報導：依官員說法，航管那次當機與阿肯色州一次路由器升級出錯有關。&lt;br/&gt;利益揭露：Perlroth 現為投資資安新創的 Ballistic Ventures 創投合夥人。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 前紐時資安記者的判斷&lt;br/&gt;00:44 一週什麼都在壞&lt;br/&gt;02:33 AI 挖漏洞，企業趕著修&lt;br/&gt;05:51 真實攻擊也在增加&lt;br/&gt;08:48 也可能是大家更注意當機&lt;br/&gt;10:43 這段陣痛期會持續多久&lt;br/&gt;12:27 一般人先保護最重要的資料&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg" alt="【AI 101】前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Plain English with Derek Thompson，76 分 33 秒）：https://www.youtube.com/watch?v=DEIxc0-tDuc&lt;br/&gt;&lt;br/&gt;銀行領不出錢、飛機停飛，先別急著認定是駭客攻擊。&lt;br/&gt;本片節錄 2026 年 11 月 19 日上架的 Podcast《Plain English》，Derek Thompson 訪問前《紐約時報》資安記者 Nicole Perlroth。&lt;br/&gt;她說，一週接連當機多半是各家趕修 AI 找到的漏洞，更新沒測好就上線；同時，真正的 AI 攻擊也在增加。&lt;br/&gt;她談到對陣痛期的悲觀預測，並建議一般人印出銀行交易明細與重要文件、備份，把最珍貴的資料多加幾道防護。&lt;br/&gt;航管、銀行與美國國家安全局當機是趕修補造成，屬於她的判斷，官方並未作出相同歸因；她也承認 2013 年曾有當機群聚，部分關注來自大家對 AI 特別敏感。&lt;br/&gt;節目後半主持人引述《紐約時報》報導：依官員說法，航管那次當機與阿肯色州一次路由器升級出錯有關。&lt;br/&gt;利益揭露：Perlroth 現為投資資安新創的 Ballistic Ventures 創投合夥人。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 前紐時資安記者的判斷&lt;br/&gt;00:44 一週什麼都在壞&lt;br/&gt;02:33 AI 挖漏洞，企業趕著修&lt;br/&gt;05:51 真實攻擊也在增加&lt;br/&gt;08:48 也可能是大家更注意當機&lt;br/&gt;10:43 這段陣痛期會持續多久&lt;br/&gt;12:27 一般人先保護最重要的資料&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg" alt="【AI 101】前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_edHMap1RFmw.m4a" type="audio/mp4" length="29609733"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Plain English with Derek Thompson，76 分 33 秒）：https://www.youtube.com/watch?v=DEIxc0-tDuc
+
+銀行領不出錢、飛機停飛，先別急著認定是駭客攻擊。
+本片節錄 2026 年 11 月 19 日上架的 Podcast《Plain English》，Derek Thompson 訪問前《紐約時報》資安記者 Nicole Perlroth。
+她說，一週接連當機多半是各家趕修 AI 找到的漏洞，更新沒測好就上線；同時，真正的 AI 攻擊也在增加。
+她談到對陣痛期的悲觀預測，並建議一般人印出銀行交易明細與重要文件、備份，把最珍貴的資料多加幾道防護。
+航管、銀行與美國國家安全局當機是趕修補造成，屬於她的判斷，官方並未作出相同歸因；她也承認 2013 年曾有當機群聚，部分關注來自大家對 AI 特別敏感。
+節目後半主持人引述《紐約時報》報導：依官員說法，航管那次當機與阿肯色州一次路由器升級出錯有關。
+利益揭露：Perlroth 現為投資資安新創的 Ballistic Ventures 創投合夥人。
+
+章節
+00:00 前紐時資安記者的判斷
+00:44 一週什麼都在壞
+02:33 AI 挖漏洞，企業趕著修
+05:51 真實攻擊也在增加
+08:48 也可能是大家更注意當機
+10:43 這段陣痛期會持續多久
+12:27 一般人先保護最重要的資料</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:14:55</itunes:duration>
+      <itunes:keywords>AI, AI 大人說, Derek Thompson, Nicole Perlroth, Plain English, 人工智慧, 系統當機, 資安, 軟體漏洞</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_edHMap1RFmw_keyframes/ai-note-101_edHMap1RFmw_000019.jpg"/>
+      <media:community><media:statistics views="98"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_edHMap1RFmw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】</title>
+      <guid isPermaLink="false">yutinghaofinance_QKbaAihYQMQ</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=QKbaAihYQMQ</link>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_QKbaAihYQMQ.m4a" type="audio/mp4" length="68697888"/>
+      <itunes:author>游庭皓的財經皓角</itunes:author>
+      <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
+參加財經皓角總經訂閱：
+財經皓角會員 https://yutinghao.finance 
+
+我的粉絲專頁 https://reurl.cc/n563rd
+網站參加會員手冊 https://reurl.cc/rvvqAr
+如有疑問，歡迎來信 jackieyutw@gmail.com
+""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)
+
+00:00 市場總覽
+04:40 情緒放大
+07:00 比特幣衝擊
+11:00 美股位階
+14:00 超額流動性
+17:00 美股台股追蹤
+20:30 青樓韻語
+23:10 輝達風暴
+28:20 多重博弈
+31:10 總結
+
+《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。
+
+免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:33:07</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg"/>
+      <media:community><media:statistics views="116088"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_QKbaAihYQMQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】前紐時資安記者 Perlroth 認為，美國航管、銀行這波大當機不是被駭，是怕 AI 攻擊趕裝更新自己弄壞的 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_1UzWX0RN4dM</guid>
@@ -20077,15 +20153,15 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">x_pho-zg-akBM</guid>
       <pubDate>Fri, 07 Aug 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=pho-zg-akBM</link>
-      <description>&lt;p&gt;【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pho-zg-akBM/maxresdefault.jpg" alt="【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pho-zg-akBM/maxresdefault.jpg" alt="【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_pho-zg-akBM_keyframes/x_pho-zg-akBM_000000.jpg" alt="【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_pho-zg-akBM_keyframes/x_pho-zg-akBM_000000.jpg" alt="【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/x_pho-zg-akBM.m4a" type="audio/mp4" length="5540765"/>
       <itunes:author>X的財經筆記</itunes:author>
       <itunes:summary>【X的財經筆記】巴菲特2026年最后警告 市场变赌场早晚崩盘！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:53</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/pho-zg-akBM/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/pho-zg-akBM/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_pho-zg-akBM_keyframes/x_pho-zg-akBM_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_pho-zg-akBM_keyframes/x_pho-zg-akBM_000000.jpg"/>
       <media:community><media:statistics views="1199"/></media:community>
       <media:category>People &amp; Blogs</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/x/transcripts/x_pho-zg-akBM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -20267,15 +20343,15 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">x_kikDKmKOOX4</guid>
       <pubDate>Sun, 02 Aug 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=kikDKmKOOX4</link>
-      <description>&lt;p&gt;【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/kikDKmKOOX4/maxresdefault.jpg" alt="【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/kikDKmKOOX4/maxresdefault.jpg" alt="【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_kikDKmKOOX4_keyframes/x_kikDKmKOOX4_000000.jpg" alt="【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_kikDKmKOOX4_keyframes/x_kikDKmKOOX4_000000.jpg" alt="【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/x_kikDKmKOOX4.m4a" type="audio/mp4" length="7451370"/>
       <itunes:author>X的財經筆記</itunes:author>
       <itunes:summary>【X的財經筆記】巴菲特股东会：谈抄底时机！ #charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:44</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/kikDKmKOOX4/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/kikDKmKOOX4/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_kikDKmKOOX4_keyframes/x_kikDKmKOOX4_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/x/x_kikDKmKOOX4_keyframes/x_kikDKmKOOX4_000000.jpg"/>
       <media:community><media:statistics views="1034"/></media:community>
       <media:category>People &amp; Blogs</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/x/transcripts/x_kikDKmKOOX4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>

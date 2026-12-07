@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】](ai-note-101_edHMap1RFmw_keyframes.md) | 2026-12-07 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】](ai-note-101_1qRX0YxfrmA_keyframes.md) | 2026-12-06 |
 | [PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】](ai-note-101_98t2vVOaWmM_keyframes.md) | 2026-12-06 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts](ai-note-101_K8U_zdMi_0U_keyframes.md) | 2026-12-06 |
