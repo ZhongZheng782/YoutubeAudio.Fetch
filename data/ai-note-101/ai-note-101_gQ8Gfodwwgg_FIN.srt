@@ -1,0 +1,50 @@
+[METADATA]
+Source: ai-note-101_gQ8Gfodwwgg_exp11
+Language: zh
+---
+(00:00.000) Alex Stamos當過臉書資安長,現在在AI寫程式公司Cognition管資安,正帶著AI幫客戶修掉上千個漏洞。
+(00:07.880) 2026年11月,他在The Verge總編的節目上談AI一直挖出新漏洞這件事。
+(00:30.850) 新的超人蚊帶,比較超人更厲害
+(00:34.580) 不過,我們似乎比較接近
+(00:36.440) Linux Kernel獲得了Mithos的修復
+(00:39.280) 然後Mithos Preview
+(00:40.860) 然後我們有Mithos 5.1
+(00:42.260) 還有另一個帶
+(00:43.200) 然後我們獲得AsterCyber
+(00:45.020) 然後我們獲得了1000多個Linux Kernel的修復
+(00:47.920) 它們還沒有慢下來
+(00:51.350) 我不認為我們只是要
+(00:52.950) 通過Linux Kernel的C-code測試
+(00:55.850) 坦白說,只有兩個公司
+(00:57.450) 在世界上可能能做到的
+(00:59.070) 可能是Google或Amazon
+(00:59.970) 可能是Google或Amazon
+(01:02.090) or rebooting the Google book
+(01:04.330) or the Chromebook again
+(01:05.190) Google would take all of those
+(01:07.030) incredibly brilliant engineers
+(01:09.050) and they just tell them
+(01:10.510) take the Linux kernel
+(01:11.690) and rewrite this in Rust
+(01:16.650) and it would be an incredible
+(01:17.770) advertisement for Gemini
+(01:20.530) for Carbon or whatever
+(01:22.090) would be like
+(01:23.230) 把所有的駕駛器都拿走
+(01:25.230) and then just release it
+(01:26.590) and call it whatever you want
+(01:27.490) the GLinux kernel
+(01:28.970) 就像他們在OpenSSL上做過,對嗎?
+(01:31.390) 我會使用它,對嗎?
+(01:33.050) Cognition會使用它在我們的伺服器上使用,
+(01:35.070) 或者讓Google和Amazon一起使用,
+(01:36.930) 它們的價值是100億美元,
+(01:38.510) 但與社會費用相比,
+(01:40.860) 我們每次必須處理Linux kernel,
+(01:43.170) 你必須把每個Linux機器重新重新重新重新重新,
+(01:44.830) 在整個地球上,這就是必須發生的。
+(01:47.090) 但無論什麼原因,
+(01:48.410) 技術企業無法聯合,
+(01:50.650) 並且做出這些困難的決定,
+(01:53.070) 這些基礎性的事情,
+(01:55.150) 包含整個人類,我們必須完全重建
