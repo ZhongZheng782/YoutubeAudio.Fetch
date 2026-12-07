@@ -15,17 +15,17 @@
 | --- | --- |
 | [风投女神徐新投资中的三个方法论如何短时间看懂公司的三大方法论！ #投資 #charliemunger #warrenbuffett #投資心法](x_1zCwkg2vbWQ_keyframes.md) | 2026-08-07 |
 | [全世界所有资产，就分两类。](x_DPR0KrG_9Ss_keyframes.md) | 2026-08-06 |
+| [巴菲特：人们整天讨论担心的事，通常不会发生。 #charliemunger #投資 #投資心法  #warrenbuffett](x__17FQzN_aHI_keyframes.md) | 2026-08-01 |
 | [巴菲特&芒格：社会运行的本质，它会奖励哪些人！#charliemunger #投資 #投資心法 #warrenbuffett  #芒格  #巴菲特](x_nNtdo6Lsop4_keyframes.md) | 2026-07-30 |
-| [巴菲特72岁的感悟：成功与钱无关！](x_Sm61WRprHEI_keyframes.md) | 2025-12-01 |
-| [黄仁勋剑桥谈AI时代工作、适应力、领导力](x_UXLu3_Gy-cE_keyframes.md) | 2025-11-28 |
-| [大白话讲解“通货膨胀”，一分钟秒懂！     #inflation #通货膨胀](x_KWiFDRti0AY_keyframes.md) | 2025-11-26 |
-| [巴菲特：后悔的从来不是买错，而是没买！ #巴菲特 #投資心法 #投資 #warrenbuffet #warrenbuffettquotes #价值投资](x_LqzEngkvBjo_keyframes.md) | 2025-11-26 |
-| [达利欧：当然是泡沫，但不代表你要卖！#raydalioprinciples #raydalio #raydaliospeech](x_GPOl6PO1oJs_keyframes.md) | 2025-11-22 |
-| [华尔街最孤独的亿万富翁：专买“垃圾”，却让巴菲特都敬佩不已！     #巴菲特 #投資 #投資心法 #warrenbuffet #价值投资 #money #财商知识](x_UTBIlc8bmCk_keyframes.md) | 2025-11-21 |
-| [高失业率大环境下，巴菲特给年轻人的建议！  #巴菲特 #warrenbuffet #芒格 #charliemunger](x_ONbyEmvXOnA_keyframes.md) | 2025-11-20 |
-| [巴菲特最失败的一年，却藏着他最深的智慧！  #巴菲特  #价值投资  #逆向思维  #商业思维  #财富密码  #财经知识 #warrenbuffet](x_JxqX3-kkjL0_keyframes.md) | 2025-11-16 |
-| [彼得・林奇封神演讲：散户赚钱的 4 个规则 + 10 个必避坑！ #peterlynch #投資 #投資心法 #价值投资](x_P2daj1S_t_A_keyframes.md) | 2025-11-16 |
-| [深度拆解股东信1974！巴菲特也栽跟头？#巴菲特 #投資 #投資心法 #warrenbuffet #warrenbuffettquotes #财商知识 #价值投资 #财商之道](x_Jx-55_J0e4I_keyframes.md) | 2025-11-15 |
-| [物价上涨多少？揭秘通货膨胀！     #经济 #财经知识 #经济学知识看世界 #通货膨胀 #inflation](x_LqFrQ8W6rHo_keyframes.md) | 2025-11-15 |
-| [巴菲特1968年：58 8%收益率！3类投资+1个原则](x_Q9h9uSCfrv4_keyframes.md) | 2025-11-10 |
-| [时隔40年，巴菲特这篇演讲为何仍能封神？#巴菲特 #投資心法 #投資 #warrenbuffet #warrenbuffettquotes](x_X4FVv0DhmTI_keyframes.md) | 2025-11-04 |
+| [巴菲特&芒格：人生成功的秘诀是错位竞争和降维打击！#warrenbuffett #charliemunger](x_beKfkIw55o8_keyframes.md) | 2026-02-28 |
+| [巴菲特卸任終章：與芒格共築的價值投資帝國，傳承不止！](x_fYLk5wyGhKQ_keyframes.md) | 2025-12-29 |
+| [影响世界秩序的五大因素与地缘博弈｜达里欧Dalio](x_dozMBVIpOzc_keyframes.md) | 2025-11-27 |
+| [關於成功的秘訣是什麼，大佬們的回答很一致。 #財富流 #财商知识 #财商之道 #成功 #成功秘訣 #成功哲學 #不同](x_fdkreX5pmfY_keyframes.md) | 2025-11-24 |
+| [芒格：勤俭节约和延迟满足会让你过的更好！](x_fmd6EpAz-hA_keyframes.md) | 2025-11-22 |
+| [投资如何不亏钱？这个“安全边际”方法你一定要会！](x_cgRvw9HEmwk_keyframes.md) | 2025-11-21 |
+| [1975年信深度解读：巴菲特翻身仗密码！     #巴菲特 #投資 #投資心法 #warrenbuffet #价值投资 #財富流](x_Y2YAjX4cQ_0_keyframes.md) | 2025-11-16 |
+| [拆解巴菲特致股东信：1971 年伯克希尔的转型与金融布局！ #巴菲特](x_gJ4C6LcOXuE_keyframes.md) | 2025-11-12 |
+| [巴菲特最后一封信！I’m “going quiet."             #巴菲特 #warrenbuffet #warrenbuffettquotes](x_ZrtEw0jzR9A_keyframes.md) | 2025-11-11 |
+| [巴菲特1962信：碾压市场的秘密！#巴菲特 #warrenbuffet #warrenbuffettquotes #warrenbuffetadvice #投資心法 #价值投资](x__4TQsME0788_keyframes.md) | 2025-11-01 |
+| [在牛市中竟然跑不赢指数？甚至是亏钱？看看60年前，巴菲特是怎么做的！ #巴菲特 #投資 #warrenbuffet #价值投资 #valueinvesting #投資心法 #牛市](x_eXeDS-jxo54_keyframes.md) | 2025-10-28 |
+| [巴菲特必读的备忘录说了什么？橡树资本霍华德·马克斯最新研判：2025年最大投资警讯与机遇！#巴菲特 #投資 #warrenbuffet #oaktree #howardmarks #memos](x__DO8P_f3UDQ_keyframes.md) | 2025-10-26 |
