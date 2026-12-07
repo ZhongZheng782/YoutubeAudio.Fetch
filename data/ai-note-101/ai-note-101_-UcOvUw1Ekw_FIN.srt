@@ -1,0 +1,37 @@
+[METADATA]
+Source: ai-note-101_-UcOvUw1Ekw_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Len Adam RS
+(00:15.920) I want to make clear I never believed
+(00:18.720) it. All right, but that should be
+(00:21.439) balanced against I never believed
+(00:23.600) anybody would drop a proof of remon
+(00:26.240) hypothesis either in in my lifetime. So
+(00:30.400) uh but I still am leaning very
+(00:36.399) uh solidly towards no I don't think RSA
+(00:40.160) has been broken but could it be
+(00:44.239) you know greater minds than I namely
+(00:47.440) those Claude and Chad GPT might find a
+(00:52.320) way the most direct way is that you
+(00:56.960) produce what's called a polomial real
+(00:59.199) time for integer factorization.
+(01:02.719) Uh remember in school you were might
+(01:06.159) have been presented with a number like
+(01:07.920) 15 and it was your job to factor it into
+(01:10.560) 3* 5.
+(01:14.320) It turns out that when the number I
+(01:16.560) present you is say 2,000 digits, really
+(01:21.200) huge number, that's very hard to break
+(01:25.040) it into its prime components.
+(01:28.159) And RSA rests largely on the fact that
+(01:33.600) we think there's no fast way to factor
+(01:38.079) in general, no fast algorithm,
+(01:40.880) >> but that's not proven. That's a
+(01:43.759) hypothesis.
+(01:45.280) >> Yes, it's been a hypothesis for a long
+(01:47.439) time. It's definitely not proven. That
+(01:50.000) could be what drops. If that drops an
+(01:52.720) actual what's called polomial time
+(01:54.880) algorithm for factoring,
+(01:57.680) then RSA is likely dead.

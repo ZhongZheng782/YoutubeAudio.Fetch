@@ -1,0 +1,571 @@
+[METADATA]
+Source: themarketmemo_SO2nqUy-ZC8_youtube-transcript-auto
+Language: en
+---
+(00:00.100) Hello everyone, welcome back to Lin's
+(00:02.126) World Finance. On Thursday, December 3rd
+(00:04.218) , Eastern Time, Jensen Huang took the
+(00:06.111) witness stand at the U.S. Senate Banking
+(00:08.153) Committee, facing nearly four hours of
+(00:10.096) questioning. This was his first public
+(00:11.970) testimony before Congress, with the core
+(00:13.825) topic being whether Nvidia's chips have
+(00:15.635) been flowing into China. Nvidia's stock
+(00:17.614) price dropped nearly 4%during the
+(00:19.411) session that day, eventually closing at
+(00:21.526) $ 150.57, down only 0.76%. On the same
+(00:23.584) day, the Philadelphia Semiconductor
+(00:25.335) Index surged nearly 4%, AMD rose 7%, and
+(00:27.328) Micron jumped nearly as much. To put it
+(00:29.331) plainly, the market's reaction was clear
+(00:31.300) : Nvidia got scolded, but the money in
+(00:33.221) AI chips didn't leave; it just shifted
+(00:35.141) positions. Actually, Jensen Huang is not
+(00:37.214) the first big boss to be summoned to the
+(00:39.237) U.S. Congress. In 1998, Bill Gates
+(00:41.091) testified before the Senate Judiciary
+(00:43.111) Committee regarding the Microsoft
+(00:44.918) antitrust case. In 2010, Toyota
+(00:46.624) President Akio Toyoda went to the House
+(00:48.645) of Representatives to apologize for the
+(00:50.666) recall of millions of cars, stating, "
+(00:52.586) My name is on every single car." In 2013
+(00:54.616) , Apple's Tim Cook went to the Senate to
+(00:56.455) explain overseas tax avoidance,
+(00:57.890) remaining calm throughout and never once
+(00:59.728) getting provoked. In 2016, Wells Fargo
+(01:01.634) CEO John Stumpf was summoned to the
+(01:03.422) Senate Banking Committee—the same
+(01:05.211) committee Jensen Huang sat before—
+(01:06.999) because employees had opened about 2
+(01:08.838) million fake accounts. The person who
+(01:10.646) demanded his resignation on the spot was
+(01:12.329) Elizabeth Warren. In 2018, Mark
+(01:13.716) Zuckerberg testified before both
+(01:15.104) chambers of Congress for two days over
+(01:16.745) the Cambridge Analytica data breach, and
+(01:18.470) in 2024, he appeared again, standing up
+(01:20.153) to apologize to the families of
+(01:21.500) victimized children. In 2019, Boeing CEO
+(01:23.563) Dennis Muilenburg testified before the
+(01:25.750) Senate following two 737 Max crashes. In
+(01:28.079) 2020, Jeff Bezos, Tim Cook, Google's
+(01:29.971) Sundar Pichai, and Mark Zuckerberg
+(01:31.760) appeared via video to address antitrust
+(01:33.805) concerns; that was also Bezos's first
+(01:35.748) time testifying before Congress. In 2023
+(01:37.826) , TikTok CEO Shou Zi Chew was grilled
+(01:39.681) for five hours by both parties, who
+(01:41.439) questioned him about his ties to China.
+(01:43.443) That same year, OpenAI's Sam Altman also
+(01:45.452) went to the Senate to discuss AI
+(01:47.070) regulation. The fates of these
+(01:48.490) individuals were quite different. Toyoda
+(01:50.303) and Zuckerberg took responsibility and
+(01:52.199) continued to lead their companies.
+(01:53.953) Stumpf announced his retirement three
+(01:55.759) weeks later, and Muilenburg was ousted
+(01:57.612) by the board in less than two months.
+(01:59.471) Which side will Jensen Huang end up on
+(02:01.269) this time? Let’s watch the clips before
+(02:03.030) we discuss further. Today I have two
+(02:04.556) segments of the hearing: one featuring
+(02:06.142) the questioning by Warren and Crapo, and
+(02:07.809) another by Republican Senator Britt.
+(02:09.373) After watching, I will share my
+(02:10.711) perspective on Jensen Huang's
+(02:11.966) performance, as well as the impact on
+(02:13.555) Nvidia and the Taiwan stock market.
+(02:15.120) Let's first clarify the background. The
+(02:17.019) company named this time is a Singaporean
+(02:19.036) data center firm called Megaspeed. The
+(02:21.019) U.S. Department of Commerce has been
+(02:22.968) investigating this company since 2024,
+(02:25.022) suspecting it of diverting Nvidia chips
+(02:27.129) to China. Nvidia itself placed Megaspeed
+(02:29.780) on its "no-ship" list in June 2025.
+(02:32.226) However, when Jensen Huang accepted
+(02:33.900) media interviews in 2025, he publicly
+(02:35.668) stated that Nvidia had not found any
+(02:37.389) evidence of chip diversion. As for his
+(02:39.260) personal relationship with former MAS
+(02:41.041) senior executives, we've covered that
+(02:42.822) many times in previous videos, so we
+(02:44.556) won't go into that part today. Before we
+(02:46.512) watch the clips, I want to share my take
+(02:48.359) on these types of hearings. The makeup
+(02:50.141) of parliaments everywhere is quite
+(02:51.622) similar; you have lawmakers who are very
+(02:53.358) professional in their questioning, and
+(02:55.008) others who have a more performative side
+(02:56.701) . Frankly speaking, many of them don't
+(02:58.474) necessarily understand how
+(02:59.664) semiconductors work, nor do they
+(03:01.119) necessarily grasp the entire business
+(03:02.794) cycle. But they were elected by the
+(03:04.331) people, and expressing their commitment
+(03:05.947) and importance to national security in
+(03:07.524) front of the cameras is absolutely
+(03:08.938) necessary—it is their responsibility.
+(03:10.615) There is another piece of background
+(03:12.171) here: the Democrats will control both
+(03:13.770) houses next January, and Warren will
+(03:15.327) take over as Chair of the Banking
+(03:16.758) Committee. For Democratic senators, this
+(03:18.557) is a great opportunity to show voters
+(03:20.177) that they are taking their oversight
+(03:21.754) duties seriously. However, it's not just
+(03:23.639) the Democrats asking questions this time
+(03:25.482) . The Republican-ranking member Tim
+(03:27.220) Scott and Pitt, whom we will see in a
+(03:28.999) moment, are also pushing very hard.
+(03:32.201) Let’s first look at how Warren asks: "
+(03:34.223) Mr. Wong, last year you told the public
+(03:36.245) that Nvidia chips are not being smuggled
+(03:38.318) to China.
+(03:41.995) In a Bloomberg interview in November
+(03:44.090) 2025, you said that you, quote, 'chased
+(03:46.355) down every single concern,' close quote
+(03:48.564) .
+(03:51.089) And you told reporters in May 2025 that
+(03:53.243) , quote, 'There's no evidence of any
+(03:55.288) chip diversion.'
+(03:57.575) You're under oath now, so tell me,
+(04:00.023) Nvidia's chips..."
+(04:10.237) "...time to report..."
+(04:15.368) "...investigations, we largely...as I
+(04:17.480) said before, and I still believe now,
+(04:19.594) the investigations we did at the time,
+(04:21.762) we did not believe Megaspeed diverted
+(04:23.875) chips to China.
+(04:27.172) Now there's a very important way..."
+(04:35.139) "...wonder: Are you..."
+(04:39.133) "...in the...who doesn't...front-page
+(04:41.077) stories about your own?
+(04:43.320) Because when you made those..."
+(04:49.856) "...rock-solid absolute no evidence of
+(04:51.838) any chip diversion, it was already
+(04:53.618) front-page that Nvidia advanced chips
+(04:55.499) ..."
+(05:00.587) "...China. Those..."
+(05:04.157) "...checked or..."
+(05:19.680) The point is very direct: when you said
+(05:21.386) chips weren't being diverted, the news
+(05:23.051) was already reporting it. It's
+(05:24.425) impossible you didn't know, so you lied
+(05:26.083) to the public and you lied to the
+(05:27.493) investors, Huang. Jensen Huang's
+(05:28.995) response is also very direct: that
+(05:30.622) wasn't a lie; it was based on the
+(05:32.203) investigations done at the time. He
+(05:33.933) truly believed MAS hadn't diverted chips
+(05:35.879) to China, and he still believes that to
+(05:37.777) this day. He also wrote in his opening
+(05:39.762) statement that Nvidia has never sold
+(05:41.516) regulated chips to any customer he
+(05:43.176) believed would divert them to China.
+(05:44.984) From his stance, when he said "no" at
+(05:46.927) the time, it wasn't a lie—it was based
+(05:49.024) on what he knew then. He really didn't
+(05:50.980) know; those Megaspeed affiliates were
+(05:52.729) only discovered recently. Whether this
+(05:54.547) claim holds up depends on what evidence
+(05:56.292) the subsequent investigations uncover;
+(05:57.993) there is no conclusion yet. But after
+(05:59.666) watching this segment, my deepest
+(06:01.007) impression isn't whether or not he lied
+(06:02.545) , but that he is truly not very good at
+(06:04.122) handling political scenes. Senator
+(06:05.598) Warren's line, "Are you the only CEO in
+(06:07.349) the world who doesn't look at news about
+(06:09.143) his own company?" sounds like a line
+(06:10.781) designed to make the headlines. Those
+(06:12.424) familiar with congressional sparring
+(06:13.964) would catch this line and take back
+(06:15.463) control of the rhythm, but Huang was
+(06:17.003) interrupted and kept on the defensive,
+(06:18.626) ultimately left with only, "That’s not a
+(06:20.415) lie." Next was Republican Crapo, who
+(06:22.508) asked about those "alleged"
+(06:26.765) related
+(06:29.642) entities,
+(06:32.439) enterprises.
+(06:41.411) [inadmissible]
+(06:48.415) that concerns [inadmissible], so you
+(06:50.640) also referenced times
+(06:55.950) alleged affiliate companies.
+(06:58.754) Is your testimony that you don't [know]
+(07:00.771) what is an alleged...
+(07:06.493) We are learning about affiliate
+(07:08.018) companies, that some are holding
+(07:09.591) companies, maybe financial entities.
+(07:13.241) I don't personally at this moment know
+(07:14.942) all the details.
+(07:16.995) We have a large team of people studying
+(07:18.766) it.
+(07:21.477) We're learning about this relatively in
+(07:23.133) real time just as everybody else is and
+(07:24.790) we're studying it and we will get to the
+(07:26.488) bottom of this.
+(07:29.691) I want to get to the bottom of this.
+(07:31.751) I will...
+(07:35.805) US law enforcement.
+(07:41.445) >> Huang admitted these related entities
+(07:42.915) might be holding companies or financial
+(07:44.463) institutions, that he personally doesn't
+(07:46.050) know all the details yet, and that
+(07:47.405) Nvidia is learning about it in real time
+(07:48.992) just like everyone else. But he stated
+(07:50.603) several times that he will get to the
+(07:52.185) bottom of it, that he will investigate
+(07:53.809) it thoroughly and cooperate with US
+(07:55.307) government law enforcement. Moreover,
+(07:56.955) this time it wasn't just a verbal
+(07:58.397) statement; Nvidia's general counsel and
+(08:00.093) VP of Global Intelligence have taken
+(08:01.661) action, and the board has established a
+(08:03.357) National Security and Export Control
+(08:04.926) Oversight Committee. Additionally, there
+(08:06.839) is a technology called Fleet
+(08:08.238) Intelligence, used to track the location
+(08:10.217) of chips and prevent smuggling.
+(08:14.307) At the end of November, Nvidia also
+(08:16.020) announced it would verify the locations
+(08:17.924) of chips at overseas cloud providers to
+(08:19.829) confirm they are staying where they
+(08:21.542) belong.
+(08:26.182) Crapo then asked the most critical
+(08:27.904) question: Do you admit that chips have
+(08:29.824) been illegally taken into China?
+(08:32.979) China
+(08:38.400) is
+(08:40.479) making efforts
+(08:47.027) to divert
+(08:52.425) ch-
+(08:56.700) -ina
+(09:06.155) finance.
+(09:09.996) >> But this was his first explicit
+(09:11.454) admission in a public setting that
+(09:13.050) Nvidia chips were indeed diverted to
+(09:14.737) China. However, note how he phrased it;
+(09:16.759) he spoke of a specific case where
+(09:18.458) employees of a systems manufacturer
+(09:20.257) shipped computer systems containing
+(09:22.056) Nvidia chips to China. Later, Nvidia
+(09:23.999) cooperated with law enforcement to
+(09:25.856) assist in filing charges. His point
+(09:27.757) throughout the hearing was always that
+(09:29.602) the chips were first sold to systems
+(09:31.352) integrators and changed hands multiple
+(09:33.197) times, so the problem originated several
+(09:35.137) layers away. Furthermore, whenever
+(09:36.935) someone reports it, Nvidia will
+(09:38.580) investigate it to the end alongside law
+(09:40.636) enforcement.
+(09:42.533) Next was the questioning from Republican
+(09:44.721) Senator Blackburn: "Blackburn: Thank you
+(09:46.855) , Chairman.
+(09:49.549) Appreciate the opportunity to be here.
+(09:52.826) Listening to you over the last hour.
+(09:55.275) So, to clarify,"
+(10:01.220) "do you believe that the Chinese
+(10:02.830) Communist Party, China in general, is a
+(10:04.783) national security risk to our nation and
+(10:06.735) ...?"
+(10:09.914) "
+(10:09.984) >> Yes, I..."
+(10:17.635) "Do you believe that your company
+(10:19.033) produces one of the most powerful and
+(10:20.596) transformational products that there is
+(10:22.200) ?"
+(10:28.996) "I appreciate you characterizing it that
+(10:30.950) way, and I believe, I believe Nvidia
+(10:32.714) builds the world's most advanced
+(10:34.287) computing technologies, and with those
+(10:36.146) technologies you could strengthen your
+(10:38.005) military,"
+(10:45.269) "intelligence, and opportunities for
+(10:47.304) prosperity, both in preparation and
+(10:49.284) national security.
+(10:53.350) The product that you make is essential;
+(10:55.235) is that correct?
+(10:58.332) Yes, because computing technology is
+(11:00.393) general purpose.
+(11:03.623) So do you believe that your company
+(11:05.593) should be permitted to sell..."
+(11:10.239) "China?"
+(11:12.705) "Only if it's US government policy. My
+(11:15.071) question is: what, what do you believe
+(11:17.211) though?
+(11:18.527) Have you been advocating that you be
+(11:20.046) able to sell your product to China?
+(11:23.186) I've been very clear about what I've
+(11:24.953) been advocating, and I advocated again
+(11:26.816) today that first of all, America should
+(11:28.727) have the most advanced.
+(11:31.101) But just quick, I only have, I only have
+(11:33.412) a few minutes; do you believe that your
+(11:35.667) product should be able to be sold to
+(11:37.753) China?"
+(11:42.071) "Previous attempt..."
+(12:03.094) "do you believe..."
+(12:07.338) "China..."
+(12:09.840) "I..."
+(12:12.272) "prevent tech..."
+(12:14.932) "around..."
+(12:18.924) "Yes, that's a yes. So I really struggle
+(12:21.456) ,"
+(12:24.369) "struggling though, if you believe that
+(12:26.404) China and the CCP possess a national
+(12:28.287) security risk for America and, and, and
+(12:30.322) for American citizens, and if you
+(12:32.052) believe that you produce the most
+(12:33.782) powerful and transformational product,
+(12:35.767) or one of..."
+(12:39.092) "if made..."
+(12:52.004) "unacceptable."
+(12:53.764) Blackburn first asked if China is a
+(12:55.742) national security threat; Jensen Huang
+(12:57.886) said yes.
+(13:00.138) Then she asked if his product is one of
+(13:02.170) the most powerful technologies; he also
+(13:04.202) said yes.
+(13:06.582) Then finally, she asked, "Then do you
+(13:08.411) believe it should be sold to China?"
+(13:10.948) "Yes or no?" Jensen Huang repeatedly
+(13:12.948) answered that previous-generation
+(13:14.533) technology should be able to compete
+(13:16.257) globally, provided the U.S. government
+(13:18.075) defines it as policy. Honestly, my
+(13:19.746) impression of this segment is that Brett
+(13:21.614) wanted to express how much he cares
+(13:23.254) about American interests. Whether to
+(13:24.980) sell chips to China involves which
+(13:26.532) generation of technology is used where,
+(13:28.306) and whether the market will be taken by
+(13:30.080) others; it is simply not a question that
+(13:31.898) can be answered with a "yes" or "no."
+(13:33.639) This way of asking seems more like an
+(13:35.269) attempt to get a soundbite for the
+(13:36.771) cameras rather than genuinely wanting to
+(13:38.530) understand chip applications. However,
+(13:40.288) Jensen Huang's answers were also
+(13:41.804) problematic, repeating the same lines
+(13:43.551) several times, which in a political
+(13:45.205) setting sounds like evasion. Later, when
+(13:47.161) Brett asked about remote usage, that
+(13:48.915) part was actually worth listening to. So
+(13:50.987) let's talk about the remote access.
+(13:53.857) Um if a Chinese company can remotely
+(13:55.746) access advanced Nvidia chips located in
+(13:57.739) , you know, Singapore, is there
+(13:59.373) something—is there a meaningful
+(14:01.110) difference in AI capabilities that can
+(14:03.102) develop compared to physically
+(14:04.686) possessing those chips?
+(14:07.328) So the remote access versus if they
+(14:08.932) actually get them in their hand.
+(14:11.347) What—what is the difference that would
+(14:13.179) mean for an end user?
+(14:16.564) Learned no difference.
+(14:36.545) Do you think it should change?
+(14:38.583) That policy will have some benefits and
+(14:40.514) some disbenefits? Okay.
+(14:42.979) Can you very quickly tell me what—what
+(14:44.919) benefit and disbenefit would be in a
+(14:46.670) very tight...
+(15:00.629) ...and opposed that would be decoupling
+(15:02.198) ?
+(15:05.857) When you decouple against a country like
+(15:08.358) China, we—we immediately concede 40, 50
+(15:10.859) , 60%of the world to China, conceding
+(15:13.177) half of the world to China.
+(15:19.838) Huang admitted that for a Chinese
+(15:21.407) company to use chips stored in Singapore
+(15:23.299) remotely is basically no different than
+(15:25.145) actually having the chips in their hands
+(15:26.991) . But he also stated that this was a
+(15:28.711) design of the previous administration's
+(15:30.510) policy, not a loophole, and that he
+(15:32.129) fully complied with it. He finally said
+(15:34.002) something I think is very important: "
+(15:35.755) If we decouple completely from China, it
+(15:37.647) is equivalent to immediately handing
+(15:39.354) over 40-50%of the global market to China
+(15:41.200) ; once you give it away, you can never
+(15:43.000) get it back." This part is the industry
+(15:44.930) logic he really wanted to convey. It is
+(15:46.894) a pity he only said it with 20 seconds
+(15:48.856) left, after which Brett drew a
+(15:50.415) conclusion.
+(15:51.542) I appreciate you being here. I am
+(15:53.407) running out of time. I just—I do want to
+(15:55.766) say it's clear you're a brilliant man.
+(15:58.541) You would not have had the success or
+(16:00.071) been able to build what you had without
+(16:01.683) being so.
+(16:03.209) Today, there has been an element of you
+(16:05.066) , um, saying that the mistakes that you
+(16:06.972) made were that of you being naive.
+(16:09.452) It seems that they were really that of
+(16:11.043) arrogance.
+(16:12.132) And I hope that you, or whoever comes
+(16:14.002) after you, understands the role that you
+(16:16.020) play.
+(16:16.962) The role you play not only for our
+(16:18.544) national security and our potential...
+(16:40.347) He said that Huang kept attributing the
+(16:42.314) mistakes today to being "naive," but in
+(16:44.281) his view, that was actually arrogance.
+(16:46.251) Huang's response was: "I deeply
+(16:47.863) understand this point, and I am taking
+(16:49.827) action." Here I want to make a special
+(16:51.661) point: many people think that because
+(16:53.346) Huang is close to Trump, the Republicans
+(16:55.165) must be protecting him and covering for
+(16:56.939) him, and only the Democrats would target
+(16:58.757) him. I want to say very clearly: this is
+(17:00.881) absolutely not true. The Brett you just
+(17:02.918) saw is a Republican senator; that final
+(17:04.838) line, "that was actually arrogance,"
+(17:06.614) came from a Republican lawmaker. Crapo,
+(17:08.600) who previously questioned whether chips
+(17:10.605) were entering China, is also a
+(17:12.157) Republican. RC, who said, "I don't
+(17:14.074) believe a word you say," is also a
+(17:16.000) Republican. Even the committee chair
+(17:17.892) this time, Tim Scott, is a Republican;
+(17:19.746) he said Huang can choose to be the one
+(17:21.600) who cleans up the mess or the one who
+(17:23.406) covers it up. Simply put, on the issue
+(17:25.264) of whether chips will leak into China,
+(17:27.042) the positions of both U.S. parties are
+(17:28.820) actually consistent. Partisanship might
+(17:30.607) determine who asks more aggressively or
+(17:32.236) who wants to make the news, but it won't
+(17:33.906) determine who speaks up for Jensen Huang
+(17:35.536) . Having covered those two points, I'd
+(17:37.199) like to share my perspective on Jensen
+(17:38.805) Huang. I believe Jensen Huang is
+(17:40.307) excellent at product development and
+(17:41.952) industry insight, but he isn't very
+(17:43.552) adept at political navigation. He is
+(17:45.268) close with Trump, but being familiar
+(17:47.011) with Trump doesn't mean he knows how to
+(17:48.896) maneuver the partisan clashes in
+(17:50.450) Congress. The recent hearing made this
+(17:52.596) clear; he was frequently interrupted and
+(17:54.606) put on the defensive, failing to
+(17:56.224) articulate much of the industry logic he
+(17:58.234) should have. I also suspect he truly
+(18:00.200) never imagined his personal affairs
+(18:02.036) would cause such a massive stir,
+(18:03.718) eventually affecting both his company
+(18:05.656) and the nation. This brings us back to
+(18:07.801) Zuckerberg, whom I mentioned at the
+(18:09.359) beginning. Zuckerberg is over 20 years
+(18:11.358) younger than Jensen, yet his experience
+(18:13.272) in facing congressional hearings is both
+(18:15.234) earlier and more extensive. As I said,
+(18:17.175) he has appeared before Congress several
+(18:19.175) times since 2018, becoming more composed
+(18:21.225) with each visit. Regardless of how
+(18:22.951) people judge Zuckerberg, he has learned
+(18:24.789) very quickly when it comes to handling
+(18:26.580) Congress.
+(18:27.591) Jensen is over 60, and I think he really
+(18:29.755) should learn from someone much younger
+(18:31.813) like Zuckerberg; I truly believe this is
+(18:33.977) a big and valuable lesson in Jensen's
+(18:35.983) life.
+(18:37.234) Overconfidence or overlooking small
+(18:39.026) personal errors can eventually impact
+(18:40.919) the company and even the country; it is
+(18:42.910) time for him to learn that lesson.
+(18:45.492) But I still hope Jensen continues to
+(18:47.361) lead; Nvidia is a highly successful
+(18:49.180) company that he built through hard work
+(18:51.151) , and I don't believe anyone else could
+(18:53.173) achieve greater success. I hope Jensen
+(18:55.392) moves past this soon, letting Nvidia
+(18:57.135) return to the AI market to do what it
+(18:58.924) does best; let’s return to what
+(19:00.526) investors care about most: how much does
+(19:02.457) this really affect Nvidia's business? I
+(19:04.392) believe what was damaged this time is
+(19:06.144) Jensen Huang's personal credibility, not
+(19:08.035) Nvidia's business itself. Nvidia's
+(19:09.741) high-end Blackwell and Rubin chips
+(19:11.502) couldn't be sold to China to begin with
+(19:13.463) ; even if export controls tighten, it
+(19:15.375) only cuts off sales that weren't
+(19:17.035) possible anyway. The ones consuming
+(19:18.974) Nvidia's chips are major U.S. cloud
+(19:20.933) providers and AI data centers being
+(19:22.892) built globally; these orders won't
+(19:24.797) vanish because of one hearing, which is
+(19:26.974) why Nvidia fell nearly 4%intraday on
+(19:28.988) December 3rd but closed down less than 1
+(19:31.165) %. We should also pay attention to the
+(19:32.860) timing. If Commerce Secretary Lutnick
+(19:34.747) does not voluntarily appear at the
+(19:36.495) hearing on December 17th ET, the
+(19:38.143) committee has voted to subpoena him.
+(19:40.041) There are also proposals in the Senate
+(19:41.791) to summon board members to clarify
+(19:43.361) exactly what the board knew. After
+(19:44.996) Warren takes over as chair next January
+(19:46.809) , this matter will definitely be brought
+(19:48.714) up again. Moving forward, I will be
+(19:50.291) watching whether the board members '
+(19:51.757) statements align with Jensen Huang’s.
+(19:53.446) Also, I’m looking at whether Congress
+(19:54.954) will set stricter thresholds for exports
+(19:56.500) to third-party regions like Southeast
+(19:57.933) Asia and the Middle East, which would
+(19:59.366) truly impact Nvidia's revenue and is far
+(20:00.912) more important than this hearing. As for
+(20:02.577) the Taiwan stock market, TSMC serves
+(20:04.270) both sides; they have orders from Nvidia
+(20:06.146) and orders from AMD. Therefore, capital
+(20:08.093) shifting between Nvidia and AMD has the
+(20:10.055) least impact on TSMC. What we really
+(20:11.756) need to watch are the server and
+(20:13.015) component stocks whose orders are highly
+(20:14.578) concentrated in Nvidia. If the price
+(20:16.104) action we saw on December 3 rd—where
+(20:17.754) Nvidia closed down while AMD surged—
+(20:19.362) happens more often, capital will begin
+(20:21.011) to favor the AMD supply chain. The
+(20:22.549) memory sector is also quite interesting
+(20:24.194) ; Micron and SK Hynix surged on the same
+(20:25.922) day, signaling that the market believes
+(20:27.609) AI demand for memory is still expanding
+(20:29.253) . This provides support for Taiwanese
+(20:30.915) memory firms like Nanya and Winbond, and
+(20:32.645) this distinction is crucial. Capital
+(20:34.286) reallocation is different from a decline
+(20:36.130) in AI demand. Nvidia's AI server orders
+(20:37.936) are still there, and the fundamentals of
+(20:39.704) assembly plants like Foxconn, Quanta,
+(20:41.342) and Wistron won't change just because of
+(20:43.110) one hearing. Putting everything together
+(20:44.877) today, Jensen Huang admitted that chips
+(20:46.519) were diverted to China. He claimed that
+(20:48.185) when he initially said "no," he wasn't
+(20:49.699) lying, but rather speaking based on his
+(20:51.253) knowledge at the time, and he promised
+(20:52.767) to get to the bottom of it. Congress
+(20:54.255) involves both professionalism and
+(20:55.538) performance, which is normal, but what
+(20:57.009) Jensen Huang really needs to learn this
+(20:58.518) time is how to navigate politics. I hope
+(21:00.161) this lesson helps him better protect
+(21:01.740) Nvidia and himself in the future. That
+(21:03.495) concludes today's analysis. If you liked
+(21:05.472) the content, remember to like and
+(21:06.884) subscribe. Also, feel free to tell me in
+(21:08.561) the comments whether you think Jensen
+(21:10.033) Huang was being naive or arrogant this
+(21:11.544) time. I'm Xiao Ling, I'll see you in the
+(21:13.306) next episode. Bye-bye.

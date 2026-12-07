@@ -1,0 +1,46 @@
+[METADATA]
+Source: ai-note-101_LfW5Lk12t3M_youtube-transcript-auto
+Language: en
+---
+(00:00.080) Ben Horowitz
+(00:02.080) A6 Open AI.
+(00:13.840) >> So,
+(00:15.599) so if you think back, every technology
+(00:17.760) starting with fire had an upside and a
+(00:20.320) downside. But
+(00:23.439) because we had time on our side,
+(00:26.080) >> we could mitigate the downside and and
+(00:28.080) make the best use of it every time. And
+(00:30.400) now we don't. And so that's uh it is a
+(00:34.320) new world. Um and
+(00:37.680) >> would you like things to move more
+(00:38.879) slowly than they are or are about to
+(00:40.399) move at least?
+(00:43.280) >> Well, I mean there I I am a I am a
+(00:46.960) little worried about how fast they're
+(00:48.239) moving. I I think the kind of encryption
+(00:50.800) thing is a little bit of a canary in the
+(00:54.320) coal mine on it in that it's going so
+(00:57.039) like given time it's fine like let's get
+(00:59.440) to better encryption algorithms let's be
+(01:01.359) able to deal with quantum let's be able
+(01:03.280) let's get right currently encryption is
+(01:05.920) based on like the limits of human
+(01:07.520) intelligence so like we didn't prove
+(01:09.520) these work we just haven't figured out
+(01:12.000) how to crack them like that's kind of
+(01:13.360) the state-of-the-art and so getting to
+(01:16.000) something that's actually mathematically
+(01:18.080) strong
+(01:19.600) would be like much better or provably
+(01:22.240) strong. Um but uh if we you know first
+(01:28.400) wreck the current system and don't have
+(01:30.240) time to put the new system in place that
+(01:32.000) seems bad and I I just wonder if there
+(01:34.400) are many such cases. Yeah. I I I think
+(01:36.880) that issue of time compression and the
+(01:40.560) machines get to work at machine time and
+(01:42.079) people still have to work at people
+(01:43.119) time.
+(01:43.600) >> Yeah. Um, and the mismatch there feels
+(01:46.159) tricky across a lot of dimensions.

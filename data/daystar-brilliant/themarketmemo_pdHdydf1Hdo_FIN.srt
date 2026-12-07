@@ -1,0 +1,353 @@
+[METADATA]
+Source: themarketmemo_pdHdydf1Hdo_youtube-transcript-auto
+Language: en
+---
+(00:00.110) Hello everyone, welcome back to Lin's
+(00:02.065) World Finance. The Taiwan stock market
+(00:04.077) closed at 20,963 points today, down
+(00:05.865) 1,079 points, a 2.57%decline, breaking
+(00:07.802) below the 41,000 mark with a 2.16%drop.
+(00:09.839) Stocks falling on the main board were
+(00:11.178) more than double those rising, and only
+(00:12.588) eight of the top 50 companies by market
+(00:13.998) cap closed in the green. And what about
+(00:15.505) the trading volume? It was higher than
+(00:17.031) yesterday; it was a case of rising
+(00:18.348) volume on falling prices. Yesterday's
+(00:19.994) 791-point gain was not only wiped out
+(00:21.909) today, but the index fell even further.
+(00:23.975) Today's price action was quite ugly. It
+(00:26.412) opened higher, gaining over 400 points
+(00:28.414) at its peak, but the high occurred
+(00:30.211) shortly after the opening. It then slid
+(00:32.397) all the way down, closing near the day's
+(00:34.765) low, with an intraday swing of over
+(00:36.845) 1,500 points. Before discussing the
+(00:38.593) reasons, I want to look back at what I
+(00:40.181) said yesterday. I mentioned that if the
+(00:41.874) hearing just involved lawmakers scolding
+(00:43.551) and questioning without introducing new
+(00:45.187) export rules, the market would treat it
+(00:46.823) as "bad news out of the way." Regarding
+(00:48.594) the hearing, that was indeed the case.
+(00:50.534) I've already covered the hearing details
+(00:52.335) in my other video on Jensen Huang today
+(00:54.050) . The hearing itself didn't produce new
+(00:55.890) regulations; Nvidia closed slightly
+(00:57.497) lower, but the SOX index rallied, which
+(00:59.283) is why the Taiwan market opened higher.
+(01:01.125) But I also said yesterday that the
+(01:02.552) coming days would be volatile with a
+(01:04.060) bullish bias, and that yesterday's low
+(01:05.652) would hold. Clearly, that was not the
+(01:07.296) case; yesterday's low was breached, and
+(01:08.981) the market closed below 41,000. It
+(01:10.497) wasn't the hearing that turned the
+(01:11.780) Taiwan market bearish; it was another
+(01:13.172) piece of news. And as I mentioned in the
+(01:14.904) Jensen Huang video this afternoon, what
+(01:16.624) suffered this time was Jensen Huang's
+(01:18.258) personal credibility, not Nvidia's
+(01:19.763) business. So, what was the actual reason
+(01:21.837) for the decline? Last night US time,
+(01:23.645) which is this morning in Taiwan, the
+(01:25.287) Wall Street Journal reported that
+(01:26.797) OpenAI's Q4 revenue missed its own
+(01:28.351) internal targets by nearly 20%. The
+(01:30.007) report also noted that the newly
+(01:31.490) launched GPT-6.2 had a lackluster
+(01:33.019) reception and that they are considered
+(01:34.771) to be lagging behind Anthropic in
+(01:36.300) enterprise clients. The reason this news
+(01:38.207) hit the Taiwan market is that OpenAI is
+(01:40.022) one of the world's largest buyers of AI
+(01:41.838) computing power. They have signed
+(01:43.448) contracts for roughly $ 750 billion in
+(01:45.247) computing power through 2030, and the
+(01:46.999) final bill for many chips, servers, and
+(01:48.844) data center orders eventually comes back
+(01:50.735) to them. If their revenue doesn't grow,
+(01:52.600) the market will start to worry about
+(01:54.266) whether they can fulfill those contracts
+(01:56.067) . So, it wasn't just the Taiwan stock
+(01:57.975) market falling today. The South Korean
+(01:59.775) stock market opened higher this morning
+(02:01.355) but turned negative before noon,
+(02:02.659) eventually falling 5%and triggering a
+(02:04.160) circuit breaker. Japan also dropped
+(02:05.693) nearly 3%, with AI-related stocks like
+(02:07.337) SoftBank and Tokyo Electron falling by
+(02:08.981) about 8%during the session. This is the
+(02:10.656) exact opposite of yesterday; while the
+(02:12.078) entire Asian AI hardware sector was
+(02:13.391) being bought up yesterday, today they
+(02:14.777) are all being sold off. Another piece of
+(02:16.453) the backdrop is interest rate hikes. The
+(02:18.253) number of initial jobless claims
+(02:19.388) released in the U.S. yesterday was the
+(02:20.730) lowest since 1969, leaving the market
+(02:22.038) almost certain that the Fed will raise
+(02:23.379) rates by 25 basis points next week. With
+(02:24.873) the non-farm payroll report coming out
+(02:26.349) tonight, people don't want to hold too
+(02:27.825) many stocks before the weekend, so
+(02:29.150) buying interest naturally recedes. Next
+(02:30.735) , let’s look at what actually rose today
+(02:32.815) . Out of more than 30 listed sectors,
+(02:34.355) only Information Services and Digital
+(02:35.824) Cloud closed in the green, and
+(02:37.021) Information Services also saw the
+(02:38.335) biggest gains in the OTC market.
+(02:39.672) Information Services rose because of
+(02:41.200) cybersecurity stocks; the U.S. National
+(02:42.852) Security Agency stated these past two
+(02:44.421) days that AI might undermine current
+(02:45.950) encryption methods. Major companies like
+(02:47.785) OpenAI, Anthropic, Google, Microsoft,
+(02:49.504) and Apple have also issued a joint
+(02:51.087) statement to upgrade their cybersecurity
+(02:52.942) defenses. With U.S. cybersecurity stocks
+(02:54.716) surging the day before, it was Taiwan's
+(02:56.349) turn today. Chunghwa CyberSecurity, Zero
+(02:58.022) One, Securelink, and Systex all hit the
+(02:59.572) daily limit. EverFocus saw ten times its
+(03:01.198) usual volume, and at one point, 17
+(03:02.525) cybersecurity stocks hit the limit.
+(03:03.953) Foreign investors also jumped in today,
+(03:05.514) being net buyers of Zero One, Systex,
+(03:06.997) and Chunghwa CyberSecurity. I don’t
+(03:08.536) think this wave of cybersecurity is like
+(03:10.114) typical market themes; governments and
+(03:11.616) major corporations are being urged to
+(03:13.079) switch to more secure encryption, which
+(03:14.619) will take years of budgeting and isn't
+(03:16.120) just a one-day news story. However, many
+(03:17.769) hit the limit on massive volume today,
+(03:19.295) so you still need to be wary of the
+(03:20.703) risks of chasing highs in the short term
+(03:22.268) ; it would be safer to wait for volume
+(03:23.794) to consolidate. Next are IC design
+(03:25.758) stocks. Global Unichip rose against the
+(03:27.498) trend, marking its fifth consecutive day
+(03:28.996) of gains. Alchip-KY also ticked up, and
+(03:30.625) M31 climbed over 5%, with institutional
+(03:32.225) buying involved. Alchip is being bought
+(03:33.648) by both foreign and domestic
+(03:34.509) institutional investors, while Global
+(03:35.637) Unichip is seeing more buying from
+(03:36.677) domestic institutions than foreign ones
+(03:37.835) . ASIC firms help major cloud companies
+(03:39.501) build their own custom AI chips, and
+(03:40.998) their buyers aren't limited to just
+(03:42.453) OpenAI. I believe the market's reaction
+(03:44.165) today is due to OpenAI facing trouble,
+(03:45.785) but AI is about more than just OpenAI.
+(03:47.463) Within the AI sector, capital is
+(03:48.966) starting to pick the winners. Nanya
+(03:50.620) Plastics is also quite interesting;
+(03:52.024) among the copper-clad laminate makers,
+(03:53.545) EMC and ITEQ fell, yet Nanya Plastics
+(03:55.027) rose against the trend, even ranking in
+(03:56.586) the market's top five by turnover, with
+(03:58.146) net buying from both foreign and
+(03:59.433) domestic institutions. So even with the
+(04:01.039) major drop today, capital is still being
+(04:02.601) selective; it's not all just
+(04:03.707) indiscriminate selling. Then there are
+(04:05.189) defensive stocks: Chunghwa Telecom,
+(04:06.401) Taiwan Mobile, and Far EasTone all
+(04:07.579) closed in the green. E.Sun Financial has
+(04:09.060) been up for five days, and Yuanta
+(04:10.263) Financial also rose yesterday. I
+(04:11.490) mentioned before that financials and
+(04:12.703) telecoms were being used as ATMs, sold
+(04:13.982) off to chase electronics, but today the
+(04:15.294) reverse happened: electronics were sold
+(04:16.573) , and money hid back into telecoms and
+(04:17.851) banks. SinoPac and First Financial both
+(04:19.312) saw foreign investors selling today,
+(04:20.616) while investment trusts bought heavily,
+(04:22.025) with each picking up about 50,000 shares
+(04:23.435) . However, financial holdings diverged
+(04:25.247) today. Fubon and Cathay both fell by
+(04:26.814) about 4%, marking four straight days of
+(04:28.409) decline, while CTBC has fallen for five
+(04:29.964) . These stocks are all below all moving
+(04:31.633) averages, which I believe is related to
+(04:33.243) interest rate hikes. As rates rise, the
+(04:34.993) loan-deposit spread benefits banks, but
+(04:36.774) insurance-based financial holdings hold
+(04:38.555) many bonds; the higher the rate, the
+(04:40.203) more their book value is affected. Now,
+(04:42.039) the most important thing to note today
+(04:43.772) is that what rose the most yesterday
+(04:45.417) fell the most today. For the printed
+(04:46.989) circuit board (PCB) sector, the entire
+(04:48.412) supply chain lit up yesterday, but today
+(04:49.907) the whole chain is looking dismal.
+(04:51.248) Tripod dropped near its limit today,
+(04:52.748) while Unimicron and Nanya PCB gave back
+(04:54.370) nearly half of yesterday's big gains;
+(04:55.912) Elite Material, which hit the limit
+(04:57.372) yesterday, also closed in the red. There
+(04:59.073) is something unique about Tripod:
+(05:00.334) foreign investors were actually buying
+(05:01.780) today, while it was investment trusts
+(05:03.190) that sold, offloading nearly 3,800
+(05:04.488) shares. It's the same for Unimicron;
+(05:05.935) investment trusts sold more than foreign
+(05:07.473) investors. So, today's decline in the
+(05:08.828) PCB sector is partly due to investment
+(05:10.100) trust adjustments, not entirely foreign
+(05:11.405) selling. Optical communications are the
+(05:13.170) same. LuxNet hit the limit yesterday and
+(05:14.741) nearly hit the floor today. Wavetek rose
+(05:16.277) nearly 10%yesterday and fell almost 9%
+(05:17.669) today; only Opnext managed to close in
+(05:19.096) the green against the trend. Power
+(05:20.438) supply, thermal management, and servers
+(05:21.881) also gave back their gains. AcBel and
+(05:23.354) Delta Electronics both hit the limit
+(05:24.827) yesterday and closed in the red today;
+(05:26.380) Chaun-Choung, AVC, and Auras all dropped
+(05:28.013) around 6%. The impact is even clearer
+(05:29.572) for Wistron; it fell exactly as much as
+(05:31.144) it rose yesterday, giving it all back.
+(05:32.738) Memory stocks were relatively mild, with
+(05:34.383) Nanya and Winbond seeing much smaller
+(05:35.909) drops than PCBs or optical
+(05:36.992) communications. Looking at the two days
+(05:38.617) together, it's clear that money in the
+(05:40.115) Taiwan stock market has been churning in
+(05:41.690) and out of the same sectors, buying
+(05:43.073) yesterday and selling today. There are
+(05:44.634) many stocks swinging over 10%within two
+(05:46.174) days, and in this kind of market, those
+(05:47.715) who chase prices get hurt the most. What
+(05:49.545) about TSMC? TSMC dropped 55 NTD today,
+(05:52.021) closing at 2260 NTD. It opened higher
+(05:53.888) this morning but followed the broader
+(05:55.297) market downward. However, trading volume
+(05:56.985) wasn't high, and there was no panic
+(05:58.479) selling. Yesterday, I mentioned that
+(05:59.981) TSMC was consolidating between the
+(06:01.319) monthly and quarterly moving averages.
+(06:02.872) Even with today's drop, it remains
+(06:04.319) within that range. However, foreign
+(06:05.956) investors sold the most TSMC today,
+(06:07.635) offloading nearly 7,000 shares,
+(06:09.128) accounting for about 40%of their total
+(06:10.947) net selling. MediaTek and Delta
+(06:12.396) Electronics were also on the foreign
+(06:13.934) sell list. Let’s look at the numbers
+(06:15.359) directly: foreign investors net sold
+(06:16.561) 41.2 billion today, after net buying
+(06:17.762) 36.3 billion yesterday. This means they
+(06:19.140) sold back everything from yesterday and
+(06:20.468) then some. Domestic institutional
+(06:21.587) investors remain net buyers for the
+(06:22.662) ninth consecutive day, but the three
+(06:23.768) major institutional investors combined
+(06:24.933) net sold 41.1 billion. I said yesterday
+(06:26.309) that one day of buying doesn't count; we
+(06:27.802) need to see if it continues over the
+(06:29.149) next few days. Well, today we saw that
+(06:30.805) foreign investors did not continue.
+(06:32.431) However, if you add up this week,
+(06:33.824) foreign investors were still net buyers
+(06:35.463) overall, meaning they are still without
+(06:37.103) a clear direction. The exchange rate
+(06:38.844) also weakened; the NTD fell by over 3
+(06:40.752) cents today. After selling stocks,
+(06:42.378) foreign investors usually convert funds
+(06:44.058) back into USD, which puts pressure on
+(06:45.654) the NTD. Let's catch up on yesterday's
+(06:47.220) margin trading. The Taiwan stock market
+(06:48.695) rose sharply yesterday, and margin
+(06:49.876) buying for listed companies increased by
+(06:51.260) over 6 billion in a single day. It
+(06:52.512) barely moved the day before, but jumped
+(06:53.930) in as soon as the market surged. As it
+(06:55.412) turned out, the market fell over 1,000
+(06:57.020) points today. Those who chased the rally
+(06:58.647) on margin yesterday are now trapped
+(06:59.969) immediately. There is a time point to
+(07:01.572) keep in mind: tonight at 9:30 PM, the US
+(07:03.315) will release the November non-farm
+(07:04.802) payroll report. Since the Taiwan market
+(07:06.394) has already closed today, the non-farm
+(07:07.784) report will impact the market next
+(07:09.030) Monday. If the non-farm numbers are much
+(07:10.489) stronger than expected, the market will
+(07:11.835) worry about a two-notch Fed rate hike,
+(07:13.146) which isn't good news for Taiwan stocks
+(07:14.458) . If it's close to expectations and a
+(07:15.948) one-notch hike is expected, that's
+(07:17.267) already priced in, and it might actually
+(07:18.812) be a relief. Next, in US time, Trump is
+(07:20.695) attending the groundbreaking ceremony
+(07:22.567) for TSMC's new plant in Arizona today,
+(07:24.488) which falls on Saturday in Taiwan. Trump
+(07:26.511) has been claiming recently that Taiwan
+(07:28.122) took the chip industry away. How will he
+(07:29.977) talk about Taiwan at the TSMC event?
+(07:31.873) Will he mention tariffs? This is also
+(07:33.699) something to watch for next Monday. The
+(07:35.323) Fed's interest rate decision will be
+(07:36.801) announced at 3:00 AM next Thursday,
+(07:38.238) Taiwan time. As for the outlook, I
+(07:39.712) wouldn't say the market has stabilized
+(07:41.298) just because the weekly total is up,
+(07:42.802) because foreign investors turned to
+(07:44.266) selling again today, and heavily at that
+(07:45.892) . The market closed near its lowest
+(07:47.401) point today, with no one buying at the
+(07:48.970) tail end. I’ll be keeping an eye on
+(07:50.611) Wednesday’s low, around the 40,900 mark
+(07:52.336) ; today’s closing price is already very
+(07:54.103) close to that level. If the market
+(07:55.701) reaction to non-farm payrolls next
+(07:57.342) Monday is poor and that support fails,
+(07:59.171) the Taiwan market will need to look for
+(08:01.047) support at the 40,000 round number;
+(08:02.735) overhead resistance is near today’s
+(08:04.516) opening high around 42,500. I believe
+(08:06.335) the Taiwan market will likely oscillate
+(08:08.146) between these two levels next week; a
+(08:09.866) true upward move requires consistent
+(08:11.540) foreign buying and a clearer statement
+(08:13.305) regarding the OpenAI situation. As for
+(08:15.158) strategy, I’ll say the same thing: with
+(08:17.253) swings of over 1,000 points in a day,
+(08:19.149) there's no need to jump in blindly or
+(08:21.045) panic-sell; small positions with a bit
+(08:22.991) of capital are okay. If you hold
+(08:24.636) companies with solid fundamentals, one
+(08:26.414) company’s revenue won't change the
+(08:28.102) overall AI trend, though short-term
+(08:29.743) volatility might be greater than
+(08:31.248) expected. To wrap things up, the Taiwan
+(08:33.565) market opened higher today but fell
+(08:35.732) 1,079 points, giving back all of
+(08:37.719) yesterday’s gains. What turned the
+(08:39.661) market bearish was the news that
+(08:40.976) OpenAI’s revenue fell short of
+(08:42.289) expectations, causing Korean and
+(08:43.604) Japanese markets to plunge as well.
+(08:45.100) Yesterday's top gainers—PCBs, optical
+(08:46.825) communications, power supplies, and
+(08:48.378) cooling—led the decline today;
+(08:49.802) cybersecurity, telecom, and banking were
+(08:51.571) more resilient, while foreign investors
+(08:53.296) sold 41.2 billion, mostly in TSMC; 投信 (
+(08:55.152) investment trusts) bought while foreign
+(08:56.877) flow remains directionless this week.
+(08:58.574) Tonight’s non-farm payrolls and Trump’s
+(09:00.576) comments on TSMC’s Arizona plant will
+(09:02.396) determine the opening for next Monday.
+(09:04.226) That’s it for today’s post-market
+(09:05.799) analysis; if you enjoyed it, remember to
+(09:07.496) like and subscribe, and let me know in
+(09:09.111) the comments how you traded today. I’m
+(09:10.902) Xiao Ling, have a great weekend, see you
+(09:12.839) in the next video, bye!
