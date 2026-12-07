@@ -244,20 +244,37 @@ def render_index(by_channel: dict[str, list[dict]], channel_descriptions: dict[s
         return f"{HEADER}\n\n*(尚無已完成關鍵畫面擷取的影片)*\n"
 
     source_config = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))["sources"]
-    daily_channels = {source["channel_dir"] for source in source_config if source.get("type") == "channel"}
-    playlist_channels = {playlist["channel_dir"] for playlist in playlists}
     lines = [HEADER, "", "### Daily", ""]
-    for channel in sorted(by_channel):
-        if channel not in daily_channels or channel in playlist_channels or channel == "lei":
-            continue
-        videos = by_channel[channel]
-        display_name = videos[0]["channel_name"] or channel
-        lines.append(f"- [{display_name}](data/{channel}/README.md)")
+    playlist_dirs = {source["channel_dir"] for source in source_config if source.get("type") == "playlist"}
+    for source in source_config:
+        channel = source["channel_dir"]
+        if source.get("type") == "channel" and channel not in playlist_dirs:
+            lines.append(f"- [{source['name']}](data/{channel}/README.md)")
+        elif source.get("type") == "playlist":
+            # The website exposes each playlist member channel as a Daily tab,
+            # while keeping the source playlist itself under Playlist. Match
+            # its channel-URL grouping across policies and catalog videos.
+            groups: dict[str, str] = {}
+            for policy in source.get("channel_policies", []):
+                key = policy.get("channel_url") or policy.get("channel_id") or policy.get("channel_name")
+                if key:
+                    groups[key] = policy.get("channel_name") or key
+            playlist = next((item for item in playlists if item["channel_dir"] == channel), source)
+            for video in playlist.get("videos", []):
+                key = video.get("channel_url") or video.get("channel_id") or video.get("channel_name")
+                if key:
+                    groups.setdefault(key, video.get("channel_name") or key)
+            for video in by_channel.get(channel, []):
+                key = video.get("channel_url") or video.get("channel_name")
+                if key:
+                    groups.setdefault(key, video.get("channel_name") or key)
+            for display_name in groups.values():
+                lines.append(f"- [{display_name}](data/{channel}/README.md)")
     lines.extend(["", "### Playlist", ""])
-    for playlist in playlists:
-        channel = playlist["channel_dir"]
-        if channel in by_channel:
-            lines.append(f"- [{playlist['name']}](data/{channel}/README.md)")
+    for source in source_config:
+        if source.get("type") == "playlist":
+            channel = source["channel_dir"]
+            lines.append(f"- [{source['name']}](data/{channel}/README.md)")
     return "\n".join(lines).rstrip() + "\n"
 
 

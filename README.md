@@ -10,13 +10,26 @@ whisper 轉錄 pipeline（`skill-mlx-api-server-whisper`），產出人工可校
 
 ### Daily
 
-- [AI 101](data/ai-note-101/README.md)
-- [富邦證券](data/fubonsec/README.md)
+- [Fubon Securities](data/fubonsec/README.md)
+- [Yuting Hao Finance](data/yutinghaofinance/README.md)
+- [SmartMonthly](data/smartmonthly-bw/README.md)
+- [Wealth1974](data/wealth1974/README.md)
+- [X 的財經筆記](data/x/README.md)
+- [AI Note 101](data/ai-note-101/README.md)
 - [Jim AI Notebook](data/jimainotebook/README.md)
-- [Smart智富月刊](data/smartmonthly-bw/README.md)
-- [財訊](data/wealth1974/README.md)
-- [X的財經筆記](data/x/README.md)
-- [游庭皓的財經皓角](data/yutinghaofinance/README.md)
+- [LEI｜The Market Memo](data/themarketmemo/README.md)
+- [Thought Lab with Guowei](data/themarketmemo/README.md)
+- [求知行囊](data/themarketmemo/README.md)
+- [經濟日報EDN](data/themarketmemo/README.md)
+- [鈔錢部署–華視優選](data/themarketmemo/README.md)
+- [今周刊](data/themarketmemo/README.md)
+- [天天讀書會 DailyReading](data/themarketmemo/README.md)
+- [經理人](data/themarketmemo/README.md)
+- [晨星 DayStar Brilliant](data/themarketmemo/README.md)
+- [概率實驗室](data/themarketmemo/README.md)
+- [年代向錢看](data/themarketmemo/README.md)
+- [AI狂想曲](data/themarketmemo/README.md)
+- [財訊](data/themarketmemo/README.md)
 
 ### Playlist
 
