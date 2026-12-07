@@ -23,9 +23,10 @@ import json
 import os
 import re
 import subprocess
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
+from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO_ROOT / "data"
@@ -240,9 +241,6 @@ def source_slug(url: str) -> str:
 
 
 def render_index(by_channel: dict[str, list[dict]], channel_descriptions: dict[str, str], playlists: list[dict]) -> str:
-    if not by_channel:
-        return f"{HEADER}\n\n*(尚無已完成關鍵畫面擷取的影片)*\n"
-
     source_config = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))["sources"]
     lines = [HEADER, "", "### Daily", ""]
     playlist_dirs = {source["channel_dir"] for source in source_config if source.get("type") == "playlist"}
@@ -254,28 +252,101 @@ def render_index(by_channel: dict[str, list[dict]], channel_descriptions: dict[s
             # The website exposes each playlist member channel as a Daily tab,
             # while keeping the source playlist itself under Playlist. Match
             # its channel-URL grouping across policies and catalog videos.
-            groups: dict[str, str] = {}
+            groups: dict[str, tuple[str, str]] = {}
             for policy in source.get("channel_policies", []):
                 key = policy.get("channel_url") or policy.get("channel_id") or policy.get("channel_name")
                 if key:
-                    groups[key] = policy.get("channel_name") or key
+                    channel_id = policy.get("channel_id") or policy.get("youtube_channel_id") or ""
+                    if not channel_id and policy.get("channel_url"):
+                        channel_id = policy["channel_url"].rstrip("/").rsplit("/", 1)[-1]
+                    groups[key] = (policy.get("channel_name") or key, channel_id)
             playlist = next((item for item in playlists if item["channel_dir"] == channel), source)
             for video in playlist.get("videos", []):
                 key = video.get("channel_url") or video.get("channel_id") or video.get("channel_name")
                 if key:
-                    groups.setdefault(key, video.get("channel_name") or key)
+                    channel_id = video.get("channel_id") or ""
+                    if not channel_id and video.get("channel_url"):
+                        channel_id = video["channel_url"].rstrip("/").rsplit("/", 1)[-1]
+                    groups.setdefault(key, (video.get("channel_name") or key, channel_id))
             for video in by_channel.get(channel, []):
                 key = video.get("channel_url") or video.get("channel_name")
                 if key:
-                    groups.setdefault(key, video.get("channel_name") or key)
-            for display_name in groups.values():
-                lines.append(f"- [{display_name}](data/{channel}/README.md)")
+                    channel_id = video.get("channel_id") or ""
+                    if not channel_id and video.get("channel_url"):
+                        channel_id = video["channel_url"].rstrip("/").rsplit("/", 1)[-1]
+                    groups.setdefault(key, (video.get("channel_name") or key, channel_id))
+            for display_name, channel_id in groups.values():
+                if channel_id:
+                    picker_channel = quote(f"{channel}::{channel_id}", safe="")
+                    href = f"https://zhongzheng782.github.io/YoutubeAudio.Fetch/?channel={picker_channel}"
+                else:
+                    href = f"data/{channel}/README.md"
+                lines.append(f"- [{display_name}]({href})")
     lines.extend(["", "### Playlist", ""])
     for source in source_config:
         if source.get("type") == "playlist":
             channel = source["channel_dir"]
             lines.append(f"- [{source['name']}](data/{channel}/README.md)")
+    lines.extend(["", render_recent_week_table(source_config)])
     return "\n".join(lines).rstrip() + "\n"
+
+
+def render_recent_week_table(source_config: list[dict]) -> str:
+    """Render a channel-by-day table with links to each recent audio and SRT."""
+    manifest_path = REPO_ROOT / "audio_manifest.json"
+    if not manifest_path.exists():
+        return "## 近 7 天\n\n*(目前沒有可列出的音訊)*"
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    metadata = load_cache()
+    today = datetime.now().date()
+    dates = [(today - timedelta(days=offset)).isoformat() for offset in range(7)]
+    date_set = set(dates)
+
+    source_names = {
+        source["channel_dir"]: source.get("name", source["channel_dir"])
+        for source in source_config
+        if source.get("type") == "channel"
+    }
+    episodes: dict[str, dict[str, list[str]]] = {}
+    for stem, audio_url in manifest.items():
+        if "_" not in stem:
+            continue
+        channel, video_id = stem.rsplit("_", 1)
+        meta = metadata.get(video_id, {})
+        date = meta.get("date")
+        if date not in date_set:
+            continue
+        channel_name = source_names.get(channel) or meta.get("channel_name") or channel
+        srt = next(
+            (f"data/{channel}/{stem}{suffix}" for suffix in ("_FIN.srt", "_GT.srt")
+             if (DATA_DIR / channel / f"{stem}{suffix}").exists()),
+            None,
+        )
+        title = (meta.get("title") or video_id).replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+        links = [f"[音訊]({audio_url})"]
+        if srt:
+            links.append(f"[字幕]({srt})")
+        else:
+            links.append("字幕待完成")
+        cell = f"{title}<br>" + " · ".join(links)
+        episodes.setdefault(channel_name, {}).setdefault(date, []).append(cell)
+
+    header = [date[5:].replace("-", "/") for date in dates]
+    lines = [
+        "### 近 7 天",
+        "",
+        "每格列出該頻道當日影片的音訊與字幕連結；字幕尚未產生時會標示待完成。",
+        "",
+        "| 頻道 | " + " | ".join(header) + " |",
+        "| :--- | " + " | ".join([":---:"] * len(dates)) + " |",
+    ]
+    for channel_name in sorted(episodes):
+        cells = ["<br><br>".join(episodes[channel_name].get(date, [])) or "-" for date in dates]
+        lines.append(f"| {channel_name} | " + " | ".join(cells) + " |")
+    if not episodes:
+        lines.append("| - | " + " | ".join(["-"] * len(dates)) + " |")
+    return "\n".join(lines)
 
 
 def render_channel_page(channel: str, videos: list[dict], description: str | None) -> str:
