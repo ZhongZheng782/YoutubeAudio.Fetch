@@ -1145,7 +1145,7 @@ function selectChannel(channel) {
         date: video.date || meta.date || "",
         channelName: video.channel_name || meta.channel_name || "頻道未知",
         channelUrl: videoChannelUrl,
-        storageDir: playlistChannelGroups(playlist).find((group) => group.channel_url === videoChannelUrl)?.storage_dir || playlist.channel_dir,
+        storageDir: playlistChannelGroups(source).find((group) => group.channel_url === videoChannelUrl)?.storage_dir || source.channel_dir,
         thumbnail: meta.thumbnail || video.thumbnail || `https://i.ytimg.com/vi/${video.video_id}/hqdefault.jpg`,
         phase: manifest[stem] ? (meta.phase !== undefined ? meta.phase : 1) : 0,
         description: meta.description || "",
