@@ -1,6 +1,6 @@
 [project]
 name = "youtube-audio-fetch"
-version = "0.1.0"
+version = "0.1.1"
 description = "Fetch financial YouTube audio and extract transcript keyframes"
 requires-python = ">=3.11"
 dependencies = [
