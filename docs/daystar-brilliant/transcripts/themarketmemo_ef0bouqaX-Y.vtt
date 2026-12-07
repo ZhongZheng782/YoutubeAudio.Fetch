@@ -1,1144 +1,829 @@
 WEBVTT
 
 00:00:00.100 --> 00:00:01.826
-Hello everyone, welcome to Xiao Lin's
+大家好，歡迎來到肖琳的
 
 00:00:01.826 --> 00:00:03.576
-World Finance. Friday night's U.S. stock
+世界財經。週五晚上的美國
 
 00:00:03.576 --> 00:00:05.020
-market likely scared a lot of people
+股市可能再次讓許多人感到恐慌。
 
 00:00:05.020 --> 00:00:07.228
-again. The Nasdaq fell 2.4%, the
+那斯達克指數下跌 2.4%，
 
 00:00:07.228 --> 00:00:09.822
-semiconductor index plummeted 6.4%,
+半導體指數暴跌 6.4%，
 
 00:00:09.822 --> 00:00:12.776
-Nvidia dropped 7.8%, Broadcom fell about
+英偉達股價下跌 7.8%，博通股價下跌約
 
 00:00:12.776 --> 00:00:15.369
-8%, and TSMC ADR dropped 4.7%. Taiwan
+8%，台積電 ADR 股價下跌 4.7%。台灣
 
 00:00:15.369 --> 00:00:17.265
-stocks already fell 1,079 points during
+股市週五當天已下跌1079點，
 
 00:00:17.265 --> 00:00:19.018
-the day on Friday, closing at 20,963
+收在20963
 
 00:00:19.018 --> 00:00:20.961
-points, so what many people want to know
+點，因此現在許多人想知道的
 
 00:00:20.961 --> 00:00:22.761
-now is whether the Taiwan market will
+是，台灣股市週一是否會
 
 00:00:22.761 --> 00:00:24.530
-fall again on Monday? Let’s start by
+再次下跌？我們先來
 
 00:00:24.530 --> 00:00:25.838
-explaining the U.S. stock market
+分析一下週五美國股市的
 
 00:00:25.838 --> 00:00:27.463
-performance on Friday. Although tech
+表現。儘管科技
 
 00:00:27.463 --> 00:00:29.281
-stocks fell heavily, the Dow only fell
+股大幅下跌，但道瓊斯指數僅下跌
 
 00:00:29.281 --> 00:00:31.053
-0.8%, small-cap stocks in the Russell
+0.8%，羅素 2000 指數中的小型股
 
 00:00:31.053 --> 00:00:32.683
-2000 only fell 0.2%, and defensive
+僅下跌 0.2%，而
 
 00:00:32.683 --> 00:00:34.269
-sectors like healthcare, consumer
+醫療保健、必需
 
 00:00:34.269 --> 00:00:36.188
-staples, and real estate actually rose.
+消費品和房地產等防禦性板塊實際上有所上漲。
 
 00:00:36.188 --> 00:00:38.155
-To put it plainly, this isn't the kind
+簡單來說，這並不是
 
 00:00:38.155 --> 00:00:40.123
-of "sell everything" crash that people
+人們因經濟衰退而擔心的那種「拋售一切」的崩盤；
 
 00:00:40.123 --> 00:00:42.141
-fear due to economic recession; rather,
+相反，；
 
 00:00:42.141 --> 00:00:44.209
-capital is retreating from AI stocks and
+相反， 資本正在撤離人工智慧股票，
 
 00:00:44.209 --> 00:00:46.072
-hiding in safer places. I think many
+躲藏到更安全的地方。我認為很多
 
 00:00:46.072 --> 00:00:47.835
-people, seeing Nvidia fall nearly 8%,
+人看到英偉達股價下跌近 8% 後，
 
 00:00:47.835 --> 00:00:49.690
-immediately thought that something went
+立刻就覺得
 
 00:00:49.690 --> 00:00:51.498
-wrong with Nvidia again. Indeed, there
+立刻就覺得 英偉達又出問題了。確實有一些
 
 00:00:51.498 --> 00:00:53.116
-is news regarding Nvidia, but I don't
+關於英偉達的消息，但我
 
 00:00:53.116 --> 00:00:54.776
-believe Friday's big drop was entirely
+認為週五的股價大幅下跌並非完全是
 
 00:00:54.776 --> 00:00:56.627
-due to them. Alright, let's talk about
+他們造成的。好的，我們先來聊聊
 
 00:00:56.627 --> 00:00:58.367
-Nvidia first. We previously discussed
+英偉達。我們之前討論過
 
 00:00:58.367 --> 00:01:00.108
-the Nvidia storm, and at the time I said
+英偉達風暴，當時我說過，
 
 00:01:00.108 --> 00:01:01.553
-if there were delays in quarterly
+如果季度
 
 00:01:01.553 --> 00:01:03.209
-reporting, we would need to re-evaluate
+如果季度 報告出現延遲，我們將需要重新評估。
 
 00:01:03.209 --> 00:01:05.162
-. This has now happened; Nvidia applied
+這件事已經發生了；英偉達申請
 
-00:01:05.162 --> 00:01:06.924
-to submit its report late, using the
-
-00:01:06.924 --> 00:01:08.496
-five-day grace period allowed by
+00:01:05.162 --> 00:01:08.496
+延期提交報告，利用了
 
 00:01:08.496 --> 00:01:10.377
-regulations. But we need to clarify one
+法規允許的五天寬限期。但首先我們需要澄清一
 
 00:01:10.377 --> 00:01:11.990
-thing first so everyone understands
+件事，讓大家都能明白
 
 00:01:11.990 --> 00:01:13.729
-where the problem lies this time. The
+這次的問題出在哪裡。
 
 00:01:13.729 --> 00:01:15.054
-issue with Nvidia isn't that the
+英偉達的問題不在於
 
 00:01:15.054 --> 00:01:16.499
-financial figures are wrong; Nvidia
+財務數據有誤；英偉達
 
 00:01:16.499 --> 00:01:17.944
-stated that all previously released
+聲明，先前發表的所有
 
 00:01:17.944 --> 00:01:19.610
-financial data are completely accurate.
+財務數據均完全準確。
 
 00:01:19.610 --> 00:01:21.165
-The problem lies with company executives
+問題在於公司高層，
 
-00:01:21.165 --> 00:01:22.760
-, including Jensen Huang himself, having
-
-00:01:22.760 --> 00:01:24.199
-personal relationships that were not
+00:01:21.165 --> 00:01:24.199
+包括黃仁勳本人，有
 
 00:01:24.199 --> 00:01:25.777
-disclosed according to company policy.
+未依公司政策揭露的私人關係。
 
 00:01:25.777 --> 00:01:27.127
-Nvidia has conflict-of-interest
+英偉達有利益衝突
 
 00:01:27.127 --> 00:01:28.393
-disclosure rules; any special
+揭露規則；
 
 00:01:28.393 --> 00:01:29.955
-relationships between executives and
+揭露規則； 高階主管與
 
 00:01:29.955 --> 00:01:31.517
-vendor employees must be proactively
+高階主管與 供應商員工之間的任何特殊關係都必須主動
 
 00:01:31.517 --> 00:01:33.212
-declared. Since these were not reported
+申報。由於這些情況沒有被報道，
 
 00:01:33.212 --> 00:01:34.930
-, Nvidia admitted that the company has a
+英偉達承認該公司
 
 00:01:34.930 --> 00:01:36.648
-material weakness in internal controls—
+在內部控制方面存在重大缺陷——
 
 00:01:36.648 --> 00:01:38.282
-the internal oversight system designed
+內部監督系統旨在
 
 00:01:38.282 --> 00:01:39.916
-to ensure executives have no conflicts
+確保高管沒有
 
 00:01:39.916 --> 00:01:41.508
-of interest and that shipments comply
+確保高管沒有 利益衝突，並且出貨符合
 
 00:01:41.508 --> 00:01:43.262
-with regulations. Next, let’s look at
+法規。接下來，我們來看看
 
 00:01:43.262 --> 00:01:45.029
-the auditor's side. The accounting firm
+審計員的觀點。會計師事務所
 
 00:01:45.029 --> 00:01:46.778
-PwC previously issued an opinion stating
+普華永道先前曾發表意見稱
 
 00:01:46.778 --> 00:01:48.357
-that Nvidia's internal controls were
+英偉達的內部控制是
 
 00:01:48.357 --> 00:01:50.107
-effective, but now Nvidia says that this
+有效的，但現在英偉達表示，該
 
 00:01:50.107 --> 00:01:51.874
-opinion can no longer be relied upon. I
+意見不再可信。我
 
 00:01:51.874 --> 00:01:53.518
-believe the reason for this earnings
+認為此次獲利
 
 00:01:53.518 --> 00:01:55.339
-report delay is quite clear: any private
+認為此次獲利 報告延遲發布的原因很明顯：任何
 
 00:01:55.339 --> 00:01:57.072
-relationships not previously disclosed
+先前未
 
 00:01:57.072 --> 00:01:58.805
-in financial filings must be addressed
+先前未 在財務文件中披露的私人關係都必須在
 
 00:01:58.805 --> 00:02:00.460
-before the report can be submitted.
+報告提交之前解決。
 
 00:02:00.460 --> 00:02:02.237
-Internal control deficiencies must be
+必須承認內部控制缺陷，
 
 00:02:02.237 --> 00:02:04.108
-acknowledged, previous auditor opinions
+撤回先前的審計意見，
 
 00:02:04.108 --> 00:02:05.557
-retracted, and clear plans for
+並以，
 
 00:02:05.557 --> 00:02:07.380
-improvement documented in writing. To
+並以 書面形式記錄明確的改進計劃。
 
 00:02:07.380 --> 00:02:08.878
-put it bluntly, these issues were
+坦白說，這些問題
 
 00:02:08.878 --> 00:02:10.552
-already out in the open several weeks
+幾週前就已經公開化了。
 
 00:02:10.552 --> 00:02:11.895
-ago. The controversy over executive
+關於高層。
 
 00:02:11.895 --> 00:02:13.133
-private relationships, Jensen Huang
+關於高層 私生活醜聞、黃仁勳
 
 00:02:13.133 --> 00:02:14.405
-stepping down and returning, and the
+辭職又復出以及
 
 00:02:14.405 --> 00:02:15.745
-congressional investigation—everyone
+國會調查——
 
 00:02:15.745 --> 00:02:17.268
-already knew about these. If executives
+國會調查—— 這些事情大家都已經知道了。如果高階主管
 
 00:02:17.268 --> 00:02:18.796
-have undisclosed relationships, there
+存在未揭露的關係，則
 
 00:02:18.796 --> 00:02:20.365
-are bound to be internal control gaps,
+必然存在內部控制漏洞，
 
 00:02:20.365 --> 00:02:22.014
-making the auditor's previous opinion on
+使得審計師先前對
 
 00:02:22.014 --> 00:02:23.583
-internal control validity unsustainable
+內部控制有效性的意見無法維持。
 
 00:02:23.583 --> 00:02:25.190
-. This was almost expected; this time,
+這幾乎是在意料之中；這次，
 
 00:02:25.190 --> 00:02:26.776
-it feels more like Nvidia is officially
+感覺更像是英偉達官方對這個問題的
 
 00:02:26.776 --> 00:02:28.283
-acknowledging it rather than some new
+承認，而不是出現了什麼新
 
 00:02:28.283 --> 00:02:30.175
-problem surfacing. If you look at the
+問題。如果觀察
 
 00:02:30.175 --> 00:02:32.219
-market on Friday, Nvidia fell 7.8%,
+週五的市場，英偉達下跌了7.8%，
 
 00:02:32.219 --> 00:02:34.367
-Broadcom 7.8%, and AMD 8%. The three are
+博通下跌了7.8%，AMD下跌了8%。這三者
 
 00:02:34.367 --> 00:02:36.231
-nearly identical. Broadcom and AMD don't
+幾乎完全相同。博通和AMD並
 
 00:02:36.231 --> 00:02:38.047
-have internal control issues and still
+沒有內部控制問題，但股價仍然
 
 00:02:38.047 --> 00:02:39.677
-dropped that much, which means the
+下跌了這麼多，這意味著
 
 00:02:39.677 --> 00:02:41.400
-sell-off on Friday was driven by the
+週五的拋售潮是由
 
 00:02:41.400 --> 00:02:43.212
-entire AI sector. Nvidia's own news
+整個人工智慧板塊推動的。英偉達自身的消息並
 
 00:02:43.212 --> 00:02:45.155
-didn't cause it to fall further; what
+沒有導致其股價進一步下跌；
 
 00:02:45.155 --> 00:02:47.046
-was truly specific to Nvidia was the
+真正與英偉達有關的是，其股價
 
 00:02:47.046 --> 00:02:48.836
-additional 3.7%drop in after-hours
+在盤後交易中額外下跌了 3.7%。
 
 00:02:48.836 --> 00:02:50.940
-trading. There is another matter related
+還有一件與台灣有關的事情：
 
 00:02:50.940 --> 00:02:52.934
-to Taiwan: Reuters reported that Nvidia
+路透社報道稱，英偉達
 
 00:02:52.934 --> 00:02:54.629
-is reviewing shipments of certain
+正在審查某些受
 
-00:02:54.629 --> 00:02:56.574
-regulated products in Taiwan to ensure
-
-00:02:56.574 --> 00:02:58.519
-compliance with U.S. export controls.
-
-00:02:58.519 --> 00:03:00.093
-The report didn't name any specific
-
-00:03:00.093 --> 00:03:01.636
-Taiwanese companies. Furthermore,
-
-00:03:01.636 --> 00:03:03.166
-reviewing shipments does not equal
-
-00:03:03.166 --> 00:03:04.928
-wrongdoing by Taiwanese manufacturers.
-
-00:03:04.928 --> 00:03:06.448
-You should keep this distinction in mind
-
-00:03:06.448 --> 00:03:08.153
-when reading the news. So, just how
-
-00:03:08.153 --> 00:03:09.901
-serious is this? I believe the most
-
-00:03:09.901 --> 00:03:11.219
-likely outcome will be supplementary
-
-00:03:11.219 --> 00:03:12.608
-disclosures and regulatory adjustments
+00:02:54.629 --> 00:03:12.608
+管制產品在台灣的出貨情況，
 
 00:03:12.608 --> 00:03:13.998
-rather than a restatement of financial
+以確保符合美國出口管制規定。
 
-00:03:13.998 --> 00:03:15.587
-reports. However, if the five-day grace
-
-00:03:15.587 --> 00:03:16.829
-period expires without a report
+00:03:13.998 --> 00:03:16.829
+報告沒有點名任何特定的台灣公司。此外，審查出貨情況並不等於台灣
 
 00:03:16.829 --> 00:03:18.344
-submission, or if the auditors resign,
+製造商有不當行為。 閱讀新聞時，你應該牢記這一區別。那麼，這件事到底有多嚴重？我認為最有可能的結果是補充揭露和監管調整，而不是重述財務報告。但是，如果五天的寬限期到期後仍未提交報告，或者審計人員辭職，
 
-00:03:18.344 --> 00:03:19.859
-that would be a problem on an entirely
-
-00:03:19.859 --> 00:03:21.410
-different level. Also, Jensen Huang is
+00:03:18.344 --> 00:03:21.410
+那將是一個完全不同的問題。此外，黃仁勳
 
 00:03:21.410 --> 00:03:22.806
-scheduled to appear before the House
+定於 12 月 10 日出席眾議院
 
 00:03:22.806 --> 00:03:23.938
-Permanent Select Committee on
+常設
 
 00:03:23.938 --> 00:03:25.409
-Intelligence for a closed-door hearing
+常設 情報委員會的閉門聽證會。
 
 00:03:25.409 --> 00:03:26.875
-on December 10th. That is the next
+這是接下來需要
 
 00:03:26.875 --> 00:03:28.803
-timeline to watch. Then there is OpenAI
+關注的時間軸。還有 OpenAI。
 
 00:03:28.803 --> 00:03:30.851
-. I believe this is the real reason why
+我認為這才是
 
 00:03:30.851 --> 00:03:32.847
-the entire AI sector collapsed on Friday
+人工智慧產業週五崩盤的真正原因。
 
-00:03:32.847 --> 00:03:35.129
-. I mentioned in my video after Friday's
+00:03:32.847 --> 00:03:37.132
+我在周五市場收盤後發布的影片中提到，由於
 
-00:03:35.129 --> 00:03:37.132
-market close that Asian markets fell on
-
-00:03:37.132 --> 00:03:39.168
-Friday due to the OpenAI news.
-
-00:03:39.168 --> 00:03:41.139
-This news broke after the U.S. market
+00:03:37.132 --> 00:03:41.139
+OpenAI 的消息，
 
 00:03:41.139 --> 00:03:43.059
-closed on Thursday, so Asian markets
+亞洲股市週五下跌。 該消息是在美國股市週四收盤後發布的，因此亞洲股市
 
 00:03:43.059 --> 00:03:45.134
-reacted during the day on Friday, while
+在周五白天做出反應，而
 
 00:03:45.134 --> 00:03:46.950
-the U.S. markets reacted once they
+美國股市則在
 
 00:03:46.950 --> 00:03:48.638
-officially opened. The Wall Street
+美國股市則在 正式開盤後才做出反應。 《華爾街
 
 00:03:48.638 --> 00:03:49.907
-Journal reported that OpenAI's
+日報》報道稱，截至 11 月底，OpenAI 的
 
-00:03:49.907 --> 00:03:51.257
-annualized revenue by the end of
+00:03:49.907 --> 00:03:51.247
+年化
 
-00:03:51.257 --> 00:03:52.690
-November was $ 50 billion, showing
-
-00:03:52.690 --> 00:03:54.122
-almost no growth over the past two
-
-00:03:54.122 --> 00:03:55.677
-months and falling nearly 20%short of
-
-00:03:55.677 --> 00:03:57.577
-internal targets. To be fair, this was a
-
-00:03:57.577 --> 00:03:59.497
-failure to meet internal targets, not a
+00:03:51.247 --> 00:03:59.497
+年化
 
 00:03:59.497 --> 00:04:01.225
-decline in revenue, nor an official
+收入為 500 億美元，在過去兩個月幾乎沒有成長，比內部目標少了近 20%。公平地說，這是未能達到內部目標，而不是收入下降，也不是官方
 
 00:04:01.225 --> 00:04:03.241
-forecast downgrade. However, the problem
+預測下調。然而，問題在於 OpenAI
 
 00:04:03.241 --> 00:04:05.154
-is that OpenAI has made computing power
+已
 
 00:04:05.154 --> 00:04:07.114
-commitments of roughly $ 750 billion, to
+已 承諾投入約 7,500 億美元的運算能力，這些能力將持續
 
-00:04:07.114 --> 00:04:08.836
-be used through 2030. The market is
-
-00:04:08.836 --> 00:04:10.557
-worried that their biggest buyer is
+00:04:07.114 --> 00:04:10.557
+使用到 2030 年。市場擔心其最大的買家正
 
 00:04:10.557 --> 00:04:12.279
-hitting a revenue bottleneck, which
+面臨收入瓶頸，這引發了
 
 00:04:12.279 --> 00:04:14.001
-raises concerns about whether these
+人們對這些
 
-00:04:14.001 --> 00:04:16.051
-compute orders might shrink. That’s why
+00:04:14.001 --> 00:04:19.816
+人們對這些 計算訂單是否會減少的擔憂。所以不只是英
 
-00:04:16.051 --> 00:04:17.887
-it wasn't just Nvidia falling; Broadcom
-
-00:04:17.887 --> 00:04:19.816
-, Oracle, and the entire AI supply chain
-
-00:04:19.816 --> 00:04:21.795
-were sold off together. Japan's SoftBank
-
-00:04:21.795 --> 00:04:23.668
-surged 15%in early trading Friday, only
-
-00:04:23.668 --> 00:04:25.500
-to close down 7%after the news broke.
+00:04:19.816 --> 00:04:25.500
+偉達一家倒閉了；博通、甲骨文以及整個人工智慧供應鏈都被一併出售了。
 
 00:04:25.500 --> 00:04:26.992
-Hong Kong AI hardware stocks also gave
+日本軟銀股價週五
 
-00:04:26.992 --> 00:04:28.522
-back their early gains due to this news
-
-00:04:28.522 --> 00:04:30.108
-and ended in the red. The Taiwan stock
-
-00:04:30.108 --> 00:04:31.555
-market also opened high and trended
+00:04:26.992 --> 00:04:31.555
+早盤一度飆漲 15%，但消息傳出
 
 00:04:31.555 --> 00:04:33.081
-lower, turning negative after 10 a.m.
+後收跌
 
 00:04:33.081 --> 00:04:34.648
-and eventually closing down over 1,000
+後收跌 7%。 受此消息影響，香港人工智慧硬體股也回吐了早盤漲幅，最終收跌。台灣股市也高開低走，上午 10 點後轉跌，最終收跌超過 1000
 
 00:04:34.648 --> 00:04:36.093
-points. So I believe that the Taiwan
+點。所以我認為，台灣
 
 00:04:36.093 --> 00:04:37.449
-stock market had already priced in a
+股市
 
 00:04:37.449 --> 00:04:38.842
-portion of the OpenAI bad news during
+股市 在周五當天已經消化了部分 OpenAI 的壞消息。
 
 00:04:38.842 --> 00:04:40.371
-the day on Friday. But how significant
+但。
 
 00:04:40.371 --> 00:04:41.872
-was the impact of the non-farm payrolls
+但 非農就業人數的影響究竟有多大？
 
 00:04:41.872 --> 00:04:43.222
-? For November, the U.S. non-farm
+11月美國非農業
 
 00:04:43.222 --> 00:04:44.660
-employment report was expected to add
+就業報告預計新增
 
 00:04:44.660 --> 00:04:45.985
-about 90,000 jobs, but instead, it
+約9萬個工作崗位，但實際數據
 
 00:04:45.985 --> 00:04:47.564
-showed a decrease of 6,000. Additionally
+顯示卻減少了6,000個。此外，
 
-00:04:47.564 --> 00:04:49.089
-, the figures for September and October
-
-00:04:49.089 --> 00:04:50.576
-were revised downward by nearly 80,000
+00:04:47.564 --> 00:04:50.576
+9 月和 10 月的數據
 
 00:04:50.576 --> 00:04:52.212
-combined. The numbers were indeed quite
+合計向下修正了近 8 萬。這些數字確實非常
 
-00:04:52.212 --> 00:04:53.507
-ugly. But I don't think non-farm
+00:04:52.212 --> 00:04:54.762
+糟糕。但我認為非農就業數據並非
 
-00:04:53.507 --> 00:04:54.762
-payrolls were the main reason for
-
-00:04:54.762 --> 00:04:56.359
-Friday's plunge. The main reason remains
-
-00:04:56.359 --> 00:04:57.871
-the OpenAI revenue bottleneck mentioned
+00:04:54.762 --> 00:04:57.871
+週五暴跌的主要原因。主要原因仍然是
 
 00:04:57.871 --> 00:04:59.345
-earlier, which has the market doubting
+前面提到的 OpenAI 收入瓶頸，這讓市場懷疑
 
 00:04:59.345 --> 00:05:00.743
-whether AI investments will pay off,
+人工智慧投資是否會有回報，
 
 00:05:00.743 --> 00:05:02.216
-causing the entire AI chain to be sold
+導致整個人工智慧產業鏈被
 
 00:05:02.216 --> 00:05:03.939
-off. Non-farm payrolls weren't released
+拋售。非農就業數據
 
-00:05:03.939 --> 00:05:05.495
-until 9:30 p.m. Taiwan time, yet the
-
-00:05:05.495 --> 00:05:07.050
-Nasdaq futures had already fallen by
+00:05:03.939 --> 00:05:07.050
+直到晚上9點30分才公佈。雖然是台灣時間，但
 
 00:05:07.050 --> 00:05:08.396
-more than 400 points before the
+在公告發布前，納斯達剋期貨已經下跌了400多點。
 
 00:05:08.396 --> 00:05:10.028
-announcement. Furthermore, if everyone
+此外，如果大家都因為
 
 00:05:10.028 --> 00:05:11.605
-were selling out of fear of an economic
+害怕經濟
 
 00:05:11.605 --> 00:05:13.181
-recession, small-cap stocks should have
+害怕經濟 衰退而拋售股票，那麼小型股應該
 
 00:05:13.181 --> 00:05:14.987
-been the most sensitive. Yet, small-caps
+最為敏感。然而，小型股
 
 00:05:14.987 --> 00:05:16.839
-only fell 0.2%, and homebuilder stocks
+僅下跌了 0.2%，而
 
 00:05:16.839 --> 00:05:18.738
-even rose due to the drop in bond yields
+由於債券殖利率下降，房屋建築商股票甚至上漲了。
 
 00:05:18.738 --> 00:05:20.315
-. So, the non-farm report is more like
+因此，非農業報告更像是
 
 00:05:20.315 --> 00:05:21.706
-background noise that adds an extra
+背景噪音，它加劇了人們
 
 00:05:21.706 --> 00:05:23.213
-layer of concern about the U.S. economy
+對美國經濟的擔憂，
 
 00:05:23.213 --> 00:05:24.759
-, but it wasn't the main event on Friday
+但這並不是周五的主要事件。
 
 00:05:24.759 --> 00:05:26.387
-. In fact, the weakening of the report
+事實上，這份報告的疲軟
 
 00:05:26.387 --> 00:05:27.956
-pushed the 10-year Treasury yield back
+導致 10 年期美國公債殖利率回落至
 
 00:05:27.956 --> 00:05:29.566
-toward 5%, which actually provided some
+5% 左右，這實際上對
 
 00:05:29.566 --> 00:05:31.212
-support for the stock market. Moving on
+股市起到了一定的支撐作用。接下來，
 
 00:05:31.212 --> 00:05:32.811
-, I want to talk about Bitcoin, which
+我想談談比特幣，它在
 
 00:05:32.811 --> 00:05:34.494
-has been hit the hardest these past few
+過去幾天裡受到的衝擊最大。
 
 00:05:34.494 --> 00:05:36.494
-days. Bitcoin fell about 10%on Thursday
+比特幣週四下跌約 10%，
 
 00:05:36.494 --> 00:05:38.337
-, another 14%on Friday, and about 5%
+週五又下跌 14%，週六再次下跌約 5%。
 
 00:05:38.337 --> 00:05:39.992
-again on Saturday. It reached an
+比特幣週六。
 
 00:05:39.992 --> 00:05:41.576
-intraday low of around $ 41,000 on
+比特幣週六 盤中觸及約 41,000 美元的低點，
 
 00:05:41.576 --> 00:05:43.432
-Saturday, marking its lowest level since
+創下自，
 
 00:05:43.432 --> 00:05:45.374
-January 2024. Since the beginning of the
+創下自 2024 年 1 月以來的最低點。自
 
 00:05:45.374 --> 00:05:47.231
-year, Bitcoin has fallen by about half,
+年初以來，比特幣價格已下跌約一半，
 
 00:05:47.231 --> 00:05:48.949
-and compared to its high of around $
+與
 
 00:05:48.949 --> 00:05:50.806
-126,000 in October 2025, it has dropped
+與 2025 年 10 月約 126,000 美元的高點相比，已下跌
 
 00:05:50.806 --> 00:05:52.507
-by two-thirds. The trigger for this
+三分之二。引發此
 
 00:05:52.507 --> 00:05:54.137
-event is the U.S. National Security
+事件的導火線是美國國家安全
 
-00:05:54.137 --> 00:05:55.779
-Agency, or NSA. The NSA has mandated
-
-00:05:55.779 --> 00:05:57.381
-that operators of sensitive government
-
-00:05:57.381 --> 00:05:58.901
-systems immediately accelerate their
-
-00:05:58.901 --> 00:06:00.256
-transition to encryption methods
-
-00:06:00.256 --> 00:06:01.832
-resistant to quantum computing. This
+00:05:54.137 --> 00:06:01.832
+局（NSA）。美國國家
 
 00:06:01.832 --> 00:06:03.210
-follows new findings from AI labs
+安全局已強制要求敏感政府系統的業者立即加快向能夠抵禦量子計算的加密方法過渡。先前人工智慧實驗室的最新研究結果
 
-00:06:03.210 --> 00:06:04.628
-suggesting that current encryption
+00:06:03.210 --> 00:06:04.618
+表明，目前的
 
-00:06:04.628 --> 00:06:06.123
-systems could be compromised. Tech
-
-00:06:06.123 --> 00:06:07.875
-giants including Amazon, Apple, Google,
-
-00:06:07.875 --> 00:06:09.452
-Microsoft, and OpenAI have issued a
-
-00:06:09.452 --> 00:06:11.086
-joint statement in support of this.
-
-00:06:11.086 --> 00:06:12.382
-Those unfamiliar with cryptocurrency
-
-00:06:12.382 --> 00:06:13.783
-might not know that Bitcoin relies on a
+00:06:04.618 --> 00:06:13.783
+表明，目前的
 
 00:06:13.783 --> 00:06:15.079
-private key to prove that a specific
+加密系統可能存在安全漏洞。包括亞馬遜、蘋果、谷歌、微軟和 OpenAI 在內的科技巨頭發表聯合聲明表示支持。 不熟悉加密貨幣的人可能不知道，比特幣依靠私鑰來證明特定
 
 00:06:15.079 --> 00:06:16.449
-balance belongs to you. The market's
+餘額屬於你。市場
 
 00:06:16.449 --> 00:06:17.665
-concern is that, in the future, a
+擔心，未來功能
 
 00:06:17.665 --> 00:06:19.059
-sufficiently powerful quantum computer
+足夠強大的量子電腦
 
 00:06:19.059 --> 00:06:20.489
-could potentially reverse-engineer this
+可能會利用公開資訊逆向工程出這個
 
 00:06:20.489 --> 00:06:21.877
-private key from public information.
+私鑰。
 
 00:06:21.877 --> 00:06:23.501
-However, it must be clarified that this
+私鑰。 然而，必須澄清的是，這
 
 00:06:23.501 --> 00:06:24.963
-does not mean someone has created a
+並不意味著有人已經製造出了
 
 00:06:24.963 --> 00:06:26.466
-quantum computer capable of cracking
+能夠破解
 
 00:06:26.466 --> 00:06:27.951
-Bitcoin. There have been no actual
+能夠破解 比特幣的量子電腦。迄今尚未發生任何實際
 
 00:06:27.951 --> 00:06:29.584
-attacks to date, and U.S. cybersecurity
+攻擊，美國網路安全
 
 00:06:29.584 --> 00:06:31.257
-agencies have stated that this is not an
+機構也表示，這不是
 
 00:06:31.257 --> 00:06:32.751
-immediate, comprehensive threat. I
+迫在眉睫的全面威脅。我
 
 00:06:32.751 --> 00:06:34.303
-imagine many might wonder: doesn't
+想很多人可能會懷疑：
 
 00:06:34.303 --> 00:06:36.032
-Bitcoin always claim to be more secure
+比特幣不是一直聲稱自己比較安全，
 
 00:06:36.032 --> 00:06:37.718
-because it's decentralized? We need to
+因為它去中心化嗎？這裡我們需要
 
 00:06:37.718 --> 00:06:39.094
-distinguish between a couple of things
+區分兩件事
 
 00:06:39.094 --> 00:06:40.378
-here. The threat posed by quantum
+區分兩件事 。量子計算帶來的威脅
 
 00:06:40.378 --> 00:06:41.601
-computing is a technical issue of
+是
 
 00:06:41.601 --> 00:06:42.892
-cryptography. The digital signatures
+是 密碼學領域的技術問題。
 
 00:06:42.892 --> 00:06:44.152
-used by Bitcoin and the encryption used
+比特幣使用的數位簽章與
 
 00:06:44.152 --> 00:06:45.348
-for banking and online shopping share
+銀行和網路購物所使用的加密
 
 00:06:45.348 --> 00:06:46.557
-the same underlying technology. The
+技術採用的是相同的底層技術。
 
 00:06:46.557 --> 00:06:47.922
-difference lies in what happens after an
+差別在於事件發生之後的情況。
 
-00:06:47.922 --> 00:06:49.580
-incident. When a bank faces an issue, it
-
-00:06:49.580 --> 00:06:51.234
-can update its systems uniformly. If an
+00:06:47.922 --> 00:06:51.234
+當銀行遇到問題時，它
 
 00:06:51.234 --> 00:06:52.629
-account is hacked, the funds can often
+可以統一更新其係統。如果帳戶被盜，通常可以透過
 
 00:06:52.629 --> 00:06:54.024
-be tracked and frozen by following the
+追蹤交易記錄來追蹤和凍結資金。
 
 00:06:54.024 --> 00:06:55.448
-transaction trail. But for Bitcoin to
+但要讓比特幣採用
 
 00:06:55.448 --> 00:06:56.879
-adopt a new signature method, developers
+新的簽名方法，全球的開發者、
 
 00:06:56.879 --> 00:06:58.311
-, miners, and exchanges worldwide would
+礦工和交易所都
 
-00:06:58.311 --> 00:06:59.743
-all need to agree, and every user would
+00:06:58.311 --> 00:06:59.733
+需要
 
-00:06:59.743 --> 00:07:01.103
-have to move their own coins to a new
-
-00:07:01.103 --> 00:07:02.638
-address. Furthermore, although Bitcoin's
-
-00:07:02.638 --> 00:07:04.002
-transaction history is visible on the
-
-00:07:04.002 --> 00:07:05.223
-blockchain, once a transaction is
+00:06:59.733 --> 00:07:05.223
+需要
 
 00:07:05.223 --> 00:07:06.622
-completed, no one can reverse it. If
+達成一致，而且每個用戶都必須將自己的比特幣轉移到一個新的地址。此外，雖然比特幣的交易歷史在區塊鏈上是可見的，但一旦交易完成，任何人都無法撤銷。如果
 
-00:07:06.622 --> 00:07:08.147
-coins are transferred away, they cannot
+00:07:06.622 --> 00:07:08.137
+硬幣被
 
-00:07:08.147 --> 00:07:09.603
-be recovered. The most problematic
-
-00:07:09.603 --> 00:07:11.037
-aspect is that Satoshi Nakamoto is
-
-00:07:11.037 --> 00:07:12.513
-estimated to hold about 1.1 million
+00:07:08.137 --> 00:07:12.513
+硬幣被
 
 00:07:12.513 --> 00:07:14.051
-Bitcoins. They haven't moved in over a
+移走，就無法追回。最棘手的問題是，據估計中本聰持有約 110 萬枚比特幣。他們十多年沒搬家了，而且還在使用舊格式；
 
 00:07:14.051 --> 00:07:15.489
-decade and are using an old format; if
+如果
 
 00:07:15.489 --> 00:07:16.927
-the owner doesn't step forward to move
+如果 主人不站出來轉移它們，
 
-00:07:16.927 --> 00:07:18.281
-them, they can never be protected.
-
-00:07:18.281 --> 00:07:19.921
-Therefore, I don't think Bitcoin is
-
-00:07:19.921 --> 00:07:21.424
-insecure, but rather that it is "
-
-00:07:21.424 --> 00:07:23.168
-relatively" secure. This statement must
-
-00:07:23.168 --> 00:07:24.726
-now be qualified: the threat of quantum
-
-00:07:24.726 --> 00:07:26.244
-computing truly extends beyond Bitcoin
-
-00:07:26.244 --> 00:07:27.724
-and has made the global cybersecurity
+00:07:16.927 --> 00:07:27.724
+它們就永遠無法受到保護。
 
 00:07:27.724 --> 00:07:29.374
-community quite nervous. However, the
+因此，我不認為比特幣不安全，而是認為它是「相對」安全的。
 
-00:07:29.374 --> 00:07:30.888
-current market impact is mainly
+00:07:29.374 --> 00:07:37.725
+現在必須對此說法加以限定：量子運算的
 
-00:07:30.888 --> 00:07:32.639
-concentrated in cryptocurrencies and
+00:07:37.725 --> 00:07:41.696
+威脅遠不止於比特幣，它已經讓全球網路安全界感到非常不安。然而，目前市場影響主要集中在
 
-00:07:32.639 --> 00:07:34.200
-related stocks like Coinbase and
-
-00:07:34.200 --> 00:07:36.046
-MicroStrategy, without spreading panic
-
-00:07:36.046 --> 00:07:37.725
-across the entire stock market.
-
-00:07:37.725 --> 00:07:39.745
-Additionally, Bitcoin's sharp decline
-
-00:07:39.745 --> 00:07:41.696
-isn't entirely a quantum issue. U.S.
-
-00:07:41.696 --> 00:07:43.113
-Bitcoin ETFs have seen about $ 5.2
-
-00:07:43.113 --> 00:07:44.611
-billion in outflows over the past 13
-
-00:07:44.611 --> 00:07:46.109
-trading days, and on Friday, a large
-
-00:07:46.109 --> 00:07:47.729
-number of leveraged long positions were
-
-00:07:47.729 --> 00:07:49.268
-liquidated, which is quite similar to
-
-00:07:49.268 --> 00:07:50.725
-the margin financing issues we have
+00:07:41.696 --> 00:07:50.725
+加密貨幣及相關股票，如 Coinbase 和 MicroStrategy，並未蔓延至整個股市，引發恐慌。 此外，比特幣的
 
 00:07:50.725 --> 00:07:52.432
-discussed before. Once the price dropped
+暴跌並不完全是量子問題。過去 13 個交易日，美國比特幣 ETF 的資金流出額約為 52 億美元。週五，大量槓桿多頭部位被清算，這與我們之前討論過的保證金融資問題非常相似。一旦價格跌至
 
-00:07:52.432 --> 00:07:53.910
-to a certain level, selling pressure
+00:07:52.432 --> 00:07:59.043
+一定水平，停損單
 
-00:07:53.910 --> 00:07:55.548
-from stop-losses and margin calls surged
-
-00:07:55.548 --> 00:07:57.146
-simultaneously, further compounding the
-
-00:07:57.146 --> 00:07:59.043
-decline. With the 10-year Treasury yield
-
-00:07:59.043 --> 00:08:00.798
-still near 5%and the Fed still hiking
-
-00:08:00.798 --> 00:08:02.691
-rates, Bitcoin pays no dividends, so its
-
-00:08:02.691 --> 00:08:04.626
-opportunity cost is inherently high. How
-
-00:08:04.626 --> 00:08:06.346
-will the Taiwan stock market perform on
-
-00:08:06.346 --> 00:08:07.932
-Monday? Let's first look at the night
-
-00:08:07.932 --> 00:08:09.433
-session of Taiwan index futures. The
-
-00:08:09.433 --> 00:08:10.779
-night session closes at 5:00 AM Taiwan
+00:07:59.043 --> 00:08:10.779
+和追加保證金單帶來的拋售壓力就會同時激增，進一步加劇下跌。由於 10 年期美國
 
 00:08:10.779 --> 00:08:12.090
-time, which is close to the US market
+公債殖利率仍接近 5%，且聯準會仍在升息，比特幣不支付股息，
 
-00:08:12.090 --> 00:08:13.506
-close, so the night session has actually
+00:08:12.090 --> 00:08:16.286
+因此其機會成本本質上很高。台灣股市週一表現如何？我們先來看看台灣加權指數期貨的夜盤交易狀況。夜間交易時段於台灣時間凌晨
 
-00:08:13.506 --> 00:08:14.714
-already reflected Friday's massive
+00:08:16.286 --> 00:08:22.773
+5 點結束，接近美國
 
-00:08:14.714 --> 00:08:16.286
-sell-off in the US. Intraday volatility
-
-00:08:16.286 --> 00:08:17.918
-exceeded 800 points, eventually closing
-
-00:08:17.918 --> 00:08:19.550
-up 16 points at 4,698, holding onto the
-
-00:08:19.550 --> 00:08:21.210
-40,000-point mark. However, note that
-
-00:08:21.210 --> 00:08:22.773
-this level is still over 200 points
-
-00:08:22.773 --> 00:08:24.524
-lower than Friday's spot market close.
-
-00:08:24.524 --> 00:08:25.926
-Moreover, both electronics and
-
-00:08:25.926 --> 00:08:27.736
-semiconductor futures closed down, so I
+00:08:22.773 --> 00:08:27.736
+市場收盤時間，因此夜間交易時段實際上已經反映了周五
 
 00:08:27.736 --> 00:08:29.501
-believe a lower opening for the Taiwan
+美國
 
 00:08:29.501 --> 00:08:31.239
-market on Monday is unavoidable. But
+美國 股市的大規模拋售。日內波動超過 800 點，最終收盤上漲 16 點，報 4,698 點，守住了 40,000 點大關。不過要
 
 00:08:31.239 --> 00:08:33.049
-another 1,000-point drop is unlikely,
+注意的是，這一水準
 
-00:08:33.049 --> 00:08:34.906
-because the Taiwan market already fell
+00:08:33.049 --> 00:08:34.896
+仍比
 
-00:08:34.906 --> 00:08:36.620
-over 1,000 points during the day on
+00:08:34.896 --> 00:08:36.620
+仍比
 
-00:08:36.620 --> 00:08:38.573
-Friday, and foreign investors sold a net
-
-00:08:38.573 --> 00:08:40.526
-41.2 billion, which essentially digested
-
-00:08:40.526 --> 00:08:42.426
-some of the bad news in advance. A more
+00:08:36.620 --> 00:08:42.426
+周五現貨市場收盤價低200多點。 此外，電子產品和半導體期貨都會收跌，所以我認為週一台灣股市低開是不可避免的。但不太可能再
 
 00:08:42.426 --> 00:08:43.995
-likely scenario is a minor dip of a few
+下跌
 
 00:08:43.995 --> 00:08:45.565
-hundred points followed by consolidation
+下跌 1000 點，因為台灣股市週五當天已經下跌超過
 
 00:08:45.565 --> 00:08:46.977
-, with 40,000 points being the next
+1000 點，而且外國投資者淨賣出 412 億元人民幣，這實際上提前消化了一些壞消息。更可能的情況是小幅下跌幾百點，然後進入盤整階段，下一個
 
 00:08:46.977 --> 00:08:48.613
-support level to defend. As for TSMC,
+支撐位是 40,000 點。至於台積電，
 
 00:08:48.613 --> 00:08:50.490
-although its ADR fell 4.7%, the price is
+雖然
 
 00:08:50.490 --> 00:08:52.228
-still relatively high compared to its
+雖然 其
 
 00:08:52.228 --> 00:08:53.967
-Taiwan stock price, so I think TSMC's
+其 美國存託憑證下跌了4.7%，但相對於其台灣股票價格而言仍然較高，所以我認為台積電
 
-00:08:53.967 --> 00:08:55.752
-decline on Monday will be smaller than
-
-00:08:55.752 --> 00:08:57.323
-its ADR's. What we need to be more
-
-00:08:57.323 --> 00:08:58.801
-cautious about are groups directly
-
-00:08:58.801 --> 00:09:00.490
-related to Nvidia and Broadcom, such as
-
-00:09:00.490 --> 00:09:01.926
-AI servers, ASIC design services,
-
-00:09:01.926 --> 00:09:03.699
-networking, and memory. I just mentioned
-
-00:09:03.699 --> 00:09:05.018
-that Nvidia fell another 3.7%in
-
-00:09:05.018 --> 00:09:06.585
-after-hours trading on Friday, a part
+00:08:53.967 --> 00:09:06.585
+週一的跌幅將小於其美國存託憑證的跌幅。
 
 00:09:06.585 --> 00:09:08.294
-that the night session did not reflect.
+我們需要更加
 
 00:09:08.294 --> 00:09:09.669
-Relatively resilient stocks may be
+謹慎對待與英偉達和博通直接相關的集團，
 
 00:09:09.669 --> 00:09:11.202
-defensive ones like telecommunications
+例如人工智慧伺服器、ASIC 設計服務、網路和記憶體。我剛才提到，英偉達
 
 00:09:11.202 --> 00:09:12.813
-and finance; Chunghwa Telecom's ADR even
+股價
 
 00:09:12.813 --> 00:09:14.328
-bucked the trend and rose on Friday.
+股價 在周五盤後交易中又下跌了 3.7%，而夜間交易時段並未反映出這一跌幅。 相對而言，抗跌性
 
-00:09:14.328 --> 00:09:15.882
-However, if there is new bad news about
+00:09:14.328 --> 00:09:17.359
+較強的股票可能是
 
-00:09:15.882 --> 00:09:17.359
-Nvidia before Monday's opening, or if
+00:09:17.359 --> 00:09:26.671
+電信和金融等防禦型股票；中華電信的ADR甚至逆勢上漲，週五出現上漲。 然而，如果週一開盤前有關於英偉達的新壞消息，或者
 
-00:09:17.359 --> 00:09:18.953
-the Korean and Japanese markets continue
-
-00:09:18.953 --> 00:09:20.274
-to plummet on Monday, and foreign
-
-00:09:20.274 --> 00:09:21.790
-selling expands, then the 40,000-point
-
-00:09:21.790 --> 00:09:23.228
-mark will be hard to defend and will
-
-00:09:23.228 --> 00:09:24.865
-need to be reassessed. The highlight of
-
-00:09:24.865 --> 00:09:26.671
-this coming week will be on Thursday. At
-
-00:09:26.671 --> 00:09:28.266
-3:00 AM Thursday Taiwan time, the Fed
-
-00:09:28.266 --> 00:09:29.945
-will announce its interest rate decision
-
-00:09:29.945 --> 00:09:31.581
-—the market expects another 25 basis
-
-00:09:31.581 --> 00:09:33.218
-point hike—and Broadcom will release
-
-00:09:33.218 --> 00:09:34.897
-earnings Thursday morning; this will be
-
-00:09:34.897 --> 00:09:36.575
-the key to whether confidence in the AI
-
-00:09:36.575 --> 00:09:38.186
-sector can stabilize. Therefore, from
-
-00:09:38.186 --> 00:09:39.681
-Monday to Wednesday, the Taiwan stock
+00:09:26.671 --> 00:09:39.681
+週一韓國和日本
 
 00:09:39.681 --> 00:09:40.901
-market is more likely to see a
+股市繼續暴跌，海外拋售擴大，那麼40000點大關將難以守住，需要重新評估。下週的重頭戲將是周四。台灣時間週四凌晨 3 點，聯準會將宣布利率決定——市場預期將再次升息 25 個基點——博通公司將於週四上午發布財報；這將是人工智慧領域信心能否穩定下來的關鍵。因此，從週一到週三，台灣股市更有可能出現
 
 00:09:40.901 --> 00:09:42.590
-wait-and-see, volatile trend. In summary
+觀望和波動的趨勢。總而言之，
 
-00:09:42.590 --> 00:09:44.384
-, I believe Friday's US stock slump was
+00:09:42.590 --> 00:09:44.374
+我認為週五，
 
-00:09:44.384 --> 00:09:46.178
-mainly due to OpenAI's revenue outlook,
+00:09:44.374 --> 00:09:52.947
+我認為週五
 
-00:09:46.178 --> 00:09:47.971
-which dragged down the entire AI supply
-
-00:09:47.971 --> 00:09:49.613
-chain. Nvidia's earnings delay just
-
-00:09:49.613 --> 00:09:51.148
-added insult to injury on problems
-
-00:09:51.148 --> 00:09:52.947
-everyone already knew about, rather than
-
-00:09:52.947 --> 00:09:54.483
-pointing to major issues in the US
-
-00:09:54.483 --> 00:09:56.127
-economy. As for Bitcoin, concerns over
+00:09:52.947 --> 00:09:56.127
+美國股市暴跌主要是因為 OpenAI 的收入前景不佳，這拖累了整個人工智慧供應鏈。英偉達延後發布財報，只是讓大家早已知曉的問題雪上加霜，而不是指出美國經濟有重大問題。至於
 
 00:09:56.127 --> 00:09:57.638
-quantum computing, combined with high
+比特幣，對量子計算的擔憂，加上高
 
 00:09:57.638 --> 00:09:58.792
-interest rates and leveraged
+利率和槓桿
 
 00:09:58.792 --> 00:10:00.383
-liquidations, have collectively cut its
+利率和槓桿 清算，使其
 
 00:10:00.383 --> 00:10:01.903
-value in half. There is a high chance
+清算，使其 價值縮水了一半。
 
 00:10:01.903 --> 00:10:03.368
-the Taiwan stock market will open lower
+台灣股市很有可能會低開，
 
 00:10:03.368 --> 00:10:04.907
-, but since it already fell on Friday, I
+但鑑於上週五已經下跌，我
 
 00:10:04.907 --> 00:10:06.372
-don't think it will drop another 1,000
+認為不會再跌1,000
 
 00:10:06.372 --> 00:10:07.924
-points. You should still evaluate the
+點。你們還是應該
 
 00:10:07.924 --> 00:10:09.390
-situation for yourselves. After the
+自己評估一下情況。
 
 00:10:09.390 --> 00:10:10.886
-market closes on Monday, I will provide
+週一市場收盤後，我將提供
 
 00:10:10.886 --> 00:10:12.446
-another update on the market trends. If
+另一份關於市場趨勢的更新報告。如果
 
 00:10:12.446 --> 00:10:13.759
-you found today's content helpful,
+您覺得今天的內容對您有幫助，
 
 00:10:13.759 --> 00:10:15.198
-remember to like and subscribe. Feel
+請記得按讚和訂閱。
 
 00:10:15.198 --> 00:10:16.602
-free to leave a comment if you have any
+如有任何
 
 00:10:16.602 --> 00:10:18.080
-questions. I'll see you after the market
+如有任何 疑問，歡迎留言。
 
 00:10:18.080 --> 00:10:22.080
-opens on Monday. Bye-bye. y
+週一開市後見。再見。是
