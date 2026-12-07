@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>概率實驗室</title>
+    <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    <atom:link href="https://zhongzheng782.github.io/YoutubeAudio.Fetch/probability-lab/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <itunes:author>概率實驗室</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <description>概率實驗室 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg"/>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg</url>
+      <title>概率實驗室</title>
+      <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    </image>
+    <item>
+      <title>越跌越買的數學｜補倉｜攤低成本｜炒股｜交易</title>
+      <guid isPermaLink="false">themarketmemo_ZGWWNPQRyNI</guid>
+      <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ZGWWNPQRyNI</link>
+      <description>&lt;p&gt;股票跌了就再買一點，把成本攤低，等它漲回來一點就解套——越跌越買聽上去很有道理。我們讓電腦模擬了一萬個人用同一個補倉規則做一年：92.3%的人最後解套還小賺了一筆，可平均下來一分錢都沒賺到。贏的都是小錢，輸的是一大筆，而且被套住的那一次，往往正是押得最多的那一次。這一集把補倉這筆賬從頭算一遍：每次加倍的補法為什麼本金多10倍也只多扛3次，碰上一隻一直走下坡的股票會怎樣，以及如果真要補倉，怎麼補才不會出大事。&lt;br/&gt;&lt;br/&gt;畫面上標「模擬」的數字是用電腦按固定規則、固定種子模擬出來的（股價每天像拋硬幣一樣漲2%或跌2%）；標「假設」的是為了算賬設定的條件。真實的股票不會這麼整齊，這些數字只用來說明數學原理，不能直接套到自己的賬戶上。&lt;br/&gt;&lt;br/&gt;你補過倉嗎？最後是解套了還是越補越深？歡迎在評論區說說你的經歷。如果這期內容對你有幫助，也歡迎訂閱頻道、點個贊，支持我繼續做下去。&lt;br/&gt;&lt;br/&gt;免責聲明：&lt;br/&gt;本頻道為個人學習分享，作者並非持牌投資顧問，內容不構成任何投資建議、要約或買賣推薦。影片中的模擬只用來說明數學原理，不代表任何策略過去或未來的真實表現。投資有風險，請獨立判斷，自行承擔盈虧。&lt;br/&gt;&lt;br/&gt;#補倉 #攤低成本 #越跌越買 #馬丁格爾 #炒股 #股票 #A股 #港股 #交易 #止損 #倉位管理 #風險管理 #期望值 #投資理財 #散戶&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg" alt="越跌越買的數學｜補倉｜攤低成本｜炒股｜交易" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;股票跌了就再買一點，把成本攤低，等它漲回來一點就解套——越跌越買聽上去很有道理。我們讓電腦模擬了一萬個人用同一個補倉規則做一年：92.3%的人最後解套還小賺了一筆，可平均下來一分錢都沒賺到。贏的都是小錢，輸的是一大筆，而且被套住的那一次，往往正是押得最多的那一次。這一集把補倉這筆賬從頭算一遍：每次加倍的補法為什麼本金多10倍也只多扛3次，碰上一隻一直走下坡的股票會怎樣，以及如果真要補倉，怎麼補才不會出大事。&lt;br/&gt;&lt;br/&gt;畫面上標「模擬」的數字是用電腦按固定規則、固定種子模擬出來的（股價每天像拋硬幣一樣漲2%或跌2%）；標「假設」的是為了算賬設定的條件。真實的股票不會這麼整齊，這些數字只用來說明數學原理，不能直接套到自己的賬戶上。&lt;br/&gt;&lt;br/&gt;你補過倉嗎？最後是解套了還是越補越深？歡迎在評論區說說你的經歷。如果這期內容對你有幫助，也歡迎訂閱頻道、點個贊，支持我繼續做下去。&lt;br/&gt;&lt;br/&gt;免責聲明：&lt;br/&gt;本頻道為個人學習分享，作者並非持牌投資顧問，內容不構成任何投資建議、要約或買賣推薦。影片中的模擬只用來說明數學原理，不代表任何策略過去或未來的真實表現。投資有風險，請獨立判斷，自行承擔盈虧。&lt;br/&gt;&lt;br/&gt;#補倉 #攤低成本 #越跌越買 #馬丁格爾 #炒股 #股票 #A股 #港股 #交易 #止損 #倉位管理 #風險管理 #期望值 #投資理財 #散戶&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg" alt="越跌越買的數學｜補倉｜攤低成本｜炒股｜交易" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_ZGWWNPQRyNI.m4a" type="audio/mp4" length="26054346"/>
+      <itunes:author>概率實驗室</itunes:author>
+      <itunes:summary>股票跌了就再買一點，把成本攤低，等它漲回來一點就解套——越跌越買聽上去很有道理。我們讓電腦模擬了一萬個人用同一個補倉規則做一年：92.3%的人最後解套還小賺了一筆，可平均下來一分錢都沒賺到。贏的都是小錢，輸的是一大筆，而且被套住的那一次，往往正是押得最多的那一次。這一集把補倉這筆賬從頭算一遍：每次加倍的補法為什麼本金多10倍也只多扛3次，碰上一隻一直走下坡的股票會怎樣，以及如果真要補倉，怎麼補才不會出大事。
+
+畫面上標「模擬」的數字是用電腦按固定規則、固定種子模擬出來的（股價每天像拋硬幣一樣漲2%或跌2%）；標「假設」的是為了算賬設定的條件。真實的股票不會這麼整齊，這些數字只用來說明數學原理，不能直接套到自己的賬戶上。
+
+你補過倉嗎？最後是解套了還是越補越深？歡迎在評論區說說你的經歷。如果這期內容對你有幫助，也歡迎訂閱頻道、點個贊，支持我繼續做下去。
+
+免責聲明：
+本頻道為個人學習分享，作者並非持牌投資顧問，內容不構成任何投資建議、要約或買賣推薦。影片中的模擬只用來說明數學原理，不代表任何策略過去或未來的真實表現。投資有風險，請獨立判斷，自行承擔盈虧。
+
+#補倉 #攤低成本 #越跌越買 #馬丁格爾 #炒股 #股票 #A股 #港股 #交易 #止損 #倉位管理 #風險管理 #期望值 #投資理財 #散戶</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:14:49</itunes:duration>
+      <itunes:keywords>A股, 交易的數學, 倉位管理, 倖存者偏差, 加倍補倉, 回本, 定投, 投資理財, 攤低成本, 攤平成本, 散戶, 期望值, 概率, 止損, 港股, 炒股, 炒股技巧, 股票, 股票入門, 被套, 補倉, 解套, 越跌越買, 風險管理, 馬丁格爾</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/probability-lab/themarketmemo_ZGWWNPQRyNI_keyframes/themarketmemo_ZGWWNPQRyNI_000037.jpg"/>
+      <media:community><media:statistics views="186720"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/probability-lab/transcripts/themarketmemo_ZGWWNPQRyNI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+  </channel>
+</rss>

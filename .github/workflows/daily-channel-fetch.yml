@@ -117,6 +117,10 @@ jobs:
           LIMIT_OVERRIDE="${{ github.event.inputs.limit }}"
           python scripts/run_source_fetches.py "$LIMIT_OVERRIDE"
 
+      - name: Split playlist assets by uploader channel
+        if: always()
+        run: python scripts/split_playlist_data.py --apply
+
       - name: Apply source retention policies
         if: always()
         env:
@@ -191,6 +195,10 @@ jobs:
           metadata_path = Path("data/.video_metadata.json")
           metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
           by_dir = {source["channel_dir"]: source for source in sources}
+          for source in sources:
+              if source.get("type") == "playlist":
+                  for policy in source.get("channel_policies", []):
+                      by_dir[policy.get("storage_dir", source["channel_dir"])] = source
           srt_by_stem = {}
           for gt in sorted(Path("data").glob("*/*_GT.srt")):
               srt_by_stem[gt.name[: -len("_GT.srt")]] = gt
@@ -264,8 +272,8 @@ jobs:
           import subprocess
           import sys
 
-          manifest = json.load(open("audio_manifest.json", encoding="utf-8"))
-          channels = sorted({stem[:-12] for stem in manifest})
+          from scripts.generate_podcast_feed import all_channels
+          channels = all_channels()
           for channel in channels:
               print(f"::group::{channel}")
               subprocess.run([sys.executable, "scripts/generate_podcast_feed.py", channel], check=True)
@@ -285,8 +293,8 @@ jobs:
           import sys
           from pathlib import Path
 
-          manifest = json.load(open("audio_manifest.json", encoding="utf-8"))
-          channels = sorted({stem[:-12] for stem in manifest})
+          from scripts.generate_podcast_feed import all_channels
+          channels = all_channels()
           validator = "skills/skill-youtube-podcast-feed/scripts/validate_podcast_feed.py"
           for channel in channels:
               subprocess.run([sys.executable, validator, f"docs/{channel}/feed.xml"], check=True)

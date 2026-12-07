@@ -135,7 +135,8 @@
           "youtube_channel_id": "UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_uploads_playlist_id": "UUZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_sync_cursor": "adZAcsyYelU",
-          "youtube_sync_scope": "all"
+          "youtube_sync_scope": "all",
+          "storage_dir": "lei"
         },
         {
           "channel_id": "UCOXeXCmNvxPrX-EvGzUPOFA",
@@ -147,7 +148,8 @@
             "6OvEjZsRl4Q"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA"
+          "id": "themarketmemo-playlist:UCOXeXCmNvxPrX-EvGzUPOFA",
+          "storage_dir": "thought-lab-with-guowei"
         },
         {
           "channel_id": "UCg9lyHcJi4igB83EU5mwbSw",
@@ -159,7 +161,8 @@
             "l2V4g_rMo4o"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw"
+          "id": "themarketmemo-playlist:UCg9lyHcJi4igB83EU5mwbSw",
+          "storage_dir": "qiuzhi-xingnang"
         },
         {
           "channel_id": "UCUopc5tlSTMgBsZaP4PItRA",
@@ -171,7 +174,8 @@
             "8D50gBPUPwI"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCUopc5tlSTMgBsZaP4PItRA"
+          "id": "themarketmemo-playlist:UCUopc5tlSTMgBsZaP4PItRA",
+          "storage_dir": "edn"
         },
         {
           "channel_id": "UCA_hK5eRICBdSOLlXKESvEg",
@@ -183,7 +187,8 @@
             "IOtTfjQg0TE"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCA_hK5eRICBdSOLlXKESvEg"
+          "id": "themarketmemo-playlist:UCA_hK5eRICBdSOLlXKESvEg",
+          "storage_dir": "money-deployment"
         },
         {
           "channel_id": "UCPBTziiHub0FbIuhVW808fA",
@@ -195,7 +200,8 @@
             "c4QUXoO_Oz4"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCPBTziiHub0FbIuhVW808fA"
+          "id": "themarketmemo-playlist:UCPBTziiHub0FbIuhVW808fA",
+          "storage_dir": "business-today"
         },
         {
           "channel_id": "UCFFHAdMc4PybyfTFkkEYdfQ",
@@ -207,7 +213,8 @@
             "rgS5mC9lyCw"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCFFHAdMc4PybyfTFkkEYdfQ"
+          "id": "themarketmemo-playlist:UCFFHAdMc4PybyfTFkkEYdfQ",
+          "storage_dir": "daily-reading"
         },
         {
           "channel_id": "UCvR_60U6L3GWXxa1RJTznag",
@@ -219,7 +226,8 @@
             "w3baNc7NVeU"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCvR_60U6L3GWXxa1RJTznag"
+          "id": "themarketmemo-playlist:UCvR_60U6L3GWXxa1RJTznag",
+          "storage_dir": "manager-today"
         },
         {
           "channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
@@ -232,7 +240,8 @@
             "ef0bouqaX-Y"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ"
+          "id": "themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ",
+          "storage_dir": "daystar-brilliant"
         },
         {
           "channel_id": "UCpbrtkuyHfDLy0FBrh4Qn6Q",
@@ -244,7 +253,8 @@
             "ZGWWNPQRyNI"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCpbrtkuyHfDLy0FBrh4Qn6Q"
+          "id": "themarketmemo-playlist:UCpbrtkuyHfDLy0FBrh4Qn6Q",
+          "storage_dir": "probability-lab"
         },
         {
           "channel_id": "UCBuHkb1AS_yRQ71meFNQ3VQ",
@@ -256,7 +266,8 @@
             "M6Cv-PZheyg"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCBuHkb1AS_yRQ71meFNQ3VQ"
+          "id": "themarketmemo-playlist:UCBuHkb1AS_yRQ71meFNQ3VQ",
+          "storage_dir": "era-money-talks"
         },
         {
           "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
@@ -268,7 +279,8 @@
             "QvV953p4C0s"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCNwfb__ilZwXo7-dQyFWFnQ"
+          "id": "themarketmemo-playlist:UCNwfb__ilZwXo7-dQyFWFnQ",
+          "storage_dir": "ai-fantasy"
         },
         {
           "channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
@@ -280,7 +292,8 @@
             "QRvi3kRVKBE"
           ],
           "processing": "audio_and_frames",
-          "id": "themarketmemo-playlist:UCh2hilgoPIY-kiy1yFCc-xA"
+          "id": "themarketmemo-playlist:UCh2hilgoPIY-kiy1yFCc-xA",
+          "storage_dir": "wealth-magazine"
         }
       ],
       "videos": [

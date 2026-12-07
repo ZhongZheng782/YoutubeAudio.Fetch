@@ -199,6 +199,7 @@ def run_policy(source: dict, policy: dict, override: str) -> None:
     command = [
         sys.executable, str(FETCHER), "fetch", policy.get("channel_url", source["url"]),
         "--source-slug", source["channel_dir"],
+        "--data-dir", policy.get("storage_dir", source["channel_dir"]),
     ]
     api_key = os.environ.get("YOUTUBE_DATA_API_KEY", "").strip()
     api_entries = None

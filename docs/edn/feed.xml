@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>經濟日報EDN</title>
+    <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    <atom:link href="https://zhongzheng782.github.io/YoutubeAudio.Fetch/edn/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <itunes:author>經濟日報EDN</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <description>經濟日報EDN — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg"/>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg</url>
+      <title>經濟日報EDN</title>
+      <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    </image>
+    <item>
+      <title>AI Agent新賽局 簡立峰：全球掀五變革</title>
+      <guid isPermaLink="false">themarketmemo_8D50gBPUPwI</guid>
+      <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=8D50gBPUPwI</link>
+      <description>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg" alt="AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。&lt;br/&gt;&lt;br/&gt;簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。&lt;br/&gt;&lt;br/&gt;註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」&lt;br/&gt;&lt;br/&gt;更多報導：https://money.udn.com/money/story/5648/9815322&lt;br/&gt;&lt;br/&gt;馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1&lt;br/&gt;&lt;br/&gt;經濟日報Facebook&lt;br/&gt;https://www.facebook.com/edn168/&lt;br/&gt;經濟日報Instagram&lt;br/&gt;https://www.instagram.com/edn0420/&lt;br/&gt;經濟日報網&lt;br/&gt;https://money.udn.com/money/index&lt;br/&gt;經濟日報Podcast-聽經濟&lt;br/&gt;https://open.firstory.me/user/ednpodcast&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg" alt="AI Agent新賽局 簡立峰：全球掀五變革" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_8D50gBPUPwI.m4a" type="audio/mp4" length="81799108"/>
+      <itunes:author>經濟日報EDN</itunes:author>
+      <itunes:summary>經濟日報2026科技論壇「AI Agent新賽局」，沛星科技獨董暨中華電信董事簡立峰以「我眼中的AI Agent」為題，進行專題講座。
+
+簡立峰表示，AI Agent世代快速到來，將會為全球帶來五大變革，包含AI開始自主創新帶來的效益與風險、所有「師字輩」職能需要再改造、Token economy引發巨大變革經濟、企業營運典範轉移、台灣AI有大未來等巨大變化。
+
+註：27:08、 27:14 字幕，「Made up time」 應為「Matter of time」
+
+更多報導：https://money.udn.com/money/story/5648/9815322
+
+馬上訂閱經濟日報YouTube頻道🎥 https://www.youtube.com/@edn1516?sub_confirmation=1
+
+經濟日報Facebook
+https://www.facebook.com/edn168/
+經濟日報Instagram
+https://www.instagram.com/edn0420/
+經濟日報網
+https://money.udn.com/money/index
+經濟日報Podcast-聽經濟
+https://open.firstory.me/user/ednpodcast
+
+
+經濟日報是國內發行量最大、最具影響力的財經媒體。我們珍惜讀者對經濟日報的青睞，重視社會賦予的價值，未來將持續堅守崗位，繼續為台灣經濟付出奉獻。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:40:54</itunes:duration>
+      <itunes:keywords>經濟日報, 台股, 股市, 美股, 國際, 產業, 證券, 兩岸, 金融, 期貨, 理財, 房市, 台積電, 電動車</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/edn/themarketmemo_8D50gBPUPwI_keyframes/themarketmemo_8D50gBPUPwI_000011.jpg"/>
+      <media:community><media:statistics views="300754"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/edn/transcripts/themarketmemo_8D50gBPUPwI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+  </channel>
+</rss>

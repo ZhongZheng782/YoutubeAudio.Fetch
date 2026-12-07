@@ -174,7 +174,10 @@ def build_index() -> tuple[dict[str, list[dict]], dict[str, str]]:
         if meta.get("channel_url"):
             channel_urls.setdefault(channel, meta["channel_url"])
 
-        by_channel.setdefault(channel, []).append({
+        channel_videos = by_channel.setdefault(channel, [])
+        if any(video["video_id"] == video_id for video in channel_videos):
+            continue
+        channel_videos.append({
             "stem": stem,
             "video_id": video_id,
             "title": meta["title"],
@@ -205,18 +208,22 @@ def build_index() -> tuple[dict[str, list[dict]], dict[str, str]]:
 
 
 def merge_playlist_catalog(by_channel: dict[str, list[dict]]) -> list[dict]:
-    """Add playlist members, including videos not processed locally yet."""
+    """Add playlist members under their uploader channel, including unsynced videos."""
     playlists = load_playlists()
     for playlist in playlists:
-        channel = playlist["channel_dir"]
-        videos = by_channel.setdefault(channel, [])
-        known = {video["video_id"] for video in videos}
+        policies = playlist.get("channel_policies", [])
         for item in playlist.get("videos", []):
+            policy = next((p for p in policies if
+                           (item.get("channel_url") and p.get("channel_url") == item["channel_url"])
+                           or (item.get("channel_id") and p.get("channel_id") == item["channel_id"])), {})
+            channel = policy.get("storage_dir", playlist["channel_dir"])
+            videos = by_channel.setdefault(channel, [])
+            known = {video["video_id"] for video in videos}
             if item["video_id"] in known:
                 for video in videos:
                     if video["video_id"] == item["video_id"]:
-                        video["channel_name"] = playlist["name"]
-                        video["channel_url"] = playlist["url"]
+                        video["channel_name"] = item.get("channel_name") or policy.get("channel_name") or video["channel_name"]
+                        video["channel_url"] = item.get("channel_url") or policy.get("channel_url") or video["channel_url"]
                         break
                 continue
             videos.append({
@@ -224,8 +231,8 @@ def merge_playlist_catalog(by_channel: dict[str, list[dict]]) -> list[dict]:
                 "video_id": item["video_id"],
                 "title": item["title"],
                 "date": item["date"],
-                "channel_name": playlist["name"],
-                "channel_url": playlist["url"],
+                "channel_name": item.get("channel_name") or policy.get("channel_name") or "頻道未知",
+                "channel_url": item.get("channel_url") or policy.get("channel_url") or "",
                 "md_path": f"https://www.youtube.com/watch?v={item['video_id']}",
                 "external": True,
             })
@@ -252,14 +259,18 @@ def render_index(by_channel: dict[str, list[dict]], channel_descriptions: dict[s
             # The website exposes each playlist member channel as a Daily tab,
             # while keeping the source playlist itself under Playlist. Match
             # its channel-URL grouping across policies and catalog videos.
-            groups: dict[str, tuple[str, str]] = {}
+            groups: dict[str, tuple[str, str, str]] = {}
             for policy in source.get("channel_policies", []):
                 key = policy.get("channel_url") or policy.get("channel_id") or policy.get("channel_name")
                 if key:
                     channel_id = policy.get("channel_id") or policy.get("youtube_channel_id") or ""
                     if not channel_id and policy.get("channel_url"):
                         channel_id = policy["channel_url"].rstrip("/").rsplit("/", 1)[-1]
-                    groups[key] = (policy.get("channel_name") or key, channel_id)
+                    groups[key] = (
+                        policy.get("channel_name") or key,
+                        channel_id,
+                        policy.get("storage_dir", channel),
+                    )
             playlist = next((item for item in playlists if item["channel_dir"] == channel), source)
             for video in playlist.get("videos", []):
                 key = video.get("channel_url") or video.get("channel_id") or video.get("channel_name")
@@ -267,26 +278,31 @@ def render_index(by_channel: dict[str, list[dict]], channel_descriptions: dict[s
                     channel_id = video.get("channel_id") or ""
                     if not channel_id and video.get("channel_url"):
                         channel_id = video["channel_url"].rstrip("/").rsplit("/", 1)[-1]
-                    groups.setdefault(key, (video.get("channel_name") or key, channel_id))
+                    groups.setdefault(key, (
+                        video.get("channel_name") or key,
+                        channel_id,
+                        video.get("storage_dir") or channel,
+                    ))
             for video in by_channel.get(channel, []):
                 key = video.get("channel_url") or video.get("channel_name")
                 if key:
                     channel_id = video.get("channel_id") or ""
                     if not channel_id and video.get("channel_url"):
                         channel_id = video["channel_url"].rstrip("/").rsplit("/", 1)[-1]
-                    groups.setdefault(key, (video.get("channel_name") or key, channel_id))
-            for display_name, channel_id in groups.values():
-                if channel_id:
-                    picker_channel = quote(f"{channel}::{channel_id}", safe="")
-                    href = f"https://zhongzheng782.github.io/YoutubeAudio.Fetch/?channel={picker_channel}"
-                else:
-                    href = f"data/{channel}/README.md"
+                    groups.setdefault(key, (
+                        video.get("channel_name") or key,
+                        channel_id,
+                        video.get("channel_dir") or channel,
+                    ))
+            for display_name, _channel_id, storage_dir in groups.values():
+                href = f"data/{storage_dir}/README.md"
                 lines.append(f"- [{display_name}]({href})")
     lines.extend(["", "### Playlist", ""])
     for source in source_config:
         if source.get("type") == "playlist":
-            channel = source["channel_dir"]
-            lines.append(f"- [{source['name']}](data/{channel}/README.md)")
+            playlist_url = quote(source["channel_dir"], safe="")
+            href = f"https://zhongzheng782.github.io/YoutubeAudio.Fetch/?channel={playlist_url}"
+            lines.append(f"- [{source['name']}]({href})")
     lines.extend(["", render_recent_week_table(source_config)])
     return "\n".join(lines).rstrip() + "\n"
 
@@ -308,6 +324,17 @@ def render_recent_week_table(source_config: list[dict]) -> str:
         for source in source_config
         if source.get("type") == "channel"
     }
+    playlist_dirs: dict[str, str] = {}
+    playlist_names: dict[str, str] = {}
+    for source in source_config:
+        if source.get("type") != "playlist":
+            continue
+        for policy in source.get("channel_policies", []):
+            storage_dir = policy.get("storage_dir", source["channel_dir"])
+            source_names[storage_dir] = policy.get("channel_name", storage_dir)
+            if policy.get("channel_url"):
+                playlist_dirs[policy["channel_url"]] = storage_dir
+                playlist_names[policy["channel_url"]] = policy.get("channel_name", storage_dir)
     episodes: dict[str, dict[str, list[str]]] = {}
     for stem, audio_url in manifest.items():
         if "_" not in stem:
@@ -317,10 +344,11 @@ def render_recent_week_table(source_config: list[dict]) -> str:
         date = meta.get("date")
         if date not in date_set:
             continue
-        channel_name = source_names.get(channel) or meta.get("channel_name") or channel
+        storage_dir = playlist_dirs.get(meta.get("channel_url"), channel)
+        channel_name = source_names.get(storage_dir) or playlist_names.get(meta.get("channel_url")) or meta.get("channel_name") or storage_dir
         srt = next(
-            (f"data/{channel}/{stem}{suffix}" for suffix in ("_FIN.srt", "_GT.srt")
-             if (DATA_DIR / channel / f"{stem}{suffix}").exists()),
+            (f"data/{storage_dir}/{stem}{suffix}" for suffix in ("_FIN.srt", "_GT.srt")
+             if (DATA_DIR / storage_dir / f"{stem}{suffix}").exists()),
             None,
         )
         title = (meta.get("title") or video_id).replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")

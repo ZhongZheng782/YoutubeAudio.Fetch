@@ -84,7 +84,7 @@ def source_video_ids(manifest: dict, channel_dir: str) -> set[str]:
 
 def apply_retention(channel_dir: str, policy: dict, manifest: dict, metadata: dict,
                     session: requests.Session | None, repo_api: str, repo: str, token: str,
-                    channel_url: str | None = None) -> bool:
+                    channel_url: str | None = None, storage_dir: str | None = None) -> bool:
     mode = policy.get("retention", "all")
     if mode == "all":
         return False
@@ -153,7 +153,7 @@ def apply_retention(channel_dir: str, policy: dict, manifest: dict, metadata: di
         delete_audio_release(session, repo_api, stem)
         manifest.pop(stem, None)
 
-    folder = ROOT / "data" / channel_dir
+    folder = ROOT / "data" / (storage_dir or channel_dir)
     if folder.exists():
         prefix = f"{channel_dir}_"
         for path in folder.iterdir():
@@ -190,7 +190,8 @@ def main() -> int:
             for policy in source.get("channel_policies", []):
                 config_changed |= apply_retention(source["channel_dir"], policy, manifest, metadata,
                                                    session, repo_api, repo, token,
-                                                   channel_url=policy.get("channel_url"))
+                                                   channel_url=policy.get("channel_url"),
+                                                   storage_dir=policy.get("storage_dir", source["channel_dir"]))
 
     MANIFEST_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     if METADATA_PATH.exists():

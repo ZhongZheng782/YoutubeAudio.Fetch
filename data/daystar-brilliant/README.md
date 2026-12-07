@@ -1,0 +1,19 @@
+# 晨星 DayStar Brilliant
+
+## 頻道資訊
+
+- 頻道代號：`daystar-brilliant`
+- YouTube 頻道：[https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ](https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ)
+
+### 頻道介紹
+
+> DayStar Brilliant是由從事金融界逾20年的金融團隊，擅長於全球性的投資。頻道主要由小綾主講，是一個分享財經資訊與投資知識的園地，不偏頗於任何立場，希望讓朋友們領略資本市場中的理性和科學，藉由此頻道，希望能傳遞除了知識之外，還有社會責任與正面訊息。有相關金融投資問題歡迎來信至 daystarbrilliant@gmail.com。
+>
+> DayStar Brilliant is managed by a financial team with over 20 years of experience in the financial industry, specializing in global investments. The channel is primarily hosted by Ling and serves as a platform for sharing financial information and investment knowledge. It maintains a neutral stance, aiming to help viewers appreciate the rationality and science behind capital markets. Through this channel, we hope to convey not only knowledge but also social responsibility and positive messages. For any related financial or investment inquiries, feel free to email us at daystarbrilliant@gmail.com.
+
+## 影片集合
+
+| 影片 | 日期 |
+| --- | --- |
+| [美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看](themarketmemo_ef0bouqaX-Y_keyframes.md) | 2026-12-06 |
+| [台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後](themarketmemo_3c6kmQax2KU_keyframes.md) | 2026-11-27 |

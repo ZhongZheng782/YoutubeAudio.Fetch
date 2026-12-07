@@ -19,6 +19,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -68,6 +69,13 @@ def video_upload_date(video_id: str) -> str:
     return ""
 
 
+def channel_storage_dir(channel_name: str, channel_id: str) -> str:
+    """Return a stable, readable folder name for a newly seen uploader."""
+    slug = re.sub(r"[^a-z0-9]+", "-", channel_name.lower()).strip("-")
+    suffix = re.sub(r"[^A-Za-z0-9_-]", "", channel_id)[-8:].lower()
+    return f"{slug}-{suffix}" if slug else f"youtube-{suffix or 'channel'}"
+
+
 def sync_source(source: dict) -> dict[str, int]:
     existing_ids = {v["video_id"] for v in source.get("videos", [])}
     policies_by_url = {p.get("channel_url"): p for p in source.get("channel_policies", [])}
@@ -96,6 +104,7 @@ def sync_source(source: dict) -> dict[str, int]:
                 "channel_id": entry["channel_id"],
                 "channel_name": entry["channel_name"],
                 "channel_url": entry["channel_url"],
+                "storage_dir": channel_storage_dir(entry["channel_name"], entry["channel_id"]),
                 "fetch_limit": 5,
                 "retention": "selected",
                 "selected_video_ids": [entry["video_id"]],

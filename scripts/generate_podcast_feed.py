@@ -86,12 +86,25 @@ def load_episodes(channel: str) -> list[dict]:
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     meta_cache = json.loads(META_CACHE_PATH.read_text(encoding="utf-8")) if META_CACHE_PATH.exists() else {}
     cache_dirty = False
+    config_path = REPO_ROOT / "sources.json"
+    sources = json.loads(config_path.read_text(encoding="utf-8")).get("sources", []) if config_path.exists() else []
+    playlist_sources = [source for source in sources if source.get("type") == "playlist"]
+    storage_groups = {
+        policy.get("storage_dir", source["channel_dir"]): (source, policy)
+        for source in playlist_sources
+        for policy in source.get("channel_policies", [])
+    }
+    playlist_source_dirs = {source["channel_dir"] for source in playlist_sources}
+
+    selected_group = storage_groups.get(channel)
+    manifest_channel = selected_group[0]["channel_dir"] if selected_group else channel
+    selected_url = selected_group[1].get("channel_url") if selected_group else None
 
     episodes = []
     for stem, audio_url in manifest.items():
-        if not stem.startswith(f"{channel}_"):
+        if not stem.startswith(f"{manifest_channel}_"):
             continue
-        video_id = stem[len(channel) + 1:]
+        video_id = stem[len(manifest_channel) + 1:]
         if video_id not in meta_cache or "duration" not in meta_cache[video_id]:
             # Audio can land in the manifest before generate_readme_index.py ever looks
             # this video up (it only queries stems that already have a _keyframes.md,
@@ -102,6 +115,8 @@ def load_episodes(channel: str) -> list[dict]:
                 meta_cache[video_id] = fetched
                 cache_dirty = True
         meta = meta_cache.get(video_id, {})
+        if selected_url and meta.get("channel_url") != selected_url:
+            continue
         title = meta.get("title") or stem
         date_str = meta.get("date") or ""
         try:
@@ -109,17 +124,27 @@ def load_episodes(channel: str) -> list[dict]:
         except ValueError:
             pub_dt = datetime.now(tz=TAIPEI)
 
+        storage_dir = channel
+        if channel in playlist_source_dirs:
+            storage_dir = next((
+                policy.get("storage_dir", channel)
+                for source in playlist_sources
+                if source["channel_dir"] == channel
+                for policy in source.get("channel_policies", [])
+                if policy.get("channel_url") == meta.get("channel_url")
+            ), channel)
+
         srt_path = None
         for suffix in ("_FIN.srt", "_GT.srt"):
-            candidate = REPO_ROOT / "data" / channel / f"{stem}{suffix}"
+            candidate = REPO_ROOT / "data" / storage_dir / f"{stem}{suffix}"
             if candidate.exists():
-                srt_path = f"data/{channel}/{stem}{suffix}"
+                srt_path = f"data/{storage_dir}/{stem}{suffix}"
                 break
 
         episodes.append({
             "stem": stem,
             "video_id": video_id,
-            "channel": channel,
+            "channel": storage_dir,
             "title": title,
             "pub_dt": pub_dt,
             "audio_url": audio_url,
@@ -144,11 +169,32 @@ def load_episodes(channel: str) -> list[dict]:
 
 
 def all_channels() -> list[str]:
-    """Every channel with at least one audio-backed episode in the manifest — video_id is
-    a fixed 11 chars, so channel = stem[:-12] (strips "_" + the id) rather than splitting
-    on "_", which would break on a channel slug containing an underscore."""
+    """List actual channel storage directories with audio-backed episodes."""
     manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    return sorted({stem[:-12] for stem in manifest})
+    meta_cache = json.loads(META_CACHE_PATH.read_text(encoding="utf-8")) if META_CACHE_PATH.exists() else {}
+    sources = json.loads((REPO_ROOT / "sources.json").read_text(encoding="utf-8")).get("sources", [])
+    playlist_sources = [source for source in sources if source.get("type") == "playlist"]
+    playlist_source_dirs = {source["channel_dir"] for source in playlist_sources}
+    channels = {stem[:-12] for stem in manifest if stem[:-12] not in playlist_source_dirs}
+    videos_by_id = {
+        video.get("video_id"): video
+        for source in playlist_sources
+        for video in source.get("videos", [])
+    }
+    for source in playlist_sources:
+        policies = source.get("channel_policies", [])
+        policy_by_url = {policy.get("channel_url"): policy for policy in policies if policy.get("channel_url")}
+        for stem in manifest:
+            if stem[:-12] != source["channel_dir"]:
+                continue
+            video_id = stem[-11:]
+            meta = meta_cache.get(video_id, {})
+            video = videos_by_id.get(video_id, {})
+            channel_url = meta.get("channel_url") or video.get("channel_url")
+            policy = policy_by_url.get(channel_url)
+            if policy:
+                channels.add(policy.get("storage_dir", source["channel_dir"]))
+    return sorted(channels)
 
 
 def load_all_episodes() -> list[dict]:

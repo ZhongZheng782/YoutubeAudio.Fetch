@@ -680,7 +680,8 @@ function playlistSelectionForChannel(channel) {
 }
 
 function storageChannelForPicker(channel) {
-  return playlistSelectionForChannel(channel)?.source.channel_dir || channel;
+  const selection = playlistSelectionForChannel(channel);
+  return selection?.group.storage_dir || selection?.source.channel_dir || channel;
 }
 
 function retentionLabel(policy) {
@@ -691,11 +692,18 @@ function retentionLabel(policy) {
 function playlistChannelGroups(source) {
   const groups = new Map();
   const policies = source.channel_policies || [];
+  const storageDirFor = (channelUrl, channelId) => {
+    const policy = policies.find((item) =>
+      (channelUrl && item.channel_url === channelUrl) || (channelId && item.channel_id === channelId)
+    );
+    return policy?.storage_dir || source.channel_dir;
+  };
   for (const policy of policies) {
     const key = policy.channel_url || policy.channel_id || policy.channel_name;
     groups.set(key, {
       ...policy,
       key,
+      storage_dir: policy.storage_dir || source.channel_dir,
       videos: new Map(),
       selectedIds: new Set(policy.selected_video_ids || []),
       hasExplicitPolicy: true,
@@ -716,6 +724,7 @@ function playlistChannelGroups(source) {
         channel_name: video.channel_name || meta.channel_name || "頻道未知",
         channel_url: channelUrl,
         retention: "selected",
+        storage_dir: storageDirFor(channelUrl, channelId),
         processing: "audio_and_frames",
         fetch_limit: source.fetch_limit || 5,
         videos: new Map(),
@@ -1089,6 +1098,7 @@ function selectChannel(channel) {
   const storageChannel = storageChannelForPicker(channel);
   const pickerSelection = playlistSelectionForChannel(channel);
   const source = sourceForChannel(channel);
+  const manifestChannel = source?.type === "playlist" ? source.channel_dir : storageChannel;
   const url = new URL(window.location.href);
   url.searchParams.set("channel", channel);
   window.history.replaceState(null, "", url);
@@ -1100,9 +1110,9 @@ function selectChannel(channel) {
   renderSourceSettings(channel);
 
   const audioEpisodes = Object.keys(manifest)
-    .filter((stem) => channelOf(stem) === storageChannel)
+    .filter((stem) => channelOf(stem) === manifestChannel)
     .map((stem) => {
-      const videoId = stem.slice(channel.length + 1);
+      const videoId = stem.slice(manifestChannel.length + 1);
       const meta = metaCache[videoId] || {};
       return {
         stem,
@@ -1112,17 +1122,21 @@ function selectChannel(channel) {
         date: meta.date || "",
         channelName: meta.channel_name || displayNameFor(channel),
         channelUrl: meta.channel_url || "",
+        storageDir: source?.type === "playlist"
+          ? (playlistChannelGroups(source).find((group) => group.channel_url === meta.channel_url)?.storage_dir || source.channel_dir)
+          : storageChannel,
         thumbnail: meta.thumbnail || `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
         phase: meta.phase !== undefined ? meta.phase : 1,
         description: meta.description || "",
       };
     });
   const playlistEpisodes = playlistCatalog
-    .filter((playlist) => playlist.channel_dir === storageChannel)
+    .filter((playlist) => playlist.channel_dir === manifestChannel)
     .flatMap((playlist) => playlist.videos || [])
     .map((video) => {
-      const stem = `${storageChannel}_${video.video_id}`;
+      const stem = `${manifestChannel}_${video.video_id}`;
       const meta = metaCache[video.video_id] || {};
+      const videoChannelUrl = video.channel_url || meta.channel_url || "";
       return {
         stem,
         videoId: video.video_id,
@@ -1130,7 +1144,8 @@ function selectChannel(channel) {
         title: video.title || video.video_id,
         date: video.date || meta.date || "",
         channelName: video.channel_name || meta.channel_name || "頻道未知",
-        channelUrl: video.channel_url || meta.channel_url || "",
+        channelUrl: videoChannelUrl,
+        storageDir: playlistChannelGroups(playlist).find((group) => group.channel_url === videoChannelUrl)?.storage_dir || playlist.channel_dir,
         thumbnail: meta.thumbnail || video.thumbnail || `https://i.ytimg.com/vi/${video.video_id}/hqdefault.jpg`,
         phase: manifest[stem] ? (meta.phase !== undefined ? meta.phase : 1) : 0,
         description: meta.description || "",
@@ -1141,7 +1156,7 @@ function selectChannel(channel) {
     const videoId = source.latest_video_id;
     const meta = metaCache[videoId] || {};
     const video = (source.videos || []).find((item) => item.video_id === videoId) || {};
-    const stem = `${storageChannel}_${videoId}`;
+    const stem = `${manifestChannel}_${videoId}`;
     playlistEpisodes.push({
       stem,
       videoId,
@@ -1150,6 +1165,7 @@ function selectChannel(channel) {
       date: video.date || meta.date || "",
       channelName: video.channel_name || meta.channel_name || "頻道未知",
       channelUrl: video.channel_url || meta.channel_url || "",
+      storageDir: playlistChannelGroups(source).find((group) => group.channel_url === (video.channel_url || meta.channel_url || ""))?.storage_dir || source.channel_dir,
       thumbnail: meta.thumbnail || video.thumbnail || `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
       phase: manifest[stem] ? (meta.phase !== undefined ? meta.phase : 1) : 0,
       description: meta.description || "",
@@ -1300,7 +1316,7 @@ function setActiveEpisode(stem) {
 async function selectEpisode(channel, ep) {
   setActiveEpisode(ep.stem);
   const channelName = displayNameFor(channel);
-  const storageChannel = storageChannelForPicker(channel);
+  const storageChannel = ep.storageDir || storageChannelForPicker(channel);
   const playbackUrl = ep.audioUrl ? `${AUDIO_WORKER_BASE}/audio/${ep.stem}.m4a` : "";
   const audioMarkup = ep.audioUrl
     ? `

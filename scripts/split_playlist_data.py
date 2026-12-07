@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Move playlist-source assets into folders for their actual YouTube channels.
+
+Playlist stems and release names remain stable for audio and Whisper compatibility;
+only the files' data/{channel}/ storage directories change.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA_DIR = ROOT / "data"
+VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+
+def playlist_channel_map() -> tuple[dict[str, str], dict[str, str]]:
+    config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    metadata_path = DATA_DIR / ".video_metadata.json"
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
+    by_url: dict[str, str] = {}
+    by_video: dict[str, str] = {}
+    for source in config.get("sources", []):
+        if source.get("type") != "playlist":
+            continue
+        policy_by_url = {}
+        policy_by_id = {}
+        for policy in source.get("channel_policies", []):
+            storage_dir = policy.get("storage_dir")
+            if not storage_dir:
+                continue
+            if policy.get("channel_url"):
+                by_url[policy["channel_url"]] = storage_dir
+                policy_by_url[policy["channel_url"]] = storage_dir
+            if policy.get("channel_id"):
+                policy_by_id[policy["channel_id"]] = storage_dir
+        for video in source.get("videos", []):
+            video_id = video.get("video_id")
+            meta = metadata.get(video_id, {})
+            storage_dir = policy_by_url.get(video.get("channel_url") or meta.get("channel_url"))
+            storage_dir = storage_dir or policy_by_id.get(video.get("channel_id") or meta.get("channel_id"))
+            if video_id and storage_dir:
+                by_video[video_id] = storage_dir
+    for video_id, meta in metadata.items():
+        storage_dir = by_url.get(meta.get("channel_url"))
+        if storage_dir:
+            by_video[video_id] = storage_dir
+    return by_url, by_video
+
+
+def destination_for(path: Path, source_dir: str, by_url: dict[str, str], by_video: dict[str, str]) -> Path | None:
+    prefix = f"{source_dir}_"
+    if not path.name.startswith(prefix):
+        return None
+    remainder = path.name[len(prefix):]
+    video_id = remainder[:11]
+    if not VIDEO_ID_RE.fullmatch(video_id):
+        return None
+    storage_dir = by_video.get(video_id)
+    if not storage_dir:
+        return None
+    return DATA_DIR / storage_dir / path.name
+
+
+def split_playlist_data(*, apply: bool) -> int:
+    config = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    metadata_path = DATA_DIR / ".video_metadata.json"
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
+    by_url, by_video = playlist_channel_map()
+    moved = 0
+
+    for source in config.get("sources", []):
+        if source.get("type") != "playlist":
+            continue
+        source_dir = DATA_DIR / source["channel_dir"]
+        if not source_dir.exists():
+            continue
+        for path in sorted(source_dir.iterdir()):
+            if path.name == "README.md":
+                continue
+            destination = destination_for(path, source["channel_dir"], by_url, by_video)
+            if destination is None:
+                print(f"[split_playlist_data] no channel mapping; leaving {path.relative_to(ROOT)}")
+                continue
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            if destination.exists():
+                if path.is_file() and destination.is_file() and path.read_bytes() == destination.read_bytes():
+                    if apply:
+                        path.unlink()
+                    print(f"[split_playlist_data] duplicate removed: {path.relative_to(ROOT)}")
+                    continue
+                raise FileExistsError(f"refusing to overwrite {destination.relative_to(ROOT)}")
+            print(f"[split_playlist_data] {path.relative_to(ROOT)} -> {destination.relative_to(ROOT)}")
+            if apply:
+                path.rename(destination)
+            moved += 1
+        if apply:
+            readme = source_dir / "README.md"
+            if readme.exists():
+                readme.unlink()
+            try:
+                source_dir.rmdir()
+            except OSError:
+                pass
+    return moved
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--apply", action="store_true", help="Perform moves; otherwise print the planned moves")
+    args = parser.parse_args()
+    count = split_playlist_data(apply=args.apply)
+    print(f"[split_playlist_data] {'moved' if args.apply else 'would move'} {count} item(s)")

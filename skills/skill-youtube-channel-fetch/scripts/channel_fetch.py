@@ -486,6 +486,7 @@ class ChannelFetcher:
         date_after: str | None = None,
         date_before: str | None = None,
         source_slug: str | None = None,
+        data_dir: str | None = None,
         video_ids: list[str] | None = None,
         video_entries: list[dict] | None = None,
     ) -> dict[str, int]:
@@ -531,9 +532,9 @@ class ChannelFetcher:
             for video in videos:
                 channel_slug = source_slug or slugify_channel(video["channel"])
                 stem = f"{channel_slug}_{video['video_id']}"
-                data_dir = self.repo_root / "data" / channel_slug
-                fin_path = data_dir / f"{stem}_FIN.srt"
-                gt_path = data_dir / f"{stem}_GT.srt"
+                output_dir = self.repo_root / "data" / (data_dir or channel_slug)
+                fin_path = output_dir / f"{stem}_FIN.srt"
+                gt_path = output_dir / f"{stem}_GT.srt"
                 if fin_path.exists():
                     # FIN.srt can be created directly from YouTube's auto captions.
                     # Older runs treated that as fully sourced even when audio had
@@ -580,7 +581,7 @@ class ChannelFetcher:
                         transcript = self.fetch_official_transcript(video["video_id"], transcript_languages)
                         if transcript is not None:
                             raw = transcript.to_raw_data()
-                            data_dir.mkdir(parents=True, exist_ok=True)
+                            output_dir.mkdir(parents=True, exist_ok=True)
                             if transcript.is_generated:
                                 # YouTube's own ASR — no better than what whisper would produce,
                                 # so just use it as FIN.srt directly; not worth a refine_fin_srt pass.
@@ -744,7 +745,8 @@ if __name__ == "__main__":
     fetch_p.add_argument("--date-after", default=None, help="Only videos uploaded on/after this date (YYYY-MM-DD)")
     fetch_p.add_argument("--date-before", default=None, help="Only videos uploaded on/before this date (YYYY-MM-DD)")
     fetch_p.add_argument("--manifest", default="audio_manifest.json", help="Path to the manifest JSON")
-    fetch_p.add_argument("--source-slug", default=None, help="Stable data/ and manifest slug for this source")
+    fetch_p.add_argument("--source-slug", default=None, help="Stable stem and manifest prefix for this source")
+    fetch_p.add_argument("--data-dir", default=None, help="Override data/ output directory while keeping the source stem")
     fetch_p.add_argument("--video-id", action="append", dest="video_ids", default=None, help="Fetch only this selected video ID (repeatable)")
     fetch_p.add_argument("--video-list", default=None, help="JSON file containing video_id/title/channel entries from a playlist API")
     fetch_p.add_argument("--sync", action="store_true", help="Run whisper_issue_client.sync_manifest afterwards")
@@ -785,6 +787,7 @@ if __name__ == "__main__":
             date_after=args.date_after,
             date_before=args.date_before,
             source_slug=args.source_slug,
+            data_dir=args.data_dir,
             video_ids=args.video_ids,
             video_entries=video_entries,
         )
