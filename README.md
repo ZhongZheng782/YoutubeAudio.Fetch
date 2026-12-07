@@ -1,4 +1,4 @@
-# YoutubeAudio.Fetch v0.1.1
+# YoutubeAudio.Fetch v0.1.011
 Working space for YoutubeAudio.Fetch
 
 財經 YouTube 影片的音訊來源 repo，透過 `skills/skill-mlx-api-client-whisper` 觸發 Mac-mini 上的
