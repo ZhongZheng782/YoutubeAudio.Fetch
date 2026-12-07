@@ -234,14 +234,15 @@
           "channel_name": "晨星 DayStar Brilliant",
           "channel_url": "https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ",
           "fetch_limit": 5,
-          "retention": "selected",
+          "retention": "since_date",
           "selected_video_ids": [
             "3c6kmQax2KU",
             "ef0bouqaX-Y"
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ",
-          "storage_dir": "daystar-brilliant"
+          "storage_dir": "daystar-brilliant",
+          "date_after": "2026-12-01"
         },
         {
           "channel_id": "UCpbrtkuyHfDLy0FBrh4Qn6Q",
