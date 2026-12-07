@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:13.120
+Arvin.
+
+00:00:13.120 --> 00:00:14.960
+We have we did a study where we saw
+
+00:00:14.960 --> 00:00:16.640
+individually a lot of the people
+
+00:00:16.640 --> 00:00:18.080
+including like some software engineers
+
+00:00:18.080 --> 00:00:20.000
+were a lot more productive in the metric
+
+00:00:20.000 --> 00:00:22.640
+they said but the team productivity and
+
+00:00:22.640 --> 00:00:24.160
+if if we assume that a lot of
+
+00:00:24.160 --> 00:00:26.240
+organizational works happens as team
+
+00:00:26.240 --> 00:00:28.080
+work the team productivity did not
+
+00:00:28.080 --> 00:00:30.160
+necessarily go up. In fact, it even went
+
+00:00:30.160 --> 00:00:32.079
+down in terms I say number of features
+
+00:00:32.079 --> 00:00:34.160
+shipped and so forth. And one of the
+
+00:00:34.160 --> 00:00:35.760
+reasons again where like people were
+
+00:00:35.760 --> 00:00:37.520
+trying to actually optimize for that
+
+00:00:37.520 --> 00:00:40.399
+individual metric or whatever that is
+
+00:00:40.399 --> 00:00:42.399
+and as a consequence it created a lot of
+
+00:00:42.399 --> 00:00:44.960
+rework for the people like upstream
+
+00:00:44.960 --> 00:00:46.800
+whoever is going to take that output and
+
+00:00:46.800 --> 00:00:48.719
+build on. So therefore we have to think
+
+00:00:48.719 --> 00:00:50.320
+about what would be the right and we
+
+00:00:50.320 --> 00:00:51.920
+even have things such as like how much
+
+00:00:51.920 --> 00:00:53.680
+rework not just how much code you're
+
+00:00:53.680 --> 00:00:55.360
+generating or how much output you're
+
+00:00:55.360 --> 00:00:57.360
+generating but how much rework you're
+
+00:00:57.360 --> 00:00:59.280
+creating what kind of quality I think
+
+00:00:59.280 --> 00:01:01.120
+those things are actually turning out to
+
+00:01:01.120 --> 00:01:03.280
+be bigger bottlenecks than like what I I
+
+00:01:03.280 --> 00:01:07.280
+expected

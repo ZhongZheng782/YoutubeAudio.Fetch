@@ -13,7 +13,10 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [諾貝爾獎作家石黑一雄談 AI 陪伴：同理心少不了衝突，只會傾聽、附和的對象，他不確定算不算同理 #Shorts](ai-note-101_PvHIkgLmdJg_keyframes.md) | 2026-12-07 |
+| [在中國住了二十多年的雷默：深圳能同時飛十萬架無人機，中國 AI 拚的是大量部署 #Shorts](ai-note-101_YZKWf0huGc4_keyframes.md) | 2026-12-07 |
 | [前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】](ai-note-101_edHMap1RFmw_keyframes.md) | 2026-12-07 |
+| [史丹佛教授 Arvind Karunakaran：員工用 AI 各自變快，團隊交付的功能反而變少 #Shorts](ai-note-101_oNkR1IlL4rA_keyframes.md) | 2026-12-07 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】](ai-note-101_1qRX0YxfrmA_keyframes.md) | 2026-12-06 |
 | [PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】](ai-note-101_98t2vVOaWmM_keyframes.md) | 2026-12-06 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts](ai-note-101_K8U_zdMi_0U_keyframes.md) | 2026-12-06 |
