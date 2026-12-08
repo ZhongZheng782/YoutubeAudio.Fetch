@@ -25,8 +25,8 @@ description: 從 YouTube 財經頻道下載最新影片，優先嘗試官方逐�
    也可以改成「日期區間」模式（見下方方式 E），抓某段期間內的全部影片
 2. 對每支尚未出現在 manifest、也還沒有本地 `FIN.srt` 或 `GT.srt` 的影片，**先用
    `youtube-transcript-api` 查詢 YouTube 官方逐字稿**，使用 `sources.json` 的單一
-   `transcript_language` 設定（預設 `zh`）。只接受該語言的字幕；找不到時才走 Whisper，
-   不會因為中文字幕不存在就改用英文字幕。可在個別 source 或 `channel_policies` 設定
+   `transcript_language` 設定（預設 `zh`）。先找該語言的原生字幕，再嘗試 YouTube 提供的
+   目標語言翻譯字幕；兩者都沒有時才走 Whisper，不會直接改用英文字幕。可在個別 source 或 `channel_policies` 設定
    `transcript_language` 覆寫，例如 `"en"`。依字幕來源分兩種處理：
    - **YouTube 自動語音辨識**（`is_generated=True`，品質跟 whisper 自己的輸出差不多）
      → 直接轉成本 repo 的 `FIN.srt` 格式寫入 `data/{channel}/{stem}_FIN.srt`，這支影片

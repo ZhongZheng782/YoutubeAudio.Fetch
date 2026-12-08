@@ -401,15 +401,28 @@ class ChannelFetcher:
     def fetch_official_transcript(
         self, video_id: str, languages: list[str] | None = None
     ):
-        """Return a FetchedTranscript for the first matching language in `languages`,
-        or None if YouTube has no transcript in any of them (captions disabled, or only
-        available in an unrelated language). Network/API errors are also treated as "no
-        transcript" — the caller falls back to the audio+whisper path rather than
-        failing the whole channel fetch over a single flaky lookup."""
+        """Return a native or YouTube-translated transcript in a preferred language.
+
+        Native caption tracks take precedence. If none match, ask YouTube to translate
+        an available track into one of the configured languages before falling back to
+        Whisper. Network/API errors are treated as no usable transcript so one flaky
+        lookup does not fail the whole channel fetch.
+        """
         languages = languages or transcript_language_codes(None)
         try:
-            return YouTubeTranscriptApi(http_client=_TimeoutSession()).fetch(video_id, languages=languages)
-        except CouldNotRetrieveTranscript:
+            transcript_list = YouTubeTranscriptApi(http_client=_TimeoutSession()).list(video_id)
+            try:
+                return transcript_list.find_transcript(languages).fetch()
+            except CouldNotRetrieveTranscript:
+                pass
+            for language in languages:
+                for transcript in transcript_list:
+                    if not transcript.is_translatable:
+                        continue
+                    try:
+                        return transcript.translate(language).fetch()
+                    except Exception:
+                        continue
             return None
         except Exception as e:
             print(f"[channel_fetch]   transcript lookup failed for {video_id} ({type(e).__name__}: {e}), falling back to whisper")
