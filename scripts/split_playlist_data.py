@@ -9,11 +9,40 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+
+def transcript_source(path: Path) -> str:
+    """Return the source recorded in an SRT's metadata header, if present."""
+    try:
+        for line in path.read_text(encoding="utf-8").splitlines()[:8]:
+            if line.startswith("Source:"):
+                return line.partition(":")[2].strip()
+    except (OSError, UnicodeError):
+        pass
+    return ""
+
+
+def should_replace_transcript(incoming: Path, existing: Path) -> bool | None:
+    """Resolve known FIN SRT collisions; return None for unknown conflicts."""
+    if not incoming.name.endswith("_FIN.srt") or not existing.name.endswith("_FIN.srt"):
+        return None
+    incoming_source = transcript_source(incoming)
+    existing_source = transcript_source(existing)
+    incoming_whisper = re.search(r"_exp\d+$", incoming_source) is not None
+    existing_whisper = re.search(r"_exp\d+$", existing_source) is not None
+    incoming_youtube = "_youtube-transcript-" in incoming_source
+    existing_youtube = "_youtube-transcript-" in existing_source
+    if incoming_whisper and existing_youtube:
+        return True
+    if incoming_youtube and existing_whisper:
+        return False
+    return None
 
 
 def playlist_channel_map() -> tuple[dict[str, str], dict[str, str]]:
@@ -90,6 +119,25 @@ def split_playlist_data(*, apply: bool) -> int:
                     if apply:
                         path.unlink()
                     print(f"[split_playlist_data] duplicate removed: {path.relative_to(ROOT)}")
+                    continue
+                replace_existing = should_replace_transcript(path, destination) if path.is_file() and destination.is_file() else None
+                if replace_existing is not None:
+                    if replace_existing:
+                        print(f"[split_playlist_data] newer Whisper transcript replaces YouTube caption: {destination.relative_to(ROOT)}")
+                        if apply:
+                            destination.unlink()
+                            path.rename(destination)
+                            stem = destination.name.removesuffix("_FIN.srt")
+                            stale_md = destination.with_name(f"{stem}_keyframes.md")
+                            stale_frames = destination.with_name(f"{stem}_keyframes")
+                            stale_md.unlink(missing_ok=True)
+                            if stale_frames.is_dir():
+                                shutil.rmtree(stale_frames)
+                    else:
+                        print(f"[split_playlist_data] keeping Whisper transcript; removing YouTube caption duplicate: {path.relative_to(ROOT)}")
+                        if apply:
+                            path.unlink()
+                    moved += 1
                     continue
                 raise FileExistsError(f"refusing to overwrite {destination.relative_to(ROOT)}")
             print(f"[split_playlist_data] {path.relative_to(ROOT)} -> {destination.relative_to(ROOT)}")
