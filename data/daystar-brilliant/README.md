@@ -16,4 +16,4 @@
 | 影片 | 日期 |
 | --- | --- |
 | [美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看](themarketmemo_ef0bouqaX-Y_keyframes.md) | 2026-12-06 |
-| [Taiwan Stocks Close Up, but Individual Stocks Are in the Red! A 198-Point Surge in the Final Auct...](https://www.youtube.com/watch?v=3c6kmQax2KU) | 2026-11-27 |
+| [台股收紅、個股卻一片綠！最後一盤拉 198 點，外資連賣 10 天｜11/27 盤後](themarketmemo_3c6kmQax2KU_keyframes.md) | 2026-11-27 |

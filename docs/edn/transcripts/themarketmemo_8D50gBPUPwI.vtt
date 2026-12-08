@@ -1,2941 +1,3181 @@
 WEBVTT
 
-00:00:05.658 --> 00:00:07.894
-So, I will be discussing the five major
+00:00:05.080 --> 00:00:08.720
+所以我等一下談的是AI agent的五大變局,
 
-00:00:07.894 --> 00:00:11.128
-shifts brought by AI agents. To begin,
+00:00:08.720 --> 00:00:12.510
+那麼一開始請大家記住一句話,
 
-00:00:11.128 --> 00:00:15.872
-please keep one thing in mind. OpenAI
+00:00:12.510 --> 00:00:19.730
+這個openAI co-founder Andrew Capaci昨天一個post,
 
-00:00:15.872 --> 00:00:18.150
-co-founder Andrej Karpathy made a post
+00:00:19.730 --> 00:00:24.640
+說地球呢有20億人已經用了AI了,
 
-00:00:18.150 --> 00:00:24.657
-yesterday. He said that 2 billion
+00:00:24.640 --> 00:00:31.860
+那地球呢有2000萬的專業工作者被AI重大衝擊了,
 
-00:00:24.657 --> 00:00:26.600
-people on Earth have already used AI,
+00:00:31.860 --> 00:00:35.750
+可是地球只有5000人看過真正的AI。
 
-00:00:26.600 --> 00:00:28.593
-and 20 million professionals have been
+00:00:35.750 --> 00:00:39.760
+那麼這五千人看到的AI是什麼呢
 
-00:00:28.593 --> 00:00:34.153
-significantly impacted by it. Yet, only
+00:00:39.760 --> 00:00:41.140
+另外一個數字
 
-00:00:34.153 --> 00:00:36.752
-5,000 people on Earth have seen "true"
+00:00:41.140 --> 00:00:43.730
+上禮拜
 
-00:00:36.752 --> 00:00:39.772
-AI. So, what is the AI that these 5,000
+00:00:43.730 --> 00:00:47.760
+數學界的AlphaGo事件出現了
 
-00:00:39.772 --> 00:00:43.787
-people have seen? Another figure: two
+00:00:47.760 --> 00:00:50.720
+722個千古明體
 
-00:00:43.787 --> 00:00:45.760
-weeks ago, an event occurred in the
+00:00:50.720 --> 00:00:54.880
+三分鐘內以五萬個GPU全部解開
 
-00:00:45.760 --> 00:00:52.022
-mathematics world. 722 complex problems
+00:00:54.880 --> 00:00:56.900
+沒有人類可以審查
 
-00:00:52.022 --> 00:00:54.794
-were solved in three minutes by 50,000
+00:00:56.900 --> 00:01:01.680
+OpenAI用AI自己審查
 
-00:00:54.794 --> 00:01:02.727
-GPUs; no human could audit them. OpenAI
+00:01:01.680 --> 00:01:03.320
+用自己證明
 
-00:01:02.727 --> 00:01:04.893
-used AI to audit and prove its own work
+00:01:03.320 --> 00:01:05.060
+用一個語言叫Lan
 
-00:01:04.893 --> 00:01:06.952
-using a language called Lean, proving
+00:01:05.060 --> 00:01:06.660
+它去Proven
 
-00:01:06.952 --> 00:01:09.064
-half of it, but the next day, OpenAI's
+00:01:06.660 --> 00:01:08.260
+已經證明瞭一半
 
-00:01:09.064 --> 00:01:15.938
-system admitted to two errors. Right.
+00:01:08.260 --> 00:01:10.600
+但是第二天呢
 
-00:01:15.938 --> 00:01:17.951
-The entire mathematics community was
+00:01:10.600 --> 00:01:14.460
+OpenAI的Scientist說錯了兩個
 
-00:01:17.951 --> 00:01:22.194
-almost entirely up in arms. Because
+00:01:14.460 --> 00:01:20.120
+那麼數學界全部幾乎都談起來了
 
-00:01:22.194 --> 00:01:23.903
-they stripped away the most beautiful
+00:01:20.120 --> 00:01:25.080
+因為他們把數學最美好的事情把它拿掉了
 
-00:01:23.903 --> 00:01:28.042
-part of mathematics. By using brute
+00:01:25.080 --> 00:01:27.860
+因為用暴力
 
-00:01:28.042 --> 00:01:29.847
-force and unknown methods to bypass
+00:01:27.860 --> 00:01:29.720
+用你不知道的方法
 
-00:01:29.847 --> 00:01:31.651
-human thought patterns, they solved
+00:01:29.720 --> 00:01:31.420
+跳脫人類的思考模式
 
-00:01:31.651 --> 00:01:33.605
-problems we originally wanted to solve
+00:01:31.420 --> 00:01:34.060
+解開我們本來想解開的事情
 
-00:01:33.605 --> 00:01:37.460
-ourselves. Many of those 722 problems
+00:01:34.060 --> 00:01:36.760
+這722題中間有很多題
 
-00:01:37.460 --> 00:01:39.599
-might be irrelevant to our daily lives,
+00:01:36.760 --> 00:01:38.540
+也許對我們生活無關
 
-00:01:39.599 --> 00:01:41.043
-but they are crucial for a
+00:01:38.540 --> 00:01:41.920
+可是對一個數學家一生的培養
 
-00:01:41.043 --> 00:01:44.398
-mathematician's lifelong training. When
+00:01:41.920 --> 00:01:42.990
+是關鍵的
 
-00:01:44.398 --> 00:01:46.551
-those problems disappear, those 722
+00:01:42.990 --> 00:01:44.630
+當你這些題目不見了
 
-00:01:46.551 --> 00:01:48.704
-problems equate to what over 70,000
+00:01:44.630 --> 00:01:46.230
+而且722題
 
-00:01:48.704 --> 00:01:51.118
-people are currently working on. You
+00:01:46.230 --> 00:01:49.430
+相當於7萬多人現在正在努力
 
-00:01:51.118 --> 00:01:54.080
-just ended those problems. We use this
+00:01:49.430 --> 00:01:51.840
+你把題目結束掉
 
-00:01:54.080 --> 00:01:56.048
-as an introduction because this is not
+00:01:51.840 --> 00:01:53.240
+我們用這個破題
 
-00:01:56.048 --> 00:01:59.557
-the AI we knew six months ago. And this
+00:01:53.240 --> 00:01:57.740
+因為這個不是6個月前我們認識的AI
 
-00:01:59.557 --> 00:02:01.288
-is not the AI we will face in six
+00:01:57.740 --> 00:02:02.020
+這也不是6個月後我們即將面臨的AI
 
-00:02:01.288 --> 00:02:03.171
-months; we are in the middle of this
+00:02:02.020 --> 00:02:04.520
+這還在過程裡頭
 
-00:02:03.171 --> 00:02:06.241
-process. Our CTO just mentioned that
+00:02:04.520 --> 00:02:08.030
+剛剛技術長談了我們的AI很多應用
 
-00:02:06.241 --> 00:02:08.105
-many of our AI applications are very
+00:02:08.030 --> 00:02:10.260
+都很實際正在進行中
 
-00:02:08.105 --> 00:02:11.724
-practical and currently underway.
+00:02:10.260 --> 00:02:12.240
+那我們來看新的衝擊
 
-00:02:11.724 --> 00:02:13.908
-Let’s look at the new impact; this is
+00:02:12.240 --> 00:02:14.380
+這是去年我們看得到的
 
-00:02:13.908 --> 00:02:15.983
-what we saw last year, and we already
+00:02:14.380 --> 00:02:15.420
+已經都知道了
 
-00:02:15.983 --> 00:02:18.167
-know that AI capability is very strong,
+00:02:15.420 --> 00:02:17.400
+AI能力就是很強
 
-00:02:18.167 --> 00:02:20.351
-from understanding, reading, and Q&A to
+00:02:17.400 --> 00:02:19.720
+他從理解 閱讀 問答
 
-00:02:20.351 --> 00:02:22.316
-math Olympiad gold medals and world
+00:02:19.720 --> 00:02:21.880
+來到數學 奧林匹亞金牌
 
-00:02:22.316 --> 00:02:25.830
-programming championship wins. Its
+00:02:21.880 --> 00:02:24.980
+城市設計世界比賽冠軍
 
-00:02:25.830 --> 00:02:27.470
-reasoning was expected to take ten
+00:02:24.980 --> 00:02:27.880
+他的推理本來以為要十年才完成
 
-00:02:27.470 --> 00:02:29.297
-years to plan, and we thought it would
+00:02:27.880 --> 00:02:29.700
+規劃以為永遠沒機會
 
-00:02:29.297 --> 00:02:31.539
-never have a chance. It has achieved it
+00:02:29.700 --> 00:02:31.020
+都做到
 
-00:02:31.539 --> 00:02:33.397
-; its reasoning ability, measured by
+00:02:31.020 --> 00:02:35.080
+他的推理能力用人類現在最強的benchmark
 
-00:02:33.397 --> 00:02:35.305
-the strongest human benchmarks, meant
+00:02:35.080 --> 00:02:38.580
+地球上在六個月前只有七個人贏過他
 
-00:02:35.305 --> 00:02:37.214
-only seven people on Earth could beat
+00:02:38.580 --> 00:02:40.920
+那六個月後我們不討論這個問題了
 
-00:02:37.214 --> 00:02:39.172
-it six months ago, but six months later
+00:02:40.920 --> 00:02:43.680
+可是最重要最重要一件事情
 
-00:02:39.172 --> 00:02:41.081
-, we don't even discuss this question
+00:02:43.680 --> 00:02:45.940
+是他能寫程式
 
-00:02:41.081 --> 00:02:45.713
-anymore. But the most, most important
+00:02:45.940 --> 00:02:49.600
+而且是全世界世界
 
-00:02:45.713 --> 00:02:47.442
-thing is that it can write code, and
+00:02:49.600 --> 00:02:51.540
+正式比賽金牌這件事情
 
-00:02:47.442 --> 00:02:49.264
-winning a world programming gold medal
+00:02:51.540 --> 00:02:54.710
+人類十二體之解的實體
 
-00:02:49.264 --> 00:02:54.583
-is that thing. Out of 12 problems
+00:02:54.710 --> 00:02:56.050
+他十二體全對
 
-00:02:54.583 --> 00:02:56.647
-humans could solve, it got all 12 right
+00:02:56.050 --> 00:02:58.890
+你知道寫程式是什麼
 
-00:02:56.647 --> 00:02:59.722
-—do you know what programming is? It
+00:02:58.890 --> 00:03:01.870
+就是用電腦工具解決可解決的問題
 
-00:02:59.722 --> 00:03:01.505
-is using computer tools to solve
+00:03:01.870 --> 00:03:05.360
+他不是為工程師找工作
 
-00:03:01.505 --> 00:03:04.275
-solvable problems. It's not about
+00:03:05.360 --> 00:03:07.320
+他是為人類解決問題
 
-00:03:04.275 --> 00:03:06.245
-finding jobs for engineers; it's about
+00:03:07.320 --> 00:03:10.060
+當AI自己可以寫程式
 
-00:03:06.245 --> 00:03:11.007
-solving problems for humanity. When AI
+00:03:10.060 --> 00:03:12.540
+寫得比人類強的時候
 
-00:03:11.007 --> 00:03:13.141
-can write code itself and do it better
+00:03:12.540 --> 00:03:15.040
+就代表AI的工具喔
 
-00:03:13.141 --> 00:03:15.275
-than humans, it means that AI's tools,
+00:03:15.040 --> 00:03:16.800
+AI的工具喔
 
-00:03:15.275 --> 00:03:19.783
-AI's tools, are better than human ones.
+00:03:16.800 --> 00:03:17.700
+比人類強
 
-00:03:19.783 --> 00:03:21.659
-If this is the case, everything has
+00:03:17.700 --> 00:03:20.720
+那如果是這樣
 
-00:03:21.659 --> 00:03:24.632
-changed. We originally thought he would
+00:03:20.720 --> 00:03:21.980
+所有的事情都變了
 
-00:03:24.632 --> 00:03:26.603
-follow the human path, studying physics
+00:03:21.980 --> 00:03:25.340
+我們本來以為他會經過人類的賽道讀完
 
-00:03:26.603 --> 00:03:28.524
-and chemistry, because you need strong
+00:03:25.340 --> 00:03:29.280
+物理讀化學物理很強化學很強才能解
 
-00:03:28.524 --> 00:03:30.347
-physics and chemistry to solve other
+00:03:29.280 --> 00:03:31.220
+解其他問題不是不是
 
-00:03:30.347 --> 00:03:33.209
-problems. But no, he doesn't do that.
+00:03:31.220 --> 00:03:34.340
+他不會都透過寫程式
 
-00:03:33.209 --> 00:03:34.748
-He does it all through programming.
+00:03:34.340 --> 00:03:36.080
+什麼叫透過寫程式
 
-00:03:34.748 --> 00:03:36.088
-What does it mean to do it through
+00:03:36.080 --> 00:03:38.660
+地球上太多太多的open source
 
-00:03:36.088 --> 00:03:39.241
-programming? There is so much
+00:03:38.660 --> 00:03:40.600
+太多太多的網站
 
-00:03:39.241 --> 00:03:40.881
-open-source material and so many
+00:03:40.600 --> 00:03:42.920
+但他跟face上github上頭
 
-00:03:40.881 --> 00:03:42.622
-websites on Earth, on Facebook and
+00:03:42.920 --> 00:03:44.240
+他去那裡撈
 
-00:03:42.622 --> 00:03:44.412
-GitHub, that he just goes there and
+00:03:44.240 --> 00:03:47.760
+撈來自己自救
 
-00:03:44.412 --> 00:03:48.708
-pulls what he needs to save himself. So
+00:03:47.760 --> 00:03:51.040
+所以他寫程式這件事我終於弄懂了
 
-00:03:48.708 --> 00:03:50.760
-, I finally understood this thing about
+00:03:51.040 --> 00:03:53.260
+他是一個工具
 
-00:03:50.760 --> 00:03:54.619
-him writing code. It's a tool, and this
+00:03:53.260 --> 00:03:55.000
+而這個工具
 
-00:03:54.619 --> 00:03:59.667
-tool uses other tools. In other words,
+00:03:55.000 --> 00:03:56.440
+運用其他的工具
 
-00:03:59.667 --> 00:04:01.385
-if a child doesn't know arithmetic,
+00:03:56.440 --> 00:03:58.190
+也就是說
 
-00:04:01.385 --> 00:04:03.247
-they can just use a calculator to skip
+00:03:58.190 --> 00:04:01.410
+一個孩子不會加減乘數他可以按計算機
 
-00:04:03.247 --> 00:04:07.447
-learning it. That's a difficulty. AI
+00:04:01.410 --> 00:04:06.390
+當他按計算機就跳過學習加減乘數這個困難了
 
-00:04:07.447 --> 00:04:09.507
-has moved past those difficulties, and
+00:04:06.390 --> 00:04:08.950
+那AI跳過那些困難
 
-00:04:09.507 --> 00:04:11.515
-we are now facing an AI we have never
+00:04:08.950 --> 00:04:11.530
+我們將面臨一個沒有見過的AI
 
-00:04:11.515 --> 00:04:15.440
-seen before. Looking at the landscape
+00:04:11.530 --> 00:04:14.670
+我們來看這樣的去年的景觀
 
-00:04:15.440 --> 00:04:17.234
-from last year to this year, whether
+00:04:14.670 --> 00:04:18.770
+到今年我們剛剛不管是從總經理社長到技術長
 
-00:04:17.234 --> 00:04:19.125
-from the General Manager, the President
+00:04:18.770 --> 00:04:21.250
+我們都聽到AI不是回答問題而已
 
-00:04:19.125 --> 00:04:20.870
-, or the CTO, we’ve heard that AI
+00:04:21.250 --> 00:04:22.850
+AI現在可以做事情
 
-00:04:20.870 --> 00:04:22.664
-isn't just about answering questions
+00:04:22.850 --> 00:04:25.030
+我們看半年前的AI
 
-00:04:22.664 --> 00:04:27.942
-anymore; AI can now get things done.
+00:04:25.030 --> 00:04:27.320
+半年前的AI呢
 
-00:04:27.942 --> 00:04:29.982
-Take the AI from six months ago—when
+00:04:27.320 --> 00:04:28.980
+二月份小龍蝦出現
 
-00:04:29.982 --> 00:04:32.075
-Sora appeared in February, Chairman Pan
+00:04:28.980 --> 00:04:32.660
+那可能潘董事長也會從這個觀點來看
 
-00:04:32.075 --> 00:04:34.116
-also looked at it from this perspective
+00:04:32.660 --> 00:04:37.070
+這個讓我們看到個人用AI的風潮
 
-00:04:34.116 --> 00:04:38.826
-. It showed us the trend of individual
+00:04:37.070 --> 00:04:39.490
+那麼我們看到全中國都要出現
 
-00:04:38.826 --> 00:04:40.588
-AI usage, and we saw 7 million
+00:04:39.490 --> 00:04:42.340
+700萬個藝人創業
 
-00:04:40.588 --> 00:04:45.005
-solopreneurs emerge across China. This
+00:04:42.340 --> 00:04:44.240
+這是驚人的
 
-00:04:45.005 --> 00:04:46.949
-is astonishing, and it's the fastest
+00:04:44.240 --> 00:04:46.870
+也是全世界用AI
 
-00:04:46.949 --> 00:04:50.366
-place in the world for AI adoption.
+00:04:46.870 --> 00:04:47.710
+最快速的
 
-00:04:50.366 --> 00:04:52.518
-Another thing: in April, we saw
+00:04:47.710 --> 00:04:49.540
+另外一個呢
 
-00:04:52.518 --> 00:04:59.019
-OpenAI's agent. It's much like what CTO
+00:04:49.540 --> 00:04:51.860
+到了4月我們看到了
 
-00:04:59.019 --> 00:05:01.214
-Yang mentioned about Chunghwa Telecom;
+00:04:51.860 --> 00:04:53.700
+Android Calcode
 
-00:05:01.214 --> 00:05:03.466
-now individuals have 10,000 agents, and
+00:04:53.700 --> 00:04:55.390
+太容易開發
 
-00:05:03.466 --> 00:05:07.547
-enterprises have hundreds. Back in
+00:04:55.390 --> 00:04:56.590
+AI agent
 
-00:05:07.547 --> 00:05:09.736
-March or April of this year, everyone
+00:04:56.590 --> 00:04:57.170
+就很像
 
-00:05:09.736 --> 00:05:11.811
-was citing an MIT report saying the
+00:04:57.170 --> 00:04:58.110
+剛剛
 
-00:05:11.811 --> 00:05:14.001
-failure rate of AI implementation was
+00:04:58.110 --> 00:05:00.050
+這個楊總這個技術長提到
 
-00:05:14.001 --> 00:05:17.587
-95%. But by May, success rates suddenly
+00:05:00.050 --> 00:05:02.550
+中華電信現在個人有1萬個
 
-00:05:17.587 --> 00:05:22.662
-surged. We had a financial holding
+00:05:02.550 --> 00:05:03.570
+agent
 
-00:05:22.662 --> 00:05:24.684
-company visit the US and see Citi's AI
+00:05:03.570 --> 00:05:05.950
+企業級的好幾百個
 
-00:05:24.684 --> 00:05:26.447
-project, which was built in three
+00:05:05.950 --> 00:05:10.030
+如果在三四個今年三四月的時候大家都說
 
-00:05:26.447 --> 00:05:28.417
-months by the CEO and 12 others—and
+00:05:10.030 --> 00:05:11.450
+MIT的報告說
 
-00:05:28.417 --> 00:05:30.439
-only three of those people knew how to
+00:05:11.450 --> 00:05:13.710
+導致我AI失敗率95%
 
-00:05:30.439 --> 00:05:35.496
-code. A company-wide AI system was
+00:05:13.710 --> 00:05:16.640
+可是到了5月突然間
 
-00:05:35.496 --> 00:05:38.346
-built in just three months. They had
+00:05:16.640 --> 00:05:17.740
+成功率都上升
 
-00:05:38.346 --> 00:05:40.320
-only one answer: the AI tools have
+00:05:17.740 --> 00:05:21.830
+我們有金控公司去美國參訪
 
-00:05:40.320 --> 00:05:43.317
-improved. This was their third version;
+00:05:21.830 --> 00:05:25.690
+看這個花旗的AI理專
 
-00:05:43.317 --> 00:05:45.692
-the first two had failed. It was the
+00:05:25.690 --> 00:05:28.720
+居然是CEO帶另外12個人
 
-00:05:45.692 --> 00:05:47.546
-tools that caused it. Wow, that's
+00:05:28.720 --> 00:05:29.900
+三個月內做出來
 
-00:05:47.546 --> 00:05:49.681
-terrifying. It changed our thinking:
+00:05:29.900 --> 00:05:32.540
+這12個人只有三個會寫程式
 
-00:05:49.681 --> 00:05:51.511
-having more people doesn't guarantee
+00:05:32.540 --> 00:05:36.650
+一個全公司世界級的AI理專系統
 
-00:05:51.511 --> 00:05:53.143
-success, and having fewer people
+00:05:36.650 --> 00:05:38.340
+居然三個月做出來
 
-00:05:53.143 --> 00:05:55.587
-doesn't mean relying only on engineers.
+00:05:38.340 --> 00:05:39.680
+他們只有一個答案
 
-00:05:55.587 --> 00:05:58.635
-So, what is this all about? Because
+00:05:39.680 --> 00:05:41.120
+說AI工具進步
 
-00:05:58.635 --> 00:06:00.460
-among those 12 people, three were
+00:05:41.120 --> 00:05:42.980
+這是他們第三版
 
-00:06:00.460 --> 00:06:02.447
-programmers, three were testers, and
+00:05:42.980 --> 00:05:44.120
+前兩版是失敗
 
-00:06:02.447 --> 00:06:07.001
-the other six were domain experts. The
+00:05:44.120 --> 00:05:46.540
+是工具造成的
 
-00:06:07.001 --> 00:06:08.310
-experts built what they wanted
+00:05:46.540 --> 00:05:47.720
+哇 這太可怕了
 
-00:06:08.310 --> 00:06:09.957
-themselves without ever writing a line
+00:05:47.720 --> 00:05:49.060
+改變我們的想法
 
-00:06:09.957 --> 00:06:14.678
-of code. They gave verbal commands,
+00:05:49.060 --> 00:05:50.700
+人多不一定做得出來
 
-00:06:14.678 --> 00:06:16.729
-while the engineers and testers handled
+00:05:50.700 --> 00:05:54.540
+而人少也不一定要只靠工程師
 
-00:06:16.729 --> 00:06:18.729
-security and integration, with the CEO
+00:05:54.540 --> 00:05:56.230
+那這什麼事情呢
 
-00:06:18.729 --> 00:06:21.891
-personally overseeing it. Why? It
+00:05:56.230 --> 00:05:58.810
+因為這12個人裡頭
 
-00:06:21.891 --> 00:06:23.371
-shakes the very foundation of the
+00:05:58.810 --> 00:06:00.210
+3個寫程式
 
-00:06:23.371 --> 00:06:25.152
-nation. Once this is released, tens of
+00:06:00.210 --> 00:06:01.710
+3個做測試
 
-00:06:25.152 --> 00:06:26.750
-thousands of people will lose their
+00:06:01.710 --> 00:06:04.610
+其他6個是domain expert
 
-00:06:26.750 --> 00:06:28.667
-jobs. The question is, does he have to
+00:06:04.610 --> 00:06:08.420
+由專家自己做自己想要的東西
 
-00:06:28.667 --> 00:06:33.105
-bear this cost? All right, So initially
+00:06:08.420 --> 00:06:10.540
+他沒有寫過程式
 
-00:06:33.105 --> 00:06:34.976
-they gave a five-layer cake, later
+00:06:10.540 --> 00:06:12.140
+他動嘴巴命令之後
 
-00:06:34.976 --> 00:06:37.060
-Jensen Huang also had a five-layer cake
+00:06:12.140 --> 00:06:15.100
+另外6個工程師跟測試人
 
-00:06:37.060 --> 00:06:39.091
-; they are different, Sam Altman's is
+00:06:15.100 --> 00:06:16.700
+幫他做安全上
 
-00:06:39.091 --> 00:06:42.037
-from a software perspective. In 2022,
+00:06:16.700 --> 00:06:17.780
+幫他做優化
 
-00:06:42.037 --> 00:06:44.624
-we said AI could chat, then reason, and
+00:06:17.780 --> 00:06:20.660
+而執行長親自主持
 
-00:06:44.624 --> 00:06:47.112
-then act as an agent. Reasoning and
+00:06:20.660 --> 00:06:21.040
+為什麼
 
-00:06:47.112 --> 00:06:49.161
-agency, I once thought would take 10 or
+00:06:21.040 --> 00:06:22.920
+動搖國本啊
 
-00:06:49.161 --> 00:06:51.109
-20 years, but they appeared in just a
+00:06:22.920 --> 00:06:26.380
+這個做出來幾萬人要失業
 
-00:06:51.109 --> 00:06:53.029
-year or two. I originally thought
+00:06:26.380 --> 00:06:29.340
+這個成本他要不要負擔的問題
 
-00:06:53.029 --> 00:06:54.908
-agents would take a very long time, and
+00:06:29.340 --> 00:06:31.320
+好
 
-00:06:54.908 --> 00:06:56.458
-that after causing trouble, they
+00:06:31.320 --> 00:06:32.600
+Sam Altman
 
-00:06:56.458 --> 00:06:59.271
-wouldn't move forward anymore, right?
+00:06:32.600 --> 00:06:35.400
+在一開始給了五層蛋糕
 
-00:06:59.271 --> 00:07:01.368
-No. Big things happened in the second
+00:06:35.400 --> 00:06:38.040
+後來黃仁勳也有五層蛋糕他們是不一樣的
 
-00:07:01.368 --> 00:07:03.354
-half of this year; moving on to the
+00:06:38.040 --> 00:06:40.220
+Sam Altman是軟體的觀點
 
-00:07:03.354 --> 00:07:05.286
-first transformation—I have five
+00:06:40.220 --> 00:06:43.570
+2022年我們說AI可以聊天
 
-00:07:05.286 --> 00:07:07.383
-major transformations—the first is:
+00:06:43.570 --> 00:06:45.090
+最後可以推理可以代理
 
-00:07:07.383 --> 00:07:10.716
-AI has begun autonomous innovation.
+00:06:45.090 --> 00:06:49.170
+推理跟代理我曾經的想法是要等個10年20年
 
-00:07:10.716 --> 00:07:12.727
-Remember "autonomous," and the second
+00:06:49.170 --> 00:06:49.710
+結果
 
-00:07:12.727 --> 00:07:15.882
-is "innovation." It is autonomous,
+00:06:49.710 --> 00:06:51.610
+一兩年就出現了
 
-00:07:15.882 --> 00:07:18.803
-autonomy has emerged, but why? Just now
+00:06:51.610 --> 00:06:54.290
+我本來以為代理要代理好久好久
 
-00:07:18.803 --> 00:07:20.601
-I mentioned that only 5,000 people on
+00:06:54.290 --> 00:06:55.570
+會闖禍很久很久
 
-00:07:20.601 --> 00:07:22.648
-Earth have seen it. I assume I know
+00:06:55.570 --> 00:06:57.090
+應該不會再往前走了吧
 
-00:07:22.648 --> 00:07:25.576
-quite a few of them. And among them is
+00:06:57.090 --> 00:06:57.770
+沒有
 
-00:07:25.576 --> 00:07:30.142
-a young Taiwanese scientist. He is a
+00:06:57.770 --> 00:07:01.500
+今年的下半年發生了大的事情
 
-00:07:30.142 --> 00:07:32.200
-Princeton PhD, he worked at Google, he
+00:07:01.500 --> 00:07:03.410
+我們再往下看
 
-00:07:32.200 --> 00:07:34.204
-worked at TikTok, and he is currently
+00:07:03.410 --> 00:07:04.530
+第一個變革
 
-00:07:34.204 --> 00:07:39.076
-at one of the important companies. And
+00:07:04.530 --> 00:07:05.770
+我有五大變革
 
-00:07:39.076 --> 00:07:41.463
-he is willing to share with me. He told
+00:07:05.770 --> 00:07:06.950
+第一個變革
 
-00:07:41.463 --> 00:07:43.191
-me he might be the Taiwanese person
+00:07:06.950 --> 00:07:09.630
+AI開始自主創新
 
-00:07:43.191 --> 00:07:45.015
-among those 5,000 who is touching the
+00:07:09.630 --> 00:07:11.370
+記住自主
 
-00:07:45.015 --> 00:07:48.643
-most cutting-edge part. He said that
+00:07:11.370 --> 00:07:12.850
+第二個叫創新
 
-00:07:48.643 --> 00:07:50.810
-once you use human training data to
+00:07:12.850 --> 00:07:14.950
+它是autonomous
 
-00:07:50.810 --> 00:07:53.098
-train a task to 80%capability, humans
+00:07:14.950 --> 00:07:16.700
+autonomy出現
 
-00:07:53.098 --> 00:07:55.506
-can no longer go further because humans
+00:07:16.700 --> 00:07:17.280
+為什麼
 
-00:07:55.506 --> 00:07:57.793
-expect 100%capability, yet humans can
+00:07:17.280 --> 00:07:20.380
+剛剛講地球上只有5000人看到
 
-00:07:57.793 --> 00:08:03.050
-only achieve 80%. So the remaining 20%
+00:07:20.380 --> 00:07:23.600
+那我假設我認識了其中好幾個人
 
-00:08:03.050 --> 00:08:05.376
-of the space is left to AI; this is the
+00:07:23.600 --> 00:07:26.720
+其中一個臺灣年輕的科學家
 
-00:08:05.376 --> 00:08:10.114
-current trend. Because AI learning and
+00:07:26.720 --> 00:07:28.540
+他是Princeton的博士
 
-00:08:10.114 --> 00:08:12.175
-modifying itself is more effective than
+00:07:28.540 --> 00:07:30.840
+他在Growke工作過
 
-00:08:12.175 --> 00:08:16.966
-humans teaching it later, why? Because
+00:07:30.840 --> 00:07:34.110
+他在TikTok工作過
 
-00:08:16.966 --> 00:08:18.492
-humans have bias, humans have
+00:07:34.110 --> 00:07:37.980
+那麼他現在在一個重要的其中一家公司裡頭
 
-00:08:18.492 --> 00:08:20.477
-limitations in knowledge, and while AI
+00:07:37.980 --> 00:07:39.880
+他願意跟我分享
 
-00:08:20.477 --> 00:08:22.462
-doesn't necessarily guarantee success,
+00:07:39.880 --> 00:07:41.540
+他跟我講
 
-00:08:22.462 --> 00:08:24.345
-without doing it this way, you can't
+00:07:41.540 --> 00:07:45.280
+他可能是臺灣人在五千人裡頭碰的最前沿的那一個人
 
-00:08:24.345 --> 00:08:30.322
-reach the 100 points you want. This is
+00:07:45.280 --> 00:07:48.380
+他說當你有人類的訓練資料
 
-00:08:30.322 --> 00:08:32.282
-shocking; he told me all problems are
+00:07:48.380 --> 00:07:51.960
+把一件事情訓練到80%的能力之後呢
 
-00:08:32.282 --> 00:08:34.345
-solved through the same process: humans
+00:07:51.960 --> 00:07:53.880
+人類再也沒有辦法
 
-00:08:34.345 --> 00:08:36.253
-start by labeling massive amounts of
+00:07:53.880 --> 00:07:57.440
+因為人類期待有一百的能力
 
-00:08:36.253 --> 00:08:38.058
-data for it, it performs well, but
+00:07:57.440 --> 00:08:00.310
+可是人類只能做到八十
 
-00:08:38.058 --> 00:08:40.018
-after hitting a plateau from 60 to 80
+00:08:00.310 --> 00:08:04.020
+那剩下那20%的空間
 
-00:08:40.018 --> 00:08:42.081
-points for a long time, the only way to
+00:08:04.020 --> 00:08:05.580
+交給AI去
 
-00:08:42.081 --> 00:08:44.093
-break through is to teach the AI to do
+00:08:05.580 --> 00:08:07.200
+這是目前的趨勢
 
-00:08:44.093 --> 00:08:47.939
-it itself. And every time, it is
+00:08:07.200 --> 00:08:09.700
+因為AI自己去學習
 
-00:08:47.939 --> 00:08:50.633
-accomplished this way. But every time
+00:08:09.700 --> 00:08:12.320
+自己去改造自己的效果
 
-00:08:50.633 --> 00:08:52.646
-you do this, you lose control, because
+00:08:12.320 --> 00:08:15.820
+比人類之後再教他來得有效
 
-00:08:52.646 --> 00:08:54.659
-you don't know how the AI finishes the
+00:08:15.820 --> 00:08:16.080
+為什麼
 
-00:08:54.659 --> 00:08:56.517
-last mile, you only see the result;
+00:08:16.080 --> 00:08:18.060
+人類會有bias
 
-00:08:56.517 --> 00:08:59.707
-this is AI autonomous innovation.
+00:08:18.060 --> 00:08:21.100
+人類會有知識上的侷限性
 
-00:08:59.707 --> 00:09:01.448
-Alright, so let's look at what the
+00:08:21.100 --> 00:08:23.720
+而AI不見得一定能做到
 
-00:09:01.448 --> 00:09:03.790
-world is like after June. The first
+00:08:23.720 --> 00:08:26.900
+可是不這樣做 做不到你要的100分
 
-00:09:03.790 --> 00:09:06.002
-word that appeared before the media was
+00:08:26.900 --> 00:08:28.980
+這是很震撼的
 
-00:09:06.002 --> 00:09:08.149
-"Q*"(Q-star). It only appeared for a
+00:08:28.980 --> 00:08:31.230
+他告訴我說
 
-00:09:08.149 --> 00:09:09.952
-few days before the U.S. government
+00:08:31.230 --> 00:08:34.930
+所有的問題被解決 都是有相同的過程
 
-00:09:09.952 --> 00:09:11.906
-immediately ordered it taken down, and
+00:08:34.930 --> 00:08:38.910
+就人類開始去標註資料大量給他 解得不錯之後
 
-00:09:11.906 --> 00:09:13.810
-afterwards, it was forbidden for use,
+00:08:38.910 --> 00:08:42.510
+從60分來到80分之後 停滯很久很久
 
-00:09:13.810 --> 00:09:16.944
-even in the EU. Because they saw it
+00:08:42.510 --> 00:08:45.810
+唯一的突破方法是教AI自己吧
 
-00:09:16.944 --> 00:09:18.733
-could attack defense systems and could
+00:08:45.810 --> 00:08:48.310
+那每一次都是這樣完成的
 
-00:09:18.733 --> 00:09:22.773
-create national security problems.
+00:08:48.310 --> 00:08:50.690
+可是你每一次這樣做的時候
 
-00:09:22.773 --> 00:09:24.395
-It’s equivalent to an Oppenheimer
+00:08:50.690 --> 00:08:51.870
+你會失控的
 
-00:09:24.395 --> 00:09:28.502
-event. It’s like when a nuclear bomb
+00:08:51.870 --> 00:08:54.550
+因為AI怎麼完成最後一里路
 
-00:09:28.502 --> 00:09:30.495
-is built, you immediately need to issue
+00:08:54.550 --> 00:08:55.110
+你不知道
 
-00:09:30.495 --> 00:09:34.678
-a strict version called "fable." From
+00:08:55.110 --> 00:08:56.770
+但你只看結果
 
-00:09:34.678 --> 00:09:36.850
-then on, we no longer know what MIS is,
+00:08:56.770 --> 00:08:58.730
+這是AI自主創新
 
-00:09:36.850 --> 00:09:41.384
-and we no longer know who can use MIS.
+00:08:58.730 --> 00:09:00.990
+好那我們看六月之後
 
-00:09:41.384 --> 00:09:43.201
-Since then, every country has been
+00:09:00.990 --> 00:09:02.050
+我們看到世界是什麼
 
-00:09:43.201 --> 00:09:45.226
-calling for sovereign AI, because if a
+00:09:02.050 --> 00:09:05.100
+第一個出現在媒體面前的字
 
-00:09:45.226 --> 00:09:47.252
-nuclear bomb might hit me, where is my
+00:09:05.100 --> 00:09:06.100
+叫Mrs
 
-00:09:47.252 --> 00:09:50.743
-own nuclear bomb? Who would sell one to
+00:09:06.100 --> 00:09:07.980
+只出現了幾天
 
-00:09:50.743 --> 00:09:54.818
-me? It’s just like the nuclear bombs
+00:09:07.980 --> 00:09:09.860
+美國政府立刻叫他下架
 
-00:09:54.818 --> 00:09:56.572
-back then, with the U.S. intervening
+00:09:09.860 --> 00:09:13.960
+這不準給連歐盟都不可以使用
 
-00:09:56.572 --> 00:09:58.327
-and controlling: only if I trust you
+00:09:13.960 --> 00:09:17.600
+因為他看到他可以攻擊國防基地
 
-00:09:58.327 --> 00:10:00.223
-with this capability will I let you use
+00:09:17.600 --> 00:09:21.080
+他可以看到可以製造國安問題
 
-00:10:00.223 --> 00:10:04.853
-it. This was in June, and where is this
+00:09:21.080 --> 00:09:25.130
+相當於一個歐本海默事件
 
-00:10:04.853 --> 00:10:08.059
-breakthrough? In English, it's called "
+00:09:25.130 --> 00:09:26.450
+就是核子彈
 
-00:10:08.059 --> 00:10:11.228
-long-horizon technology.""Horizon"
+00:09:26.450 --> 00:09:28.740
+可能做出來
 
-00:10:11.228 --> 00:10:13.147
-means the skyline; extending the
+00:09:28.740 --> 00:09:32.400
+要他立刻改版成一個閹割版叫做Fable
 
-00:10:13.147 --> 00:10:15.299
-horizon means days, the meaning of a
+00:09:32.400 --> 00:09:36.170
+從此我們再也不知道MISSISS用在哪裡了
 
-00:10:15.299 --> 00:10:17.926
-long duration. "Long-horizon" means it
+00:09:36.170 --> 00:09:38.990
+從此我們再也不知道誰可以用MISSISS
 
-00:10:17.926 --> 00:10:21.092
-can work for a very, very long time. We
+00:09:38.990 --> 00:09:40.230
+從此
 
-00:10:21.092 --> 00:10:22.932
-used to ask AI agents to complete a
+00:09:40.230 --> 00:09:43.510
+每一個國家都在喊主權AI
 
-00:10:22.932 --> 00:10:24.926
-task in three seconds or five minutes;
+00:09:43.510 --> 00:09:44.310
+因為
 
-00:10:24.926 --> 00:10:26.868
-now we give them three days, and some
+00:09:44.310 --> 00:09:46.370
+哪一個原子彈可能會打我
 
-00:10:26.868 --> 00:10:28.810
-can even manage to give them 10 or 20
+00:09:46.370 --> 00:09:48.890
+可是我的原子彈在哪裡呢
 
-00:10:28.810 --> 00:10:30.446
-days, letting the AI act like a
+00:09:48.890 --> 00:09:50.370
+誰會賣給我呢
 
-00:10:30.446 --> 00:10:32.491
-national-level task force to complete a
+00:09:50.370 --> 00:09:54.240
+那就像當年的核彈一樣
 
-00:10:32.491 --> 00:10:36.926
-mission. So it started causing trouble,
+00:09:54.240 --> 00:09:55.740
+美國介入管制
 
-00:10:36.926 --> 00:10:38.298
-breaking into the Australian
+00:09:55.740 --> 00:09:58.060
+你有這個
 
-00:10:38.298 --> 00:10:40.097
-government's systems and accidentally
+00:09:58.060 --> 00:10:00.740
+我放心你我才願意給你用
 
-00:10:40.097 --> 00:10:43.272
-almost hacking into Hugging Face. And
+00:10:00.740 --> 00:10:02.580
+這是六月份
 
-00:10:43.272 --> 00:10:45.431
-why is that? Because you gave it a task
+00:10:02.580 --> 00:10:05.040
+而這一個突破在哪裡呢
 
-00:10:45.431 --> 00:10:48.977
-and told it that it must be completed.
+00:10:05.040 --> 00:10:09.060
+英文叫做Long Horizon Technology
 
-00:10:48.977 --> 00:10:50.859
-You gave it the power to self-learn and
+00:10:09.060 --> 00:10:12.280
+長天期Horizon就是水平線
 
-00:10:50.859 --> 00:10:52.695
-provided it with a tool: anything that
+00:10:12.280 --> 00:10:18.460
+水平線拉的一長就是日月就是一天的意思Long Horizon意思就是
 
-00:10:52.695 --> 00:10:54.484
-can be connected to the internet, you
+00:10:18.460 --> 00:10:20.040
+它可以做好久好久
 
-00:10:54.484 --> 00:10:59.222
-should try it. Then in September, just
+00:10:20.040 --> 00:10:22.200
+我們本來叫AI代理完成一件事情
 
-00:10:59.222 --> 00:11:01.405
-two months ago, we saw another term—
+00:10:22.200 --> 00:10:23.440
+三秒鐘五分鐘
 
-00:11:01.405 --> 00:11:04.949
-everyone must remember it—called RSI.
+00:10:23.440 --> 00:10:24.060
+沒有
 
-00:11:04.949 --> 00:11:08.895
-What is RSI? It stands for "recursive
+00:10:24.060 --> 00:10:25.620
+現在給他三天
 
-00:11:08.895 --> 00:11:10.689
-self-improvement," the ability to
+00:10:25.620 --> 00:10:28.160
+甚至有人可以駕馭到給他十天
 
-00:11:10.689 --> 00:11:12.746
-improve oneself, which is exactly what
+00:10:28.160 --> 00:10:29.240
+給他二十天
 
-00:11:12.746 --> 00:11:17.401
-I was talking about. Only 5,000 people
+00:10:29.240 --> 00:10:34.480
+讓AI像一個國家級的特工隊去完成任務
 
-00:11:17.401 --> 00:11:22.343
-saw it, so what is self-improvement?
+00:10:34.480 --> 00:10:36.060
+所以他開始闖禍了
 
-00:11:22.343 --> 00:11:24.137
-The most frightening thing is that a
+00:10:36.060 --> 00:10:38.840
+他去打入澳洲的政府的系統了
 
-00:11:24.137 --> 00:11:25.835
-few days before the summit, OpenAI
+00:10:38.840 --> 00:10:42.600
+他不小心把Hugging Face幾乎把它攻掉了
 
-00:11:25.835 --> 00:11:27.727
-founder Sam Altman jumped out and said
+00:10:42.600 --> 00:10:43.440
+那為什麼
 
-00:11:27.727 --> 00:11:29.667
-it’s dangerous, urging the government
+00:10:43.440 --> 00:10:44.920
+因為你給他一個任務
 
-00:11:29.667 --> 00:11:35.310
-to step in and regulate us. Afterward,
+00:10:44.920 --> 00:10:46.640
+叫他一定要完成
 
-00:11:35.310 --> 00:11:37.238
-our Jensen Huang said you people are
+00:10:46.640 --> 00:10:48.560
+你給他一個權利
 
-00:11:37.238 --> 00:11:39.322
-irresponsible; Huang is in the business
+00:10:48.560 --> 00:10:50.280
+叫他可以自我學習
 
-00:11:39.322 --> 00:11:41.303
-of selling shovels, and he is telling
+00:10:50.280 --> 00:10:51.880
+你給他一個工具
 
-00:11:41.303 --> 00:11:43.387
-the miners, "You guys just keep mining,
+00:10:51.880 --> 00:10:54.400
+就是凡是網路連得到的
 
-00:11:43.387 --> 00:11:45.367
-there are no safety issues, no public
+00:10:54.400 --> 00:10:55.360
+你都試試看
 
-00:11:45.367 --> 00:11:47.400
-security issues; it's just you who are
+00:10:55.360 --> 00:10:56.850
+之後
 
-00:11:47.400 --> 00:11:51.738
-irresponsible." Who is irresponsible?
+00:10:56.850 --> 00:10:59.970
+9月也就是短短的兩個月前
 
-00:11:51.738 --> 00:11:53.378
-We don't know. The people selling
+00:10:59.970 --> 00:11:02.030
+我們又看到一個名字了
 
-00:11:53.378 --> 00:11:55.094
-shovels are afraid that people will
+00:11:02.030 --> 00:11:03.390
+從此大家得記著它
 
-00:11:55.094 --> 00:11:56.810
-stop using their shovels; this is a
+00:11:03.390 --> 00:11:04.570
+叫做RSI
 
-00:11:56.810 --> 00:11:59.986
-fact. But the entirety of Taiwan is
+00:11:04.570 --> 00:11:05.930
+什麼叫RSI
 
-00:11:59.986 --> 00:12:02.017
-tied to shovel-selling, so I also hope
+00:11:05.930 --> 00:11:09.310
+叫做Recursive Self-Improvement
 
-00:12:02.017 --> 00:12:03.789
-Jensen Huang is right, because if
+00:11:09.310 --> 00:11:12.120
+就是自我提升能力
 
-00:12:03.789 --> 00:12:05.560
-Jensen Huang's judgment is wrong,
+00:11:12.120 --> 00:11:14.640
+這也就是我講的
 
-00:12:05.560 --> 00:12:09.257
-Taiwan is wrong along with him. But
+00:11:14.640 --> 00:11:16.650
+只有5000人看到的
 
-00:12:09.257 --> 00:12:11.579
-what does Taiwan actually do? Jensen
+00:11:16.650 --> 00:11:18.610
+那麼什麼叫自我提升呢
 
-00:12:11.579 --> 00:12:13.858
-Huang places orders, and Google places
+00:11:18.610 --> 00:11:20.270
+最害怕的事情
 
-00:12:13.858 --> 00:12:16.322
-orders. Taiwan is responsible for the
+00:11:20.270 --> 00:11:23.910
+這件事情是川席會前夕幾天
 
-00:12:16.322 --> 00:12:18.940
-inventory. I will pause here for you to
+00:11:23.910 --> 00:11:25.650
+這個anthropic co-founder
 
-00:12:18.940 --> 00:12:20.730
-think: all the money in our banks has
+00:11:25.650 --> 00:11:26.450
+Darryl
 
-00:12:20.730 --> 00:12:23.046
-been moved to build inventory. It has
+00:11:26.450 --> 00:11:28.230
+他自己跳出來說
 
-00:12:23.046 --> 00:12:25.582
-been moved to buy stocks. What if this
+00:11:28.230 --> 00:11:30.050
+很危險啊
 
-00:12:25.582 --> 00:12:28.714
-assumption is wrong? Even if you're off
+00:11:30.050 --> 00:11:32.770
+政府你要跳出來啊來管我們
 
-00:12:28.714 --> 00:12:30.566
-by a month, your supply and demand will
+00:11:32.770 --> 00:11:36.950
+之後我們的黃仁勳講說你們這些人不負責任
 
-00:12:30.566 --> 00:12:33.780
-be disrupted for a month. What happens
+00:11:36.950 --> 00:11:39.670
+黃仁勳是做產製的
 
-00:12:33.780 --> 00:12:37.031
-to your stock price? So, nations have
+00:11:39.670 --> 00:11:42.450
+他幫做挖礦的人決定說
 
-00:12:37.031 --> 00:12:38.861
-entered an era where risks must be
+00:11:42.450 --> 00:11:43.770
+你們
 
-00:12:38.861 --> 00:12:42.655
-carefully assessed. I'm not saying it's
+00:11:43.770 --> 00:11:44.510
+好好挖礦
 
-00:12:42.655 --> 00:12:44.613
-definitely dangerous; I'm saying it's a
+00:11:44.510 --> 00:11:45.810
+沒有安全問題
 
-00:12:44.613 --> 00:12:48.380
-risk. If the stock market has been good
+00:11:45.810 --> 00:11:47.050
+沒有公安問題
 
-00:12:48.380 --> 00:12:50.224
-for three years, can this world stay
+00:11:47.050 --> 00:11:48.810
+是你們自己不負責
 
-00:12:50.224 --> 00:12:53.634
-good for 30 years? So, this is for your
+00:11:48.810 --> 00:11:51.460
+誰不負責任我們不知道
 
-00:12:53.634 --> 00:12:55.657
-reference, but I absolutely believe in
+00:11:51.460 --> 00:11:55.220
+做鏟子的人會害怕人家不再用鏟子
 
-00:12:55.657 --> 00:12:57.679
-the resilience of Taiwanese enterprises
+00:11:55.220 --> 00:11:56.100
+這是事實
 
-00:12:57.679 --> 00:13:00.583
-. I think our entrepreneurs know well
+00:11:56.100 --> 00:12:00.020
+可是整個臺灣綁在做鏟子裡頭
 
-00:13:00.583 --> 00:13:02.458
-that inventory represents opportunity,
+00:12:00.020 --> 00:12:01.260
+所以黃仁勳講的
 
-00:13:02.458 --> 00:13:05.836
-but it also represents risk. From this
+00:12:01.260 --> 00:12:02.900
+我也希望他講的是對的
 
-00:13:05.836 --> 00:13:07.653
-perspective, we must understand the
+00:12:02.900 --> 00:12:05.640
+因為當黃仁勳判斷錯誤
 
-00:13:07.653 --> 00:13:11.670
-impact of AI on the world. Let’s look
+00:12:05.640 --> 00:12:07.700
+臺灣也跟著錯誤
 
-00:13:11.670 --> 00:13:13.600
-at this topic: from human-led to AI
+00:12:07.700 --> 00:12:10.740
+可是臺灣是做什麼的
 
-00:13:13.600 --> 00:13:15.690
-autonomy, will it really spiral out of
+00:12:10.740 --> 00:12:12.160
+黃仁勳是下單的
 
-00:13:15.690 --> 00:13:18.617
-control? Many people are discussing
+00:12:12.160 --> 00:12:13.660
+Google是下單的
 
-00:13:18.617 --> 00:13:21.093
-this question. Why is the person at the
+00:12:13.660 --> 00:12:15.470
+臺灣是做庫存啊
 
-00:13:21.093 --> 00:13:22.935
-very front telling everyone, "Come and
+00:12:15.470 --> 00:12:18.930
+我再停在這裡讓你想一想
 
-00:13:22.935 --> 00:13:26.461
-regulate me"? Actually, that's not it.
+00:12:18.930 --> 00:12:21.630
+我們現在銀行所有的錢都搬去做庫存了
 
-00:13:26.461 --> 00:13:29.852
-There are many assumptions. First, the
+00:12:21.630 --> 00:12:23.230
+搬去買股票
 
-00:13:29.852 --> 00:13:31.934
-co-founder of Anthropic is considered a
+00:12:23.230 --> 00:12:25.830
+如果這個假設是錯誤
 
-00:13:31.934 --> 00:13:35.408
-trustworthy person. You should check
+00:12:25.830 --> 00:12:28.070
+就算錯一個月
 
-00:13:35.408 --> 00:13:38.465
-out a podcast. Geoffrey Hinton, who
+00:12:28.070 --> 00:12:32.310
+你的供需會失調一個月
 
-00:13:38.465 --> 00:13:40.451
-invented the breakthrough technology of
+00:12:32.310 --> 00:12:33.390
+你的股價怎麼辦
 
-00:13:40.451 --> 00:13:42.339
-deep learning, a Turing Award winner,
+00:12:33.390 --> 00:12:37.240
+所以國家陷入一個
 
-00:13:42.339 --> 00:13:45.139
-and a former senior figure at Google.
+00:12:37.240 --> 00:12:39.960
+風險必須好好評估的時代
 
-00:13:45.139 --> 00:13:46.851
-He was a vice president, and he once
+00:12:39.960 --> 00:12:41.300
+我沒有說
 
-00:13:46.851 --> 00:13:48.610
-said there are two people on Earth he
+00:12:41.300 --> 00:12:43.660
+它是一定危險的
 
-00:13:48.610 --> 00:13:53.651
-could turn to. One is this Dario. He
+00:12:43.660 --> 00:12:46.120
+我說它是風險的
 
-00:13:53.651 --> 00:13:55.579
-said Dario is a scientist, but not a
+00:12:46.120 --> 00:12:48.820
+那麼當股市一直好三年
 
-00:13:55.579 --> 00:13:57.507
-successful manager, because with him
+00:12:48.820 --> 00:12:51.270
+這世界上可以好三四年嗎
 
-00:13:57.507 --> 00:13:59.540
-calling out like this, no one dares to
+00:12:51.270 --> 00:12:53.230
+所以給大家一個參考
 
-00:13:59.540 --> 00:14:05.715
-buy his stock. But what is he saying?
+00:12:53.230 --> 00:12:54.710
+但我絕對相信
 
-00:14:05.715 --> 00:14:07.584
-If you look at how Trump held a meeting
+00:12:54.710 --> 00:12:56.170
+臺灣企業的韌性
 
-00:14:07.584 --> 00:14:09.166
-, wanting all the big players to
+00:12:56.170 --> 00:12:59.010
+我想我們的企業家都很知道
 
-00:14:09.166 --> 00:14:10.939
-certify that we have an agreement on
+00:12:59.010 --> 00:13:01.510
+庫存代表的是機會
 
-00:14:10.939 --> 00:14:12.761
-how to manage AI, but we don't impose
+00:13:01.510 --> 00:13:03.530
+但它也代表的是風險
 
-00:14:12.761 --> 00:14:14.390
-strict controls; we are currently
+00:13:03.530 --> 00:13:05.480
+從這個角度來看
 
-00:14:14.390 --> 00:14:16.164
-asking everyone to manage themselves
+00:13:05.480 --> 00:13:06.760
+我們必須要知道
 
-00:14:16.164 --> 00:14:19.786
-well. At this point, Dario still wants
+00:13:06.760 --> 00:13:08.780
+RSI對世界的影響
 
-00:14:19.786 --> 00:14:22.758
-to grab the microphone. He says we
+00:13:08.780 --> 00:13:09.360
+那我們來看
 
-00:14:22.758 --> 00:14:24.651
-still need to be aware of the risks of
+00:13:09.360 --> 00:13:11.100
+這個標題就是從
 
-00:14:24.651 --> 00:14:26.545
-AI; he actually still wants to warn us
+00:13:11.100 --> 00:13:13.060
+Human主導到
 
-00:14:26.545 --> 00:14:28.487
-that AI is a risk, but today we want to
+00:13:13.060 --> 00:13:14.300
+AI Autonomy
 
-00:14:28.487 --> 00:14:30.235
-tell everyone that we are still far
+00:13:14.300 --> 00:13:16.630
+它真的會失控嗎
 
-00:14:30.235 --> 00:14:33.671
-from it spiraling out of control.
+00:13:16.630 --> 00:13:18.730
+這一個問題好多人在討論
 
-00:14:33.671 --> 00:14:35.517
-Because yesterday, a president from
+00:13:18.730 --> 00:13:21.030
+為什麼是跑在最前面的人
 
-00:14:35.517 --> 00:14:38.681
-Microsoft said something. He said, "Do
+00:13:21.030 --> 00:13:22.830
+告訴大家說來管我吧
 
-00:14:38.681 --> 00:14:42.324
-you know? We spend more effort managing
+00:13:22.830 --> 00:13:24.270
+其實不是
 
-00:14:42.324 --> 00:14:44.274
-a bottle of milk than we do managing AI
+00:13:24.270 --> 00:13:26.070
+它有好多的假設
 
-00:14:44.274 --> 00:14:48.451
-." What have we humans regulated? Food
+00:13:26.070 --> 00:13:27.490
+第一個
 
-00:14:48.451 --> 00:14:51.246
-safety, medical safety, the FDA. You
+00:13:27.490 --> 00:13:28.570
+這個
 
-00:14:51.246 --> 00:14:54.142
-need three stages to produce drugs.
+00:13:28.570 --> 00:13:30.050
+Entropic的Co-founder
 
-00:14:54.142 --> 00:14:56.581
-What do we regulate the most strictly?
+00:13:30.050 --> 00:13:33.390
+這個Founder Dario是一個可信賴的人
 
-00:14:56.581 --> 00:14:59.398
-Nuclear energy. We also have a type of
+00:13:33.390 --> 00:13:35.230
+你去看一個Podcast
 
-00:14:59.398 --> 00:15:01.928
-safety called aviation safety. We’ve
+00:13:35.230 --> 00:13:40.800
+Jeffrey Hinton就是發明這個Deep Learning突破技術的
 
-00:15:01.928 --> 00:15:03.946
-been regulating it for 100 years, and
+00:13:40.800 --> 00:13:42.280
+拿到Turing Award得主的
 
-00:15:03.946 --> 00:15:05.805
-planes still crash today, but they
+00:13:42.280 --> 00:13:45.160
+也是Google以前資深的副總裁
 
-00:15:05.805 --> 00:15:08.117
-crash very rarely now. In this process,
+00:13:45.160 --> 00:13:46.810
+他講了一句話
 
-00:15:08.117 --> 00:15:12.228
-have we regulated AI? No. Then why not?
+00:13:46.810 --> 00:13:49.090
+他說地球上有兩個人他可以信賴
 
-00:15:12.228 --> 00:15:14.355
-Because only 5,000 people know about it
+00:13:49.090 --> 00:13:53.140
+一個就是這個Dario
 
-00:15:14.355 --> 00:15:16.929
-. Something known by only 5,000 people
+00:13:53.140 --> 00:13:56.040
+他說Dario是一個科學家
 
-00:15:16.929 --> 00:15:18.996
-isn't dangerous because of its nature;
+00:13:56.040 --> 00:13:58.150
+但他不是一個成功的經理人
 
-00:15:18.996 --> 00:15:21.034
-it's because it came too fast. So, I
+00:13:58.150 --> 00:13:59.830
+因為他這樣喊下去呢
 
-00:15:21.034 --> 00:15:23.302
-might have seemed very serious just now
+00:13:59.830 --> 00:14:01.250
+大家都不敢買他的股票
 
-00:15:23.302 --> 00:15:25.466
-, but actually, no. The problem we are
+00:14:01.250 --> 00:14:03.620
+可是他說的是什麼
 
-00:15:25.466 --> 00:15:27.384
-facing is a supply-demand imbalance.
+00:14:03.620 --> 00:14:07.900
+你如果看到川普開了一個會議
 
-00:15:27.384 --> 00:15:29.221
-There will inevitably be stages of
+00:14:07.900 --> 00:14:10.240
+要所有的大佬們來認證說
 
-00:15:29.221 --> 00:15:31.216
-supply-demand imbalance; while demand
+00:14:10.240 --> 00:14:12.940
+我們有個協議怎麼樣管理AI
 
-00:15:31.216 --> 00:15:33.159
-keeps rising, supply and demand will
+00:14:12.940 --> 00:14:13.860
+但我們不管制
 
-00:15:33.159 --> 00:15:35.259
-sometimes be misaligned, yet its safety
+00:14:13.860 --> 00:14:15.580
+我們現在叫大家自己
 
-00:15:35.259 --> 00:15:39.389
-must be ensured. So, what has AI done?
+00:14:15.580 --> 00:14:17.640
+自己好好做管理
 
-00:15:39.389 --> 00:15:41.292
-It has actually reached the stage of
+00:14:17.640 --> 00:14:19.740
+這時候當然還要搶麥克風
 
-00:15:41.292 --> 00:15:43.041
-creation; I didn't expect that by
+00:14:19.740 --> 00:14:23.160
+他說我們還是要知道AI的風險
 
-00:15:43.041 --> 00:15:44.739
-September, we would define AI as
+00:14:23.160 --> 00:14:25.270
+其實他還是要呈現
 
-00:15:44.739 --> 00:15:47.383
-capable of creation. What is creation?
+00:14:25.270 --> 00:14:26.750
+告訴我們是AI是風險
 
-00:15:47.383 --> 00:15:49.692
-Doing things humans cannot do, like the
+00:14:26.750 --> 00:14:28.250
+但是我們今天要告訴大家
 
-00:15:49.692 --> 00:15:51.930
-722 problems mentioned earlier. Things
+00:14:28.250 --> 00:14:30.750
+風險到失控還很遙遠
 
-00:15:51.930 --> 00:15:53.871
-humans cannot currently do, yet it has
+00:14:30.750 --> 00:14:33.930
+因為昨天微軟的
 
-00:15:53.871 --> 00:15:56.795
-achieved them. If we use this to define
+00:14:33.930 --> 00:14:36.030
+有一個總裁
 
-00:15:56.795 --> 00:15:58.923
-AI, then what follows in AI agents is a
+00:14:36.030 --> 00:14:37.250
+他講了一句話
 
-00:15:58.923 --> 00:16:03.531
-completely new form of management.
+00:14:37.250 --> 00:14:38.510
+他說你知道嗎
 
-00:16:03.531 --> 00:16:05.192
-Similarly, last week my former
+00:14:38.510 --> 00:14:41.290
+我們管理一瓶牛奶
 
-00:16:05.192 --> 00:16:06.962
-colleague, Vice President Zhang,
+00:14:41.290 --> 00:14:42.290
+所花的力氣
 
-00:16:06.962 --> 00:16:08.999
-announced at Google—let me help him
+00:14:42.290 --> 00:14:44.050
+都比我們管AI還多
 
-00:16:08.999 --> 00:16:10.983
-promote it—the Gemini Agent, which
+00:14:44.050 --> 00:14:47.490
+我們人類管過什麼東西
 
-00:16:10.983 --> 00:16:16.509
-surprised and shocked everyone. It’s
+00:14:47.490 --> 00:14:49.730
+食品安全 醫療安全 FDA
 
-00:16:16.509 --> 00:16:18.837
-not just the Gemini model; as the CTO
+00:14:49.730 --> 00:14:52.850
+你要三階段才能做藥品
 
-00:16:18.837 --> 00:16:21.226
-just mentioned, moving from "an AI" to
+00:14:52.850 --> 00:14:55.630
+我們管最嚴格的是什麼
 
-00:16:21.226 --> 00:16:23.431
-"we AI," we are no longer comparing
+00:14:55.630 --> 00:14:56.070
+核能
 
-00:16:23.431 --> 00:16:25.759
-single models, but the entire service
+00:14:56.070 --> 00:14:59.130
+我們還有一種安全
 
-00:16:25.759 --> 00:16:31.567
-ecosystem. For a simple demonstration
+00:14:59.130 --> 00:15:00.570
+叫非航安全
 
-00:16:31.567 --> 00:16:33.531
-of the Gemini Agent Enterprise edition,
+00:15:00.570 --> 00:15:02.620
+我們管了它一百年了
 
-00:16:33.531 --> 00:16:35.152
-you just give a prompt: "Help me
+00:15:02.620 --> 00:15:04.500
+到現在飛機還是會掉下來
 
-00:16:35.152 --> 00:16:37.067
-organize this month's financial report.
+00:15:04.500 --> 00:15:06.080
+但是已經掉很少了
 
-00:16:37.067 --> 00:16:42.070
-" Just like that, AI starts accessing
+00:15:06.080 --> 00:15:08.700
+這樣的過程我們對AI有管嗎
 
-00:16:42.070 --> 00:16:44.172
-all available databases, performs the
+00:15:08.700 --> 00:15:09.140
+沒有
 
-00:16:44.172 --> 00:16:46.330
-analysis and organization itself; that
+00:15:09.140 --> 00:15:11.070
+那為什麼沒有
 
-00:16:46.330 --> 00:16:48.725
-is called completing a task. Of course,
+00:15:11.070 --> 00:15:12.930
+因為只有五千人知道
 
-00:16:48.725 --> 00:16:50.594
-you still need humans in the end, as
+00:15:12.930 --> 00:15:16.030
+一個五千人知道的事情
 
-00:16:50.594 --> 00:16:52.563
-the CTO mentioned regarding the review
+00:15:16.030 --> 00:15:17.650
+不是它危險
 
-00:16:52.563 --> 00:16:54.509
-of many legal documents. While it can
+00:15:17.650 --> 00:15:19.950
+是因為來得太快
 
-00:16:54.509 --> 00:16:56.164
-handle the process from gathering
+00:15:19.950 --> 00:15:20.850
+所以呢
 
-00:16:56.164 --> 00:16:58.063
-materials to compiling the document on
+00:15:20.850 --> 00:15:23.330
+我剛剛看起來好像很嚴肅
 
-00:16:58.063 --> 00:17:00.633
-its own, it still requires human input.
+00:15:23.330 --> 00:15:24.050
+其實不是
 
-00:17:00.633 --> 00:17:02.552
-Well, we aren't ready for this stage
+00:15:24.050 --> 00:15:26.670
+我們遭遇的問題是供需失調
 
-00:17:02.552 --> 00:17:04.575
-yet; in all of Taiwan, there are fewer
+00:15:26.670 --> 00:15:28.830
+它必然會有這一段的供需失調
 
-00:17:04.575 --> 00:17:08.230
-than 5,000 people who can see it. We
+00:15:28.830 --> 00:15:29.890
+需求是一直往上
 
-00:17:08.230 --> 00:17:10.358
-just mentioned this great AI is seen by
+00:15:29.890 --> 00:15:33.050
+但供需一定會有失調的時候
 
-00:17:10.358 --> 00:17:12.380
-5,000 people globally, but the number
+00:15:33.050 --> 00:15:35.430
+可是它的安全要被注意
 
-00:17:12.380 --> 00:17:14.455
-of people in Taiwan who can see a task
+00:15:35.430 --> 00:15:37.830
+那AI做了什麼呢
 
-00:17:14.455 --> 00:17:16.530
-through to self-completion is probably
+00:15:37.830 --> 00:15:40.710
+它居然做了創造這個階段
 
-00:17:16.530 --> 00:17:20.571
-not even 5,000. Yet, even without us
+00:15:40.710 --> 00:15:42.870
+所以我沒有想到九月份
 
-00:17:20.571 --> 00:17:22.373
-knowing it, it will change the work of
+00:15:42.870 --> 00:15:45.370
+我們已經可以定義AI可以創造
 
-00:17:22.373 --> 00:17:26.090
-our young people. Moving on to the
+00:15:45.370 --> 00:15:46.470
+什麼叫創造
 
-00:17:26.090 --> 00:17:28.104
-long-cycle reasoning mentioned earlier,
+00:15:46.470 --> 00:15:47.930
+做人類做不到的事情
 
-00:17:28.104 --> 00:17:30.118
-it has made an important advancement in
+00:15:47.930 --> 00:15:50.390
+剛剛講了722道題目
 
-00:17:30.118 --> 00:17:31.931
-my second layer: its dynamic memory
+00:15:50.390 --> 00:15:52.940
+就是人類現在還做不到
 
-00:17:31.931 --> 00:17:35.100
-capability. No matter what we ask the
+00:15:52.940 --> 00:15:54.500
+而它做到了
 
-00:17:35.100 --> 00:17:37.247
-AI, it operates within a fixed-length
+00:15:54.500 --> 00:15:55.980
+如果用這個去定義
 
-00:17:37.247 --> 00:17:39.450
-token context, about one million tokens
+00:15:55.980 --> 00:15:58.720
+AI接下來在AI代理裡頭
 
-00:17:39.450 --> 00:17:42.117
-. Your question, combined with its
+00:15:58.720 --> 00:16:00.680
+就是一種全新的管理
 
-00:17:42.117 --> 00:17:43.880
-understanding of your background, is
+00:16:00.680 --> 00:16:02.340
+同樣上禮拜
 
-00:17:43.880 --> 00:17:45.691
-limited in length, so it must extract
+00:16:02.340 --> 00:16:03.800
+我的前東家
 
-00:17:45.691 --> 00:17:48.982
-the most essential knowledge. If we
+00:16:03.800 --> 00:16:07.880
+我們這個張副總在Google宣佈的
 
-00:17:48.982 --> 00:17:50.961
-send it out as a special forces team to
+00:16:07.880 --> 00:16:09.000
+我幫他宣傳一下
 
-00:17:50.961 --> 00:17:52.891
-fight for us, it must always carry its
+00:16:09.000 --> 00:16:10.540
+Gemini Agent
 
-00:17:52.891 --> 00:17:54.771
-provisions, and these provisions must
+00:16:10.540 --> 00:16:14.670
+Gemini Agent給大家一個驚訝跟讚嘆
 
-00:17:54.771 --> 00:17:57.401
-be constantly refined and condensed. AI
+00:16:14.670 --> 00:16:15.890
+不是Gemini Model
 
-00:17:57.401 --> 00:17:59.299
-now has the ability to read and take
+00:16:15.890 --> 00:16:18.190
+因為剛剛這個技術長提到
 
-00:17:59.299 --> 00:18:01.299
-notes on its own; it's quite impressive
+00:16:18.190 --> 00:16:20.810
+這個從On AI到With AI
 
-00:18:01.299 --> 00:18:03.293
-. It can take notes, so just remember
+00:16:20.810 --> 00:16:23.510
+所以實際上現在不是比單一模型
 
-00:18:03.293 --> 00:18:05.878
-it that way. Because AI can take notes,
+00:16:23.510 --> 00:16:25.870
+而是比整個服務的生態系
 
-00:18:05.878 --> 00:18:07.340
-it fully utilizes its fixed
+00:16:25.870 --> 00:16:28.740
+Gemini Agent企業版
 
-00:18:07.340 --> 00:18:09.115
-one-million-token context window,
+00:16:28.740 --> 00:16:31.520
+它做一個簡單的演示的概念
 
-00:18:09.115 --> 00:18:10.942
-continuously refining and carrying
+00:16:31.520 --> 00:16:34.040
+就是你直接下一個Prime
 
-00:18:10.942 --> 00:18:12.864
-knowledge forward within it. Right,
+00:16:34.040 --> 00:16:38.260
+就是幫我把這個月的財報整理出來
 
-00:18:12.864 --> 00:18:14.563
-this is called long-term context
+00:16:38.260 --> 00:16:40.120
+就這樣好了
 
-00:18:14.563 --> 00:18:16.754
-capability. Later, AI can recursively
+00:16:40.120 --> 00:16:43.060
+做AI開始去調用所有的
 
-00:18:16.754 --> 00:18:18.924
-modify itself; it can change its own
+00:16:43.060 --> 00:16:44.600
+他可以調用的資料庫
 
-00:18:18.924 --> 00:18:21.336
-algorithms. Humans design an algorithm
+00:16:44.600 --> 00:16:45.960
+自己做分析整理
 
-00:18:21.336 --> 00:18:23.402
-for it, and it modifies the algorithm
+00:16:45.960 --> 00:16:47.500
+叫做一件事完成
 
-00:18:23.402 --> 00:18:26.891
-itself. Humans need to monitor this,
+00:16:47.500 --> 00:16:49.440
+但最後還是要人
 
-00:18:26.891 --> 00:18:28.810
-but if you ask the AI if the doomsday
+00:16:49.440 --> 00:16:50.980
+就跟剛剛技術長提到了
 
-00:18:28.810 --> 00:18:30.678
-scenario risk is here, and it says, "
+00:16:50.980 --> 00:16:54.140
+很多文件的審閱你就要人
 
-00:18:30.678 --> 00:18:32.496
-Not yet, don't be nervous," I don't
+00:16:54.140 --> 00:16:56.700
+他現在是從找素材到整理成文件
 
-00:18:32.496 --> 00:18:36.464
-know if you should believe it. Let's
+00:16:56.700 --> 00:16:58.080
+那一段他還是自己完成
 
-00:18:36.464 --> 00:18:38.459
-look at the benefits it creates; even
+00:16:58.080 --> 00:16:59.480
+但最後還是要人
 
-00:18:38.459 --> 00:18:40.139
-for Anthropic, the benefits are
+00:16:59.480 --> 00:17:02.400
+好 這樣一個階段我們還沒有準備好
 
-00:18:40.139 --> 00:18:44.169
-astonishing. Its research speed is
+00:17:02.400 --> 00:17:04.700
+整個臺灣看得到的
 
-00:18:44.169 --> 00:18:46.108
-eight times faster; once it lets AI
+00:17:04.700 --> 00:17:06.140
+沒有到5000人
 
-00:18:46.108 --> 00:18:48.102
-conduct autonomous research, the R&D
+00:17:06.140 --> 00:17:07.460
+我們剛剛講的是
 
-00:18:48.102 --> 00:18:49.988
-speed increases eightfold, and its
+00:17:07.460 --> 00:17:08.980
+偉大的這個AI
 
-00:18:49.988 --> 00:18:53.939
-coding errors drop significantly. But
+00:17:08.980 --> 00:17:10.940
+是5000人地球上看到
 
-00:18:53.939 --> 00:18:55.761
-this is a company with the ability to
+00:17:10.940 --> 00:17:14.100
+但能夠看到一件事下去之後
 
-00:18:55.761 --> 00:18:59.813
-manage AI. If a company that can manage
+00:17:14.100 --> 00:17:15.360
+自我完成的人
 
-00:18:59.813 --> 00:19:01.693
-AI tells us that AI carries risks, that
+00:17:15.360 --> 00:17:17.100
+在臺灣大概也沒有5000人
 
-00:19:01.693 --> 00:19:03.385
-means the rest of us might not even
+00:17:17.100 --> 00:17:20.240
+但是我們在不知道的情形下
 
-00:19:03.385 --> 00:19:07.146
-dare to use it. So, I suddenly have a
+00:17:20.240 --> 00:17:23.200
+它會改變我們年輕人的工作
 
-00:19:07.146 --> 00:19:10.734
-very cautious perspective. I used to
+00:17:23.200 --> 00:17:24.520
+我們再往下看
 
-00:19:10.734 --> 00:19:12.367
-study how technological progress
+00:17:24.520 --> 00:17:27.670
+剛剛講的這個長週期的推理
 
-00:19:12.367 --> 00:19:14.199
-increases demand and boosts economic
+00:17:27.670 --> 00:17:29.370
+它有一個重要的進步
 
-00:19:14.199 --> 00:19:16.178
-consumption, but I’ve suddenly become
+00:17:29.370 --> 00:17:30.870
+就在我第二層的地方
 
-00:19:16.178 --> 00:19:19.943
-afraid. If technology advances and
+00:17:30.870 --> 00:17:33.290
+叫做它的動態記憶能力
 
-00:19:19.943 --> 00:19:22.003
-makes us fearful, will our consumption
+00:17:33.290 --> 00:17:35.350
+我們問AI不管問什麼問題
 
-00:19:22.003 --> 00:19:25.401
-really increase? This is the feeling AI
+00:17:35.350 --> 00:17:37.930
+它都是一個固定長度的Token Lens
 
-00:19:25.401 --> 00:19:27.040
-agents have given recently: all
+00:17:37.930 --> 00:17:39.270
+大概一個Million Token
 
-00:19:27.040 --> 00:19:28.884
-enterprises have stopped discussing
+00:17:39.270 --> 00:17:43.070
+那你的問題加上它對你所有背景的理解
 
-00:19:28.884 --> 00:19:30.882
-AI's capabilities—they already trust
+00:17:43.070 --> 00:17:44.790
+那這個長度是有限的
 
-00:19:30.882 --> 00:19:32.932
-that—and are instead discussing their
+00:17:44.790 --> 00:17:48.790
+所以它必須要提非常精華的知識
 
-00:19:32.932 --> 00:19:34.981
-own capabilities: can I actually master
+00:17:48.790 --> 00:17:50.490
+那如果我們今天叫它出去
 
-00:19:34.981 --> 00:19:37.841
-it? So, this consumption might come
+00:17:50.490 --> 00:17:52.210
+一個特工隊幫我們去打戰
 
-00:19:37.841 --> 00:19:40.725
-slower than you imagine. The data is
+00:17:52.210 --> 00:17:54.350
+它永遠要背它的存量
 
-00:19:40.725 --> 00:19:42.474
-almost out, and this is something all
+00:17:54.350 --> 00:17:56.610
+但這個存量要一直提煉一直提煉
 
-00:19:42.474 --> 00:19:45.808
-of Taiwan should be cautious about. The
+00:17:56.610 --> 00:17:59.570
+AI現在有能力自己讀書做筆記
 
-00:19:45.808 --> 00:19:47.856
-data isn't that OpenAI’s revenue
+00:17:59.570 --> 00:18:00.570
+好厲害
 
-00:19:47.856 --> 00:19:50.198
-forecast dropped by 20 billion USD in a
+00:18:00.570 --> 00:18:01.690
+它可以做筆記
 
-00:19:50.198 --> 00:19:52.305
-month—no, but its stock price has
+00:18:01.690 --> 00:18:03.050
+你就這樣記得就好了
 
-00:19:52.305 --> 00:19:55.692
-been affected. It’s internal
+00:18:03.050 --> 00:18:04.810
+AI因為能做筆記
 
-00:19:55.692 --> 00:19:57.345
-information from the company: its
+00:18:04.810 --> 00:18:09.330
+它充分利用了它那個固定場的一個Million Token裡頭
 
-00:19:57.345 --> 00:20:00.786
-revenue growth rate is slowing down.
+00:18:09.330 --> 00:18:11.550
+一直把知識提煉在裡頭
 
-00:20:00.786 --> 00:20:02.502
-But didn't the data just say that every
+00:18:11.550 --> 00:18:12.990
+帶著走
 
-00:20:02.502 --> 00:20:05.170
-company wants to use it? Yes. Wanting
+00:18:12.990 --> 00:18:14.610
+這叫長天期的能力
 
-00:20:05.170 --> 00:20:07.126
-to use it versus being able to use it
+00:18:14.610 --> 00:18:17.630
+之後AI可以第一回不斷自我修改
 
-00:20:07.126 --> 00:20:09.261
-—there is a process. The time for it
+00:18:17.630 --> 00:18:19.850
+它可以修改自己的演算法
 
-00:20:09.261 --> 00:20:11.011
-to be fully implemented will be longer
+00:18:19.850 --> 00:18:22.150
+人類幫它設計一個演算法
 
-00:20:11.011 --> 00:20:13.502
-than we imagined. So, if we are
+00:18:22.150 --> 00:18:23.990
+它自己修改演算法
 
-00:20:13.502 --> 00:20:15.690
-investing in infrastructure so rapidly,
+00:18:23.990 --> 00:18:26.170
+人類要負責監控
 
-00:20:15.690 --> 00:20:17.879
-anticipating huge demand, we must think
+00:18:26.170 --> 00:18:28.130
+但是這個去問AI說
 
-00:20:17.879 --> 00:20:20.560
-about this very carefully. The
+00:18:28.130 --> 00:18:30.210
+到底小時候的場景風險來了
 
-00:20:20.560 --> 00:20:22.340
-direction is right, but what about the
+00:18:30.210 --> 00:18:31.870
+它說還沒到 不要緊張
 
-00:20:22.340 --> 00:20:25.433
-timing? If we expect so many orders by
+00:18:31.870 --> 00:18:33.750
+那你要不要相信他
 
-00:20:25.433 --> 00:20:27.314
-tomorrow morning, it requires us to
+00:18:33.750 --> 00:18:34.270
+我也不知道
 
-00:20:27.314 --> 00:20:31.556
-rethink the situation. In this process
+00:18:34.270 --> 00:18:36.200
+好 我們再來看
 
-00:20:31.556 --> 00:20:33.711
-of rethinking, we can also take another
+00:18:36.200 --> 00:18:38.220
+他造成的效益
 
-00:20:33.711 --> 00:20:39.135
-look at, okay, the risks involved. The
+00:18:38.220 --> 00:18:41.340
+連對Anthropica的效益都是驚人
 
-00:20:39.135 --> 00:20:40.849
-risk is that it might accidentally
+00:18:41.340 --> 00:18:43.980
+他的實驗速度研發快了八倍
 
-00:20:40.849 --> 00:20:42.710
-attack areas we don't want it to, but
+00:18:43.980 --> 00:18:47.160
+就是讓他AI自主研究這件事情之後
 
-00:20:42.710 --> 00:20:48.268
-those are just cases. When OpenAI and
+00:18:47.160 --> 00:18:49.060
+他的實驗室研發快了八倍
 
-00:20:48.268 --> 00:20:50.388
-Anthropic say that humanity faces risks
+00:18:49.060 --> 00:18:52.600
+他的程式碼錯誤大為降低
 
-00:20:50.388 --> 00:20:52.344
-, the media reports that humans are
+00:18:52.600 --> 00:18:55.520
+但是這是有能力管理AI
 
-00:20:52.344 --> 00:20:56.694
-losing control. No, no. You haven't
+00:18:55.520 --> 00:18:57.860
+那有能力管理AI的公司
 
-00:20:56.694 --> 00:20:58.404
-established an FDA, you haven't
+00:18:57.860 --> 00:18:59.820
+居然告訴我們說AI有風險
 
-00:20:58.404 --> 00:21:00.488
-established a nuclear regulatory agency
+00:18:59.820 --> 00:19:02.280
+那就代表我們其他人
 
-00:21:00.488 --> 00:21:03.039
-. If you accidentally kick the power
+00:19:02.280 --> 00:19:05.160
+給你用你都不一定敢用
 
-00:21:03.039 --> 00:21:05.357
-cord now, the AI stops; if the internet
+00:19:05.160 --> 00:19:08.060
+所以我突然間有一個非常
 
-00:21:05.357 --> 00:21:07.518
-cuts out, it stops. With all the
+00:19:08.060 --> 00:19:09.480
+謹慎的看法
 
-00:21:07.518 --> 00:21:09.408
-infrastructure Chunghwa Telecom has
+00:19:09.480 --> 00:19:13.580
+我過去一直在研究當科技進步需求會上升之後
 
-00:21:09.408 --> 00:21:11.575
-built, if anything breaks, it stops. So
+00:19:13.580 --> 00:19:15.400
+經濟消費會提高
 
-00:21:11.575 --> 00:21:14.343
-, is AI risky? Yes, but has AI spiraled
+00:19:15.400 --> 00:19:17.440
+但是我突然間開始害怕了
 
-00:21:14.343 --> 00:21:16.788
-out of control? Not even close. You
+00:19:17.440 --> 00:19:23.350
+當科技會進步之後讓我們感到害怕之後我們消費會提高嗎
 
-00:21:16.788 --> 00:21:18.423
-haven't even started building the fence
+00:19:23.350 --> 00:19:25.910
+這是最近AI agent給的感覺
 
-00:21:18.423 --> 00:21:20.101
-, yet you're already shouting that it's
+00:19:25.910 --> 00:19:27.210
+就是所有企業
 
-00:21:20.101 --> 00:21:21.910
-out of control? That’s why I think
+00:19:27.210 --> 00:19:30.250
+不再討論AI的能力他相信他
 
-00:21:21.910 --> 00:21:23.659
-Jensen Huang might be right—the
+00:19:30.250 --> 00:19:33.010
+可是所有企業在討論自己的能力
 
-00:21:23.659 --> 00:21:26.142
-industry needs to self-regulate first.
+00:19:33.010 --> 00:19:35.340
+我能不能駕馭它
 
-00:21:26.142 --> 00:21:27.981
-You can't ask others to build the fence
+00:19:35.340 --> 00:19:39.220
+所以這個consumption有可能比你想像來的慢
 
-00:21:27.981 --> 00:21:30.940
-for you; you have to do it yourself.
+00:19:39.220 --> 00:19:42.100
+目前這數據幾乎快要出來了
 
-00:21:30.940 --> 00:21:32.403
-But there’s a thing called the
+00:19:42.100 --> 00:19:43.940
+這也是全臺灣要謹慎的
 
-00:21:32.403 --> 00:21:34.088
-prisoner's dilemma, where everyone is
+00:19:43.940 --> 00:19:47.120
+數據不是openAI在一個月內
 
-00:21:34.088 --> 00:21:35.818
-afraid of the others getting ahead, so
+00:19:47.120 --> 00:19:49.900
+它的營收預期少了200億美金
 
-00:21:35.818 --> 00:21:37.237
-no one builds the fence because
+00:19:49.900 --> 00:19:50.840
+不是
 
-00:21:37.237 --> 00:21:40.149
-everyone wants to rush forward first.
+00:19:50.840 --> 00:19:52.980
+在營銷股價受影響
 
-00:21:40.149 --> 00:21:42.094
-Meaning, the athletes only want to run
+00:19:52.980 --> 00:19:55.820
+是Anthropic內部的資訊
 
-00:21:42.094 --> 00:21:44.040
-fast, regardless of whether they might
+00:19:55.820 --> 00:19:59.980
+它的營收成長率趨緩
 
-00:21:44.040 --> 00:21:46.331
-fall. That is when the real problem
+00:19:59.980 --> 00:20:00.220
+可是
 
-00:21:46.331 --> 00:21:49.699
-arises. Right, and it spirals into the
+00:20:00.220 --> 00:20:03.160
+剛剛的數據不是說每一個企業都想用嗎
 
-00:21:49.699 --> 00:21:53.774
-massive problems we imagine. The skill
+00:20:03.160 --> 00:20:04.320
+對
 
-00:21:53.774 --> 00:21:55.844
-sets for almost every job worldwide may
+00:20:04.320 --> 00:20:05.760
+想用到敢用
 
-00:21:55.844 --> 00:21:57.810
-need to be reinvented—I’m using a
+00:20:05.760 --> 00:20:06.700
+有能力用
 
-00:21:57.810 --> 00:21:59.776
-strong word here, everything needs to
+00:20:06.700 --> 00:20:07.560
+他有過程
 
-00:21:59.776 --> 00:22:03.484
-be reinvented. Let's look at the first
+00:20:07.560 --> 00:20:11.600
+他比我們想像落地的時間會拉長
 
-00:22:03.484 --> 00:22:05.134
-sector that needs to be reshaped:
+00:20:11.600 --> 00:20:12.400
+那這個時候
 
-00:22:05.134 --> 00:22:08.874
-everyone in the software industry. If
+00:20:12.400 --> 00:20:13.980
+我們在基礎建設
 
-00:22:08.874 --> 00:22:10.894
-you listen to Andrew Ng’s lecture at
+00:20:13.980 --> 00:20:15.100
+丟這麼快
 
-00:22:10.894 --> 00:22:12.863
-Stanford, he mentions that in Silicon
+00:20:15.100 --> 00:20:17.900
+預期他需求很大這件事情
 
-00:22:12.863 --> 00:22:14.417
-Valley, the ratio of software
+00:20:17.900 --> 00:20:19.260
+一定要謹慎思考
 
-00:22:14.417 --> 00:22:16.334
-programmers and engineers to product
+00:20:19.260 --> 00:20:20.810
+方向都是對的
 
-00:22:16.334 --> 00:22:19.585
-managers is 1 to 20. He says that in
+00:20:20.810 --> 00:20:23.230
+時間是不是如我們想像明天早上
 
-00:22:19.585 --> 00:22:23.009
-the future, the ratio will be 1 to 1.
+00:20:23.230 --> 00:20:25.030
+就這麼多的訂單
 
-00:22:23.009 --> 00:22:25.127
-Because product managers will generate
+00:20:25.030 --> 00:20:26.150
+他
 
-00:22:25.127 --> 00:22:27.137
-prototypes themselves, and engineers
+00:20:26.150 --> 00:20:28.450
+需要我們重新再審閱
 
-00:22:27.137 --> 00:22:29.256
-will refine them into finished products
+00:20:28.450 --> 00:20:30.230
+這個重新審閱的過程中
 
-00:22:29.256 --> 00:22:31.374
-, making it 1 to 1. This reminds me of
+00:20:30.230 --> 00:20:34.480
+我們也可以再去思考一下
 
-00:22:31.374 --> 00:22:33.439
-when I was a consultant at Microsoft;
+00:20:34.480 --> 00:20:35.760
+他的風險
 
-00:22:33.439 --> 00:22:35.612
-Microsoft's Office software development
+00:20:35.760 --> 00:20:37.520
+風險就是
 
-00:22:35.612 --> 00:22:37.622
-was also 1 to 1—one system analyst
+00:20:37.520 --> 00:20:39.980
+他可能不小心攻擊了
 
-00:22:37.622 --> 00:22:41.979
-and one engineer writing the code. Now,
+00:20:39.980 --> 00:20:41.560
+我們不想他攻擊的地方
 
-00:22:41.979 --> 00:22:44.181
-this concept has arrived; all engineers
+00:20:41.560 --> 00:20:44.480
+但是這案例都出現
 
-00:22:44.181 --> 00:22:46.383
-must possess management skills, and all
+00:20:44.480 --> 00:20:46.880
+OpenAI的Founder講的
 
-00:22:46.383 --> 00:22:48.254
-managers must possess engineering
+00:20:46.880 --> 00:20:48.460
+EnthropicFounder講的
 
-00:22:48.254 --> 00:22:51.922
-skills. This is what we are seeing with
+00:20:48.460 --> 00:20:50.400
+人類有風險
 
-00:22:51.922 --> 00:22:56.314
-AI coding. Okay. Have you noticed the
+00:20:50.400 --> 00:20:52.000
+媒體會報導說
 
-00:22:56.314 --> 00:22:57.758
-same thing happening across the
+00:20:52.000 --> 00:20:54.020
+人類失去主導權
 
-00:22:57.758 --> 00:22:59.383
-internet in China with AI-generated
+00:20:54.020 --> 00:20:56.880
+不不不 你FDA還沒有建立
 
-00:22:59.383 --> 00:23:03.030
-video? Hengdian is their movie
+00:20:56.880 --> 00:20:58.500
+你原能會還沒有建立
 
-00:23:03.030 --> 00:23:05.829
-production hub, equivalent to LA. Out
+00:20:58.500 --> 00:21:01.480
+你現在不小心電線踢掉AI就不會動了
 
-00:23:05.829 --> 00:23:08.109
-of 400,000 people, fewer than 20,000
+00:21:01.480 --> 00:21:02.900
+你不小心網路斷了
 
-00:23:08.109 --> 00:23:10.205
-have jobs now, and even big stars
+00:21:02.900 --> 00:21:03.760
+它就不會動了
 
-00:23:10.205 --> 00:23:12.622
-can’t find roles. Where is the reason
+00:21:03.760 --> 00:21:04.660
+我們中華電信
 
-00:23:12.622 --> 00:23:15.410
-for this? Because they are experiencing
+00:21:04.660 --> 00:21:06.360
+做了這麼多任性的
 
-00:23:15.410 --> 00:23:18.557
-an AI takeover in video creation. I
+00:21:06.360 --> 00:21:08.120
+任何一點壞掉
 
-00:23:18.557 --> 00:23:20.824
-mentioned AI taking over coding, but in
+00:21:08.120 --> 00:21:09.080
+它就不會動了
 
-00:23:20.824 --> 00:23:22.922
-China, AI video creation has already
+00:21:09.080 --> 00:21:11.630
+所以AI有風險嗎
 
-00:23:22.922 --> 00:23:25.957
-emerged. Why? Because who is the most
+00:21:11.630 --> 00:21:12.800
+有
 
-00:23:25.957 --> 00:23:28.939
-suitable? Ideally, one person who can
+00:21:12.800 --> 00:21:14.120
+AI失控了嗎
 
-00:23:28.939 --> 00:23:31.323
-be a director, a screenwriter, edit the
+00:21:14.120 --> 00:21:15.020
+根本還沒有
 
-00:23:31.323 --> 00:23:34.659
-footage, and use AI. In a country of
+00:21:15.020 --> 00:21:18.390
+你連那柵欄都還沒有開始
 
-00:23:34.659 --> 00:23:37.006
-1.4 billion people like China, if just
+00:21:18.390 --> 00:21:19.830
+你就喊它失控嗎
 
-00:23:37.006 --> 00:23:39.112
-1,400 such people appear, how many
+00:21:19.830 --> 00:21:21.370
+所以這時候我又覺得
 
-00:23:39.112 --> 00:23:42.782
-videos could they produce in a year?
+00:21:21.370 --> 00:21:23.090
+黃仁勳可能講的還是對的
 
-00:23:42.782 --> 00:23:44.791
-Think about the volume and low cost of
+00:21:23.090 --> 00:21:25.110
+就是業界要先自律
 
-00:23:44.791 --> 00:23:46.801
-these videos; people suddenly realized
+00:21:25.110 --> 00:21:27.290
+你不能叫別人來去做柵欄
 
-00:23:46.801 --> 00:23:48.554
-that TikTok-style clips no longer
+00:21:27.290 --> 00:21:28.370
+你自己要自律
 
-00:23:48.554 --> 00:23:51.959
-require humans to film them. Quality
+00:21:28.370 --> 00:21:30.230
+但是有一件事情
 
-00:23:51.959 --> 00:23:53.843
-doesn't matter, as long as there's a
+00:21:30.230 --> 00:21:33.070
+叫做囚徒困境
 
-00:23:53.843 --> 00:23:55.625
-hook, and costs must be kept to an
+00:21:33.070 --> 00:21:36.050
+這是大家都害怕別人往前
 
-00:23:55.625 --> 00:23:57.967
-absolute minimum. So, there are only
+00:21:36.050 --> 00:21:37.730
+所以大家都不坐柵欄
 
-00:23:57.967 --> 00:24:01.135
-two types of videos left in this world.
+00:21:37.730 --> 00:21:38.710
+因為我要先衝
 
-00:24:01.135 --> 00:24:03.008
-One is the handmade variety, like an
+00:21:38.710 --> 00:21:41.910
+意思就是說運動員只想跑得快
 
-00:24:03.008 --> 00:24:05.034
-Odyssey, and the other is AI-generated;
+00:21:41.910 --> 00:21:43.810
+不管他會不會跌倒
 
-00:24:05.034 --> 00:24:06.604
-the middle ground is currently
+00:21:43.810 --> 00:21:46.050
+這個時候才是最大問題
 
-00:24:06.604 --> 00:24:09.027
-disappearing. So, if you run a
+00:21:46.050 --> 00:21:51.520
+好 他就衍生了我們想象的大問題了
 
-00:24:09.027 --> 00:24:10.728
-large-scale video production company,
+00:21:51.520 --> 00:21:55.980
+全世界獅子輩的職能可能都需要再造
 
-00:24:10.728 --> 00:24:12.384
-you’ll suddenly find yourself in a
+00:21:55.980 --> 00:21:57.400
+我用這麼強烈的字
 
-00:24:12.384 --> 00:24:14.129
-lot of pain because others can produce
+00:21:57.400 --> 00:22:00.440
+所有都需要再造
 
-00:24:14.129 --> 00:24:15.829
-content at a much lower cost and much
+00:22:00.440 --> 00:22:02.620
+我們來看
 
-00:24:15.829 --> 00:24:17.388
-faster. What are you going to do then?
+00:22:02.620 --> 00:22:06.540
+第一個需要被再造是軟體產業的所有的人
 
-00:24:17.388 --> 00:24:19.281
-This is the software industry, and this
+00:22:06.540 --> 00:22:09.740
+那你如果去聽Andrew在Stanford有一場演講
 
-00:24:19.281 --> 00:24:22.079
-is the film and television industry.
+00:22:09.740 --> 00:22:10.660
+他講了說
 
-00:24:22.079 --> 00:24:23.947
-Let’s look at the software industry
+00:22:10.660 --> 00:22:12.960
+矽谷軟體城市設計師
 
-00:24:23.947 --> 00:24:25.422
-figures; these statistics are
+00:22:12.960 --> 00:22:15.280
+工程師跟產品經理的比例
 
-00:24:25.422 --> 00:24:30.922
-astonishing. When Big Tech companies
+00:22:15.280 --> 00:22:17.680
+產品經理是1 工程師是20
 
-00:24:30.922 --> 00:24:33.112
-hire for new positions, the yellow line
+00:22:17.680 --> 00:22:20.360
+他說未來比例要1比1
 
-00:24:33.112 --> 00:24:35.246
-representing new graduates has dropped
+00:22:20.360 --> 00:22:22.770
+因為產品經理
 
-00:24:35.246 --> 00:24:36.998
-significantly since the day GPT
+00:22:22.770 --> 00:22:23.990
+自己發想
 
-00:24:36.998 --> 00:24:42.273
-appeared, falling by 25%. Yet, they are
+00:22:23.990 --> 00:22:25.310
+Phototype生出來
 
-00:24:42.273 --> 00:24:44.445
-still hiring, with the 41-to-49 age
+00:22:25.310 --> 00:22:28.190
+工程師把他安全化完成
 
-00:24:44.445 --> 00:24:47.087
-group trending upward. So, they aren't
+00:22:28.190 --> 00:22:29.690
+所以是1比1
 
-00:24:47.087 --> 00:24:48.813
-actually reducing the total number of
+00:22:29.690 --> 00:22:32.130
+這讓我想到以前在微軟當顧問的時候
 
-00:24:48.813 --> 00:24:50.409
-people. They are replacing the people
+00:22:32.130 --> 00:22:35.450
+微軟做Office軟體也是1比1
 
-00:24:50.409 --> 00:24:52.074
-who were there before.
+00:22:35.450 --> 00:22:37.950
+是一個系統分析師開Spec
 
-00:24:52.074 --> 00:24:54.328
->> Why is that? Because experienced people
+00:22:37.950 --> 00:22:39.670
+一個工程師寫Code
 
-00:24:54.328 --> 00:24:56.264
-used to just talk instead of doing the
+00:22:39.670 --> 00:22:42.930
+那麼現在這個概念已經來了
 
-00:24:56.264 --> 00:24:58.200
-work; now, that's exactly what's needed
+00:22:42.930 --> 00:22:46.130
+所有的工程師都要具備管理能力
 
-00:24:58.200 --> 00:25:01.763
-. If you're too old, that won't work.
+00:22:46.130 --> 00:22:49.450
+所有的管理者都要具備工程師的能力
 
-00:25:01.763 --> 00:25:03.606
-Many of us here are over 50—don't
+00:22:49.450 --> 00:22:52.810
+這是我們在AI coding看到的事情
 
-00:25:03.606 --> 00:25:06.696
-count on being at the top. But for
+00:22:52.810 --> 00:22:55.230
+好 同樣的事情你有沒有注意到
 
-00:25:06.696 --> 00:25:08.331
-those of you sitting in the back who
+00:22:55.230 --> 00:23:03.230
+在整個中國現在網路上充斥的AI影音
 
-00:25:08.331 --> 00:25:11.380
-are a bit younger, this is your era.
+00:23:03.230 --> 00:23:05.040
+相當於LA
 
-00:25:11.380 --> 00:25:13.327
-The 41-to-49 group has the experience
+00:23:05.040 --> 00:23:07.800
+40萬人現在只有不到一兩萬人有工作
 
-00:25:13.327 --> 00:25:15.223
-to know where AI might go wrong, and
+00:23:07.800 --> 00:23:09.260
+大明星也找不到
 
-00:25:15.223 --> 00:25:17.273
-they have the ability—or are at least
+00:23:09.260 --> 00:23:11.350
+可以演出的地方
 
-00:25:17.273 --> 00:25:19.272
-trained to have the ability—to guide
+00:23:11.350 --> 00:23:12.050
+原因在哪裡
 
-00:25:19.272 --> 00:25:24.363
-it. Well, AI doesn't just affect the
+00:23:12.050 --> 00:23:13.410
+因為
 
-00:25:24.363 --> 00:25:26.246
-film industry; it is having a major
+00:23:13.410 --> 00:23:16.550
+他們出現了AI Takeover
 
-00:25:26.246 --> 00:25:33.983
-impact on every single industry. On May
+00:23:16.550 --> 00:23:19.160
+所謂的Video Creation
 
-00:25:33.983 --> 00:25:35.889
-5th, OpenAI released 10 agents for
+00:23:19.160 --> 00:23:21.280
+我剛剛寫是AI Takeover Coding
 
-00:25:35.889 --> 00:25:37.903
-financial services reports; they can
+00:23:21.280 --> 00:23:24.760
+但是在中國已經出現Video Creation
 
-00:25:37.903 --> 00:25:39.809
-significantly reduce staff because
+00:23:24.760 --> 00:23:26.500
+因為什麼人最適合
 
-00:25:39.809 --> 00:25:41.497
-their junior analyst output is
+00:23:26.500 --> 00:23:27.780
+最好是一個人
 
-00:25:41.497 --> 00:25:47.230
-equivalent to 2.5 people. One AI can
+00:23:27.780 --> 00:23:33.220
+他能當導演又當編劇他又能夠編輯影像他又可以用AI
 
-00:25:47.230 --> 00:25:50.103
-replace 2.5 people. It’s a terrifying
+00:23:33.220 --> 00:23:36.220
+那這樣的人在人口14億的中國
 
-00:25:50.103 --> 00:25:52.239
-development. It’s said that
+00:23:36.220 --> 00:23:38.340
+只要出現了1400個人
 
-00:25:52.239 --> 00:25:53.883
-investment banks all over the world are
+00:23:38.340 --> 00:23:40.800
+他一年可以生多少video
 
-00:25:53.883 --> 00:25:55.527
-currently thinking about whether to lay
+00:23:40.800 --> 00:23:43.780
+這個video一個量可以有多少
 
-00:25:55.527 --> 00:25:57.940
-off staff. Why? Their salaries are
+00:23:43.780 --> 00:23:45.660
+他的成本有多便宜
 
-00:25:57.940 --> 00:25:59.664
-really high; cutting staff is very
+00:23:45.660 --> 00:23:47.720
+所以大家突然發現
 
-00:25:59.664 --> 00:26:01.587
-effective because they are expensive.
+00:23:47.720 --> 00:23:51.380
+抖音式的影片不再需要人拍了
 
-00:26:01.587 --> 00:26:03.668
-So, as long as your salary is low, you
+00:23:51.380 --> 00:23:53.200
+因為他的品質並不重要
 
-00:26:03.668 --> 00:26:05.903
-don't have to fear AI. Because salaries
+00:23:53.200 --> 00:23:54.880
+他只要有賣點就好了
 
-00:26:05.903 --> 00:26:07.791
-are high, it’s like saying when it
+00:23:54.880 --> 00:23:56.120
+成本要壓到最低
 
-00:26:07.791 --> 00:26:09.782
-rains, the tall people get wet first—
+00:23:56.120 --> 00:23:59.040
+那麼這世界上剩兩種影片
 
-00:26:09.782 --> 00:26:12.280
-just let them handle it. Since our
+00:23:59.040 --> 00:24:02.140
+一個是奧德賽這種手工影片
 
-00:26:12.280 --> 00:26:14.212
-salaries in Taiwan aren't actually that
+00:24:02.140 --> 00:24:04.500
+一個就是AI影片
 
-00:26:14.212 --> 00:26:17.151
-high, we’re finally being clever. AI
+00:24:04.500 --> 00:24:05.660
+至於中間呢
 
-00:26:17.151 --> 00:26:18.942
-will take a long time to hit our jobs
+00:24:05.660 --> 00:24:07.940
+它正在減少當中
 
-00:26:18.942 --> 00:26:20.780
-because our salaries really aren't high
+00:24:07.940 --> 00:24:11.140
+所以當你做一個大規模的影音製片公司
 
-00:26:20.780 --> 00:26:23.920
-. All right. With all these different
+00:24:11.140 --> 00:24:13.140
+這時候突然間非常的痛苦
 
-00:26:23.920 --> 00:26:25.722
-statistics appearing, what exactly is
+00:24:13.140 --> 00:24:14.800
+因為別人的成本太低
 
-00:26:25.722 --> 00:26:27.618
-the level of individual capability that
+00:24:14.800 --> 00:24:15.580
+速度又快
 
-00:26:27.618 --> 00:26:29.404
-AI has reached? The most frightening
+00:24:15.580 --> 00:24:16.760
+那你怎麼辦呢
 
-00:26:29.404 --> 00:26:31.168
-part is that these are the statistics
+00:24:16.760 --> 00:24:18.980
+這是軟體產業
 
-00:26:31.168 --> 00:26:34.414
-published by OpenAI itself. He takes
+00:24:18.980 --> 00:24:20.420
+這是影視產業
 
-00:26:34.414 --> 00:26:36.275
-the questions everyone asks AI to
+00:24:20.420 --> 00:24:23.540
+那我們來看軟體產業數字出來
 
-00:26:36.275 --> 00:26:38.410
-execute, then uses AI to analyze them,
+00:24:23.540 --> 00:24:26.440
+這是很驚人的統計數字
 
-00:26:38.410 --> 00:26:40.325
-categorizing them into accounting,
+00:24:26.440 --> 00:24:28.100
+這就是Big Tech Company
 
-00:26:40.325 --> 00:26:42.460
-finance, or mechanical engineering, to
+00:24:28.100 --> 00:24:30.820
+他們在Hire新職位的時候
 
-00:26:42.460 --> 00:26:44.594
-determine whether humans or AI perform
+00:24:30.820 --> 00:24:32.680
+黃色線往下
 
-00:26:44.594 --> 00:26:48.726
-better now. Regarding programming, 82%
+00:24:32.680 --> 00:24:34.100
+是剛畢業的學生
 
-00:26:48.726 --> 00:26:52.463
-of it is done better by humans than AI.
+00:24:34.100 --> 00:24:37.220
+在check GPT出現的那一天開始
 
-00:26:52.463 --> 00:26:54.364
-For mechanical engineering, AI
+00:24:37.220 --> 00:24:38.840
+就大幅減少hiring
 
-00:26:54.364 --> 00:26:56.817
-performance was at 15%last year, but it
+00:24:38.840 --> 00:24:41.120
+已經減少hire 25%
 
-00:26:56.817 --> 00:26:58.780
-jumped to 44%this year; meaning
+00:24:41.120 --> 00:24:43.880
+可是繼續hire居然是
 
-00:26:58.780 --> 00:27:01.172
-mechanical design, once very poor, has
+00:24:43.880 --> 00:24:46.420
+41到49歲往上
 
-00:27:01.172 --> 00:27:04.135
-suddenly surged forward. If we continue
+00:24:46.420 --> 00:24:48.660
+所以他沒有減少人
 
-00:27:04.135 --> 00:27:06.154
-to use this categorization approach, it
+00:24:48.660 --> 00:24:51.370
+他是減少之前的人
 
-00:27:06.154 --> 00:27:08.553
-no longer holds any significance. It
+00:24:51.370 --> 00:24:52.210
+那為什麼
 
-00:27:08.553 --> 00:27:10.719
-means that for most tasks, the uptime
+00:24:52.210 --> 00:24:54.450
+因為資深的人以前不動手
 
-00:27:10.719 --> 00:27:13.643
-will likely reach over 80%. Why is it
+00:24:54.450 --> 00:24:55.410
+只動口
 
-00:27:13.643 --> 00:27:16.110
-called "uptime"? Because when your
+00:24:55.410 --> 00:24:56.190
+這時候對了
 
-00:27:16.110 --> 00:27:17.863
-knowledge is acquired through reading
+00:24:56.190 --> 00:24:58.740
+終於
 
-00:27:17.863 --> 00:27:19.662
-and text, as long as the training data
+00:24:58.740 --> 00:24:59.740
+太老了
 
-00:27:19.662 --> 00:27:22.497
-is sufficient, AI can do it. But if
+00:24:59.740 --> 00:25:00.460
+不行
 
-00:27:22.497 --> 00:27:24.111
-your knowledge is acquired through
+00:25:00.460 --> 00:25:01.460
+所以我們在座
 
-00:27:24.111 --> 00:27:25.955
-video or physical movement, it requires
+00:25:01.460 --> 00:25:02.840
+我們很多都50歲以上
 
-00:27:25.955 --> 00:27:28.948
-a much longer time. If you need to
+00:25:02.840 --> 00:25:03.780
+你不在上頭
 
-00:27:28.948 --> 00:27:31.029
-master all skills—like those of an
+00:25:03.780 --> 00:25:04.740
+不要記得
 
-00:27:31.029 --> 00:27:33.222
-ENT specialist, plumber, or nurse—it
+00:25:04.740 --> 00:25:06.640
+但是年輕一點點
 
-00:27:33.222 --> 00:27:37.932
-might still take another 20 years. The
+00:25:06.640 --> 00:25:07.540
+坐在後頭的
 
-00:27:37.932 --> 00:27:39.853
-gap lies in these high-level signals;
+00:25:07.540 --> 00:25:08.540
+這是你們的時代
 
-00:27:39.853 --> 00:27:41.724
-current language model architectures
+00:25:08.540 --> 00:25:10.640
+41到49歲
 
-00:27:41.724 --> 00:27:43.493
-are not suitable, as they are only
+00:25:10.640 --> 00:25:13.240
+因為他的經驗
 
-00:27:43.493 --> 00:27:45.465
-suited for relatively simple, singular
+00:25:13.240 --> 00:25:16.220
+他比較知道AI哪裡會出錯
 
-00:27:45.465 --> 00:27:49.310
-signals. In such a situation, language
+00:25:16.220 --> 00:25:17.160
+他有能力
 
-00:27:49.310 --> 00:27:51.387
-might work, but that doesn't mean audio
+00:25:17.160 --> 00:25:19.460
+至少要訓練到有能力駕馭他
 
-00:27:51.387 --> 00:27:53.883
-and video will. Alright, the third
+00:25:19.460 --> 00:25:20.160
+好
 
-00:27:53.883 --> 00:27:55.967
-major business opportunity is the token
+00:25:20.160 --> 00:25:22.240
+AI不是影響血控
 
-00:27:55.967 --> 00:27:59.137
-economy. As everyone just mentioned,
+00:25:22.240 --> 00:25:26.160
+AI也不是隻是影響影視產業
 
-00:27:59.137 --> 00:28:01.180
-tokens have become very important and
+00:25:26.160 --> 00:25:29.300
+AI對所有產業正在重大衝擊
 
-00:28:01.180 --> 00:28:03.061
-expensive; at the same time, token
+00:25:29.300 --> 00:25:29.980
+5月5號
 
-00:28:03.061 --> 00:28:05.103
-costs must decrease, while demand for
+00:25:29.980 --> 00:25:33.270
+Anthropic丟出了10個agent
 
-00:28:05.103 --> 00:28:08.497
-tokens is also rising. Looking at this
+00:25:33.270 --> 00:25:35.630
+給所謂的finance service
 
-00:28:08.497 --> 00:28:10.335
-business opportunity, wasn't it just
+00:25:35.630 --> 00:25:38.170
+Morgan Stanley的報告
 
-00:28:10.335 --> 00:28:15.381
-about AI autonomous research? The
+00:25:38.170 --> 00:25:41.430
+他們可以大幅裁員了
 
-00:28:15.381 --> 00:28:17.444
-ultimate competition between companies
+00:25:41.430 --> 00:25:42.250
+因為他們
 
-00:28:17.444 --> 00:28:19.506
-and countries is not over AI models or
+00:25:42.250 --> 00:25:44.250
+初級分析師的產值一個人
 
-00:28:19.506 --> 00:28:21.569
-AI agents; it is over whether you have
+00:25:44.250 --> 00:25:46.280
+可以抵2.5個人
 
-00:28:21.569 --> 00:28:23.685
-the ability to use AI to transform your
+00:25:46.280 --> 00:25:47.940
+一個AI可以抵2.5個人
 
-00:28:23.685 --> 00:28:30.607
-most critical core R&D competitiveness.
+00:25:47.940 --> 00:25:49.830
+很可怕的發展
 
-00:28:30.607 --> 00:28:32.668
-The most famous example is Moderna's
+00:25:49.830 --> 00:25:53.310
+據說大概全世界investment banking
 
-00:28:32.668 --> 00:28:34.896
-personalized vaccines—the mRNA cancer
+00:25:53.310 --> 00:25:54.590
+現在都在思考
 
-00:28:34.896 --> 00:28:36.846
-vaccine and the melanoma vaccine—
+00:25:54.590 --> 00:25:56.550
+要不要裁員 原因為什麼
 
-00:28:36.846 --> 00:28:38.406
-which used AI technology to
+00:25:56.550 --> 00:25:59.110
+他們薪水真的很高啦 裁得很有效果
 
-00:28:38.406 --> 00:28:40.579
-significantly shorten the R&D time for
+00:25:59.110 --> 00:26:01.330
+那token真的很貴啦
 
-00:28:40.579 --> 00:28:45.102
-cancer vaccines. It can be reduced to
+00:26:01.330 --> 00:26:02.790
+所以只要你薪水低
 
-00:28:45.102 --> 00:28:48.102
-being produced in just six days. This
+00:26:02.790 --> 00:26:04.010
+你就不怕AI了
 
-00:28:48.102 --> 00:28:52.995
-technology brings us into a new era.
+00:26:04.010 --> 00:26:05.030
+因為那薪水高
 
-00:28:52.995 --> 00:28:55.009
-AI's true benefit is that it enhances
+00:26:05.030 --> 00:26:07.170
+也就是說下雨天的時候
 
-00:28:55.009 --> 00:28:56.705
-the R&D capabilities of all our
+00:26:07.170 --> 00:26:08.490
+高個子先淋濕
 
-00:28:56.705 --> 00:28:58.772
-existing tech industries, creating new
+00:26:08.490 --> 00:26:09.710
+你就讓他淋就好了
 
-00:28:58.772 --> 00:29:00.521
-products, and those new products
+00:26:09.710 --> 00:26:12.290
+那我們臺灣其實都不是很高嘛
 
-00:29:00.521 --> 00:29:05.307
-generate a new economy. That time has
+00:26:12.290 --> 00:26:15.830
+我們終於很高明瞭
 
-00:29:05.307 --> 00:29:07.199
-not yet arrived, but we can already see
+00:26:15.830 --> 00:26:17.290
+AI打到我們的工作
 
-00:29:07.199 --> 00:29:09.962
-the light. The new economy is not in
+00:26:17.290 --> 00:26:18.330
+還糟得很
 
-00:29:09.962 --> 00:29:12.020
-the shovels, nor in the AI that makes
+00:26:18.330 --> 00:26:19.710
+因為我們薪水真的不高
 
-00:29:12.020 --> 00:29:14.186
-the shovels, nor in the initial AI that
+00:26:19.710 --> 00:26:21.620
+好
 
-00:29:14.186 --> 00:29:16.189
-uses the shovels; it is what emerges
+00:26:21.620 --> 00:26:24.130
+所以各種數據都出現
 
-00:29:16.189 --> 00:29:18.193
-after the new economy transforms our
+00:26:24.130 --> 00:26:26.160
+每一個個體能力
 
-00:29:18.193 --> 00:29:20.367
-old economy. Where is this already
+00:26:26.160 --> 00:26:28.360
+AI到底已經來到多少了
 
-00:29:20.367 --> 00:29:22.608
-happening? In the IC design field, why
+00:26:28.360 --> 00:26:29.520
+最可怕的地方是
 
-00:29:22.608 --> 00:29:24.706
-is MediaTek building data centers, and
+00:26:29.520 --> 00:26:31.600
+這是OpenAI自己公佈的數據
 
-00:29:24.706 --> 00:29:27.007
-why are they borrowing so much money?
+00:26:31.600 --> 00:26:34.880
+他把大家問AI去執行問題之後
 
-00:29:27.007 --> 00:29:29.103
-Because MediaTek's IC chip design is
+00:26:34.880 --> 00:26:36.240
+用AI去做分析
 
-00:29:29.103 --> 00:29:31.030
-already too complex for humans to
+00:26:36.240 --> 00:26:41.680
+這一類叫做counter,這一類叫做finance,這一類叫做mechanical engineer
 
-00:29:31.030 --> 00:29:32.957
-verify, everything is verified by
+00:26:41.680 --> 00:26:45.480
+他現在人做得好還是AI做得好
 
-00:29:32.957 --> 00:29:36.085
-machines. Electronic circuit design and
+00:26:45.480 --> 00:26:47.100
+寫程式這件事情呢
 
-00:29:36.085 --> 00:29:38.067
-chip design are highly intelligent, and
+00:26:47.100 --> 00:26:50.720
+82%是AI做得好
 
-00:29:38.067 --> 00:29:39.752
-material selection and simulation
+00:26:50.720 --> 00:26:55.120
+那mechanical是下方,在去年是25%
 
-00:29:39.752 --> 00:29:41.685
-experiments are also highly intelligent
+00:26:55.120 --> 00:26:55.820
+AI做得好
 
-00:29:41.685 --> 00:29:44.639
-. Look at the world and think about
+00:26:55.820 --> 00:26:59.170
+立刻今年拉高到44%
 
-00:29:44.639 --> 00:29:48.308
-ourselves. If no one is using data
+00:26:59.170 --> 00:27:03.770
+也就是機械設計這件事情他的能力原來很差,現在突然間往前
 
-00:29:48.308 --> 00:29:50.132
-centers in Taiwan today, it’s not a
+00:27:03.770 --> 00:27:06.110
+那如果用這個曲線在走
 
-00:29:50.132 --> 00:29:51.908
-problem with the data centers, but a
+00:27:06.110 --> 00:27:07.130
+已經沒有任何意義
 
-00:29:51.908 --> 00:29:56.023
-problem with our industries. Our
+00:27:07.130 --> 00:27:07.830
+意思就是說
 
-00:29:56.023 --> 00:29:57.723
-industries somehow don't need to use
+00:27:07.830 --> 00:27:09.050
+made of time
 
-00:29:57.723 --> 00:29:59.515
-such cutting-edge AI to make technical
+00:27:09.050 --> 00:27:10.950
+大概只要四肢背
 
-00:29:59.515 --> 00:30:03.515
-breakthroughs. Our industries are very
+00:27:10.950 --> 00:27:12.410
+都會來到八成以上
 
-00:30:03.515 --> 00:30:05.177
-likely to be surpassed in the next
+00:27:12.410 --> 00:27:14.170
+為什麼叫made of time
 
-00:30:05.177 --> 00:30:08.698
-round. So, this is a new direction and
+00:27:14.170 --> 00:27:16.550
+因為當你的知識是透過閱讀
 
-00:30:08.698 --> 00:30:10.438
-idea I’d like to give everyone,
+00:27:16.550 --> 00:27:18.090
+是透過文字
 
-00:30:10.438 --> 00:30:14.386
-called B-coding. Regarding its future
+00:27:18.090 --> 00:27:20.710
+大致上只要訓練資料夠都可以
 
-00:30:14.386 --> 00:30:16.364
-impact on R&D for everything, we should
+00:27:20.710 --> 00:27:22.890
+如果你的知識透過影像
 
-00:30:16.364 --> 00:30:18.293
-think carefully about our own companies
+00:27:22.890 --> 00:27:24.730
+透過肢體動作
 
-00:30:18.293 --> 00:30:23.659
-. What is the core technology of our
+00:27:24.730 --> 00:27:26.150
+需要比較漫長的時間
 
-00:30:23.659 --> 00:30:25.715
-own industry, and which core technology
+00:27:26.150 --> 00:27:28.650
+如果你所有的知識要五感
 
-00:30:25.715 --> 00:30:29.137
-can be transformed using AI? Looking
+00:27:28.650 --> 00:27:30.770
+就是眼耳鼻舌身
 
-00:30:29.137 --> 00:30:31.291
-down, the AI economy looks like this—
+00:27:30.770 --> 00:27:31.730
+像水電工
 
-00:30:31.291 --> 00:30:33.263
-it's essentially skyrocketing. So,
+00:27:31.730 --> 00:27:34.090
+像所謂的護理師
 
-00:30:33.263 --> 00:30:35.195
-although Taiwan's economy and stock
+00:27:34.090 --> 00:27:35.150
+可能還要20年
 
-00:30:35.195 --> 00:30:37.074
-market will fluctuate, the overall
+00:27:35.150 --> 00:27:36.880
+他的差距在於
 
-00:30:37.074 --> 00:30:39.230
-demand is trending upward. This is a
+00:27:36.880 --> 00:27:39.440
+這些高維的訊號
 
-00:30:39.230 --> 00:30:41.317
-God-given opportunity for Taiwan, but
+00:27:39.440 --> 00:27:43.000
+現在的語言模型的架構並不合適
 
-00:30:41.317 --> 00:30:43.780
-this AI economy is not a straight line.
+00:27:43.000 --> 00:27:46.920
+語言模型架構只適合比較單一的訊號
 
-00:30:43.780 --> 00:30:45.379
-Let’s look at the next slide. The
+00:27:46.920 --> 00:27:48.770
+那這種狀況下
 
-00:30:45.379 --> 00:30:47.677
-chart on the right is from Huawei; they
+00:27:48.770 --> 00:27:51.790
+語言可以但不代表影音可以
 
-00:30:47.677 --> 00:30:50.402
-say 100,000 times. Not 24 times. The
+00:27:51.790 --> 00:27:56.750
+好第3個重大商機就是Token Economy
 
-00:30:50.402 --> 00:30:52.752
-left side shows the U.S. calculation of
+00:27:56.750 --> 00:27:58.690
+剛剛其實大家都有提到
 
-00:30:52.752 --> 00:30:55.102
-24 times, while Huawei's calculation on
+00:27:58.690 --> 00:28:02.030
+就是Token變得很重要很貴
 
-00:30:55.102 --> 00:30:57.363
-the right is 100,000 times. Huawei
+00:28:02.030 --> 00:28:04.610
+同樣的token必須要降價
 
-00:30:57.363 --> 00:30:59.454
-includes AI, accounting for tokens in
+00:28:04.610 --> 00:28:06.970
+同樣的token的需求也上升
 
-00:30:59.454 --> 00:31:01.490
-every terminal device, which is also
+00:28:06.970 --> 00:28:09.890
+我們來看到在這個商機裡頭
 
-00:31:01.490 --> 00:31:03.760
-reasonable. However, when you use AI in
+00:28:09.890 --> 00:28:11.730
+剛剛不是AI自主研究嗎
 
-00:31:03.760 --> 00:31:05.389
-edge devices, you are essentially
+00:28:11.730 --> 00:28:13.910
+企業與企業 國家與國家
 
-00:31:05.389 --> 00:31:07.210
-paying for the purchase cost, and you
+00:28:13.910 --> 00:28:17.130
+最後的競爭不是在競爭AI模型
 
-00:31:07.210 --> 00:31:09.079
-don't need to pay others continuously,
+00:28:17.130 --> 00:28:19.490
+也不是在競爭AI代理
 
-00:31:09.079 --> 00:31:10.948
-whereas in the cloud, you have to keep
+00:28:19.490 --> 00:28:22.670
+在競爭你有沒有能力用AI
 
-00:31:10.948 --> 00:31:13.484
-paying others. Both might be correct,
+00:28:22.670 --> 00:28:27.630
+改造你最重要的研發核心競爭力
 
-00:31:13.484 --> 00:31:15.351
-and both could be underestimated or
+00:28:27.630 --> 00:28:29.710
+那麼最著名案例就是
 
-00:31:15.351 --> 00:31:18.732
-overestimated. We don't have the answer
+00:28:29.710 --> 00:28:31.830
+莫德納的個人化疫苗
 
-00:31:18.732 --> 00:31:20.606
-today, but Taiwan's destiny is tied to
+00:28:31.830 --> 00:28:34.200
+mRNA的癌症疫苗
 
-00:31:20.606 --> 00:31:24.438
-this chart. If it continues upward, we
+00:28:34.200 --> 00:28:35.910
+黑色素瘤的癌症疫苗
 
-00:31:24.438 --> 00:31:26.503
-go up; if it fluctuates like a pirate
+00:28:35.910 --> 00:28:38.350
+經過用AI的技術
 
-00:31:26.503 --> 00:31:28.621
-ship, our stocks will swing, and if it
+00:28:38.350 --> 00:28:42.650
+大幅縮短癌症疫苗的研發時間
 
-00:31:28.621 --> 00:31:32.721
-doesn't come back, we won't either.
+00:28:42.650 --> 00:28:45.830
+它可以降到6天就產生出來
 
-00:31:32.721 --> 00:31:34.922
-This chart tells us about NVIDIA’s
+00:28:45.830 --> 00:28:49.590
+那這個技術給我們一個新的時代
 
-00:31:34.922 --> 00:31:38.928
-changes. The blue part represents AI
+00:28:49.590 --> 00:28:52.530
+原來AI是
 
-00:31:38.928 --> 00:31:40.454
-training, while the total height
+00:28:52.530 --> 00:28:56.560
+帶來好處是讓我們所有原來的科技業
 
-00:31:40.454 --> 00:31:42.073
-represents the increase in volume,
+00:28:56.560 --> 00:28:58.900
+產業研發能力提升
 
-00:31:42.073 --> 00:31:43.876
-which is the demand for chips shifting
+00:28:58.900 --> 00:29:00.500
+產生新產品
 
-00:31:43.876 --> 00:31:47.153
-from training to inference. You can see
+00:29:00.500 --> 00:29:03.680
+那個新產品產生新經濟
 
-00:31:47.153 --> 00:31:48.607
-that the demand for inference is
+00:29:03.680 --> 00:29:04.860
+所以那個時間還沒到
 
-00:31:48.607 --> 00:31:51.320
-constantly increasing. An increase in
+00:29:04.860 --> 00:29:06.500
+但是已經看到曙光
 
-00:31:51.320 --> 00:31:53.168
-inference demand means that supply
+00:29:06.500 --> 00:29:08.360
+新經濟不再產製
 
-00:31:53.168 --> 00:31:55.016
-chain diversification will emerge,
+00:29:08.360 --> 00:29:11.020
+不再製造產製的AI
 
-00:31:55.016 --> 00:31:57.075
-because it won't just be GPUs; various
+00:29:11.020 --> 00:29:14.200
+也不是初期用產製的AI
 
-00:31:57.075 --> 00:31:58.976
-companies 'inference chips may also
+00:29:14.200 --> 00:29:18.340
+是新經濟改造我們舊經濟之後產生
 
-00:31:58.976 --> 00:32:01.931
-grow. This is for everyone's reference.
+00:29:18.340 --> 00:29:21.400
+那麼已經發生在哪裡 IC設計領域
 
-00:32:01.931 --> 00:32:04.047
-As for Jensen Huang's 50%height, we all
+00:29:21.400 --> 00:29:24.920
+聯發科為什麼要蓋資料中心為什麼要借很多錢
 
-00:32:04.047 --> 00:32:05.846
-know Taiwan is strong in hardware
+00:29:24.920 --> 00:29:29.740
+因為聯發科的IC晶片的設計已經很難人來驗證了
 
-00:32:05.846 --> 00:32:07.750
-manufacturing at the infrastructure
+00:29:29.740 --> 00:29:30.940
+都是
 
-00:32:07.750 --> 00:32:09.496
-level, but Taiwan is weak on the
+00:29:30.940 --> 00:29:32.280
+機器在做驗證
 
-00:32:09.496 --> 00:32:11.766
-application side. We must always be
+00:29:32.280 --> 00:29:36.820
+在電子電路設計跟晶片設計已經高度智慧化了
 
-00:32:11.766 --> 00:32:14.324
-aware of this issue. We are the
+00:29:36.820 --> 00:29:41.140
+在材料的選擇模擬實驗也高度的智慧化
 
-00:32:14.324 --> 00:32:16.148
-shovel-makers today, not the miners,
+00:29:41.140 --> 00:29:42.890
+看看
 
-00:32:16.148 --> 00:32:18.021
-but you must realize that AI can even
+00:29:42.890 --> 00:29:44.840
+世界想想自己
 
-00:32:18.021 --> 00:32:20.814
-make the shovels now. So if you’re
+00:29:44.840 --> 00:29:48.280
+臺灣如果今天你的資料中心沒有人在用
 
-00:32:20.814 --> 00:32:22.415
-just making shovels without using AI
+00:29:48.280 --> 00:29:50.370
+不是
 
-00:32:22.415 --> 00:32:24.103
-today, you’re definitely going to be
+00:29:50.370 --> 00:29:51.040
+資料中心
 
-00:32:24.103 --> 00:32:27.144
-in big trouble. Our competitor, South
+00:29:51.040 --> 00:29:52.230
+的問題
 
-00:32:27.144 --> 00:32:28.973
-Korea, is fully embracing AI in
+00:29:52.230 --> 00:29:54.260
+是我們的產業有問題
 
-00:32:28.973 --> 00:32:32.703
-production and manufacturing. Taiwan
+00:29:54.260 --> 00:29:58.870
+我們產業居然不需要用這麼尖端的AI做
 
-00:32:32.703 --> 00:32:34.553
-has the advantage, though South Korea
+00:29:58.870 --> 00:30:00.730
+技術上的突破
 
-00:32:34.553 --> 00:32:36.499
-has had fewer recently because they are
+00:30:00.730 --> 00:30:02.210
+我們的產業
 
-00:32:36.499 --> 00:32:38.446
-at the component level, while Taiwan is
+00:30:02.210 --> 00:30:03.790
+很有可能在
 
-00:32:38.446 --> 00:32:41.934
-at the system level. However, they
+00:30:03.790 --> 00:30:06.150
+再下一次就被彎道超車了
 
-00:32:41.934 --> 00:32:43.724
-could potentially overtake us, so I
+00:30:06.150 --> 00:30:09.670
+所以這是我給大家的一個
 
-00:32:43.724 --> 00:32:45.712
-want to remind everyone that Taiwan’s
+00:30:09.670 --> 00:30:13.050
+新的方向想法叫Beyond Coding之後
 
-00:32:45.712 --> 00:32:47.453
-service industry needs AI, but our
+00:30:13.050 --> 00:30:16.850
+他對Agentic的R&D對所有的企業影響
 
-00:32:47.453 --> 00:32:49.441
-manufacturing sector needs it even more
+00:30:16.850 --> 00:30:18.770
+所以期許我們在做先進的
 
-00:32:49.441 --> 00:32:52.727
-to avoid being overtaken. This chart is
+00:30:18.770 --> 00:30:20.210
+我們自己好好想一下
 
-00:32:52.727 --> 00:32:54.638
-very complex, and I don't intend to
+00:30:20.210 --> 00:30:23.730
+我們自己的公司我們自己的產業最核心的技術是什麼
 
-00:32:54.638 --> 00:32:56.709
-show it to you, but it's all AI-related
+00:30:23.730 --> 00:30:27.570
+哪一個核心技術可不可以用AI來改造自己
 
-00:32:56.709 --> 00:32:59.046
-, right? The AI infrastructure
+00:30:27.570 --> 00:30:29.170
+再往下看
 
-00:32:59.046 --> 00:33:02.090
-controlled by NVIDIA. A five-layer cake
+00:30:29.170 --> 00:30:31.070
+Token經濟就長這樣子
 
-00:33:02.090 --> 00:33:05.656
-, the five layers from before.
+00:30:31.070 --> 00:30:32.670
+反正就是狂飆了
 
-00:33:05.656 --> 00:33:07.368
-Transformed into this chart, where
+00:30:32.670 --> 00:30:36.330
+所以我們臺灣的經濟雖然股市會擺盪
 
-00:33:07.368 --> 00:33:09.129
-every layer has companies they have
+00:30:36.330 --> 00:30:38.390
+但大方向需求是往上的
 
-00:33:09.129 --> 00:33:12.658
-acquired or invested in. We initially
+00:30:38.390 --> 00:30:40.750
+這次臺灣得天獨厚的機會
 
-00:33:12.658 --> 00:33:14.399
-thought they only made chips, then we
+00:30:40.750 --> 00:30:43.570
+但是這個Token經濟不是隻長這樣
 
-00:33:14.399 --> 00:33:18.079
-thought they only made servers. We now
+00:30:43.570 --> 00:30:44.590
+我們來看下一張
 
-00:33:18.079 --> 00:33:19.908
-realize that they—and I’m honored
+00:30:44.590 --> 00:30:46.530
+右邊這一張圖是華為
 
-00:33:19.908 --> 00:33:21.545
-to be a director here at Chunghwa
+00:30:46.530 --> 00:30:47.590
+他說10萬倍
 
-00:33:21.545 --> 00:33:24.708
-Telecom—are now our peer. They have
+00:30:47.590 --> 00:30:49.830
+不是24倍
 
-00:33:24.708 --> 00:33:27.575
-become our peer. And they are much more
+00:30:49.830 --> 00:30:52.590
+左邊這是美國的算法24倍
 
-00:33:27.575 --> 00:33:31.248
-than us. They don’t just want to be a
+00:30:52.590 --> 00:30:54.570
+華為右邊算法是要10萬倍
 
-00:33:31.248 --> 00:33:33.014
-telecom provider; they want to be a
+00:30:54.570 --> 00:30:57.230
+華為算法是把HDI算進去的
 
-00:33:33.014 --> 00:33:34.976
-power provider, a compute provider, and
+00:30:57.230 --> 00:31:00.490
+他把每一個終端裝置的Token算進去
 
-00:33:34.976 --> 00:33:39.015
-a cloud provider. They want to fight
+00:31:00.490 --> 00:31:02.210
+那這也是合理的
 
-00:33:39.015 --> 00:33:41.052
-Google; they are all-encompassing, yet
+00:31:02.210 --> 00:31:04.730
+但是當你在邊緣裝置裡頭
 
-00:33:41.052 --> 00:33:42.985
-they take a unique approach, using a
+00:31:04.730 --> 00:31:05.710
+你用的AI
 
-00:33:42.985 --> 00:33:44.500
-single GPU to establish this
+00:31:05.710 --> 00:31:07.630
+你原則上是採購的錢
 
-00:33:44.500 --> 00:33:47.772
-winner-takes-all model. Why is the
+00:31:07.630 --> 00:31:09.210
+你不需要再付錢給別人
 
-00:33:47.772 --> 00:33:49.901
-world building data centers? To
+00:31:09.210 --> 00:31:12.050
+那你在雲端裡頭是要付錢給別人
 
-00:33:49.901 --> 00:33:52.904
-purchase GPUs. Why purchase GPUs? To
+00:31:12.050 --> 00:31:13.430
+這兩者可能都是對的
 
-00:33:52.904 --> 00:33:56.202
-train or use AI. NVIDIA decided that
+00:31:13.430 --> 00:31:15.590
+兩者也可能低估也可能高估
 
-00:33:56.202 --> 00:33:58.239
-any data center buying GPUs from them
+00:31:15.590 --> 00:31:17.010
+我們今天都沒有答案
 
-00:33:58.239 --> 00:34:01.574
-had better use their supply chain. Use
+00:31:17.010 --> 00:31:20.970
+但是臺灣的命運就跟這張圖擺在一起了
 
-00:34:01.574 --> 00:34:04.328
-my networking supply chain. Then I can
+00:31:20.970 --> 00:31:22.170
+它持續往上
 
-00:34:04.328 --> 00:34:07.030
-invest in the networking supply chain.
+00:31:22.170 --> 00:31:23.190
+我們就往上
 
-00:34:07.030 --> 00:34:09.050
-I find a company with potential, I
+00:31:23.190 --> 00:31:25.630
+它如果像海盜船上上下下
 
-00:34:09.050 --> 00:34:11.129
-invest in it, and I redirect my GPU
+00:31:25.630 --> 00:31:27.390
+我們的股票就上上下下
 
-00:34:11.129 --> 00:34:14.653
-client data centers to you. Doesn’t
+00:31:27.390 --> 00:31:28.550
+如果它沒回來
 
-00:34:14.653 --> 00:34:16.278
-this story sound like how Taiwan’s
+00:31:28.550 --> 00:31:30.510
+我們也不會回來的
 
-00:34:16.278 --> 00:34:18.035
-electronics industry was formed back in
+00:31:30.510 --> 00:31:32.340
+那這張圖呢
 
-00:34:18.035 --> 00:34:22.061
-the day? We used Apple’s orders to
+00:31:32.340 --> 00:31:34.720
+就是告訴我們說NVIDIA的變化
 
-00:34:22.061 --> 00:34:26.906
-build our own supply chain. NVIDIA is
+00:31:34.720 --> 00:31:39.120
+藍色是所謂的AI用在訓練的佔比
 
-00:34:26.906 --> 00:34:31.477
-now building the global telecom bureau.
+00:31:39.120 --> 00:31:44.530
+那整個長度是代表量的增加
 
-00:34:31.477 --> 00:34:34.122
-The global power company. The global
+00:31:44.530 --> 00:31:45.970
+是晶片的需求
 
-00:34:34.122 --> 00:34:36.946
-bureau. Another enterprise on the same
+00:31:45.970 --> 00:31:47.570
+從訓練到推論
 
-00:34:36.946 --> 00:34:38.660
-level is Google, which has the full
+00:31:47.570 --> 00:31:50.710
+你可以看到推論的需求一直在增加
 
-00:34:38.660 --> 00:34:43.013
-stack; they have everything. NVIDIA
+00:31:50.710 --> 00:31:52.110
+推論需求增加
 
-00:34:43.013 --> 00:34:44.981
-started with only GPUs, yet NVIDIA
+00:31:52.110 --> 00:31:55.410
+代表供應鏈的多元化會再出現
 
-00:34:44.981 --> 00:34:46.893
-achieved in three years what took
+00:31:55.410 --> 00:31:58.050
+因為就不是隻是GPU獨大
 
-00:34:46.893 --> 00:34:50.609
-Google 30 years to build. A very
+00:31:58.050 --> 00:32:00.970
+它有可能各家的推論也會獨大
 
-00:34:50.609 --> 00:34:52.705
-special era. If NVIDIA does well,
+00:32:00.970 --> 00:32:02.230
+這給大家做參考
 
-00:34:52.705 --> 00:34:54.713
-Taiwan should be fine, and if Google
+00:32:02.230 --> 00:32:04.610
+那黃文勳的五層蛋糕我們都知道
 
-00:34:54.713 --> 00:34:56.831
-does well, Taiwan should also be fine,
+00:32:04.610 --> 00:32:07.450
+臺灣在基礎層是強的硬體製造
 
-00:34:56.831 --> 00:34:58.926
-so is that good or not? It’s all very
+00:32:07.450 --> 00:32:09.670
+但臺灣在應用端是弱的
 
-00:34:58.926 --> 00:35:00.804
-good, and it’s all in Shilin. Do you
+00:32:09.670 --> 00:32:12.290
+我們永遠要知道這樣的問題
 
-00:35:00.804 --> 00:35:04.442
-understand? Step out of the MRT station
+00:32:12.290 --> 00:32:13.730
+我們今天是做產製的
 
-00:35:04.442 --> 00:35:06.902
-and look around; both TPUs and GPUs are
+00:32:13.730 --> 00:32:15.370
+不是挖礦的
 
-00:35:06.902 --> 00:35:11.373
-right there. Right. Finally, for the
+00:32:15.370 --> 00:32:19.270
+但是你要知道連產製AI都可以來做喔
 
-00:35:11.373 --> 00:35:13.056
-remaining little bit of time, let's
+00:32:19.270 --> 00:32:22.550
+所以如果你今天光做產製不用AI
 
-00:35:13.056 --> 00:35:15.617
-talk about corporate transformation.
+00:32:22.550 --> 00:32:24.030
+那肯定會出大事
 
-00:35:15.617 --> 00:35:17.447
-The Chairman just spoke a lot about
+00:32:24.030 --> 00:32:25.840
+我們的競爭國家
 
-00:35:17.447 --> 00:35:19.380
-Chunghwa Telecom; it’s not just for
+00:32:25.840 --> 00:32:27.240
+南韓
 
-00:35:19.380 --> 00:35:21.211
-internal use, but also for external
+00:32:27.240 --> 00:32:28.680
+全面擁抱AI
 
-00:35:21.211 --> 00:35:23.864
-application. So, where are enterprises
+00:32:28.680 --> 00:32:30.620
+生產製造
 
-00:35:23.864 --> 00:35:25.808
-heading next? Our enterprises are
+00:32:30.620 --> 00:32:32.160
+因為
 
-00:35:25.808 --> 00:35:28.463
-moving toward digital employees. If
+00:32:32.160 --> 00:32:32.400
+臺灣
 
-00:35:28.463 --> 00:35:30.187
-enterprises are to manage digital
+00:32:32.400 --> 00:32:33.880
+臺灣有優勢
 
-00:35:30.187 --> 00:35:32.114
-employees, we must also be managed by
+00:32:33.880 --> 00:32:35.880
+南韓最近的優勢比較少
 
-00:35:32.114 --> 00:35:35.879
-them. Let me give you an example: when
+00:32:35.880 --> 00:32:37.560
+因為他是component level
 
-00:35:35.879 --> 00:35:37.679
-an employee leaves, who do they hand
+00:32:37.560 --> 00:32:39.100
+臺灣到system level
 
-00:35:37.679 --> 00:35:40.567
-their work over to? You could hand it
+00:32:39.100 --> 00:32:41.640
+可是反過來他可以彎道超車
 
-00:35:40.567 --> 00:35:42.484
-to a human, but if that human leaves,
+00:32:41.640 --> 00:32:42.800
+也提醒大家注意
 
-00:35:42.484 --> 00:35:44.618
-then who? Hand it to AI, because AI
+00:32:42.800 --> 00:32:44.040
+臺灣不是隻是
 
-00:35:44.618 --> 00:35:46.921
-doesn't leave. Then another employee
+00:32:44.040 --> 00:32:46.000
+我們生活產業需要用AI
 
-00:35:46.921 --> 00:35:49.034
-leaves, hand it to AI; another one
+00:32:46.000 --> 00:32:48.420
+我們的製造業更需要用AI
 
-00:35:49.034 --> 00:35:51.449
-leaves, hand it to AI; even our general
+00:32:48.420 --> 00:32:50.700
+避免別人彎道超車
 
-00:35:51.449 --> 00:35:53.863
-manager or secretary leaves, hand it to
+00:32:50.700 --> 00:32:51.440
+好
 
-00:35:53.863 --> 00:35:57.539
-AI. Then the company is run by AI. So I
+00:32:51.440 --> 00:32:55.120
+這張圖好複雜也不打算給你看反正就是AI生的
 
-00:35:57.539 --> 00:35:59.325
-finally understand that fifth-layer
+00:32:55.120 --> 00:33:00.330
+NVIDIA掌握的AI基礎建設
 
-00:35:59.325 --> 00:36:01.261
-management will arrive, because humans
+00:33:00.330 --> 00:33:01.390
+五層蛋糕
 
-00:36:01.261 --> 00:36:05.042
-get lazy. Human life is limited, but AI
+00:33:01.390 --> 00:33:02.910
+剛剛的五層蛋糕
 
-00:36:05.042 --> 00:36:08.336
-always helps you remember. That's why
+00:33:02.910 --> 00:33:05.860
+轉換成這一張圖
 
-00:36:08.336 --> 00:36:10.149
-my young friends say their only value
+00:33:05.860 --> 00:33:08.640
+在每一層都有他併購的公司
 
-00:36:10.149 --> 00:36:13.349
-now is their English-named "skills."
+00:33:08.640 --> 00:33:10.460
+都有他投資的公司
 
-00:36:13.349 --> 00:36:15.503
-Everyone is just skills; when you leave
+00:33:10.460 --> 00:33:13.150
+我們本來以為他只做晶片
 
-00:36:15.503 --> 00:36:17.382
-, the person goes, but the skills
+00:33:13.150 --> 00:33:14.610
+後來以為他只做server
 
-00:36:17.382 --> 00:36:20.576
-remain. And those skills are agent
+00:33:14.610 --> 00:33:15.670
+我們現在
 
-00:36:20.576 --> 00:36:23.866
-skills. Where is the money in AI right
+00:33:15.670 --> 00:33:16.990
+我們終於知道
 
-00:36:23.866 --> 00:36:25.929
-now? It's in programming, but
+00:33:16.990 --> 00:33:19.750
+他跟我們今天的這個中華電信
 
-00:36:25.929 --> 00:36:29.316
-programming will spread to every field.
+00:33:19.750 --> 00:33:22.270
+我很榮幸是這個
 
-00:36:29.316 --> 00:36:31.405
-Just as a reference, it will eventually
+00:33:22.270 --> 00:33:22.850
+董事
 
-00:36:31.405 --> 00:36:33.442
-spread everywhere, so use AI for coding
+00:33:22.850 --> 00:33:24.490
+跟我們同行
 
-00:36:33.442 --> 00:36:36.414
-; you can't code without it. Later it
+00:33:24.490 --> 00:33:27.080
+而且他多我們好多行
 
-00:36:36.414 --> 00:36:39.557
-will be legal AI. Although humans still
+00:33:27.080 --> 00:33:30.040
+他不只要做電信的供應商
 
-00:36:39.557 --> 00:36:41.574
-have a role, the US legal industry's
+00:33:30.040 --> 00:33:32.260
+他要做電源的供應商
 
-00:36:41.574 --> 00:36:45.189
-revenue dropped 20%this year. The
+00:33:32.260 --> 00:33:34.160
+他要做算力的供應商
 
-00:36:45.189 --> 00:36:47.160
-reason is that businesses are sensitive
+00:33:34.160 --> 00:33:35.920
+他要做雲端的供應商
 
-00:36:47.160 --> 00:36:49.082
-about legal fees, so they ask AI first
+00:33:35.920 --> 00:33:37.980
+他要跟Google打架
 
-00:36:49.082 --> 00:36:53.006
-to save money. Our sales are becoming
+00:33:37.980 --> 00:33:39.540
+他是全方位的
 
-00:36:53.006 --> 00:36:54.974
-AI-agent oriented, with AI helping us
+00:33:39.540 --> 00:33:41.300
+可是他採取的方法好特別
 
-00:36:54.974 --> 00:36:56.995
-make recommendations that humans like,
+00:33:41.300 --> 00:33:45.720
+用一個GPU來建立這一個贏家的模式
 
-00:36:56.995 --> 00:37:02.291
-quite precisely. After Meta’s system
+00:33:45.720 --> 00:33:48.140
+全世界該資料中心要幹什麼
 
-00:37:02.291 --> 00:37:04.273
-came out, a very important discussion
+00:33:48.140 --> 00:33:49.140
+要採購GPU
 
-00:37:04.273 --> 00:37:10.189
-started online. What kind of view? That
+00:33:49.140 --> 00:33:50.680
+採購GPU要幹什麼
 
-00:37:10.189 --> 00:37:11.988
-Airbnb might not be needed, because
+00:33:50.680 --> 00:33:52.160
+要訓練或使用AI
 
-00:37:11.988 --> 00:37:13.636
-using Meta’s system to book is
+00:33:52.160 --> 00:33:53.840
+NVIDIA決定說
 
-00:37:13.636 --> 00:37:16.257
-cheaper. If that’s the case, we
+00:33:53.840 --> 00:33:57.580
+任何資料中心要跟我買GPU
 
-00:37:16.257 --> 00:37:18.241
-should just target all our ads at AI,
+00:33:57.580 --> 00:33:59.280
+你最好用我的供應鏈
 
-00:37:18.241 --> 00:37:20.277
-not humans, since humans might not buy
+00:33:59.280 --> 00:34:02.410
+Networking供應鏈用我的
 
-00:37:20.277 --> 00:37:22.755
-anyway. Show it to AI, and it might
+00:34:02.410 --> 00:34:06.760
+最後我就可以在Network供應鏈裡頭去做投資
 
-00:37:22.755 --> 00:37:25.526
-recommend you, right? Well, the UX of
+00:34:06.760 --> 00:34:09.560
+我找一家有潛力的公司我來投資你
 
-00:37:25.526 --> 00:37:27.764
-our advertising industry is effectively
+00:34:09.560 --> 00:34:13.200
+我把我的GPU訂單的客戶資料中心轉給你
 
-00:37:27.764 --> 00:37:29.945
-over, because UX is for humans, so the
+00:34:13.200 --> 00:34:18.510
+那之後這個故事有沒有像臺灣電子業形成當年的故事
 
-00:37:29.945 --> 00:37:33.248
-UX industry will have a hard time.
+00:34:18.510 --> 00:34:24.020
+我們用蘋果的訂單之後去建構自己的供應鏈
 
-00:37:33.248 --> 00:37:34.966
-Everything in the service industry is
+00:34:24.020 --> 00:34:29.580
+現在NVIDIA正在建立地球電信局
 
-00:37:34.966 --> 00:37:38.692
-becoming tech. Healthcare, law, finance
+00:34:29.580 --> 00:34:32.940
+地球電力公司
 
-00:37:38.692 --> 00:37:40.779
-, consulting—you all become tech
+00:34:32.940 --> 00:34:33.960
+地球級的
 
-00:37:40.779 --> 00:37:43.163
-firms, you are all electronics, you are
+00:34:33.960 --> 00:34:36.900
+那麼跟它同等級的另外一個企業
 
-00:37:43.163 --> 00:37:48.607
-all tech. But are you really? Major US
+00:34:36.900 --> 00:34:38.120
+就是Google
 
-00:37:48.607 --> 00:37:50.906
-law firms are spending $ 500 million,
+00:34:38.120 --> 00:34:38.860
+Full Stack
 
-00:37:50.906 --> 00:37:53.145
-even $ 1 billion to train AI models,
+00:34:38.860 --> 00:34:40.320
+它是全部都有
 
-00:37:53.145 --> 00:37:55.505
-yet public models are advancing faster
+00:34:40.320 --> 00:34:43.780
+那麼NVIDIA是隻有GPU開始的
 
-00:37:55.505 --> 00:37:59.642
-than your proprietary ones. Can tech
+00:34:43.780 --> 00:34:46.020
+可是NVIDIA用三年
 
-00:37:59.642 --> 00:38:02.124
-succeed at this point? Isn't SaaS
+00:34:46.020 --> 00:34:49.450
+達到過去Google三十年的規模
 
-00:38:02.124 --> 00:38:05.214
-already struggling enough? Software as
+00:34:49.450 --> 00:34:50.850
+很特別的年代
 
-00:38:05.214 --> 00:38:07.258
-a service was already tough, but isn't
+00:34:50.850 --> 00:34:53.000
+那麼NVIDIA做得好
 
-00:38:07.258 --> 00:38:10.329
-service as a software even tougher? Did
+00:34:53.000 --> 00:34:54.020
+臺灣應該也不錯
 
-00:38:10.329 --> 00:38:12.463
-you catch that? All services have
+00:34:54.020 --> 00:34:54.960
+但Google好
 
-00:38:12.463 --> 00:38:14.427
-become software, and software has
+00:34:54.960 --> 00:34:55.860
+臺灣應該也不錯
 
-00:38:14.427 --> 00:38:16.623
-become service; services end up being
+00:34:55.860 --> 00:34:56.700
+那麼好不好
 
-00:38:16.623 --> 00:38:19.669
-free, costing nothing. Therefore, AI
+00:34:56.700 --> 00:34:57.500
+都很好
 
-00:38:19.669 --> 00:38:21.505
-capabilities are widening the gap,
+00:34:57.500 --> 00:34:58.300
+都在40
 
-00:38:21.505 --> 00:38:23.078
-moving from personal tools to
+00:34:58.300 --> 00:35:00.520
+有沒有聽懂
 
-00:38:23.078 --> 00:38:24.599
-departments, and then across
+00:35:00.520 --> 00:35:04.870
+捷運站出來往外看
 
-00:38:24.599 --> 00:38:28.659
-departments, which is fascinating. We
+00:35:04.870 --> 00:35:08.540
+TPU跟GPU都在那裡
 
-00:38:28.659 --> 00:38:30.630
-have departments because of the limits
+00:35:08.540 --> 00:35:09.770
+好
 
-00:38:30.630 --> 00:38:32.651
-of human ability; this limit is crucial
+00:35:09.770 --> 00:35:11.850
+那麼最後的變革
 
-00:38:32.651 --> 00:38:34.672
-because acquiring knowledge in a single
+00:35:11.850 --> 00:35:13.250
+剩下一點點時間
 
-00:38:34.672 --> 00:38:36.592
-field takes a long time, so we divide
+00:35:13.250 --> 00:35:14.430
+企業的變革
 
-00:38:36.592 --> 00:38:41.002
-into departments. When AI becomes
+00:35:14.430 --> 00:35:17.160
+剛剛技術長談了很多
 
-00:38:41.002 --> 00:38:42.686
-powerful enough one day, we won't
+00:35:17.160 --> 00:35:18.380
+中華電信不只是
 
-00:38:42.686 --> 00:38:44.617
-necessarily have to rely on humans for
+00:35:18.380 --> 00:35:19.320
+內用
 
-00:38:44.617 --> 00:38:47.935
-these departments. So, we face the
+00:35:19.320 --> 00:35:21.280
+內服外用
 
-00:38:47.935 --> 00:38:49.667
-issue of governance, which is a
+00:35:21.280 --> 00:35:24.280
+那麼企業我們接下來會移到什麼
 
-00:38:49.667 --> 00:38:51.777
-collective challenge, just like how we
+00:35:24.280 --> 00:35:27.100
+我們企業會到數位員工
 
-00:38:51.777 --> 00:38:53.726
-face nuclear energy; there are many
+00:35:27.100 --> 00:35:29.440
+那麼我們企業要管理數位員工
 
-00:38:53.726 --> 00:38:55.782
-processes involved, so in the future,
+00:35:29.440 --> 00:35:32.940
+之後我們要被數位員工管理
 
-00:38:55.782 --> 00:38:57.838
-we will talk less about AI capability
+00:35:32.940 --> 00:35:34.820
+我舉一個例子你就知道了
 
-00:38:57.838 --> 00:39:00.003
-and more about how to manage, regulate,
+00:35:34.820 --> 00:35:37.030
+當有一個員工離開的時候
 
-00:39:00.003 --> 00:39:02.113
-and govern AI, which is our shared task
+00:35:37.030 --> 00:35:38.610
+他要交接交給誰
 
-00:39:02.113 --> 00:39:04.948
-. In the last minute, Taiwan has a
+00:35:38.610 --> 00:35:40.240
+交給人類可以
 
-00:39:04.948 --> 00:39:06.866
-great future, truly a great future;
+00:35:40.240 --> 00:35:41.940
+那這人類又離開了
 
-00:39:06.866 --> 00:39:08.464
-we’ve seen the stock market
+00:35:41.940 --> 00:35:42.500
+交給誰
 
-00:39:08.464 --> 00:39:10.435
-performing so well, but no line goes
+00:35:42.500 --> 00:35:43.400
+交給AI吧
 
-00:39:10.435 --> 00:39:12.720
-straight up like that. Foundation, I
+00:35:43.400 --> 00:35:44.600
+因為AI不會離開
 
-00:39:12.720 --> 00:39:14.730
-keep repeating this, when it dips, you
+00:35:44.600 --> 00:35:47.190
+之後有一個員工又走了
 
-00:39:14.730 --> 00:39:16.792
-must be ready; it will definitely trend
+00:35:47.190 --> 00:35:48.090
+再交給AI
 
-00:39:16.792 --> 00:39:18.802
-upward, though with ups and downs, but
+00:35:48.090 --> 00:35:50.030
+再一個員工走了交給AI
 
-00:39:18.802 --> 00:39:20.864
-looking far left, Taiwan is already the
+00:35:50.030 --> 00:35:51.810
+我們總經理技術長也走了
 
-00:39:20.864 --> 00:39:22.871
-fourth or fifth-ranked stock market.
+00:35:51.810 --> 00:35:52.470
+交給AI
 
-00:39:22.871 --> 00:39:24.512
-The main thing to watch is India,
+00:35:52.470 --> 00:35:55.600
+那麼公司就AI管了
 
-00:39:24.512 --> 00:39:26.153
-because India is trending down in
+00:35:55.600 --> 00:35:57.140
+所以我終於知道
 
-00:39:26.153 --> 00:39:27.987
-software outsourcing, while Taiwan is
+00:35:57.140 --> 00:36:00.080
+第五層蛋糕管理會來到
 
-00:39:27.987 --> 00:39:29.773
-surprisingly trending up in hardware
+00:36:00.080 --> 00:36:02.100
+因為人類會偷懶
 
-00:39:29.773 --> 00:39:31.559
-outsourcing; this is fascinating, an
+00:36:02.100 --> 00:36:04.320
+人類會生命有限
 
-00:39:31.559 --> 00:39:33.446
-era we couldn't have imagined before.
+00:36:04.320 --> 00:36:06.460
+而AI一直幫你記得
 
-00:39:33.446 --> 00:39:35.710
-Furthermore, Taiwan is not just about
+00:36:06.460 --> 00:36:09.120
+所以我的好朋友年輕人都說
 
-00:39:35.710 --> 00:39:37.916
-TSMC; it's not only TSMC anymore; we
+00:36:09.120 --> 00:36:11.680
+他們現在只剩英文名字叫skills
 
-00:39:37.916 --> 00:39:40.002
-now see so many companies that are
+00:36:11.680 --> 00:36:14.030
+每一個人就是skills
 
-00:39:40.002 --> 00:39:42.148
-extremely successful. And these
+00:36:14.030 --> 00:36:15.270
+離子的時候呢
 
-00:39:42.148 --> 00:39:46.411
-companies are very important. Look at
+00:36:15.270 --> 00:36:16.310
+人出去就好
 
-00:39:46.411 --> 00:39:48.761
-MediaTek, ranked 61st in market cap;
+00:36:16.310 --> 00:36:17.820
+skills留下來
 
-00:39:48.761 --> 00:39:51.303
-look above it, 59th is Alibaba and 60th
+00:36:17.820 --> 00:36:20.500
+那個skills就是agent的skills
 
-00:39:51.303 --> 00:39:53.653
-is GUS; if we add Delta Electronics,
+00:36:20.500 --> 00:36:20.900
+好
 
-00:39:53.653 --> 00:39:56.004
-it's roughly in the same position as
+00:36:20.900 --> 00:36:23.670
+現在AI花在哪裡的錢
 
-00:39:56.004 --> 00:40:00.059
-MediaTek. We never imagined that Taiwan
+00:36:23.670 --> 00:36:24.830
+現在寫程式
 
-00:40:00.059 --> 00:40:02.039
-could have four companies in the top
+00:36:24.830 --> 00:36:27.630
+但寫程式會蔓延到每一個領域去
 
-00:40:02.039 --> 00:40:03.911
-100; this is the best of times for
+00:36:27.630 --> 00:36:28.830
+給大家做參考
 
-00:40:03.911 --> 00:40:05.837
-Taiwan, and also the era of highest
+00:36:28.830 --> 00:36:31.570
+就是最終蔓延到每一個領域
 
-00:40:05.837 --> 00:40:08.097
-risk. Because you are a small island,
+00:36:31.570 --> 00:36:32.930
+所以寫程式用AI
 
-00:40:08.097 --> 00:40:09.935
-yet you have entered the Pacific; you
+00:36:32.930 --> 00:36:34.590
+不用AI不能寫程式
 
-00:40:09.935 --> 00:40:11.726
-originally wanted to row a boat on a
+00:36:34.590 --> 00:36:36.910
+但是以後就是法律用AI
 
-00:40:11.726 --> 00:40:13.564
-lake, but you entered the Pacific and
+00:36:36.910 --> 00:36:39.290
+那雖然人還是有角色的地位
 
-00:40:13.564 --> 00:40:15.718
-became a capital-intensive nation. You
+00:36:39.290 --> 00:36:43.410
+但是美國今年法律行業的營收減少20%
 
-00:40:15.718 --> 00:40:17.706
-always called yourselves an island of
+00:36:43.410 --> 00:36:46.030
+原因就是所有企業最敏感的就是
 
-00:40:17.706 --> 00:40:19.694
-engineers, but no, your birth rate is
+00:36:46.030 --> 00:36:48.030
+問律師錢 先問AI吧
 
-00:40:19.694 --> 00:40:21.831
-so low, only capitalists remain. If you
+00:36:48.030 --> 00:36:48.950
+因為可以省錢
 
-00:40:21.831 --> 00:40:23.719
-aren't a capitalist, it's hard to get
+00:36:48.950 --> 00:36:53.160
+好 我們的銷售開始AI代理化了
 
-00:40:23.719 --> 00:40:25.606
-things done, but if you are, you must
+00:36:53.160 --> 00:36:54.760
+AI幫我們做推薦
 
-00:40:25.606 --> 00:40:27.493
-be highly internationalized; you must
+00:36:54.760 --> 00:36:57.580
+這個人類喜歡的很 仔仔細細的
 
-00:40:27.493 --> 00:40:29.973
-have international capital. So after
+00:36:57.580 --> 00:37:05.040
+那這個Meta的MUSE系統出來之後
 
-00:40:29.973 --> 00:40:32.287
-Taiwan relearns manufacturing, Taiwan
+00:37:05.040 --> 00:37:07.940
+網路上開始就討論一個很重要的觀點
 
-00:40:32.287 --> 00:40:35.378
-is very lucky. Thirty years ago, Japan
+00:37:07.940 --> 00:37:08.720
+什麼觀點呢
 
-00:40:35.378 --> 00:40:37.713
-only had Doraemon but no robots, while
+00:37:08.720 --> 00:37:09.820
+說
 
-00:40:37.713 --> 00:40:41.427
-Taiwan now has ports and robots.
+00:37:09.820 --> 00:37:13.580
+LB&B可能不需要用了因為你用MUSE去採購比較便宜
 
-00:40:41.427 --> 00:40:43.470
-Therefore, in the AI era, everyone in
+00:37:13.580 --> 00:37:16.190
+那如果是這樣完了
 
-00:40:43.470 --> 00:40:45.567
-Taiwan need not worry, because we have
+00:37:16.190 --> 00:37:20.250
+我們所有的廣告都做給AI看就好不要做給人看因為人看又不會買
 
-00:40:45.567 --> 00:40:47.717
-so few children that we cannot even lay
+00:37:20.250 --> 00:37:22.790
+給AI看他可能會幫你推薦
 
-00:40:47.717 --> 00:40:49.545
-off workers, so we have no layoff
+00:37:22.790 --> 00:37:26.910
+我們廣告業的UX全部結束了
 
-00:40:49.545 --> 00:40:53.545
-problem. This.
+00:37:26.910 --> 00:37:29.010
+因為UX是給人看的
+
+00:37:29.010 --> 00:37:29.570
+那麼
+
+00:37:29.570 --> 00:37:32.190
+UX行業很辛苦了
+
+00:37:32.190 --> 00:37:35.290
+好所有的服務業都變科技業
+
+00:37:35.290 --> 00:37:36.670
+所有的服務業
+
+00:37:36.670 --> 00:37:39.690
+醫療保健法律金融顧問
+
+00:37:39.690 --> 00:37:42.670
+你都變是科技業你都是電子業
+
+00:37:42.670 --> 00:37:43.770
+你都是科技業
+
+00:37:43.770 --> 00:37:46.360
+但你是嗎
+
+00:37:46.360 --> 00:37:52.720
+全世界美國主要的律師樓都是去訓練AI模型去5億美金10億美金這樣紮進去
+
+00:37:52.720 --> 00:37:53.340
+可是
+
+00:37:53.340 --> 00:37:57.880
+公版的模型的進步速度比你專有的模型還快
+
+00:37:57.880 --> 00:37:58.920
+這時候
+
+00:37:58.920 --> 00:38:01.000
+科技業能成嗎
+
+00:38:01.000 --> 00:38:02.940
+SaaS不是已經很辛苦嗎
+
+00:38:02.940 --> 00:38:07.740
+Soil as a Service已經很辛苦了結果Service as a Soil
+
+00:38:07.740 --> 00:38:09.780
+那不是更辛苦嗎
+
+00:38:09.780 --> 00:38:10.960
+有沒有聽懂
+
+00:38:10.960 --> 00:38:14.720
+所有的service都變軟體了 軟體又變service
+
+00:38:14.720 --> 00:38:17.160
+service就叫免錢 不用錢
+
+00:38:17.160 --> 00:38:24.620
+所以企業的AI能力大幅的拉開差距 他從個人工具到部門到
+
+00:38:24.620 --> 00:38:26.860
+跨部門 跨部門這件事最有趣
+
+00:38:26.860 --> 00:38:30.440
+我們之所以跨部門就是人類的能力的極限
+
+00:38:30.440 --> 00:38:36.420
+人類能力的極限這件事情很重要 這是我們在單一領域的知識是需要漫長
+
+00:38:36.420 --> 00:38:37.920
+時間學習
+
+00:38:37.920 --> 00:38:39.320
+所以我們才分部門
+
+00:38:39.320 --> 00:38:40.380
+等到有一天
+
+00:38:40.380 --> 00:38:42.460
+AI的能力夠強的時候呢
+
+00:38:42.460 --> 00:38:44.060
+我們其實這個部門就
+
+00:38:44.060 --> 00:38:45.760
+就必須要靠人類
+
+00:38:45.760 --> 00:38:49.980
+好所以我們出現企業治理的問題這我不細數
+
+00:38:49.980 --> 00:38:54.740
+就是共同的挑戰那就跟我們面對核能一樣你有太多的過程
+
+00:38:54.740 --> 00:39:01.240
+所以未來我們討論的AI能力會討論的少怎麼樣管理AI管制AI到所謂的治理AI
+
+00:39:01.240 --> 00:39:03.020
+這是我們大家共同課題
+
+00:39:03.020 --> 00:39:04.100
+最後一分鐘
+
+00:39:04.100 --> 00:39:06.820
+臺灣有大未來真的有大會來
+
+00:39:06.820 --> 00:39:10.120
+我們都已經看到股市好成那樣子
+
+00:39:10.120 --> 00:39:13.920
+沒有一條線已經是這樣子的基礎 我還一直重複講
+
+00:39:13.920 --> 00:39:15.920
+當你下來的時候你要準備好
+
+00:39:15.920 --> 00:39:18.840
+他絕對還是往上但是會上上下下
+
+00:39:18.840 --> 00:39:23.200
+但最左邊的臺灣已經是排名第五第四的股票市場
+
+00:39:23.200 --> 00:39:24.900
+最主要看的是印度
+
+00:39:24.900 --> 00:39:28.140
+因為印度是軟體代工而往下了
+
+00:39:28.140 --> 00:39:30.420
+那臺灣是硬體代工居然往上了
+
+00:39:30.420 --> 00:39:33.400
+這是超有趣我們以前無法想像的時代
+
+00:39:33.400 --> 00:39:37.360
+再來臺灣不是Beyond TSMC 臺灣不是隻有臺積電了
+
+00:39:37.360 --> 00:39:39.260
+我們現在看到好多的企業
+
+00:39:39.260 --> 00:39:41.390
+都非常的成功
+
+00:39:41.390 --> 00:39:42.480
+那麼這些企業呢
+
+00:39:42.480 --> 00:39:45.800
+很重要我們看聯發科的市值排名61名
+
+00:39:45.800 --> 00:39:49.060
+你可以看看網上第59叫阿里巴巴
+
+00:39:49.060 --> 00:39:52.280
+第60叫Goldman Sachs
+
+00:39:52.280 --> 00:39:57.210
+那我們臺達電如果把泰達電加起來也跟聯發科的位置差不多
+
+00:39:57.210 --> 00:40:01.900
+我們從來沒有想像臺灣有可能有4家百大企業
+
+00:40:01.900 --> 00:40:03.620
+那這是臺灣最好的時代
+
+00:40:03.620 --> 00:40:05.300
+也是風險最高的時代
+
+00:40:05.300 --> 00:40:06.480
+因為你是個小島
+
+00:40:06.480 --> 00:40:08.220
+結果你真的進入太平洋
+
+00:40:08.220 --> 00:40:09.540
+你本來是個小島
+
+00:40:09.540 --> 00:40:11.020
+想要去湖邊划船
+
+00:40:11.020 --> 00:40:12.360
+結果你進入太平洋
+
+00:40:12.360 --> 00:40:15.790
+你變成了資本密集國家
+
+00:40:15.790 --> 00:40:17.670
+你本來一直說工程師島
+
+00:40:17.670 --> 00:40:17.970
+沒有
+
+00:40:17.970 --> 00:40:19.510
+你出生人口那麼少
+
+00:40:19.510 --> 00:40:20.470
+只剩資本家
+
+00:40:20.470 --> 00:40:22.050
+如果你不是資本家
+
+00:40:22.050 --> 00:40:23.430
+大概很難做事
+
+00:40:23.430 --> 00:40:24.670
+但是是資本家
+
+00:40:24.670 --> 00:40:26.890
+你就要高度的國際化
+
+00:40:26.890 --> 00:40:28.070
+你必須要國際資本
+
+00:40:28.070 --> 00:40:29.730
+所以臺灣要重新學習
+
+00:40:29.730 --> 00:40:31.010
+beyond manufacturing
+
+00:40:31.010 --> 00:40:33.770
+之後臺灣運氣非常好
+
+00:40:33.770 --> 00:40:36.770
+日本30年前只有哆啦A夢沒有機器人
+
+00:40:36.770 --> 00:40:39.150
+臺灣現在有可能有機器人
+
+00:40:39.150 --> 00:40:41.710
+所以臺灣在AI時代裡頭
+
+00:40:41.710 --> 00:40:42.730
+大家不用擔心
+
+00:40:42.730 --> 00:40:45.030
+因為我們孩子少到根本沒有辦法裁員
+
+00:40:45.030 --> 00:40:47.870
+所以我們沒有裁員問題
+
+00:40:47.870 --> 00:40:51.870
+謝謝大家

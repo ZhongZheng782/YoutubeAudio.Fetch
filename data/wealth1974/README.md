@@ -39,6 +39,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [日本儲能暴利時代落幕 台廠壓力加劇｜#聽了財知道 EP392 #儲能 #再生能源](wealth1974_DTylf9YSmE8_keyframes.md) | 2026-12-07 |
 | [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](wealth1974_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
 | [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |
 | [不到三公斤！外骨骼機器人穿上身，出國走得好輕鬆？｜#聽了財知道 EP391 精彩片段](wealth1974_hirZRnHonAM_keyframes.md) | 2026-12-04 |

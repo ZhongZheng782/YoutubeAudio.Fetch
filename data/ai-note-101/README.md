@@ -13,10 +13,17 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [圖靈獎得主、RSA 發明人 Adleman 說他不信 AI 已經破解 RSA，除非有人能快速把大數拆成質數 #Shorts](ai-note-101_-UcOvUw1Ekw_keyframes.md) | 2026-12-07 |
+| [a16z 共同創辦人 Horowitz 對 Sam Altman 說：現在的加密只是人類還沒破解，AI 太快可能舊的先垮、新的來不及換上 #Shorts](ai-note-101_LfW5Lk12t3M_keyframes.md) | 2026-12-07 |
 | [諾貝爾獎作家石黑一雄談 AI 陪伴：同理心少不了衝突，只會傾聽、附和的對象，他不確定算不算同理 #Shorts](ai-note-101_PvHIkgLmdJg_keyframes.md) | 2026-12-07 |
+| [OpenAI 執行長 Altman：數學很強的模型，他預期會在現行加密裡找到嚴重漏洞；眼前沒有危機，但換起來是大工程，得現在開始 【AI 大人說】](ai-note-101_XnYcSNdQh6w_keyframes.md) | 2026-12-07 |
 | [在中國住了二十多年的雷默：深圳能同時飛十萬架無人機，中國 AI 拚的是大量部署 #Shorts](ai-note-101_YZKWf0huGc4_keyframes.md) | 2026-12-07 |
+| [摩爾線程交出2萬張卡，買家是誰、賣了多少錢一個字都沒提，隔天就有507億元的持股能賣了](ai-note-101_ZHqD_AcR8NY_keyframes.md) | 2026-12-07 |
 | [前《紐約時報》資安記者 Nicole Perlroth：AI 挖出的漏洞趕著修、修到當機，她估至少還要一年半；一般人除了紙本，重要資料要備份、多加幾道驗證 【AI 大人說】](ai-note-101_edHMap1RFmw_keyframes.md) | 2026-12-07 |
+| [前臉書資安長 Alex Stamos 說，每出一個新 AI 模型 Linux 就多一池漏洞，該請 Google 用 Rust 把核心整個重寫 #Shorts](ai-note-101_gQ8Gfodwwgg_keyframes.md) | 2026-12-07 |
+| [歐洲央行金融穩定二把手 John Fell：股市泡沫破了不咬人，債務泡沫才咬人，AI 公司正互相投資、互相擔保 #Shorts](ai-note-101_kh_cbGM4z1I_keyframes.md) | 2026-12-07 |
 | [史丹佛教授 Arvind Karunakaran：員工用 AI 各自變快，團隊交付的功能反而變少 #Shorts](ai-note-101_oNkR1IlL4rA_keyframes.md) | 2026-12-07 |
+| [法國數學評審主席 Sophie Morel：AI 時代，可以證出難定理卻什麼都沒懂 #Shorts](ai-note-101_tNHIwliK9fA_keyframes.md) | 2026-12-07 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：一小部分程式改動從開 PR 到上線都沒人看過，要不要叫人來看由另一個 Claude 決定，高風險的照樣人審 【AI 大人說】](ai-note-101_1qRX0YxfrmA_keyframes.md) | 2026-12-06 |
 | [PHP2Shell：AI 怎麼找到將近七成網站底下的洞 【AI 找漏洞】](ai-note-101_98t2vVOaWmM_keyframes.md) | 2026-12-06 |
 | [Anthropic 平台工程負責人 Katelyn Lesse：SDK 升版本由 Claude 開 PR、另一個 Claude 先審，低風險的沒人看就直接上線 #Shorts](ai-note-101_K8U_zdMi_0U_keyframes.md) | 2026-12-06 |
