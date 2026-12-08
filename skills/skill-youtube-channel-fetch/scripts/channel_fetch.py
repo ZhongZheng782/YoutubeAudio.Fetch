@@ -54,12 +54,25 @@ from youtube_transcript_api import CouldNotRetrieveTranscript, YouTubeTranscript
 API_ROOT = "https://api.github.com"
 UPLOADS_ROOT = "https://uploads.github.com"
 
-# Preference order for fetch_official_transcript(): Traditional-Chinese variants first
-# (this repo's channels are Taiwan financial YouTube), then Simplified, then English.
+# Preference order for fetch_official_transcript(): configurable by source in
+# sources.json. Keep the code default Chinese-only so a missing Chinese caption falls
+# through to Whisper instead of silently accepting an unrelated English caption.
 # youtube-transcript-api raises NoTranscriptFound (a CouldNotRetrieveTranscript subclass)
-# rather than falling back to an unrelated language, so a video whose only captions are
-# e.g. Japanese correctly falls through to the whisper pipeline instead of mistranscribing.
-DEFAULT_TRANSCRIPT_LANGUAGES = ["zh-TW", "zh-Hant", "zh", "zh-Hans", "zh-CN", "en"]
+# rather than falling back to an unrelated language, so videos without a preferred
+# language correctly fall through to the whisper pipeline.
+DEFAULT_TRANSCRIPT_LANGUAGE = "zh"
+TRANSCRIPT_LANGUAGE_ALIASES = {
+    "zh": ["zh-TW", "zh-Hant", "zh", "zh-Hans", "zh-CN"],
+    "en": ["en", "en-US", "en-GB"],
+}
+
+
+def transcript_language_codes(language: str | None) -> list[str]:
+    """Expand one configured language into YouTube's known tags for that language."""
+    selected = (language or DEFAULT_TRANSCRIPT_LANGUAGE).strip()
+    if not selected:
+        selected = DEFAULT_TRANSCRIPT_LANGUAGE
+    return TRANSCRIPT_LANGUAGE_ALIASES.get(selected.casefold(), [selected])
 
 # Mirrors STEM_PATTERNS["youtube"] in skill-mlx-api-client-whisper/scripts/whisper_issue_client.py —
 # video_id is always the fixed 11-char YouTube ID.
@@ -393,7 +406,7 @@ class ChannelFetcher:
         available in an unrelated language). Network/API errors are also treated as "no
         transcript" — the caller falls back to the audio+whisper path rather than
         failing the whole channel fetch over a single flaky lookup."""
-        languages = languages or DEFAULT_TRANSCRIPT_LANGUAGES
+        languages = languages or transcript_language_codes(None)
         try:
             return YouTubeTranscriptApi(http_client=_TimeoutSession()).fetch(video_id, languages=languages)
         except CouldNotRetrieveTranscript:
@@ -482,7 +495,7 @@ class ChannelFetcher:
         limit: int | None = 5,
         manifest_path: str | Path = "audio_manifest.json",
         try_official_transcript: bool = True,
-        transcript_languages: list[str] | None = None,
+        transcript_language: str | None = None,
         date_after: str | None = None,
         date_before: str | None = None,
         source_slug: str | None = None,
@@ -535,6 +548,31 @@ class ChannelFetcher:
                 output_dir = self.repo_root / "data" / (data_dir or channel_slug)
                 fin_path = output_dir / f"{stem}_FIN.srt"
                 gt_path = output_dir / f"{stem}_GT.srt"
+                preferred_languages = transcript_language_codes(transcript_language)
+
+                # Previously fetched YouTube captions can be stale relative to a
+                # newly configured language preference. Remove only YouTube-sourced
+                # files with a non-matching language; a later lookup will either find
+                # the preferred YouTube captions or queue the audio for Whisper.
+                for transcript_path in (fin_path, gt_path):
+                    if not transcript_path.exists():
+                        continue
+                    try:
+                        header = transcript_path.read_text(encoding="utf-8").splitlines()[:8]
+                    except (OSError, UnicodeError):
+                        continue
+                    source = next((line.partition(":")[2].strip() for line in header if line.startswith("Source:")), "")
+                    language = next((line.partition(":")[2].strip() for line in header if line.startswith("Language:")), "")
+                    is_youtube_caption = "_youtube-transcript-" in source
+                    accepted = any(
+                        language.casefold() == code.casefold()
+                        or language.split("-")[0].casefold() == code.split("-")[0].casefold()
+                        for code in preferred_languages
+                    )
+                    if is_youtube_caption and language and not accepted:
+                        print(f"[channel_fetch] {stem}: removing YouTube {language} caption; preferred languages are {','.join(preferred_languages)}")
+                        transcript_path.unlink()
+                        manifest.pop(stem, None)
                 if fin_path.exists():
                     # FIN.srt can be created directly from YouTube's auto captions.
                     # Older runs treated that as fully sourced even when audio had
@@ -578,7 +616,7 @@ class ChannelFetcher:
 
                 try:
                     if try_official_transcript:
-                        transcript = self.fetch_official_transcript(video["video_id"], transcript_languages)
+                        transcript = self.fetch_official_transcript(video["video_id"], preferred_languages)
                         if transcript is not None:
                             raw = transcript.to_raw_data()
                             output_dir.mkdir(parents=True, exist_ok=True)
@@ -755,8 +793,8 @@ if __name__ == "__main__":
         help="Skip the official-YouTube-transcript check; always go through audio+whisper",
     )
     fetch_p.add_argument(
-        "--transcript-languages", default=None,
-        help=f"Comma-separated language preference order (default: {','.join(DEFAULT_TRANSCRIPT_LANGUAGES)})",
+        "--transcript-language", default=None,
+        help=f"One preferred YouTube caption language; others fall back to Whisper (default: {DEFAULT_TRANSCRIPT_LANGUAGE})",
     )
 
     refine_p = sub.add_parser(
@@ -783,7 +821,7 @@ if __name__ == "__main__":
             limit=limit,
             manifest_path=args.manifest,
             try_official_transcript=not args.no_transcript,
-            transcript_languages=args.transcript_languages.split(",") if args.transcript_languages else None,
+            transcript_language=args.transcript_language,
             date_after=args.date_after,
             date_before=args.date_before,
             source_slug=args.source_slug,

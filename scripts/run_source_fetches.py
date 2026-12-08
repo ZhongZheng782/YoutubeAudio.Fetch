@@ -201,6 +201,9 @@ def run_policy(source: dict, policy: dict, override: str) -> None:
         "--source-slug", source["channel_dir"],
         "--data-dir", policy.get("storage_dir", source["channel_dir"]),
     ]
+    transcript_language = policy.get("transcript_language", source.get("transcript_language"))
+    if transcript_language:
+        command.extend(["--transcript-language", transcript_language])
     api_key = os.environ.get("YOUTUBE_DATA_API_KEY", "").strip()
     api_entries = None
     api_state = None
