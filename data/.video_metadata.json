@@ -250,6 +250,33 @@
     "title": "好股票總是抱不住？小心3大賣股心魔！",
     "view_count": 1087
   },
+  "0H_lfLDPDao": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-08",
+    "description": "幣安創辦人趙長鵬（CZ）在 Cointelegraph 拍下的黑客松現場問答裡，談 AI 時代的公司該怎麼防駭。他說只要技術團隊超過十個人，原始碼裡幾乎一定藏著正式環境的 API 金鑰和寫死的密碼，連註解裡都有，可以用 AI 掃出來、全部清掉。但他自己的經驗是，前沿模型的護欄太多，怕駭客拿去用，不讓你深入掃描資安問題；DeepSeek 這類開源模型反而掃得深很多，而 DeepSeek 只是其中一個選擇。趙長鵬曾因違反美國反洗錢規定坐牢四個月，2025 年獲川普特赦。\n\n影片來源：https://www.youtube.com/watch?v=fOTNwrfKXWg",
+    "duration": 72,
+    "tags": [
+      "AI 101",
+      "AI 資安",
+      "API 金鑰",
+      "Binance",
+      "CZ",
+      "Changpeng Zhao",
+      "DeepSeek",
+      "幣安",
+      "資安",
+      "趙長鵬",
+      "開源模型",
+      "駭客"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg",
+    "title": "幣安創辦人趙長鵬：用 AI 掃自家程式碼，大廠模型護欄太多，DeepSeek 這類開源模型掃得更深 #Shorts",
+    "view_count": 24
+  },
   "0L7DV-hnWmM": {
     "categories": [
       "Education"
@@ -4586,6 +4613,33 @@
     "date": "2026-09-26",
     "title": "OpenAI、Anthropic 執行長進安理會作證：AI 災難會怎麼發生？講最清楚的是今年夏天被 AI 打進去的那家【AI 大人說】"
   },
+  "L1M_TQLDqVk": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-08",
+    "description": "Geneviève Huskens 是 Google DeepMind 的資深開發者關係工程師，團隊做 AI Studio，已經讓住在團隊聊天室的 AI 代理幫忙修 bug、寫程式碼，連她主管的主管都用代理交了一大堆程式碼。她上 Podcast《Beyond Coding》（主持人 Patrick Akil）談到，現在不是工程師的人也能用 AI 做出亮眼的功能，但不能因此讓真正的工程師多做一堆事、被拉離更重要的工作。她說這種拉扯 Google 內部也有：副總裁交上來的程式碼寫得不怎麼樣，審的人只好硬著頭皮跟他說「抱歉，你這是垃圾程式碼」。她希望這只是暫時的，但整個業界都得想辦法解決。\n\n影片來源：https://www.youtube.com/watch?v=GAsBsy2cXGk",
+    "duration": 49,
+    "tags": [
+      "AI 101",
+      "AI Studio",
+      "AI 代理",
+      "AI 寫程式",
+      "Beyond Coding",
+      "Gemini",
+      "Geneviève Huskens",
+      "Google DeepMind",
+      "code review",
+      "coding agent",
+      "vibe coding",
+      "程式碼審查"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/L1M_TQLDqVk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBPKEIwDw==&rs=AOn4CLAP_3bm9CnS2JeRx2bfHFYWhp0Mgw",
+    "title": "Google DeepMind 工程師說，AI 讓副總裁也交得出程式碼，審的人只好跟他說「抱歉，你這是垃圾程式碼」 #Shorts",
+    "view_count": 1256
+  },
   "L2-MdyfSKrk": {
     "categories": [
       "News & Politics"
@@ -4618,6 +4672,33 @@
     "thumbnail": "https://i.ytimg.com/vi/L2-MdyfSKrk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&rs=AOn4CLCTWIOSsnyWjdTUVJurKZ6K3k-FYw",
     "title": "美光桃園勞資爭議難解 群聯潘健成「怕了！」不去桃園設研發據點了",
     "view_count": 43248
+  },
+  "L8QSEbxgGXI": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-08",
+    "description": "卡內基美隆大學數學家 Jeremy Avigad 用電腦檢查數學證明超過 25 年，Lean 這套讓電腦逐行驗證明的系統剛起步，他就參與設計。他上 Podcast《Machine Learning Street Talk》談 Math, Inc. 的 AI 代理 Gauss 把 8 維和 24 維球體堆積的證明寫成 Lean 版本（8 維的證明是 Viazovska 2022 年拿費爾茲獎的成果之一）。他說 8 維那份有原專案的數學家接手整理、自己再寫；24 維那份據他所知沒有人看過，以後也不會有人看，Lean 認證它是對的，卻對誰都沒有用。AI 給的東西，要人真的去碰、能拿來做事，我們才會在乎。\n\n影片來源：https://www.youtube.com/watch?v=phJuX__-a5Q",
+    "duration": 73,
+    "tags": [
+      "AI",
+      "AI 101",
+      "AI 數學",
+      "Gauss",
+      "Jeremy Avigad",
+      "Lean",
+      "Machine Learning Street Talk",
+      "Math Inc",
+      "Sphere Packing",
+      "形式化證明",
+      "數學證明",
+      "球體堆積"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/L8QSEbxgGXI/maxresdefault.jpg",
+    "title": "Lean 元老 Jeremy Avigad 說，AI 寫完 24 維球體堆積證明、電腦驗過是對的，卻沒人會看，對誰都沒有用 #Shorts",
+    "view_count": 1216
   },
   "LKAYiw41EZg": {
     "categories": [
@@ -6548,6 +6629,26 @@
     "thumbnail": "https://i.ytimg.com/vi/U4RH_CPe3GQ/maxresdefault.jpg",
     "title": "2026/9/22(二)那指創新高!個股沒跟上?美股重新押注AI 不怕高利率了？【早晨財經速解讀】",
     "view_count": 179320
+  },
+  "UJ5S28YMyCQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "晨星 DayStar Brilliant",
+    "channel_url": "https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ",
+    "date": "2026-12-08",
+    "description": "12/8（二）台股盤後分析\n\n今天加權指數收在 38,976 點，漲 90 點，盤中高低點差了 1,000 點左右，成交量縮到 6,077 億。美股費半昨晚重挫將近 4%，台股卻沒有再被拖下去，因為台股星期一已經比美股早一步反應輝達的利空。\n\n這支影片會講：\n・今天盤中一度跌 642 點再拉回，跟昨天的預測對照\n・特斯拉跟 SpaceX 合併談判破局，台股低軌衛星照樣漲停\n・紡織、工業電腦、光通訊大漲，資安軟體股反過來重挫\n・AI 供應鏈開始分化：散熱、電源、組裝站穩，PCB 跟材料還在被賣\n・外資連 3 賣 768 億、期貨空單接近 10 萬口\n・融資只減少 93 億，跟 11/25 比代表什麼\n・星期四要同時面對 Fed 利率決策、博通財報、輝達季報期限\n・量縮收紅要怎麼看\n\n如果你喜歡今天的內容，記得按讚、訂閱，也歡迎在留言告訴我們，你今天怎麼操作。\n\n#台股 #盤後分析 #輝達 #台積電 #外資 #融資 #小綾談世界財經",
+    "duration": 765,
+    "tags": [
+      "AI",
+      "投資",
+      "財經",
+      "知識",
+      "科技"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/UJ5S28YMyCQ/maxresdefault.jpg",
+    "title": "台股千點震盪收紅 90 點，是止跌嗎？外資連 3 賣 768 億｜AI 供應鏈開始分化，星期四 3 大考驗",
+    "view_count": 6606
   },
   "USI2VWDZwco": {
     "categories": [

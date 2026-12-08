@@ -9,12 +9,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/0hQ-78CnaOk/maxresdefault.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg"/>
     <image>
-      <url>https://i.ytimg.com/vi/0hQ-78CnaOk/maxresdefault.jpg</url>
+      <url>https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】幣安創辦人趙長鵬：用 AI 掃自家程式碼，大廠模型護欄太多，DeepSeek 這類開源模型掃得更深 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_0H_lfLDPDao</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=0H_lfLDPDao</link>
+      <description>&lt;p&gt;幣安創辦人趙長鵬（CZ）在 Cointelegraph 拍下的黑客松現場問答裡，談 AI 時代的公司該怎麼防駭。他說只要技術團隊超過十個人，原始碼裡幾乎一定藏著正式環境的 API 金鑰和寫死的密碼，連註解裡都有，可以用 AI 掃出來、全部清掉。但他自己的經驗是，前沿模型的護欄太多，怕駭客拿去用，不讓你深入掃描資安問題；DeepSeek 這類開源模型反而掃得深很多，而 DeepSeek 只是其中一個選擇。趙長鵬曾因違反美國反洗錢規定坐牢四個月，2025 年獲川普特赦。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fOTNwrfKXWg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg" alt="【AI 101】幣安創辦人趙長鵬：用 AI 掃自家程式碼，大廠模型護欄太多，DeepSeek 這類開源模型掃得更深 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;幣安創辦人趙長鵬（CZ）在 Cointelegraph 拍下的黑客松現場問答裡，談 AI 時代的公司該怎麼防駭。他說只要技術團隊超過十個人，原始碼裡幾乎一定藏著正式環境的 API 金鑰和寫死的密碼，連註解裡都有，可以用 AI 掃出來、全部清掉。但他自己的經驗是，前沿模型的護欄太多，怕駭客拿去用，不讓你深入掃描資安問題；DeepSeek 這類開源模型反而掃得深很多，而 DeepSeek 只是其中一個選擇。趙長鵬曾因違反美國反洗錢規定坐牢四個月，2025 年獲川普特赦。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fOTNwrfKXWg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg" alt="【AI 101】幣安創辦人趙長鵬：用 AI 掃自家程式碼，大廠模型護欄太多，DeepSeek 這類開源模型掃得更深 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_0H_lfLDPDao.m4a" type="audio/mp4" length="2253519"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>幣安創辦人趙長鵬（CZ）在 Cointelegraph 拍下的黑客松現場問答裡，談 AI 時代的公司該怎麼防駭。他說只要技術團隊超過十個人，原始碼裡幾乎一定藏著正式環境的 API 金鑰和寫死的密碼，連註解裡都有，可以用 AI 掃出來、全部清掉。但他自己的經驗是，前沿模型的護欄太多，怕駭客拿去用，不讓你深入掃描資安問題；DeepSeek 這類開源模型反而掃得深很多，而 DeepSeek 只是其中一個選擇。趙長鵬曾因違反美國反洗錢規定坐牢四個月，2025 年獲川普特赦。
+
+影片來源：https://www.youtube.com/watch?v=fOTNwrfKXWg</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:12</itunes:duration>
+      <itunes:keywords>AI 101, AI 資安, API 金鑰, Binance, CZ, Changpeng Zhao, DeepSeek, 幣安, 資安, 趙長鵬, 開源模型, 駭客</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/0H_lfLDPDao/maxresdefault.jpg"/>
+      <media:community><media:statistics views="24"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>【AI 101】以太坊研究員 Justin Drake 說，OpenAI 不准員工拿未發表模型問密碼學，AI 找到破口後換加密只剩九個月 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_0hQ-78CnaOk</guid>
@@ -34,6 +54,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/0hQ-78CnaOk/maxresdefault.jpg"/>
       <media:community><media:statistics views="28"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_0hQ-78CnaOk.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】參與開發將棋 AI 的棋士山下數毅說，AI 的分數說你領先，換你自己下未必有那麼高的勝率 #Shorts</title>
@@ -54,6 +75,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/0zDQIjyu1ss/maxresdefault.jpg"/>
       <media:community><media:statistics views="191"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_0zDQIjyu1ss.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts</title>
@@ -76,6 +98,46 @@
       <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
+      <title>【AI 101】Google DeepMind 工程師說，AI 讓副總裁也交得出程式碼，審的人只好跟他說「抱歉，你這是垃圾程式碼」 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_L1M_TQLDqVk</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=L1M_TQLDqVk</link>
+      <description>&lt;p&gt;Geneviève Huskens 是 Google DeepMind 的資深開發者關係工程師，團隊做 AI Studio，已經讓住在團隊聊天室的 AI 代理幫忙修 bug、寫程式碼，連她主管的主管都用代理交了一大堆程式碼。她上 Podcast《Beyond Coding》（主持人 Patrick Akil）談到，現在不是工程師的人也能用 AI 做出亮眼的功能，但不能因此讓真正的工程師多做一堆事、被拉離更重要的工作。她說這種拉扯 Google 內部也有：副總裁交上來的程式碼寫得不怎麼樣，審的人只好硬著頭皮跟他說「抱歉，你這是垃圾程式碼」。她希望這只是暫時的，但整個業界都得想辦法解決。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=GAsBsy2cXGk&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/L1M_TQLDqVk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBPKEIwDw==&amp;amp;rs=AOn4CLAP_3bm9CnS2JeRx2bfHFYWhp0Mgw" alt="【AI 101】Google DeepMind 工程師說，AI 讓副總裁也交得出程式碼，審的人只好跟他說「抱歉，你這是垃圾程式碼」 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Geneviève Huskens 是 Google DeepMind 的資深開發者關係工程師，團隊做 AI Studio，已經讓住在團隊聊天室的 AI 代理幫忙修 bug、寫程式碼，連她主管的主管都用代理交了一大堆程式碼。她上 Podcast《Beyond Coding》（主持人 Patrick Akil）談到，現在不是工程師的人也能用 AI 做出亮眼的功能，但不能因此讓真正的工程師多做一堆事、被拉離更重要的工作。她說這種拉扯 Google 內部也有：副總裁交上來的程式碼寫得不怎麼樣，審的人只好硬著頭皮跟他說「抱歉，你這是垃圾程式碼」。她希望這只是暫時的，但整個業界都得想辦法解決。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=GAsBsy2cXGk&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/L1M_TQLDqVk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBPKEIwDw==&amp;amp;rs=AOn4CLAP_3bm9CnS2JeRx2bfHFYWhp0Mgw" alt="【AI 101】Google DeepMind 工程師說，AI 讓副總裁也交得出程式碼，審的人只好跟他說「抱歉，你這是垃圾程式碼」 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_L1M_TQLDqVk.m4a" type="audio/mp4" length="1516792"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Geneviève Huskens 是 Google DeepMind 的資深開發者關係工程師，團隊做 AI Studio，已經讓住在團隊聊天室的 AI 代理幫忙修 bug、寫程式碼，連她主管的主管都用代理交了一大堆程式碼。她上 Podcast《Beyond Coding》（主持人 Patrick Akil）談到，現在不是工程師的人也能用 AI 做出亮眼的功能，但不能因此讓真正的工程師多做一堆事、被拉離更重要的工作。她說這種拉扯 Google 內部也有：副總裁交上來的程式碼寫得不怎麼樣，審的人只好硬著頭皮跟他說「抱歉，你這是垃圾程式碼」。她希望這只是暫時的，但整個業界都得想辦法解決。
+
+影片來源：https://www.youtube.com/watch?v=GAsBsy2cXGk</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:49</itunes:duration>
+      <itunes:keywords>AI 101, AI Studio, AI 代理, AI 寫程式, Beyond Coding, Gemini, Geneviève Huskens, Google DeepMind, code review, coding agent, vibe coding, 程式碼審查</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/L1M_TQLDqVk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBPKEIwDw==&amp;rs=AOn4CLAP_3bm9CnS2JeRx2bfHFYWhp0Mgw"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/L1M_TQLDqVk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBPKEIwDw==&amp;rs=AOn4CLAP_3bm9CnS2JeRx2bfHFYWhp0Mgw"/>
+      <media:community><media:statistics views="1256"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】Lean 元老 Jeremy Avigad 說，AI 寫完 24 維球體堆積證明、電腦驗過是對的，卻沒人會看，對誰都沒有用 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_L8QSEbxgGXI</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=L8QSEbxgGXI</link>
+      <description>&lt;p&gt;卡內基美隆大學數學家 Jeremy Avigad 用電腦檢查數學證明超過 25 年，Lean 這套讓電腦逐行驗證明的系統剛起步，他就參與設計。他上 Podcast《Machine Learning Street Talk》談 Math, Inc. 的 AI 代理 Gauss 把 8 維和 24 維球體堆積的證明寫成 Lean 版本（8 維的證明是 Viazovska 2022 年拿費爾茲獎的成果之一）。他說 8 維那份有原專案的數學家接手整理、自己再寫；24 維那份據他所知沒有人看過，以後也不會有人看，Lean 認證它是對的，卻對誰都沒有用。AI 給的東西，要人真的去碰、能拿來做事，我們才會在乎。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=phJuX__-a5Q&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/L8QSEbxgGXI/maxresdefault.jpg" alt="【AI 101】Lean 元老 Jeremy Avigad 說，AI 寫完 24 維球體堆積證明、電腦驗過是對的，卻沒人會看，對誰都沒有用 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;卡內基美隆大學數學家 Jeremy Avigad 用電腦檢查數學證明超過 25 年，Lean 這套讓電腦逐行驗證明的系統剛起步，他就參與設計。他上 Podcast《Machine Learning Street Talk》談 Math, Inc. 的 AI 代理 Gauss 把 8 維和 24 維球體堆積的證明寫成 Lean 版本（8 維的證明是 Viazovska 2022 年拿費爾茲獎的成果之一）。他說 8 維那份有原專案的數學家接手整理、自己再寫；24 維那份據他所知沒有人看過，以後也不會有人看，Lean 認證它是對的，卻對誰都沒有用。AI 給的東西，要人真的去碰、能拿來做事，我們才會在乎。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=phJuX__-a5Q&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/L8QSEbxgGXI/maxresdefault.jpg" alt="【AI 101】Lean 元老 Jeremy Avigad 說，AI 寫完 24 維球體堆積證明、電腦驗過是對的，卻沒人會看，對誰都沒有用 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_L8QSEbxgGXI.m4a" type="audio/mp4" length="2562166"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>卡內基美隆大學數學家 Jeremy Avigad 用電腦檢查數學證明超過 25 年，Lean 這套讓電腦逐行驗證明的系統剛起步，他就參與設計。他上 Podcast《Machine Learning Street Talk》談 Math, Inc. 的 AI 代理 Gauss 把 8 維和 24 維球體堆積的證明寫成 Lean 版本（8 維的證明是 Viazovska 2022 年拿費爾茲獎的成果之一）。他說 8 維那份有原專案的數學家接手整理、自己再寫；24 維那份據他所知沒有人看過，以後也不會有人看，Lean 認證它是對的，卻對誰都沒有用。AI 給的東西，要人真的去碰、能拿來做事，我們才會在乎。
+
+影片來源：https://www.youtube.com/watch?v=phJuX__-a5Q</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 數學, Gauss, Jeremy Avigad, Lean, Machine Learning Street Talk, Math Inc, Sphere Packing, 形式化證明, 數學證明, 球體堆積</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/L8QSEbxgGXI/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/L8QSEbxgGXI/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1216"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>【AI 101】前 Google 中國總裁李開復說，「先做出 AGI 就贏走一切」是胡說：中美前段班只差 3 到 15 個月 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_RaDXZ01MFfc</guid>
       <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
@@ -94,6 +156,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/RaDXZ01MFfc/maxresdefault.jpg"/>
       <media:community><media:statistics views="87"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_RaDXZ01MFfc.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】哈佛數學中心主任 Dan Freed 把 AI 勝過數學家的方式歸成兩招：把前人的舊點子推到極限、把沒人同時精通的兩個領域接起來 #Shorts</title>
@@ -149,6 +212,40 @@
       <media:community><media:statistics views="7621"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_qTZUP-jgLS0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【晨星 DayStar Brilliant】台股千點震盪收紅 90 點，是止跌嗎？外資連 3 賣 768 億｜AI 供應鏈開始分化，星期四 3 大考驗</title>
+      <guid isPermaLink="false">themarketmemo_UJ5S28YMyCQ</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=UJ5S28YMyCQ</link>
+      <description>&lt;p&gt;12/8（二）台股盤後分析&lt;br/&gt;&lt;br/&gt;今天加權指數收在 38,976 點，漲 90 點，盤中高低點差了 1,000 點左右，成交量縮到 6,077 億。美股費半昨晚重挫將近 4%，台股卻沒有再被拖下去，因為台股星期一已經比美股早一步反應輝達的利空。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;・今天盤中一度跌 642 點再拉回，跟昨天的預測對照&lt;br/&gt;・特斯拉跟 SpaceX 合併談判破局，台股低軌衛星照樣漲停&lt;br/&gt;・紡織、工業電腦、光通訊大漲，資安軟體股反過來重挫&lt;br/&gt;・AI 供應鏈開始分化：散熱、電源、組裝站穩，PCB 跟材料還在被賣&lt;br/&gt;・外資連 3 賣 768 億、期貨空單接近 10 萬口&lt;br/&gt;・融資只減少 93 億，跟 11/25 比代表什麼&lt;br/&gt;・星期四要同時面對 Fed 利率決策、博通財報、輝達季報期限&lt;br/&gt;・量縮收紅要怎麼看&lt;br/&gt;&lt;br/&gt;如果你喜歡今天的內容，記得按讚、訂閱，也歡迎在留言告訴我們，你今天怎麼操作。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #融資 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UJ5S28YMyCQ/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股千點震盪收紅 90 點，是止跌嗎？外資連 3 賣 768 億｜AI 供應鏈開始分化，星期四 3 大考驗" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;12/8（二）台股盤後分析&lt;br/&gt;&lt;br/&gt;今天加權指數收在 38,976 點，漲 90 點，盤中高低點差了 1,000 點左右，成交量縮到 6,077 億。美股費半昨晚重挫將近 4%，台股卻沒有再被拖下去，因為台股星期一已經比美股早一步反應輝達的利空。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;・今天盤中一度跌 642 點再拉回，跟昨天的預測對照&lt;br/&gt;・特斯拉跟 SpaceX 合併談判破局，台股低軌衛星照樣漲停&lt;br/&gt;・紡織、工業電腦、光通訊大漲，資安軟體股反過來重挫&lt;br/&gt;・AI 供應鏈開始分化：散熱、電源、組裝站穩，PCB 跟材料還在被賣&lt;br/&gt;・外資連 3 賣 768 億、期貨空單接近 10 萬口&lt;br/&gt;・融資只減少 93 億，跟 11/25 比代表什麼&lt;br/&gt;・星期四要同時面對 Fed 利率決策、博通財報、輝達季報期限&lt;br/&gt;・量縮收紅要怎麼看&lt;br/&gt;&lt;br/&gt;如果你喜歡今天的內容，記得按讚、訂閱，也歡迎在留言告訴我們，你今天怎麼操作。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #輝達 #台積電 #外資 #融資 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UJ5S28YMyCQ/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股千點震盪收紅 90 點，是止跌嗎？外資連 3 賣 768 億｜AI 供應鏈開始分化，星期四 3 大考驗" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_UJ5S28YMyCQ.m4a" type="audio/mp4" length="26023355"/>
+      <itunes:author>晨星 DayStar Brilliant</itunes:author>
+      <itunes:summary>12/8（二）台股盤後分析
+
+今天加權指數收在 38,976 點，漲 90 點，盤中高低點差了 1,000 點左右，成交量縮到 6,077 億。美股費半昨晚重挫將近 4%，台股卻沒有再被拖下去，因為台股星期一已經比美股早一步反應輝達的利空。
+
+這支影片會講：
+・今天盤中一度跌 642 點再拉回，跟昨天的預測對照
+・特斯拉跟 SpaceX 合併談判破局，台股低軌衛星照樣漲停
+・紡織、工業電腦、光通訊大漲，資安軟體股反過來重挫
+・AI 供應鏈開始分化：散熱、電源、組裝站穩，PCB 跟材料還在被賣
+・外資連 3 賣 768 億、期貨空單接近 10 萬口
+・融資只減少 93 億，跟 11/25 比代表什麼
+・星期四要同時面對 Fed 利率決策、博通財報、輝達季報期限
+・量縮收紅要怎麼看
+
+如果你喜歡今天的內容，記得按讚、訂閱，也歡迎在留言告訴我們，你今天怎麼操作。
+
+#台股 #盤後分析 #輝達 #台積電 #外資 #融資 #小綾談世界財經</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:45</itunes:duration>
+      <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/UJ5S28YMyCQ/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/UJ5S28YMyCQ/maxresdefault.jpg"/>
+      <media:community><media:statistics views="6606"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
       <title>【晨星 DayStar Brilliant】台灣白天就能買美股了！23 小時交易怎麼下單？</title>
