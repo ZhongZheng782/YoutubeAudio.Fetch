@@ -29,6 +29,16 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】](yutinghaofinance_DQK3vMy1OMo_keyframes.md) | 2026-12-08 |
+| [2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】](yutinghaofinance_7FXOUkCMzDQ_keyframes.md) | 2026-12-04 |
+| [2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】](yutinghaofinance_OAMCHF-82e8_keyframes.md) | 2026-12-03 |
+| [2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】](yutinghaofinance_H41ltS9C5_0_keyframes.md) | 2026-12-02 |
+| [2026/11/26(四)急漲急跌!多空大屠殺?外資提款無底洞 國家隊能守住台股嗎?【早晨財經速解讀】](yutinghaofinance_7-V-NWQpF7I_keyframes.md) | 2026-11-26 |
+| [2026/11/25(三)反彈乏力 關稅帝君回來了?股市暴漲暴跌時代!牛市修正還是泡沫破裂？【早晨財經速解讀】](yutinghaofinance_BdGySn52EHU_keyframes.md) | 2026-11-25 |
+| [2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】](yutinghaofinance_BoizSUJ-z-s_keyframes.md) | 2026-11-24 |
+| [2026/11/19(四)AI股災遇上 史上最大IPO?輝達對中政策轉彎 美股這波 夠恐慌了嗎?【早晨財經速解讀】](yutinghaofinance_1zFM-c93KCY_keyframes.md) | 2026-11-19 |
+| [2026/11/18(三)輝達財報炸裂 老黃回鍋夢碎?新CEO如何面對 晶片禁令與融資風暴?【早晨財經速解讀】](yutinghaofinance_Bku5I3LcgSY_keyframes.md) | 2026-11-18 |
+| [2026/11/12(四)利空連環爆 輝達盤後重挫7% 老黃再爆桃花劫!股市V轉 該追股票嗎?【早晨財經速解讀】](yutinghaofinance_ODGD_qHlkPM_keyframes.md) | 2026-11-12 |
 | [2026/11/11(三)輝達跌不停 美股被拖垮?通膨炸鍋!12月升息避不了?【早晨財經速解讀】](yutinghaofinance_FjcRUxUZ290_keyframes.md) | 2026-11-11 |
 | [2026/11/10(二)美股大反彈!現在該加碼 還是停損?輝達小M頭 棒打AI多頭?【早晨財經速解讀】](yutinghaofinance_FDZ_qvI3qDU_keyframes.md) | 2026-11-10 |
 | [2026/11/9(一)黑天鵝?輝達間諜案 國安調查全面轉向?國安基金來了台股四萬點防線 守得住嗎?【早晨財經速解讀】](yutinghaofinance_eet_LPUY8Q0_keyframes.md) | 2026-11-09 |
@@ -46,6 +56,10 @@
 | [2026/10/21(三)全台游資氾濫 為何會錢荒?股匯大矛盾!台幣越貶經濟越強？【早晨財經速解讀】](yutinghaofinance_qaDEKdaJTto_keyframes.md) | 2026-10-21 |
 | [2026/10/20(二)美股跌完了嗎?年底反攻行情啟動?大賣空貝瑞卻警告:真正熊市剛開始？早晨財經速解讀】](yutinghaofinance_Q4THm8kBXSI_keyframes.md) | 2026-10-20 |
 | [2026/10/19(一)費半又入熊市!買點到了嗎?AI行情結束了?還是Q4最大買點?【早晨財經速解讀】](yutinghaofinance_b6e_2a_A5Is_keyframes.md) | 2026-10-19 |
+| [賴清德總統談產業政策](yutinghaofinance_7AuZ_qPcon0_keyframes.md) | 2026-10-18 |
+| [賴清德總統談AI政策](yutinghaofinance_9tgxOICMz2M_keyframes.md) | 2026-10-18 |
+| [賴清德總統看失聯移工問題](yutinghaofinance_18Rs1UefyKg_keyframes.md) | 2026-10-17 |
+| [賴清德總統談年輕人困境](yutinghaofinance_CzfczJVW3rg_keyframes.md) | 2026-10-17 |
 | [2026/10/16(五)賴清德總統談台灣經濟【早晨財經速解讀】](yutinghaofinance_JiP3avKjocg_keyframes.md) | 2026-10-16 |
 | [2026/10/15(四)費半暴跌 降息夢碎!通膨煞不住 10月升息風暴再起?【早晨財經速解讀】](yutinghaofinance_Q9jWUV1F2WE_keyframes.md) | 2026-10-15 |
 | [2026/10/14(三)外資狂砍1600億 股市怎麼又要崩了?韓股先倒破年線 台股撐得住?【早晨財經速解讀】](yutinghaofinance_1Tygxzj3E1M_keyframes.md) | 2026-10-14 |
