@@ -93,7 +93,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "CucqrpV27Ks"
+      "youtube_sync_cursor": "RaDXZ01MFfc"
     },
     {
       "id": "jimainotebook",
@@ -243,7 +243,12 @@
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UC0SDKT4nH1JRYfPsAJV02yQ",
           "storage_dir": "daystar-brilliant",
-          "date_after": "2026-12-01"
+          "date_after": "2026-12-01",
+          "youtube_channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
+          "youtube_uploads_playlist_id": "UU0SDKT4nH1JRYfPsAJV02yQ",
+          "youtube_sync_cursor": "t9Wy9EQNgU8",
+          "sync_completed_scope": "since_date:2026-12-01",
+          "youtube_sync_scope": "since_date:2026-12-01"
         },
         {
           "channel_id": "UCpbrtkuyHfDLy0FBrh4Qn6Q",
