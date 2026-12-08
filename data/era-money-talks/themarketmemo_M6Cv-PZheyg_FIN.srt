@@ -1,459 +1,442 @@
 [METADATA]
-Source: themarketmemo_M6Cv-PZheyg_youtube-transcript-auto
-Language: en
+Source: themarketmemo_M6Cv-PZheyg_exp11
+Language: zh
 ---
-(00:00.376) Professor Chen, what I just showed the
-(00:02.266) audience is the presumptive Democratic
-(00:04.157) Speaker. In fact, many high-profile
-(00:06.324) Democrats want to talk to Jensen Huang,
-(00:08.388) like Elizabeth Warren who also wants a
-(00:10.399) word with him.
-(00:11.885) Warren is expected to be the chair of
-(00:13.712) the Committee on Banking, Housing, and
-(00:15.587) Urban Affairs in the next session.
-(00:18.747) Therefore, we can predict that the
-(00:20.445) congressional political battle Jensen
-(00:22.289) Huang and Nvidia are facing this round
-(00:24.182) will last at least several months.
-(00:27.223) During these months, changes in finance
-(00:29.264) and the entire industry could have many
-(00:31.306) direct and indirect impacts on Taiwan.
-(00:34.945) >> Alright, we will analyze these three key
-(00:36.975) points in a moment: what exactly this
-(00:38.858) smuggling scandal is about, whether
-(00:40.641) there has been intelligence infiltration
-(00:42.622) , and finally, Nvidia’s corporate
-(00:44.406) governance.
-(00:46.412) These are all focal points, but before
-(00:48.356) we discuss them, let's ask ourselves a
-(00:50.301) question: do you think Jensen Huang is
-(00:52.246) aware of these matters or not?
-(00:54.490) >> Hmm. Do you think the Secretary of
-(00:56.371) Commerce is intentionally not
-(00:57.753) investigating, or is she just unaware?
-(00:59.603) Do you think Trump, who is uninvolved in
-(01:01.787) this, is aware of it or not? That’s why
-(01:04.392) Secretary of State Hillary said this is
-(01:06.328) a Watergate-style incident.
-(01:08.595) Under these circumstances, as you just
-(01:10.410) mentioned, what the Republicans
-(01:11.900) currently want to do is try to gloss
-(01:13.623) over it while they are still in power.
-(01:17.142) This includes the possibility that
-(01:18.739) during the Commerce Department Deputy
-(01:20.474) Secretary's hearing, they might claim
-(01:22.208) it's an administrative matter to avoid
-(01:23.988) saying too much.
-(01:25.842) Jensen might also try to dodge it.
-(01:28.325) So, we shouldn't have high expectations
-(01:30.185) for the hearings over these two days
-(01:31.905) while the Republicans are still in
-(01:33.533) charge.
-(01:34.590) But it will be different very soon next
-(01:36.451) year, when all committees will be led by
-(01:38.358) the Democrats. How could they not sink
-(01:40.396) their teeth into such a juicy piece of
-(01:42.092) meat? So, there are going to be many
-(01:44.073) issues.
-(01:45.047) However, I still need to explain briefly
-(01:47.072) : from the moment this incident occurred
-(01:49.098) , we remember I mentioned here before
-(01:51.022) that it actually involves a very serious
-(01:53.099) espionage case.
-(01:54.639) I will explain why that is, and secondly
-(01:56.832) , why the White House is so involved. So
-(01:59.064) , looking at the negative side, it is
-(02:01.007) that he acted for personal gain. To be
-(02:03.028) honest, I mentioned on this program
-(02:04.741) before that he might have potentially
-(02:06.550) averted a financial crisis. If things
-(02:08.619) had collapsed like that, everyone would
-(02:10.431) have gone down together, so at least he
-(02:12.241) slowed down the trend of that crisis at
-(02:14.052) the time.
-(02:15.450) But I think the hearings over these two
-(02:17.347) days, if this is a Watergate-style
-(02:19.007) affair, should be seen as a prelude,
-(02:20.762) telling everyone what we are going to
-(02:22.564) see next year.
-(02:25.467) So, the hearings over these past few
-(02:27.235) days aren't the main point, but I must
-(02:29.099) say, they will definitely ask how long
-(02:30.963) you've been associated with Alex Huang
-(02:32.827) Le.
-(02:34.384) >> It looks like they already have the
-(02:35.958) intelligence.
-(02:36.627) >> It’s been over a year or two, and during
-(02:38.728) these two years, he has been reporting
-(02:40.634) to the MSS—the Ministry of State
-(02:42.345) Security. Another point is whether you
-(02:44.210) leaked secrets; they aren't just worried
-(02:46.083) about you selling chips to mainland
-(02:47.728) China today, that’s just hardware.
-(02:49.969) They are now worried about what you
-(02:51.519) might have leaked while you were
-(02:52.941) discussing details with him, especially
-(02:54.664) matters concerning delivery strategies.
-(02:56.445) Secondly, they will question this NVIDIA
-(02:58.321) consultant, because this NVIDIA
-(02:59.786) consultant called the Deputy Secretary
-(03:01.571) of Commerce and asked them to stop the
-(03:03.356) investigation, and they actually stopped
-(03:05.187) . What is going on there? And for the
-(03:06.925) Singapore clients, didn't your BS go in
-(03:08.801) to conduct an audit? The audit found
-(03:10.608) 50,000 chips missing, so what is the
-(03:12.385) reason you didn't pursue the
-(03:13.777) investigation further? Now, let's
-(03:15.470) understand that they will definitely
-(03:17.274) harp on this.
-(03:19.125) We'll see how they put it, and the
-(03:20.738) Chinese media will likely ask, but I
-(03:22.444) want to give two examples to show
-(03:24.012) everyone how these chips break through
-(03:25.811) the U.S. Department of Commerce's export
-(03:27.701) restrictions.
-(03:29.460) >> To reach mainland China or Southeast
-(03:31.318) Asia, there are actually two models here
-(03:33.326) . I will explain the details of how they
-(03:35.241) are set up later. Simply put, the
-(03:37.271) Singapore model is what we see with Alex
-(03:39.453) Huang Le.
-(03:41.285) Overall, he used a gaming company he
-(03:43.325) originally controlled, split it up, and
-(03:45.531) we can see many shell companies used to
-(03:47.737) launder [assets], and then—who knows—[
-(03:50.053) the funds] went to Singapore.
-(03:52.644) To be honest, when we worked in the
-(03:54.428) financial industry, everyone knew how
-(03:56.311) this path worked.
-(03:58.216) And this time, it was an accident in
-(04:00.071) Shanghai, because the Blackwell servers
-(04:02.078) were used as collateral, which led to it
-(04:04.134) being exposed, and that is why this case
-(04:06.190) exists.
-(04:07.627) But this is just one instance. Another
-(04:09.741) is here in the U.S.;take Super Micro,
-(04:12.049) for example. Executives there were
-(04:14.381) directly involved, purchasing NVIDIA
-(04:16.388) GPUs in the U.S., assembling them, and
-(04:18.502) then using forged documents to export
-(04:20.564) them to Southeast Asia before rerouting
-(04:22.734) them to mainland China—that’s why China
-(04:25.121) has so many. So, when this case is
-(04:26.928) investigated further, it turns out this
-(04:28.848) person, this former executive, is the
-(04:30.673) wife of a former senior NVIDIA
-(04:32.161) consultant, so the connections here are
-(04:34.081) very complex. So this explains how he
-(04:36.114) smuggles things, and another thing is,
-(04:38.049) the intelligence committee for next year
-(04:40.033) —I heard they were rejected again this
-(04:42.067) time—we won't go into details, but
-(04:43.902) simply put, here's what they want to
-(04:45.737) look into.
-(04:46.743) Mm.
-(04:47.176) >> First, if that's the case, in our work
-(04:49.139) against intelligence infiltration, we
-(04:51.052) need to know about these "honey traps"
-(04:53.016) and blackmail materials; what kind of
-(04:54.929) leverage do they actually have on you?
-(04:56.964) As we’ve said, you’ve been "compromised
-(04:59.171) ."
-(05:00.091) Basically, you must have some dirt on
-(05:01.805) you; we can’t rule it out because it’s
-(05:03.745) been going on for too long.
-(05:06.310) >> Right, second, in this situation, look
-(05:08.309) at the cross-border identity laundering
-(05:10.359) I mentioned.
-(05:12.040) I’ll tell everyone, this laundering—
-(05:14.047) back when I was in banking, helping the
-(05:16.055) U.S. with this—is just like money
-(05:17.861) laundering.
-(05:19.477) It’s the same thing, so you can see he
-(05:21.432) keeps laundering money.
-(05:23.274) Third, he thinks you won't pursue it in
-(05:25.245) Southeast Asia. Well, Southeast Asia
-(05:27.398) accounts for about 20%of NVIDIA's
-(05:29.524) exports. If you restrict that, Southeast
-(05:31.661) Asia might face a crisis, because their
-(05:33.581) supply chain and economy are heavily
-(05:35.357) reliant on it. So, we now see the U.S.
-(05:37.310) also relying on another thing:
-(05:38.836) counter-lobbying by non-traditional
-(05:40.608) intelligence personnel. There’s a lot of
-(05:42.671) this, both within the U.S. and abroad.
-(05:44.431) As for the domestic side, frankly, the
-(05:46.271) current trend in U.S. regulations is
-(05:48.017) that if it involves technology and
-(05:49.669) national security, your top management
-(05:51.509) must undergo anti-infiltration checks.
-(05:53.403) Let me explain the details.
-(05:56.533) When we checked the specifics in the
-(05:58.404) financial reports of the mainland
-(06:00.124) companies, we saw this company, Jiangsu
-(06:02.148) Letao, is basically controlled by this
-(06:04.121) Alex Huang.
-(06:07.772) You talk about Company 2, 3, and 4, but
-(06:10.293) when you dig into it, you find one is
-(06:12.688) Tencent, which invested $ 20 million,
-(06:15.083) and another is Wuxi Longteng, also
-(06:17.290) controlled by Alex Huang.
-(06:21.340) Then there’s Megaspeed, another empty
-(06:23.256) shell.
-(06:25.272) You can see they’ve got it all rigged.
-(06:28.716) I’ll show you, I don't want to make it
-(06:30.875) too complicated, but simply put, this
-(06:32.877) Huang character uses two fronts: he and
-(06:34.984) someone named Huang Yu.
-(06:38.279) Huang Yu handles things inside China,
-(06:40.293) and Huang handles things abroad, with
-(06:42.307) many shell companies underneath, all set
-(06:44.480) up to launder funds.
-(06:46.620) So, in the end, look at how it has gone
-(06:48.827) in a full circle, from Artista,
-(06:50.592) Singapore, to this Stark thing, and
-(06:52.579) finally, you find it leads to Jiangsu
-(06:54.675) Leta, just as I discovered from the
-(06:56.662) reports earlier. So, this has clearly
-(06:58.809) been a long-term plan. This company
-(07:01.086) could not have possibly gone from being
-(07:02.926) completely unknown to a major player
-(07:04.627) overnight; there must be someone behind
-(07:06.467) it. I’m saying this because there is
-(07:08.512) still something very opaque about it,
-(07:10.123) which I’ll share on the next page.
-(07:12.899) >> All these overseas companies have names
-(07:15.029) like "something-something" shares in the
-(07:17.214) US.
-(07:18.665) Simply put, like Linden Shares, Wind
-(07:20.906) Shares, or Osmanthus Shares.
-(07:23.427) >> They all have a common thread.
-(07:25.464) However, there is one thing we notice—
-(07:27.400) though it’s hard to see here, there are
-(07:29.434) solid lines and dotted lines.
-(07:32.196) The dotted lines represent where they
-(07:34.060) made cuts or divestments after
-(07:35.581) discovering potential issues.
-(07:38.432) But overall, you can see that this map
-(07:40.260) of people tells us this network has been
-(07:42.183) in the works for a long time.
-(07:46.129) The point is, during this process,
-(07:47.945) whether it was using the computing power
-(07:50.073) set up in Southeast Asia for Chinese use
-(07:52.149) , or using other methods to export GPUs
-(07:54.225) directly to China, has this been going
-(07:56.249) on for so long that nobody knew?
-(07:59.992) As I just asked, do you really not know
-(08:02.113) ?
-(08:04.530) Of course, during the congressional
-(08:06.202) hearings, I believe many would advise
-(08:07.968) him to speak less or claim the Fifth
-(08:09.687) Amendment, but if this investigation
-(08:11.406) continues, it might inadvertently end up
-(08:13.311) dragging the Secretary of Commerce into
-(08:15.169) it.
-(08:17.805) It is rumored that the Secretary of
-(08:19.618) Commerce donated 20 million to Trump’s
-(08:21.683) future library to avoid being fired.
-(08:24.251) This was reported by the Wall Street
-(08:25.902) Journal. Just look at why such a large
-(08:28.297) company exists.
-(08:29.250) >> His company itself has rotted to this
-(08:31.328) extent.
-(08:31.811) >> One person running the show for sixty
-(08:33.622) people, with no committees underneath,
-(08:35.481) no succession plan, and blatant
-(08:37.007) dishonesty. Based on my previous
-(08:38.611) experience in regulatory agencies, it is
-(08:40.523) very hard for me to believe that this
-(08:42.294) company's financial reports are not
-(08:43.974) fraudulent or misleading. Since the SEC
-(08:46.070) investigation is independent—because
-(08:47.978) it's an independent commission—we can
-(08:49.934) expect a lot more news to come out in
-(08:51.793) the next few months. So, this is a fire
-(08:54.232) that won't go out.
-(08:55.928) Huang Ren-hsun, if you want to cooperate
-(08:57.970) , you must start thinking seriously in
-(08:59.961) the coming months about handing over
-(09:01.850) power, as you just mentioned earlier.
-(09:04.728) >> Why did our stock market plummet? I
-(09:06.781) remember saying this here a month ago.
-(09:10.278) >> The first to be hit will certainly be
-(09:12.091) the server sector, followed by the
-(09:13.761) assembly plants, and then perhaps...
-(09:17.885) >> Right, look at mainland China; so once
-(09:19.934) they tighten things up—because it's
-(09:21.932) essentially the central bank of the AI
-(09:23.981) supply chain—so...
-(09:26.016) >> When they tighten up, everyone else is
-(09:27.907) bound to tighten up, including Southeast
-(09:29.896) Asia and other regions. Simply put, this
-(09:31.967) entire supply chain is indeed likely to
-(09:33.980) see some order cuts and price reductions
-(09:35.993) ; it’s unavoidable. So, the market
-(09:38.095) reaction today is just us knowing this
-(09:40.234) was bound to happen, so why wait?
-(09:42.772) This is a realistic issue. Another thing
-(09:44.987) , he needs to realize that in the future
-(09:46.924) , both the executive and legislative
-(09:48.716) branches will be very strict. So I’m
-(09:51.013) telling you, to prevent this from
-(09:52.634) happening again, the U.S. will
-(09:54.112) definitely have an investigative
-(09:55.685) committee, and internally it will be the
-(09:57.639) same; every single item will have to
-(09:59.402) undergo a very in-depth investigation.
-(10:02.068) So we say, if they treat this as if the
-(10:04.048) Secretary of Commerce was aware...
-(10:06.260) >> Hmm.
-(10:07.187) >> Trump, especially with the Republican
-(10:09.103) Party currently deliberately
-(10:10.566) demonstrating, then in the future, as
-(10:12.483) just mentioned, we start building the
-(10:14.399) case, right? By the time they take power
-(10:16.519) next year, before the 2028 U.S.
-(10:18.135) presidential election, I'll keep feeding
-(10:20.205) it, but until when? Don’t be too fast;
-(10:22.134) you can't wipe them out too early, it
-(10:23.709) won't have much effect. Until when do
-(10:25.324) you keep feeding it to have a major
-(10:26.769) impact on the election? It's estimated
-(10:28.491) that for this case, Jensen Huang might
-(10:30.305) have a rough time in the U.S. Congress
-(10:32.120) over the next six months. Will he really
-(10:34.004) be able to endure it? I think it still
-(10:35.824) needs to be observed, but I believe
-(10:37.505) everyone has plenty of intelligence and
-(10:39.373) secrets in their hands.
-(10:41.252) In the future, there will be a lot of
-(10:42.938) media reports coming out because
-(10:44.403) everyone will be gunning for him.
-(10:47.253) We will continue to track the
-(10:48.510) development of this matter and report
-(10:50.103) back to you.
-(10:51.728) >> Okay, Professor Chen, let me respond to
-(10:54.306) a few parts.
-(10:55.761) First, the first part is about Huang’s
-(10:57.934) systems.
-(10:59.908) One of the key bases for laundering
-(11:01.537) chips and money is Singapore.
-(11:04.190) Yes.
-(11:05.087) >> Eventually, Singapore will have to hand
-(11:07.022) all this data over to the Americans
-(11:08.764) sooner or later.
-(11:10.278) I also believe U.S. intelligence
-(11:11.847) agencies are very capable in Singapore
-(11:13.701) and may have already grasped all kinds
-(11:15.555) of information; it’s just a matter of
-(11:17.457) when they decide to leak it.
-(11:19.296) Right.
-(11:21.687) >> And the second point is, after Huang
-(11:23.555) laundered funds back to China, along
-(11:25.424) with his past gaming-related businesses
-(11:27.444) and a bunch of shell companies—a rather
-(11:29.566) large base in Shanghai—then Chen
-(11:31.333) Jining’s administration collapsed.
-(11:36.924) >> Many people in China are leaking
-(11:38.655) information online, claiming that
-(11:40.439) President Xi Jinping demanded the "Big
-(11:42.486) Fund" and major progress in
-(11:43.955) semiconductors, but after all this time
-(11:46.002) , the domestic products are unusable, so
-(11:48.153) they're using smuggled goods as a
-(11:49.937) substitute.
-(11:53.602) Then, online leaks revealed that for the
-(11:55.712) "Big Fund's" Shanghai innovation project
-(11:57.771) , Chen Jiling’s wife directly pocketed
-(11:59.881) the funds.
-(12:01.759) Furthermore, US media yesterday exposed
-(12:04.482) details regarding GB300 server racks.
-(12:07.281) >> Yes.
-(12:08.105) >> Once each rack lands in China, the price
-(12:10.300) becomes four times higher.
-(12:12.829) Meaning, if the market price overseas is
-(12:15.207) , say, 100 million dollars, it reaches
-(12:17.525) 400 million dollars in China.
-(12:19.906) Wow, the profit margin is huge—there’s
-(12:22.163) 300 million dollars in the middle. Based
-(12:24.314) on what’s been exposed over the past few
-(12:26.213) days, the total smuggling profits
-(12:27.715) actually run into the tens of billions
-(12:29.438) of dollars. Yes, yes.
-(12:31.068) >> So, who is splitting those tens of
-(12:32.835) billions? I’ve said this N times: Huang
-(12:34.740) Le definitely wouldn't dare take it all
-(12:36.428) for himself. If he had the ability to
-(12:38.070) swallow that much, he would have been
-(12:39.644) killed long ago.
-(12:40.407) >> Yes.
-(12:41.716) >> Tens of billions of dollars is even
-(12:43.440) bigger than any previous military
-(12:45.068) procurement case. People don't have a
-(12:46.989) concept of what tens of billions of
-(12:48.802) dollars means, so let me give you a
-(12:50.614) simple idea: 30 billion US dollars is
-(12:52.527) roughly one trillion Taiwan dollars.
-(12:54.440) >> Yes. So, we see that after this matter
-(12:57.204) was exposed, Huang Le disappeared. It’s
-(13:00.131) estimated that he was either being
-(13:01.796) protected or taken out.
-(13:03.930) It currently looks like he might be
-(13:05.768) under protection, but the US will
-(13:07.504) certainly pursue this to the end.
-(13:09.783) So I am implying something; we saw the
-(13:11.963) Shanghai data chief suddenly get
-(13:13.807) replaced, and people thought he was the
-(13:16.043) successor, so how could that happen?
-(13:18.778) That’s why I have been suspecting that
-(13:20.440) there might be some connection here.
-(13:23.255) Simply put, we saw Zhao Lijian mention
-(13:25.317) that this meeting between Trump and Xi
-(13:27.380) in Shenzhen was their third this year,
-(13:29.443) which should have been okay.
-(13:31.622) However, you discover one thing: Trump—
-(13:34.220) who knows what they discussed—anyway,
-(13:36.754) after returning to the US, he announced
-(13:39.289) such high tariffs.
-(13:40.971) Added to the outbreak of this case, you
-(13:42.996) can see there is an interplay between
-(13:44.921) these events.
-(13:46.297) So, in summary, we can see that the US
-(13:48.650) Congress, whether the House or the
-(13:50.762) Senate, or Democrats and Republicans,
-(13:53.055) actually hold a consistent view on China
-(13:55.469) . Therefore, I suspect that even with
-(13:57.422) his executive power, it remains
-(13:59.015) questionable whether Trump could
-(14:00.658) actually block this; at the very least,
-(14:02.649) his authority isn't that absolute.
-(14:04.442) However, if people keep digging into
-(14:06.177) this, as you just mentioned, there is
-(14:07.959) already an internal struggle within the
-(14:09.834) Republican Party over who will be the
-(14:11.616) next presidential candidate. Currently,
-(14:13.571) Marco seems more popular, but as the
-(14:15.390) Wall Street Journal suggests, if you
-(14:17.210) don't distance yourself now, you'll get
-(14:19.177) dragged in. It’s like someone wanting to
-(14:21.247) run for office for a long time, but once
-(14:23.137) you're already implicated, what can you
-(14:24.981) do? So, this isn't simply a matter of
-(14:27.000) violating export controls, nor is it
-(14:28.938) merely a breach of intelligence. In fact
-(14:31.129) , this concerns how the entire U.S.
-(14:33.259) political sphere will evolve, so to some
-(14:35.685) extent, maybe that’s why Marco exposed
-(14:38.111) this early on, breaking the news back in
-(14:40.536) March. The truth is, he knew that if he
-(14:42.659) didn't, he might get caught up in
-(14:44.378) Trump's orbit, and according to Trump's
-(14:46.399) own maxim, once you’re entangled with
-(14:48.421) him, you can never hope to recover.
-(14:50.353) >> Hello everyone, I’m Ling Guan.
-(14:52.656) I have a brand new official personal
-(14:54.445) channel called "Ling Guan Talks," and I
-(14:56.380) invite you all to join me to discuss
-(14:58.170) things together. Please subscribe, share
-(15:00.653) , and hit the notification bell.
+(00:00.000) 陳老師,我剛剛播給觀眾朋友看的是民主黨的準議帳。
+(00:04.220) 那其實民主黨很多大咖都指名道姓要找黃仁勳聊天。
+(00:09.060) 像華倫也是要找他聊天。
+(00:10.980) 華倫預計可能是下一個會期的銀行事務委員會的主席。
+(00:18.320) 所以這一回合黃仁勳跟輝達遇到的國會政治戰,
+(00:23.260) 我們可以預測至少會好幾個月。
+(00:25.700) 那這幾個月當中可能包含金融跟整個產業的變化
+(00:30.160) 對臺灣都會很多直接間接的影響
+(00:33.760) 好 我們等一下會來分析這三個重點
+(00:36.900) 就是說這個晶片的走私到底是什麼一回事
+(00:40.600) 有沒有被滲透在情報上面
+(00:42.760) 還有一個揮打公司自己 這都是他們的重點
+(00:45.580) 可是在談這三個重點之前 我們先問一個問題
+(00:49.020) 各位自己問一下 你覺得這些事情
+(00:52.060) 黃榮鑫是知情還是不知情
+(00:54.700) 你覺得商務部長故意不查
+(00:56.600) 是知情還是不知情
+(00:57.780) 你覺得川普說
+(00:59.280) 哎呀 這個人沒事
+(01:00.200) 他是知情還是不知情
+(01:02.500) 所以啊 前國務卿Hillary
+(01:04.980) 他說這個是一個水門案事件
+(01:07.420) 如果是這種情況之下
+(01:09.060) 就剛剛 你剛剛所提到的
+(01:10.940) 這個共和黨目前想要做
+(01:13.220) 就是說在我現在還主政的時候
+(01:15.540) 盡量給他掩飾過去
+(01:17.260) 包括也許說商務部的副部長
+(01:20.820) 聽證會的時候
+(01:21.420) 他可以主張說
+(01:22.680) 這是我行政特權
+(01:23.940) 那你可以不要去講太多事實
+(01:25.940) 其實黃仁新也可能迴避一下
+(01:27.820) 所以我們應該是說
+(01:29.620) 這兩天的聽證會
+(01:30.980) 在共和黨還在主政的時候
+(01:33.240) 不要期待太高
+(01:34.300) 可是明年很快啦
+(01:36.540) 所有的委員會都是這個民主黨主導
+(01:39.140) 他們怎麼可能拿到這一塊肥肉
+(01:41.360) 不把它好好的咬一咬
+(01:42.440) 所以就變得有很多的問題
+(01:43.980) 但是我還是要解釋一下
+(01:45.960) 簡單來講
+(01:46.880) 我們從這一次事件發生
+(01:49.380) 我們記得上次我在這邊就講到是說
+(01:51.220) 說其實這本身涉及到很嚴重的間諜案
+(01:54.480) 我等一下解釋為什麼這樣講 第二個
+(01:56.720) 為什麼白宮要這麼介入
+(01:58.200) 所以講起來 我們看到是說
+(02:00.860) 壞的一面就是說
+(02:01.940) 他是為了個人利益 坦白講
+(02:04.060) 我之前也在這題節目說
+(02:06.360) 他說不定有可能避免了一個金融危機
+(02:09.120) 如果那樣崩下去的話
+(02:10.680) 大家都一起跨跨
+(02:11.900) 所以至少他把那時候危機的趨勢緩和下來
+(02:14.920) 但是這兩天的聽證
+(02:16.340) 我覺得就是一個類似
+(02:17.860) 如果是水門案的話
+(02:18.880) 應該這是一個序曲
+(02:20.820) 跟大家講是說
+(02:22.080) 我們明年要期待什麼
+(02:23.440) 所以這裡面明年的這個
+(02:25.760) 我們講這幾天的聽證會不是重點
+(02:28.520) 可是我要講一下是說
+(02:29.460) 他們一定會問你跟Alice黃樂交往有多久
+(02:34.320) 這樣看起來他們情報都有了
+(02:37.290) 是一兩年以上
+(02:38.210) 而且這一兩年裡面
+(02:39.390) 他有跟MSS國安部都在做匯報
+(02:43.050) 另外一個你有沒有洩密
+(02:44.590) 他們不是說擔心你今天把機櫃賣到中國大陸而已
+(02:48.490) 那是硬體 現在擔心說
+(02:50.420) 你跟他在整編細語的時候
+(02:52.360) 你洩漏了什麼
+(02:53.360) 那裡面涉及到撤離的事情
+(02:55.200) 第二個就是要問這個華麗顧問
+(02:58.180) 因為這個回答華麗顧問
+(03:00.360) 打電話給商務部的副部長說
+(03:01.920) 請你不要再查了
+(03:03.260) 他真的就不查了
+(03:04.460) 那這是怎麼一回事
+(03:05.720) 那新加坡客人
+(03:06.740) 你們那個BIS不是去做集合嗎
+(03:09.680) 集合發現少了五萬個晶片
+(03:11.880) 那到底你們沒有追查下去的原因是什麼
+(03:14.720) 那這裡面我們就理解一下
+(03:17.180) 他們一定要抄這個東西
+(03:18.420) 我們看他怎麼講 黃仁鑫本身大概就問
+(03:20.740) 可是我這裡舉兩個例子
+(03:22.760) 跟大家講 他這個晶片是怎麼樣突破
+(03:25.740) 美國商務部的這個禁止出口的限制
+(03:28.700) 到達這個中國大陸
+(03:30.560) 或者是在東南亞
+(03:31.580) 其實他這裡有兩個模式 細的
+(03:33.960) 我會再講他怎麼樣搭
+(03:35.460) 簡單的來講 新加坡模式
+(03:37.860) 就是我們看得到的Alice黃樂
+(03:39.980) 他整個來講的話
+(03:41.480) 就是說他利用原來中資的一個遊戲公司
+(03:45.100) 把它分拆
+(03:45.640) 我們可以看到他很多的這個空殼公司
+(03:48.820) 然後去洗白
+(03:49.940) 然後再過水
+(03:50.900) 就是說跑到新加坡去 坦白講
+(03:53.380) 我們在金融業服務的時候
+(03:54.600) 大家都知道這條路是怎麼走的
+(03:56.480) 然後呢
+(03:57.280) 這一次是因為意外的 上海的部分
+(04:00.160) 因為這個Blackwell的伺服器
+(04:01.940) 被人家拿去做這個抵押
+(04:04.140) 所以就暴露出來
+(04:05.440) 所以整個來講才有這支法
+(04:07.280) 可是這只是其中一個
+(04:08.460) 另外一個是在美國本路也一樣啊
+(04:10.780) 就用Supermicro來講的話
+(04:13.020) 裡面的這個高層 直接涉案
+(04:15.920) 他在美國採購這個NVIDIA的GPU
+(04:19.180) 然後組裝
+(04:20.280) 然後用偽造一些文件
+(04:21.780) 在東南亞出口
+(04:22.720) 再轉到中國大陸去
+(04:23.740) 所以為什麼中國會有這麼多
+(04:25.380) 所以像這個案子一追下去說
+(04:27.160) 這個人 原來這個前高層
+(04:29.980) 他是這個原來揮打資深顧問的老婆
+(04:33.180) 所以這裡面關係很複雜
+(04:34.940) 所以這個是一個是說
+(04:36.460) 他是怎麼走私的
+(04:37.520) 另外一個可能在明年的
+(04:39.760) 另外情報委員會 這次情報委員會
+(04:41.200) 聽說也是被拒絕
+(04:42.600) 不要 先不要參加
+(04:43.780) 我們就不講細節
+(04:44.620) 簡單來講 他要看什麼事情
+(04:47.220) 第一個 如果這樣的話
+(04:48.440) 我們在這緩情報 緩
+(04:50.100) 滲透的工作裡面
+(04:51.040) 就要知道這個美人計
+(04:52.980) 還有黑材料
+(04:54.000) 你到底什麼把柄在人家手裡
+(04:56.220) 我們這邊就講嘛
+(04:57.660) compromise 就是類似被妥協掉了
+(05:00.100) 基本上你一定是有把柄在人家
+(05:02.100) 我們都不能排除
+(05:04.200) 因為太久了嘛
+(05:05.260) 第二個 他這種情況就是
+(05:07.980) 你看看我剛剛講
+(05:08.860) 跨國的這個身份的洗白
+(05:11.040) 我跟大家講
+(05:11.740) 這個洗白 就當時我們在銀行界
+(05:14.380) 我們在幫美國做這個還洗錢
+(05:16.120) 這跟洗錢一樣 一樣嘛
+(05:17.560) 他就是 洗晶片跟洗錢是類似的
+(05:19.700) 其實是一樣
+(05:20.200) 所以你就看得到他一再的來洗錢
+(05:23.080) 第三個 因為他覺得東南亞
+(05:25.020) 你不會去追 好啦
+(05:26.320) 東南亞在NVIDIA的部分出口
+(05:28.620) 大概二十趴
+(05:29.220) 你說那個部分一限制下去
+(05:30.660) 那東南亞搞不好有危機
+(05:32.500) 因為這個他的供應鏈跟經濟化
+(05:34.760) 靠他很下
+(05:35.360) 所以呢
+(05:35.860) 我們現在看美國還要靠一件事情
+(05:37.720) 非傳統情報人員的反向的遊說
+(05:41.340) 這個很多 美國國內也是 國外也是
+(05:43.860) 那剛剛講到國內也是 來講
+(05:45.680) 老實講 美國現在的法規的趨向是說
+(05:48.460) 只要跟科技 國安有關的
+(05:50.900) 你的高層都需要接受緩滲透
+(05:52.860) 那我再跟大家解釋一下細節
+(05:54.780) 這個是我們去查細節的時候
+(05:57.020) 從大陸這個公司的報表
+(05:58.900) 你們去看 因為大陸這個公司
+(06:00.820) 這個是江蘇的樂泰
+(06:03.040) 基本上是那個Alex黃佐控制
+(06:05.720) 他你們講公司二 公司三 公司四
+(06:07.860) 結果你一查 細查一追的時候
+(06:09.660) 之後發現說 一家是騰訊
+(06:12.180) 他投了兩千萬美金
+(06:13.980) 另外一家是無錫世紀的龍騰
+(06:16.400) 這一家就是Alice Huang控制的
+(06:18.740) 另外一個是加速 美加速
+(06:21.340) Megaspeed 也是這個
+(06:22.820) 我們看到Alice Huang控制
+(06:24.280) 所以你可以知道是說
+(06:25.720) 他們都套好了
+(06:26.320) 我再給大家看
+(06:27.460) 我不希望讓大家看得很複雜
+(06:28.920) 不過簡單的來講
+(06:29.900) 這個黃樂 Alice Huang
+(06:32.900) 他做的方法有兩個手套
+(06:35.020) 他跟他的姐妹 叫黃瑜
+(06:37.840) 黃瑜他是做中國國內的
+(06:39.840) 黃樂是做國外的
+(06:40.940) 然後底下就搞了很多的殼子公司
+(06:43.520) 然後繼續分開 都是在逃避規劃
+(06:46.160) 所以最後你看看 跑了一大圈
+(06:49.180) 比如美術達 新加坡到了這個什麼
+(06:51.880) 斯塔克等等 繞到最後面來
+(06:53.800) 你發現到了江蘇的樂泰
+(06:55.820) 就是我剛剛這個 從報表裡面看出來
+(06:57.620) 所以講起來 這個都是很長久的計畫
+(07:00.600) 這個加坡不會可能說一下子
+(07:03.040) 從一個名不見經傳的突然之間
+(07:05.760) 變個大佬 這後面一定有人嘛
+(07:07.560) 那我再講 這裡面還有一個很不透明的
+(07:10.000) 下一頁跟大家講 所有海外的公司
+(07:13.100) 名字都叫一個VAIL
+(07:14.360) 一個在美國叫一個股 什麼股 什麼股的
+(07:16.720) 簡單的來講
+(07:17.900) 一個是什麼 林登股
+(07:19.720) 或者是豐股 桂花股 蘋果股
+(07:23.140) 都會有一個志在
+(07:24.320) 但是呢 我們看到一件事情
+(07:26.220) 我在上面大家也看不清楚
+(07:27.880) 裡面有實現跟虛現 那虛現就是表示是說
+(07:31.720) 他發現可能有問題之後
+(07:33.720) 他再做切割 再做出脫
+(07:35.860) 但是整個來講
+(07:37.240) 你可以看得出來 這個人構成的這種圖
+(07:40.760) 告訴我們這個網絡積極的處理很久
+(07:43.760) 而重點就是在過程裡面
+(07:45.760) 不管是說利用算力
+(07:48.020) 在東南亞所設立的 讓中國租用
+(07:50.260) 或者是說利用其他方法
+(07:52.460) 把直接GPU那麼出口
+(07:54.820) 走私到這個中國去
+(07:56.780) 那這個事情發生那麼久
+(07:59.400) 大家都不知道嗎
+(08:00.300) 我剛剛講黃蘭西
+(08:01.700) 你是真的不知道嗎
+(08:02.840) 當然他國會聽證的時候
+(08:04.000) 那時候我想 律師這麼多會勸他說你少講話
+(08:06.500) 或者是claim fifth 就是第五修正案 不要講太多
+(08:10.100) 但是這個部分會繼續查 最後結果就是不小心
+(08:14.100) 就變成是商務部長扯進去 搞不好嚇他
+(08:17.540) 聽說商務部長是花了兩千萬
+(08:19.600) 給川普未來的圖書館
+(08:21.800) 那麼讓他能夠不要把他fire掉
+(08:24.300) 這個也是一個話 今天日報報導
+(08:26.020) 你看看為什麼會有一個大公司
+(08:29.140) 他的公司自己爛到這種程度
+(08:31.400) 一個人玩 對六十個人 底下也沒有委員會
+(08:35.000) 也沒有接班計畫 接落不實
+(08:36.960) 從我以前在這個政見
+(08:39.140) 主管機關的工作來講
+(08:40.440) 這家公司的報表
+(08:41.780) 如果沒有不實 虛偽誤導
+(08:43.360) 我是很難相信的
+(08:44.820) 所以這個SEC的調查是獨立調查的
+(08:47.280) 應該是獨立委員會
+(08:48.260) 所以我們要看 未來這幾個月
+(08:50.640) 還有很多的新聞要出來
+(08:52.160) 那所以這一個是說 在這裡面
+(08:54.620) 他就燒不完
+(08:55.500) 那黃仁新你要配合的話
+(08:57.360) 你就必須在這未來這幾個月裡面
+(08:59.520) 開始認真思考 把權力讓掉
+(09:01.960) 就剛剛你所講的
+(09:02.840) 另外一個 整個供應鏈
+(09:05.120) 為什麼我們股市大跌
+(09:06.580) 我記得我一個月前在這邊講
+(09:08.020) 其實第一個受傷的
+(09:10.700) 一定是server的部分 組裝廠
+(09:14.060) 接下來的話
+(09:14.940) 可能就是說 零組件 對
+(09:17.120) 你看看大陸也受傷
+(09:18.600) 所以他這個一收
+(09:20.480) 因為他本身是一個AI公司
+(09:23.660) 供應鏈的央行
+(09:24.760) 他收起來了
+(09:26.680) 大家都一定收起來
+(09:28.100) 然後東南亞你也縮起來 其他地方
+(09:30.280) 所以簡單的來講
+(09:31.660) 這整個供應鏈確實有可能會出現一些的砍單
+(09:35.440) 砍價 那沒辦法避免
+(09:36.920) 所以今天的股市的反應就是
+(09:38.560) 我們都知道這其實一定會發生的
+(09:40.760) 那還要等嗎
+(09:42.040) 這就是一個現實的問題
+(09:43.400) 另外一個 他自己要知道一件事情
+(09:45.920) 未來行政部門 立法部門都會很嚴格
+(09:48.400) 所以我跟你講 大家為了避免他重演
+(09:52.230) 未來美國一定會有一個調查委員會
+(09:55.130) 事實上內部也是一樣
+(09:56.270) 他的每一項都必須要受到一個
+(09:59.550) 非常深入的調查
+(10:00.990) 所以我們講這個
+(10:02.150) 如果他們把他當作是說
+(10:04.650) 商務部長之情 川普之情
+(10:07.790) 刻意掩埋
+(10:08.590) 尤其目前共和黨似乎刻意在掩飾他
+(10:10.970) 那將來呢
+(10:12.070) 就剛剛講的 我們開始養案子
+(10:14.490) 等到明年他們主政的時候
+(10:16.510) 在這個二零二八美國總統大選之前
+(10:18.910) 我就一直吃
+(10:20.030) 那麼吃到哪一天
+(10:21.290) 不要太快吃不掉
+(10:22.550) 吃掉還沒有太大的作用
+(10:24.250) 你要吃到哪一天
+(10:25.490) 你開始對選舉有大的影響
+(10:27.250) 那估計這個案子
+(10:28.390) 至少黃仁鑫
+(10:29.530) 可能未來這半年裡面
+(10:30.990) 在美國國會可能有的熬
+(10:32.510) 那是不是真的能夠熬得住呢
+(10:34.570) 我覺得是說可能還需要觀察
+(10:36.990) 但是我相信
+(10:38.250) 大家手上的情報秘密都很多
+(10:40.610) 未來會有很多的這個
+(10:43.090) 媒體會給我們協助出來
+(10:44.950) 因為大家會為他嘛
+(10:46.230) 所以我們未來持續
+(10:47.950) 跟大家追蹤這個事情的發展
+(10:50.250) 再來跟大家做報告
+(10:51.290) 好 那陳老師
+(10:52.050) 我回應你幾個部分
+(10:53.570) 首先第一個部分是
+(10:55.010) 黃熱這幾個系統
+(10:57.990) 其中一個洗晶片跟洗錢的重要基地
+(11:03.050) 就是新加坡
+(11:04.010) 那新加坡最後早晚這些資料
+(11:07.330) 通通都要交給老美的
+(11:08.810) 而且我相信美國情報部門
+(11:11.470) 在新加坡非常有能力
+(11:13.690) 可能早就掌握各式各樣的訊息
+(11:16.530) 只是他什麼時間要丟出來而已
+(11:18.890) 那第二個是黃熱洗回中國之後
+(11:22.690) 以及黃熱過去的遊戲相關的事業
+(11:26.210) 跟一大堆人頭公司
+(11:28.490) 還蠻大的基地
+(11:30.810) 被死在上海
+(11:32.330) 然後陳吉寧就倒臺了
+(11:34.510) 那中國很多相關的人
+(11:37.210) 在網路上就是爆料
+(11:39.350) 爆料說
+(11:40.030) 習近平習主席要求大家大基金
+(11:44.150) 半導體大要進
+(11:46.230) 要了老半天
+(11:47.830) 裡頭的國產貨都不能用
+(11:49.870) 走私貨拿來擋
+(11:51.410) 然後呢網路上在爆料說
+(11:54.310) 哎呀大基金的上海創新項目
+(11:56.810) 陳吉林的老婆肝骨直接拿10%
+(12:00.270) 那再來哦
+(12:02.540) 昨天的美國媒體又爆料
+(12:04.440) GB300的機櫃
+(12:06.920) 每一櫃只要在中國落地
+(12:09.500) 價格四倍
+(12:10.480) 就是說你在海外的市場
+(12:13.530) 假設是市價
+(12:15.090) 假設是一億美元的
+(12:17.290) 到了中國就是四億美元
+(12:19.650) 哇這中間暴利
+(12:21.470) 中間就會有3億美元
+(12:23.310) 那以黃樂這幾天曝光的
+(12:25.850) 陸續曝光的
+(12:26.930) 其實他中間的走私的利益
+(12:29.170) 幾百億美元
+(12:30.110) 那幾百億美元誰分的
+(12:33.250) 我第N次講
+(12:35.200) 黃樂保證不敢獨託
+(12:37.220) 黃樂要是有本事獨託
+(12:38.860) 我們早就沒命了
+(12:41.280) 幾百億美元都比以前那個
+(12:43.460) 什麼軍購案什麼都還要大通
+(12:45.740) 因為大家對搞到百億美元
+(12:48.060) 就沒概念了
+(12:49.040) 我給大家簡單概念
+(12:50.520) 譬如說 假設三百億美元
+(12:52.840) 就差不多一兆臺幣 是
+(12:54.840) 所以我們現在看
+(12:56.720) 這個事情曝光了之後
+(12:58.460) 黃樂就消失了
+(12:59.720) 那估計就是說 他不是被保護
+(13:03.000) 要不然就是被那個
+(13:04.880) 所以目前看起來是可能是被保護
+(13:07.280) 但是呢 美國一定要追到底
+(13:09.180) 所以我會再imply一件事情
+(13:11.100) 我們這次看到上海書記這麼突然的
+(13:13.840) 被撤換掉
+(13:15.120) 這個人家以為是接班的人
+(13:17.360) 怎麼會 所以我本來就在懷疑說
+(13:19.260) 說這個是不是其中有一些關係
+(13:21.420) 在 簡單來講
+(13:22.840) 就是說這一次
+(13:24.400) 我們看到 照理講
+(13:26.000) 這一次川普跟習近平
+(13:28.580) 在深圳會議是今年第三次會
+(13:30.420) 應該是還可以才對
+(13:32.460) 結果你發現一件事情
+(13:34.440) 川普不知道中間談了什麼
+(13:35.940) anyway 他回到了美國之後
+(13:38.120) 就宣佈課徵這麼高的關稅
+(13:40.240) 再加上這個案子的爆發
+(13:41.860) 你想想看 這裡面都有相互
+(13:44.420) 之間的作用在
+(13:45.300) 所以總的來講的話
+(13:46.940) 我們可以看得到 美國目前國會
+(13:50.320) 不管是參眾裡面也好
+(13:52.160) 或者是民主共和黨
+(13:53.120) 其實對中國的意見是一致的
+(13:55.560) 那因此我估計呢
+(13:57.240) 這個即使川普作為行政權
+(13:59.260) 也沒有辦法擋住
+(14:00.860) 其實還是需要質疑的
+(14:02.300) 至少他的權力沒有那麼大
+(14:03.940) 可是如果這個一直人家要挖的話
+(14:06.160) 就剛剛你所說的一句話
+(14:07.920) 其實共和黨裡面已經在內訌了
+(14:10.560) 誰要選下一任的總統
+(14:12.200) 目前看馬克
+(14:13.220) 盧比奧比較得人望
+(14:14.460) 可是如果像華爾街日報講
+(14:16.480) 如果你現在不切割的話
+(14:18.200) 你這樣會捲進去啊
+(14:19.680) 就像接力飯 想選 想了半天
+(14:22.160) 可是你已經捲進去了
+(14:23.760) 那你怎麼辦呢
+(14:24.560) 所以這裡面就不是很單純的
+(14:27.200) 違反出口管制
+(14:28.440) 不是單純違反的情報
+(14:30.460) 事實上在涉及到美國整個政治圈子裡面
+(14:33.280) 未來如何更替
+(14:34.700) 所以我們某個程度來講的話
+(14:36.440) 也許馬克盧比歐
+(14:38.120) 為什麼提早把這件事情曝光
+(14:39.920) 在三月的時候就打爆了
+(14:41.280) 事實上他知道
+(14:42.340) 如果沒有做上做的話
+(14:43.900) 說不定他會被牽扯
+(14:44.920) 而過去川普的那個格言
+(14:46.980) 只要被他牽扯到了以後都不要想翻身

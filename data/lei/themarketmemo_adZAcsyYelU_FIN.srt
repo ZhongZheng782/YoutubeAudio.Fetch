@@ -1,219 +1,166 @@
 [METADATA]
-Source: themarketmemo_adZAcsyYelU_youtube-transcript-auto
-Language: en
+Source: themarketmemo_adZAcsyYelU_exp11
+Language: zh
 ---
-(00:00.584) Looking back at the past 30 years, the
-(00:03.395) A-share market has spent about 90%of the
-(00:06.350) time either falling or in a long, slow
-(00:09.161) decline, with only 10%showing extreme
-(00:11.901) volatility.
-(00:14.279) In contrast, looking at the U.S. stock
-(00:16.870) market over the same period, despite the
-(00:19.594) 2000 dot-com bubble and the 2008
-(00:21.787) financial crisis, downturns were brief,
-(00:24.445) with a long-term upward trend.
-(00:27.709) In today's video, I want to discuss the
-(00:29.979) differences between the two markets. My
-(00:32.298) view is that moving away from A-shares
-(00:34.587) to invest in U.S. stocks is the simplest
-(00:36.993) way for ordinary people to build wealth
-(00:39.282) . First, the most significant difference
-(00:41.550) between the two markets lies in their
-(00:43.605) participant structure, which determines
-(00:45.768) how the market functions. China's
-(00:47.822) A-share market is highly retail-oriented
-(00:50.832) . Data research shows that the turnover
-(00:52.853) rate in the A-share market is about four
-(00:54.844) times that of the U.S. market. Retail
-(00:56.828) investors account for a massive share of
-(00:59.327) market trading. During the 2015 bull
-(01:02.148) market, retail trading volume made up 85
-(01:05.036) %of the total, with most small accounts
-(01:07.923) holding stocks for only 58 days.
-(01:12.659) When huge amounts of non-professional
-(01:15.133) capital focus on short-term speculation
-(01:17.672) , institutions and "hot money" with
-(01:20.017) pricing power are highly motivated to
-(01:22.491) engineer short-term spikes to lure
-(01:24.770) retail investors in at the top and
-(01:27.049) facilitate large-scale fund issuance.
-(01:32.319) Once the fund size grows, even if stock
-(01:34.975) prices crash later, the fund management
-(01:37.631) fees remain unaffected.
-(01:40.319) In short, the A-share market is
-(01:42.501) primarily an asymmetrical game between
-(01:45.160) institutions and retail investors.
-(01:48.800) Conversely, about 80%of U.S. market cap
-(01:51.785) is held by institutions; before 2020,
-(01:54.620) retail investors accounted for only 10%
-(01:57.531) to 15%of trading. By 2025, this
-(02:00.462) proportion rose to between 20%and 25%.
-(02:04.439) During the period of extreme market
-(02:06.929) volatility in April 2025, it briefly
-(02:09.488) reached as high as 35%. But on the whole
-(02:12.302) , the U.S. market remains a game played
-(02:14.666) primarily between institutions. Things
-(02:16.936) like relying solely on storytelling or
-(02:18.823) manipulating stock prices are easily
-(02:20.613) countered by short-selling from
-(02:22.161) opponents. More importantly, there is a
-(02:24.320) massive, institutional long-term buying
-(02:26.493) force behind the U.S. market. Data shows
-(02:28.964) that U.S. pension assets have reached $
-(02:31.857) 51.2 trillion, with 401 (k) plans alone
-(02:34.750) accounting for $ 10.8 trillion.
-(02:38.359) This capital flows automatically into
-(02:40.607) index funds and high-quality stocks
-(02:42.736) every month alongside payroll, creating
-(02:45.103) a persistent and disciplined source of
-(02:47.410) market buying.
-(02:49.859) Furthermore, Federal Reserve data shows
-(02:52.097) that over half of American households
-(02:54.224) hold stocks directly or indirectly,
-(02:56.239) which means the US stock market is
-(02:58.198) directly tied to the property income of
-(03:00.436) US residents and the nation's overall
-(03:02.563) consumption momentum.
-(03:04.579) This is precisely why successive US
-(03:06.706) federal governments and the Federal
-(03:08.833) Reserve do not hesitate to step in,
-(03:10.960) provide bailouts, and stabilize the
-(03:13.087) capital markets when facing systemic
-(03:15.273) financial risks. In a sense, this also
-(03:17.571) provides a structural safety net and
-(03:19.615) institutional guarantee for the
-(03:21.383) long-term upward trend of the US stock
-(03:23.538) market. The second major difference
-(03:25.456) between the US and Chinese stock markets
-(03:27.551) lies in whether the market exists to
-(03:29.442) help companies raise capital or to help
-(03:31.487) shareholders make money. The essence of
-(03:33.544) how we as ordinary investors make money
-(03:35.493) in the stock market is by sharing in the
-(03:37.490) long-term profits and growth of
-(03:39.049) high-quality companies. Yet, while the
-(03:41.046) Chinese economy has grown rapidly over
-(03:43.064) the past twenty-some years, the A-share
-(03:45.135) index has remained trapped in a
-(03:46.791) range-bound oscillation for a long time
-(03:48.810) . Ultimately, the institutional design
-(03:51.111) of A-shares has always been skewed
-(03:53.145) toward the financing side, meaning the
-(03:55.411) Chinese market has long seen a very high
-(03:57.794) proportion of new equity issuance.
-(04:00.379) By constantly drawing funds from the
-(04:02.562) market through IPOs or refinancing, the
-(04:04.922) profits earned by companies are diluted
-(04:07.283) during the process of continuous share
-(04:09.584) issuance, so the fruits of economic
-(04:11.709) growth cannot be converted into earnings
-(04:14.128) per share for us shareholders. Coupled
-(04:16.777) with the market's penchant for
-(04:18.350) speculating on small-cap stocks and
-(04:20.176) loss-making companies without
-(04:21.698) fundamental support, while state-owned
-(04:23.677) financial and energy enterprises with
-(04:25.605) stable cash flows remain chronically
-(04:27.482) undervalued, the pricing mechanism of
-(04:29.410) the A-share market is, on the whole,
-(04:31.287) severely distorted. The flow of capital
-(04:33.698) in the US is the exact opposite. After
-(04:36.319) the 1929 market crash, the US
-(04:38.149) established the Securities and Exchange
-(04:40.587) Commission and implemented strict
-(04:42.661) regulations, gradually building a system
-(04:45.160) centered on shareholder interests.
-(04:47.909) When US-listed companies generate free
-(04:50.154) cash flow, beyond paying dividends, the
-(04:52.456) most common practice is to buy back
-(04:54.529) their own shares from the secondary
-(04:56.601) market and cancel them; as the floating
-(04:58.904) shares decrease, the profit allocated to
-(05:01.264) each remaining share continues to rise.
-(05:04.053) As of the third quarter of 2023, the "
-(05:06.150) Dividend and Buyback Index" compiled by
-(05:08.358) Morningstar outperformed the overall US
-(05:10.566) market index, indicating that companies
-(05:12.774) with consistent dividends and buybacks
-(05:14.927) generally perform better than the market
-(05:17.190) average. In other words, in the US stock
-(05:19.288) market, the listed companies themselves
-(05:21.233) are potential long-term buyers, whereas
-(05:23.179) in the A-share market, listed companies
-(05:25.124) and major shareholders are often the
-(05:26.923) biggest sellers. Now for the third level
-(05:29.097) , let's look at the hidden costs most
-(05:31.238) easily overlooked by ordinary investors
-(05:33.436) : risk tolerance and time costs.
-(05:35.339) According to S&P Dow Jones research,
-(05:37.643) based on rolling 10-year historical data
-(05:40.135) , the annualized volatility of the S&P
-(05:42.565) 500 has long remained stable at around
-(05:44.995) 15%, while the CSI 300 Index,
-(05:46.863) representing core A-share assets, sees
-(05:49.293) volatility as high as 25%to 35%. This
-(05:51.679) means that ordinary investors in the
-(05:53.845) A-share market endure nearly double the
-(05:56.186) severe volatility of the US stock market
-(05:58.527) , yet the risk-adjusted returns they
-(06:00.693) receive lag significantly behind. In the
-(06:03.090) A-share market, for investors to survive
-(06:05.177) , they must possess extremely high-level
-(06:07.317) stock-picking capabilities and
-(06:08.935) discernment. They must also avoid the
-(06:11.260) endless stream of financial fraud and
-(06:13.689) speculative hype, while enduring years
-(06:16.183) of sluggish decline.
-(06:18.279) I remember a senior Chinese investor
-(06:20.468) saying that it takes at least 10 years
-(06:22.777) of practical experience to cultivate a
-(06:25.085) qualified investor in the A-share market
-(06:27.452) , yet the golden period for an ordinary
-(06:29.820) person to accumulate wealth is only
-(06:31.951) about 20 years.
-(06:35.679) Once you encounter a market crash or a
-(06:37.914) multi-year bear market during the wrong
-(06:40.207) cycle, the loss is not just money, but
-(06:42.443) the irreplaceable time for compounding.
-(06:46.800) However, in the US stock market,
-(06:48.676) ordinary people do not need to have
-(06:50.723) top-tier stock-picking vision, nor do
-(06:52.884) they need to predict the next hot trend
-(06:55.102) . You only need to regularly buy low-fee
-(06:57.971) , broad-market index ETFs tracking the S
-(07:00.446) &P 500 or the Nasdaq 100. The index's
-(07:02.799) survival-of-the-fittest mechanism will
-(07:05.213) automatically weed out poor companies
-(07:07.565) and keep the world's most competitive
-(07:09.917) ones, right?
-(07:11.579) You can spend your time improving your
-(07:13.887) primary work and core income, right?
-(07:16.679) Let the market system help you achieve
-(07:18.893) compound wealth growth.
-(07:21.151) Looking back at a century of US stock
-(07:23.295) history, it has weathered countless
-(07:25.327) economic recessions and innumerable bear
-(07:27.641) markets, yet it has always managed to
-(07:29.785) recover from declines in a relatively
-(07:31.930) short time.
-(07:33.209) Then it moves up to hit new highs. This
-(07:35.699) characteristic of long bull markets and
-(07:37.899) short bear markets in the US makes it
-(07:39.989) the best place for us ordinary people to
-(07:42.244) accumulate wealth. From the perspective
-(07:44.531) of wealth accumulation, long-term,
-(07:46.527) continuous investment in US index ETFs
-(07:48.750) with survival-of-the-fittest mechanisms
-(07:51.031) is the easiest way for us ordinary
-(07:53.027) investors to build wealth. Of course, I
-(07:55.294) often receive questions from netizens in
-(07:57.451) mainland China saying that it is
-(07:59.188) becoming increasingly difficult to
-(08:01.030) invest in US stocks from the mainland,
-(08:03.082) and investment channels are very, very
-(08:05.134) narrow. To be honest, I don't have a
-(08:07.387) perfect solution, but how does that old
-(08:09.847) saying go? It is said that where there
-(08:11.879) is a will, there is a way. If you truly
-(08:13.738) want it, there are always more solutions
-(08:15.433) than difficulties.
+(00:00.000) 回顧過去30年的走勢,A股大概有九成的時間是處於下跌或漫長陰跌的狀態,
+(00:07.900) 只有一成的時間會出現急漲急跌的這種A型走勢。
+(00:12.480) 反觀美股,過去30年內,即便是經歷了2000年的互聯網泡沫和2008年金融危機,
+(00:20.160) 但總體上來說,下跌都非常短暫,絕大多數時間是傾斜向上的長期趨勢。
+(00:27.320) 今天的影片呢,我就想來跟大家聊一聊中美股市的差異
+(00:31.380) 我的觀點是,遠離A股,投資美股
+(00:35.280) 這是我們普通人積累財富最簡單的方式
+(00:39.000) 首先,中美股市第一個最重要的差異
+(00:42.630) 是參與者的結構決定了市場博弈的方式
+(00:46.740) 中國A股是一個高度散戶化的市場
+(00:50.460) 有數據研究顯示,A股換手率約為美股的四倍
+(00:54.930) 個人投資者佔市場交易的比例極高
+(00:58.740) 在2015年A股大牛市中
+(01:01.100) 散戶的交易量佔全市場交易量的85%
+(01:04.980) 並且多數小額賬戶的平均持股時間只有58天
+(01:09.420) 當數量龐大的非專業資金
+(01:12.140) 集中於這種短線的這個追漲殺跌
+(01:15.680) 那麼手握定價權的這種機構和油資
+(01:19.360) 就有極強的動力去製造這種短期的暴漲
+(01:23.260) 這樣不僅可以吸引大量的散戶高位接盤
+(01:26.820) 同時也有助於大規模的基金髮行
+(01:31.440) 基金規模做大之後
+(01:33.480) 即便暴漲之後股價腰斬
+(01:36.400) 但是基金的管理費是照收不誤的
+(01:38.900) 簡而言之
+(01:39.700) 在中國的A股市場
+(01:41.860) 主要是機構與散戶之間的不對稱的博弈
+(01:47.050) 那麼反觀美股
+(01:48.230) 美股市場80%左右的市值
+(01:50.650) 是被機構投資者持有的
+(01:52.450) 在2020年之前
+(01:53.970) 目前散戶約佔美國股票交易量的10%到15%,
+(01:58.570) 到2025年這一比例上升到了20%到25%,
+(02:03.570) 在2025年4月市場劇烈波動的這個過程當中,
+(02:07.630) 曾經短暫的達到過35%,
+(02:10.910) 但總體上說美股市場是一個機構之間的相互博弈,
+(02:15.720) 單純靠講故事啊,
+(02:17.650) 拉抬股價這種事情啊,
+(02:19.090) 很容易遭到對手盤的做空反擊。
+(02:21.550) 更重要的是,美股背後存在著龐大的制度性的長期買盤。
+(02:26.890) 有數據顯示,
+(02:27.790) 美國退休金的資產已經達到了51.2萬億美元,
+(02:32.350) 其中401K的計劃規模就已經達到了10.8萬億美元。
+(02:36.830) 這筆資金每個月隨著薪資發放出來,
+(02:41.030) 自動流入指數基金和一些優質的股票,
+(02:44.170) 這樣就形成了一種有持續性的紀律化的市場買盤。
+(02:49.410) 另外美聯儲的數據顯示
+(02:51.150) 超過半數的美國家庭直接或間接持有股票
+(02:55.590) 也就是說在美股
+(02:57.570) 股市直接關係到美國居民的財產性收入
+(03:01.950) 和國家的整體的消費動能
+(03:04.930) 這也就是為什麼歷任美國聯邦政府
+(03:08.210) 以及美聯儲在面對系統性金融風險的時候
+(03:11.650) 都會毫不猶豫的去出手
+(03:14.210) 去救市去穩定資本市場
+(03:16.130) 某種意義上說,這也是為美股長期上漲提供了一個制度性的兜底和制度性的保障。
+(03:22.990) 中美股市的第二個大差異就是在於股市是為了幫助企業融資而存在,
+(03:28.750) 還是幫助股東賺錢而存在。
+(03:31.630) 我們普通投資者在股市當中能夠賺錢的本質是分享優質企業長期的獲利與成長。
+(03:40.290) 然而過去這二十幾年中國經濟高速發展
+(03:43.370) 但是A股的指數呢卻長期在一個區間之內反覆震盪
+(03:47.750) 說到底A股的制度設計始終是偏向於這個融資端
+(03:53.060) 也就是說中國股市長期存在極高比例的淨股權發行
+(03:59.070) 它不斷的透過IPO啊或者說再融資啊向市場抽血
+(04:04.350) 企業賺到的利潤呢在持續的增發股本的過程當中被稀釋掉了
+(04:09.750) 那麼經濟成長的成果呢
+(04:12.190) 沒有辦法轉化為我們股東手中的那個美股盈餘
+(04:16.720) 那再加上市場熱衷於炒作那些沒有業績支撐的小盤股啊
+(04:20.720) 虧損股啊
+(04:21.380) 真正有穩定現金流的這種國有金融能源企業
+(04:25.230) 卻長期的被低估
+(04:26.850) 所以說A股總體上來說
+(04:29.350) 它的定價機制啊是被嚴重扭曲的
+(04:32.010) 那麼美國的資本流向剛好相反
+(04:34.310) 在1929年大崩盤之後呢
+(04:36.780) 美國就建立起了這個證券交易委員會
+(04:39.140) 還有嚴格的一些法規
+(04:41.340) 逐漸建立起來了一套
+(04:43.600) 以股東利益為中心的這樣的一套制度
+(04:47.560) 美股上市公司賺到了自由現金流之後
+(04:50.420) 除了發放股息
+(04:51.480) 最常見的做法就是直接
+(04:54.300) 從這個二級市場回購自家的股票
+(04:57.460) 並且註銷掉
+(04:58.200) 那麼市場上的流通股逐漸變少
+(05:00.320) 那麼每一股能夠分到的利潤
+(05:02.320) 就持續的增厚
+(05:03.680) 2026年第三季度
+(05:05.380) Morningstar編制的分紅與回購指數
+(05:08.180) 跑贏美股總體指數
+(05:09.940) 這表明那些有持續分紅和回購自家股份的企業
+(05:14.580) 總體上是表現優於市場平均的
+(05:17.820) 換句話說
+(05:18.520) 在美股上市公司自己就是一個潛在的長期買家
+(05:23.140) 而在A股上市公司和大股東往往是最大的賣家
+(05:27.280) 那麼第三個層面
+(05:28.420) 我們來看一下普通投資者最容易忽略的隱形代價
+(05:31.760) 就是風險容錯率與時間成本
+(05:35.050) 根據標普到瓊斯的研究
+(05:37.230) 從滾動十年的歷史數據來看
+(05:40.190) 標普500指數的年化波動率
+(05:42.590) 長期穩定在15%左右
+(05:44.630) 而代表A股核心資產的
+(05:46.990) 滬深300指數
+(05:48.170) 波動率卻高達25%到35%
+(05:51.230) 這意味著普通投資者
+(05:53.190) 在A股市場承受了
+(05:54.990) 將近兩倍於美股的
+(05:57.130) 這種劇烈波動率
+(05:58.430) 換來的風險調整後的回報
+(06:00.770) 卻大幅落後於美股
+(06:02.390) 在A股
+(06:03.130) 普通投資者要生存
+(06:04.770) 就必須要具備那種
+(06:06.150) 那種極高的選股能力
+(06:07.650) 擇時能力
+(06:08.590) 還得要避開這種
+(06:10.760) 層出不窮的這種財務造假和概念炒作
+(06:13.020) 並且還要忍受長達數年的這種陰跌
+(06:17.170) 我記得有一位中國的一個投資前輩說
+(06:20.450) 在A股市場
+(06:21.950) 至少需要10年的實戰經驗
+(06:24.250) 才能培養出一個合格的投資者
+(06:27.190) 但是普通人積累財富的黃金期
+(06:31.090) 也不過就是20年左右
+(06:33.050) 一旦在一個錯誤的市場週期裡面
+(06:36.090) 遭遇一次這種A型腰斬
+(06:38.510) 或者說長達數年的這種熊市的話
+(06:40.970) 損失的不僅僅是金錢
+(06:43.190) 更是無法挽回的這種複利的時間
+(06:46.490) 然而在美股市場
+(06:47.990) 普通人不需要具備頂尖的這種選股眼光
+(06:52.250) 也不需要去預測下一個熱門題材
+(06:54.330) 只需要透過低費率的寬積指數ETF
+(06:57.670) 定期買進標普500指數
+(06:59.890) 或者是納斯達克100指數
+(07:01.430) 那麼指數的優勝劣汰機制
+(07:03.210) 它會自動的幫你剔除掉這些不好的企業
+(07:06.970) 留下全球最具競爭力的企業
+(07:09.850) 你把時間花在提升自己的本職工作
+(07:13.830) 本職收入之上
+(07:15.150) 讓市場制度來幫你實現財富的富力增長
+(07:19.390) 回顧美股百年曆史
+(07:21.090) 它經歷過無數次的經濟衰退
+(07:23.730) 和不計其數的這種大大小小的這種熊市
+(07:27.110) 但是美股呢
+(07:28.350) 總是能夠在相對短的時間內修復下跌
+(07:32.950) 然後向上創出新高
+(07:35.560) 美股牛長熊短的這種特徵決定了
+(07:38.820) 這是我們普通人積累財富最佳的場所
+(07:42.540) 從積累財富的角度來看
+(07:45.220) 長期持續投入美股具備優勝劣汰機制的指數型ETF
+(07:50.380) 是我們普通投資者最容易積累財富的方式
+(07:54.460) 當然了我也經常收到來自於中國大陸網友的提問
+(07:57.980) 說現在中國內地投資美股的難度越來越大
+(08:02.020) 投資的渠道也非常非常的狹窄
+(08:04.800) 說實話呢
+(08:06.090) 我沒有很好的解決方案
+(08:08.390) 不過有一句老話是怎麼說呢
+(08:10.410) 叫做有志者事竟成
+(08:12.030) 如果你真的想要
+(08:13.880) 辦法總比困難多

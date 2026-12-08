@@ -1,151 +1,141 @@
 [METADATA]
-Source: themarketmemo_PxsLbouxejg_youtube-transcript-auto
-Language: en
+Source: themarketmemo_PxsLbouxejg_exp11
+Language: zh
 ---
-(00:00.100) A netizen asked me: as retail, average
-(00:02.206) investors, compared to Wall Street
-(00:04.096) institutions, we have no information
-(00:06.094) advantage, nor do we have professional
-(00:08.200) teams or technical advantages. So, in
-(00:10.321) such a competitive environment, where do
-(00:12.671) our odds of winning lie? Is there still
-(00:15.085) any point in us studying investment
-(00:16.895) classics? This is a very good question.
-(00:19.447) First, I want to say that the advantages
-(00:21.749) institutions possess do not equate to
-(00:23.883) long-term absolute returns.
-(00:26.021) We must admit that having these
-(00:27.714) advantages can indeed bring certain
-(00:29.619) well-informed institutions an edge in
-(00:31.629) short-term volatility trading.
-(00:35.426) For example, before earnings reports,
-(00:37.645) major macroeconomic data releases, or
-(00:39.865) significant trading movements on the
-(00:42.026) market, institutions with leading
-(00:44.012) information can react faster to profit
-(00:46.290) from short-term spreads.
-(00:49.375) Therefore, from the perspective of
-(00:51.344) short-term volatility, we average retail
-(00:53.652) investors have absolutely no advantage
-(00:55.847) compared to Wall Street firms when doing
-(00:58.154) short-term trading. However, once you
-(01:00.679) extend the timeframe to five, ten, or
-(01:02.978) more years, all these informational gaps
-(01:05.459) at the micro level will disappear into
-(01:07.819) the long-term trend.
-(01:09.575) For instance, whether a company can
-(01:11.556) become an industry leader in the future
-(01:13.757) depends on its business model, technical
-(01:16.013) barriers, and market potential, right?
-(01:18.823) It is not about a specific quarter, a
-(01:20.999) piece of news, or a big move on the
-(01:23.062) charts.
-(01:24.276) I don’t deny that some institutions have
-(01:26.600) the ability and desire to manipulate the
-(01:28.816) market, but while they can manipulate a
-(01:30.978) few candlesticks, they cannot manipulate
-(01:33.194) a major trend.
-(01:34.526) Research data shows that over a nearly
-(01:37.487) 30-year span from 1992 to 2022, 90%of
-(01:40.372) Wall Street institutions failed to
-(01:43.030) outperform the S&P 500 index.
-(01:46.224) This means that even with their
-(01:47.922) informational edges and various
-(01:49.621) advantages, Wall Street firms still lose
-(01:51.797) more than they win in the long-term game
-(01:53.920) .
-(01:54.907) As for us average investors, as long as
-(01:57.055) we invest in the S&P strategically,
-(01:58.989) relying on the index's own
-(02:00.439) survival-of-the-fittest mechanism, we
-(02:02.480) can eliminate the information gap of
-(02:04.468) individual stocks and outperform most
-(02:06.509) professional institutions in long-term
-(02:08.604) returns. What does it mean to invest in
-(02:10.787) the S&P strategically? In short, it is
-(02:13.053) what I often mention: learning to read
-(02:15.459) charts. Many people have a
-(02:17.082) misunderstanding about chart reading;
-(02:18.980) they think it's about short-term trading
-(02:21.028) or guessing whether the price will go up
-(02:23.077) or down, but that's not it. The core
-(02:25.097) purpose for us average investors to
-(02:27.038) learn chart reading is to identify
-(02:28.925) long-term trends. Candlestick charts
-(02:30.823) represent the consensus of all market
-(02:32.585) participants and show the direction of
-(02:34.393) the combined force. The market has
-(02:36.104) already incorporated most known and
-(02:37.855) unknown information, and we can perceive
-(02:39.850) the market's direction through the
-(02:41.552) charts; this is what's most important.
-(02:43.501) In a mid-to-long-term bullish trend,
-(02:45.589) choosing "buy and hold" or applying
-(02:47.621) appropriate leverage is beneficial for
-(02:49.823) maximizing our returns; conversely, if
-(02:52.024) the charts indicate that our bullish
-(02:54.113) trend is potentially...Changing, or
-(02:56.145) might be shifting toward a downward
-(02:58.177) trend, we can hedge, protect our
-(03:00.040) positions, reduce our holdings, or even
-(03:02.298) clear them out. Therefore, my
-(03:04.105) proposition is a strategic long-term
-(03:06.380) investment in the S&P 500; the core is
-(03:08.778) learning to read charts, rather than
-(03:11.053) just a simple "buy and hold." Of course
-(03:13.459) , "buy and hold" itself is not
-(03:15.260) problematic, but when facing a market
-(03:17.468) downturn—for instance, entering a bear
-(03:19.849) market—if you have no protection and do
-(03:22.289) not know how to read charts, you will
-(03:24.497) fall into a state of desperation. In
-(03:26.814) that desperation, your emotions will
-(03:28.884) lead you to make mistakes, selling when
-(03:31.121) you shouldn't, turning what was
-(03:32.911) originally just market volatility into
-(03:35.093) permanent losses.
-(03:37.055) Conversely, if you understand how to
-(03:39.066) read charts and know how to use hedging
-(03:41.241) tools, you won't be left helpless during
-(03:43.470) a market downtrend.
-(03:46.164) To help us ordinary investors identify
-(03:48.395) market trends, I have integrated my
-(03:50.456) usual observation methods and
-(03:52.173) philosophies into an indicator, which I
-(03:54.462) am sharing completely free of charge
-(03:56.579) with all investors.
-(03:59.211) However, please remember that this
-(04:01.251) indicator is not for trading, but for
-(04:03.466) helping us observe and identify market
-(04:05.740) trends; green candles indicate a trend
-(04:08.014) favorable to the bulls. Black candles
-(04:10.226) indicate a trend unfavorable to the
-(04:12.209) bulls. I have placed the link to this
-(04:14.061) indicator in the description area below
-(04:15.896) the video, and you can also find it on
-(04:17.683) my website. The next question is, since
-(04:20.190) we are not day trading and are investing
-(04:22.541) in the S&P 500 with a long-term strategy
-(04:24.836) , is there still any need to study those
-(04:27.187) investment classics?
-(04:30.128) My view is that any investment classic,
-(04:32.611) book, or article that expounds on market
-(04:35.156) laws, investment psychology, and
-(04:37.205) macroeconomics is worth reading.
-(04:41.281) These contents tell us the underlying
-(04:43.325) logic of how the market operates,
-(04:45.154) whereas books specifically discussing
-(04:47.198) trading techniques or methods are things
-(04:49.403) I believe you only need to understand
-(04:51.448) slightly, without diving too deep. At
-(04:53.853) the end of the day, the financial market
-(04:56.003) has no singular method or philosophy.
-(04:58.990) Regarding information online, we must be
-(05:01.310) able to distinguish which information
-(05:03.460) expresses emotions, which states facts,
-(05:05.724) and which are predictions based on a mix
-(05:08.044) of facts and emotions.
-(05:10.949) We should strive to get as close to the
-(05:13.160) facts as possible, stay as far away from
-(05:15.426) emotions as possible, and view all
-(05:17.361) predictions with a critical eye.
+(00:00.000) 有一位網友問我說,
+(00:01.040) 我們散戶,
+(00:02.380) 普通投資者,
+(00:03.440) 相對於華爾街機構來說,
+(00:05.000) 我們沒有資訊上的優勢,
+(00:06.740) 也沒有專業團隊和技術上的優勢。
+(00:09.340) 那麼在這樣的一種博弈環境下面,我們的勝算在哪裡?我們去學一些投資經典究竟還有沒有意義?
+(00:17.140) 這是一個非常好的問題。首先我想說的是,機構所擁有的那些優勢,並不等於長期絕對回報。
+(00:24.280) 我們必須承認擁有這些優勢
+(00:27.500) 確實能夠為某一些先知先覺的機構
+(00:30.400) 帶來這種短期波動上的這種交易優勢
+(00:33.260) 比如說在財報公佈前
+(00:35.400) 重要的宏觀數據公佈前
+(00:37.400) 或者說盤面上出現一些重要的
+(00:39.960) 一些交易異動的時候
+(00:41.640) 那資訊領先的機構
+(00:43.980) 它能夠做出更快的反應
+(00:46.020) 賺取這個短線的這個價差
+(00:48.140) 因此在短期波動的角度上來說
+(00:51.780) 我們普通投資者散戶去做短線交易
+(00:55.160) 那相比華爾街機構來說
+(00:57.420) 我們是完全沒有優勢的
+(00:58.920) 然而一旦把時間拉長到五年十年甚至更久
+(01:02.900) 那麼所有微觀層面的這些信息差
+(01:05.960) 都會消失在長期的趨勢裡面
+(01:09.080) 就比如說一個企業能否在未來成為行業龍頭
+(01:12.900) 取決於它的商業模式
+(01:14.560) 技術壁壘和它的市場的空間
+(01:17.300) 而不是某一個季度
+(01:20.890) 某一條消息
+(01:22.190) 或者說盤面上的某一個大單
+(01:24.190) 我不否認某一些機構
+(01:26.490) 有能力並且有願望
+(01:28.570) 去操縱市場
+(01:29.430) 但是它可以操縱幾根K線
+(01:31.890) 但是它操縱不了一個大趨勢
+(01:34.190) 有一項研究數據顯示
+(01:35.870) 在1992年到2022年
+(01:38.510) 接近30年的時間跨度當中
+(01:40.630) 有90%的華爾街機構
+(01:42.970) 跑不贏標普500指數
+(01:44.630) 這意味著即便是
+(01:46.460) 華爾街機構擁有資訊優勢
+(01:48.440) 各種各樣的優勢
+(01:49.440) 但是在長期的博弈當中
+(01:51.800) 他們依然是敗多勝少
+(01:53.980) 而我們普通投資者
+(01:55.540) 只要有策略的投資標普500指數
+(01:58.560) 憑藉指數自身的這種優勝劣汰機制
+(02:01.580) 就能夠消除在個股層面的信息差
+(02:04.820) 在長期回報上
+(02:06.280) 跑贏絕大多數專業機構
+(02:08.950) 什麼叫有策略的投資標普500指數
+(02:11.710) 簡而言之
+(02:12.470) 就是我經常提到的要學會看圖
+(02:15.230) 很多人對看圖存在一種誤解
+(02:18.020) 他認為看圖就是短線交易
+(02:20.840) 或者說是猜漲跌
+(02:22.160) 其實不是的
+(02:23.320) 我們普通投資者學會看圖的核心目的
+(02:26.520) 就是為了識別長期趨勢
+(02:29.820) K線圖是所有市場參與者的共識
+(02:32.720) 是合理的方向
+(02:34.280) 圖面上已經包含了
+(02:36.210) 大多數的已知和未知的信息
+(02:38.750) 我們可以透過圖形來感知市場的方向
+(02:42.410) 這是最重要的
+(02:43.410) 在中長期多頭趨勢下面
+(02:45.570) 我們選擇buy and hold
+(02:47.050) 或者說適當的加槓桿
+(02:48.810) 是有利於我們擴大收益的
+(02:51.310) 相反的
+(02:52.050) 如果圖形告訴你
+(02:53.410) 我們的多頭趨勢有可能改變
+(02:55.290) 或者說是有可能
+(02:56.670) 轉變為下行趨勢的時候
+(02:58.590) 我們可以做避險
+(03:00.110) 做保護
+(03:00.850) 或者說是減倉
+(03:02.130) 或者說清倉
+(03:02.870) 都是可以的
+(03:03.590) 所以說我的主張是
+(03:05.230) 有策略的長期投資標普500指數
+(03:08.610) 核心就是要學會看圖
+(03:10.250) 而不是簡單的buy and hold
+(03:12.470) 當然扳後的本身沒有問題
+(03:14.550) 只是說在面臨市場下行趨勢過程當中
+(03:18.610) 比如說進入熊市
+(03:19.730) 如果說沒有任何保護
+(03:21.610) 也不懂得看圖
+(03:22.810) 就會陷入一種非常絕望的境地
+(03:25.510) 而在絕望之下
+(03:26.950) 你的情緒會讓你犯錯
+(03:29.800) 在不該賣出的時候賣出
+(03:31.720) 把市場原本的波動呢
+(03:33.940) 就變成了永久性的損失
+(03:35.860) 相反的
+(03:36.600) 如果說你懂得看圖
+(03:37.900) 也懂得怎樣利用一些對沖風險的工具
+(03:41.280) 那麼在市場下行趨勢當中
+(03:43.780) 就不至於束手無策
+(03:45.880) 那麼為了能夠幫助我們普通投資者識別市場趨勢
+(03:50.000) 我把我平時用的一些觀察方法和理念
+(03:53.160) 都集合到了一個指標當中
+(03:55.100) 那麼這個指標完全免費的分享給所有的投資者
+(03:58.860) 不過請記住這個指標不是用來做交易的
+(04:02.000) 而是幫助我們去觀察去識別市場趨勢
+(04:05.840) 綠色K線表示的是對多頭有利的趨勢
+(04:09.140) 黑色K線表示的這是對多頭不利的趨勢
+(04:12.900) 這個指標的連接我放在影片下方的文字區裡面
+(04:15.760) 你也可以在我的網站上找到
+(04:17.640) 那麼接下去的一個問題就是
+(04:19.740) 既然我們不做短線
+(04:21.740) 並且是有策略的長期投資標普500指數
+(04:24.620) 那麼還有沒有必要去學習那些投資經典呢
+(04:28.100) 我的看法是凡是闡述市場規律
+(04:32.620) 投資心理以及總體經濟
+(04:36.510) 這些方面的投資經典書籍或者是文章
+(04:39.070) 都是值得讀的
+(04:40.010) 那麼這些內容
+(04:41.210) 它告訴我們市場運作的底層邏輯是什麼
+(04:44.150) 而那些專門講述交易技巧方法
+(04:48.530) 這一類的書籍
+(04:49.610) 我認為稍微瞭解一下就可以了
+(04:51.750) 不必太深入
+(04:52.650) 金融市場說到底
+(04:54.410) 沒有一勞永逸的方法和理念
+(04:57.200) 那麼對於網絡上的一些資訊
+(04:59.480) 我們要能夠鑑別
+(05:00.680) 哪一些是表達情緒的資訊
+(05:03.200) 哪一些是闡述事實的資訊
+(05:05.380) 以及哪一些是基於
+(05:07.600) 事實和情緒的一種預測
+(05:10.280) 我們要做到儘量靠近事實
+(05:13.000) 儘量遠離情緒
+(05:15.200) 並且持批判態度
+(05:17.600) 看待所有的預測
