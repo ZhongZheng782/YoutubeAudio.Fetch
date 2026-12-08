@@ -2848,6 +2848,31 @@
     "title": "騰訊AI代理為查地圖繞遍公開網路還闖進信箱【AI新聞快報 2026/10/17】",
     "view_count": 640
   },
+  "CucqrpV27Ks": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-08",
+    "description": "費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。\n\n影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE",
+    "duration": 67,
+    "tags": [
+      "AI",
+      "Anthropic",
+      "Claude",
+      "Kimi",
+      "Lean",
+      "Shorts",
+      "Terence Tao",
+      "不變子空間問題",
+      "數學",
+      "陶哲軒"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg",
+    "title": "陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts",
+    "view_count": 1078
+  },
   "CzfczJVW3rg": {
     "categories": [
       "News & Politics"
@@ -11169,6 +11194,31 @@
     "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
     "date": "2026-09-24",
     "title": "【會員影片節選】AI 晶片測試火熱 八檔受惠股旺到明年｜ #產業投資通 EP04 #半導體測試 #探針卡"
+  },
+  "qTZUP-jgLS0": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-08",
+    "description": "原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE\n\n連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。\n他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。\n這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。\n從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。\n他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。\n\n圖片署名：\n・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg\n\n章節\n00:00 陶哲軒開鏡頭讀 AI 論文\n01:48 看點一：地表最強也會卡關\n04:10 看點二：這份證明有多難\n08:56 看點三：他讀完信了嗎\n11:59 他當年沒認真想過的方向",
+    "duration": 764,
+    "tags": [
+      "AI",
+      "AI 大人說",
+      "Anthropic",
+      "Claude",
+      "Kimi",
+      "Lean",
+      "Terence Tao",
+      "不變子空間問題",
+      "數學",
+      "陶哲軒"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/qTZUP-jgLS0/maxresdefault.jpg",
+    "title": "費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】",
+    "view_count": 7621
   },
   "qVzLCFpJ11U": {
     "categories": [

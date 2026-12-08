@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】](ai-note-101_qTZUP-jgLS0_keyframes.md) | 2026-12-08 |
 | [圖靈獎得主、RSA 發明人 Adleman 說他不信 AI 已經破解 RSA，除非有人能快速把大數拆成質數 #Shorts](ai-note-101_-UcOvUw1Ekw_keyframes.md) | 2026-12-07 |
 | [a16z 共同創辦人 Horowitz 對 Sam Altman 說：現在的加密只是人類還沒破解，AI 太快可能舊的先垮、新的來不及換上 #Shorts](ai-note-101_LfW5Lk12t3M_keyframes.md) | 2026-12-07 |
 | [諾貝爾獎作家石黑一雄談 AI 陪伴：同理心少不了衝突，只會傾聽、附和的對象，他不確定算不算同理 #Shorts](ai-note-101_PvHIkgLmdJg_keyframes.md) | 2026-12-07 |

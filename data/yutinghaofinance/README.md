@@ -30,14 +30,19 @@
 | 影片 | 日期 |
 | --- | --- |
 | [2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】](yutinghaofinance_DQK3vMy1OMo_keyframes.md) | 2026-12-08 |
+| [2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】](yutinghaofinance_QKbaAihYQMQ_keyframes.md) | 2026-12-07 |
 | [2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】](yutinghaofinance_7FXOUkCMzDQ_keyframes.md) | 2026-12-04 |
 | [2026/12/3(四)AI革命四年 誰能走到最後?恐慌退潮 多頭反攻!還是逃命波?【早晨財經速解讀】](yutinghaofinance_OAMCHF-82e8_keyframes.md) | 2026-12-03 |
 | [2026/12/2(三)巴菲特辭世 老黃新起點?股神落幕 AI盛世能否延續?【早晨財經速解讀】](yutinghaofinance_H41ltS9C5_0_keyframes.md) | 2026-12-02 |
+| [2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】](yutinghaofinance_acf1fFhWSkQ_keyframes.md) | 2026-12-01 |
+| [2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】](yutinghaofinance_YykbXSl_7A0_keyframes.md) | 2026-11-30 |
 | [2026/11/26(四)急漲急跌!多空大屠殺?外資提款無底洞 國家隊能守住台股嗎?【早晨財經速解讀】](yutinghaofinance_7-V-NWQpF7I_keyframes.md) | 2026-11-26 |
 | [2026/11/25(三)反彈乏力 關稅帝君回來了?股市暴漲暴跌時代!牛市修正還是泡沫破裂？【早晨財經速解讀】](yutinghaofinance_BdGySn52EHU_keyframes.md) | 2026-11-25 |
 | [2026/11/24(二)黃仁勳閃電回鍋!輝達狂飆31% 現在買股 還來得及嗎?【早晨財經速解讀】](yutinghaofinance_BoizSUJ-z-s_keyframes.md) | 2026-11-24 |
 | [2026/11/19(四)AI股災遇上 史上最大IPO?輝達對中政策轉彎 美股這波 夠恐慌了嗎?【早晨財經速解讀】](yutinghaofinance_1zFM-c93KCY_keyframes.md) | 2026-11-19 |
 | [2026/11/18(三)輝達財報炸裂 老黃回鍋夢碎?新CEO如何面對 晶片禁令與融資風暴?【早晨財經速解讀】](yutinghaofinance_Bku5I3LcgSY_keyframes.md) | 2026-11-18 |
+| [2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】](yutinghaofinance__h0gpc8s5jM_keyframes.md) | 2026-11-16 |
+| [2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】](yutinghaofinance_Vgi26nHgnpM_keyframes.md) | 2026-11-13 |
 | [2026/11/12(四)利空連環爆 輝達盤後重挫7% 老黃再爆桃花劫!股市V轉 該追股票嗎?【早晨財經速解讀】](yutinghaofinance_ODGD_qHlkPM_keyframes.md) | 2026-11-12 |
 | [2026/11/11(三)輝達跌不停 美股被拖垮?通膨炸鍋!12月升息避不了?【早晨財經速解讀】](yutinghaofinance_FjcRUxUZ290_keyframes.md) | 2026-11-11 |
 | [2026/11/10(二)美股大反彈!現在該加碼 還是停損?輝達小M頭 棒打AI多頭?【早晨財經速解讀】](yutinghaofinance_FDZ_qvI3qDU_keyframes.md) | 2026-11-10 |
@@ -58,9 +63,15 @@
 | [2026/10/19(一)費半又入熊市!買點到了嗎?AI行情結束了?還是Q4最大買點?【早晨財經速解讀】](yutinghaofinance_b6e_2a_A5Is_keyframes.md) | 2026-10-19 |
 | [賴清德總統談產業政策](yutinghaofinance_7AuZ_qPcon0_keyframes.md) | 2026-10-18 |
 | [賴清德總統談AI政策](yutinghaofinance_9tgxOICMz2M_keyframes.md) | 2026-10-18 |
+| [賴清德總統談居住問題](yutinghaofinance_bQSonNebADo_keyframes.md) | 2026-10-18 |
+| [賴清德總統談關稅談判](yutinghaofinance_biOxPqljHWU_keyframes.md) | 2026-10-18 |
+| [賴清德總統談普發現金](yutinghaofinance_qVzLCFpJ11U_keyframes.md) | 2026-10-18 |
 | [賴清德總統看失聯移工問題](yutinghaofinance_18Rs1UefyKg_keyframes.md) | 2026-10-17 |
 | [賴清德總統談年輕人困境](yutinghaofinance_CzfczJVW3rg_keyframes.md) | 2026-10-17 |
+| [賴清德總統談美光爭議](yutinghaofinance_Wvz5biIJOac_keyframes.md) | 2026-10-17 |
+| [賴清德總統談央行獨立](yutinghaofinance_ZPLYkGXLVx0_keyframes.md) | 2026-10-17 |
 | [2026/10/16(五)賴清德總統談台灣經濟【早晨財經速解讀】](yutinghaofinance_JiP3avKjocg_keyframes.md) | 2026-10-16 |
+| [【財經皓角專訪】賴清德總統談台灣經濟](yutinghaofinance_nniTzekRB5A_keyframes.md) | 2026-10-16 |
 | [2026/10/15(四)費半暴跌 降息夢碎!通膨煞不住 10月升息風暴再起?【早晨財經速解讀】](yutinghaofinance_Q9jWUV1F2WE_keyframes.md) | 2026-10-15 |
 | [2026/10/14(三)外資狂砍1600億 股市怎麼又要崩了?韓股先倒破年線 台股撐得住?【早晨財經速解讀】](yutinghaofinance_1Tygxzj3E1M_keyframes.md) | 2026-10-14 |
 | [2026/10/13(二)記憶體重挫 買股趁現在?美債殖利率突破5% AI巨頭反而加速舉債？【早晨財經速解讀】](yutinghaofinance_zfU6oHbS8s8_keyframes.md) | 2026-10-13 |
@@ -73,6 +84,7 @@
 | [2026/10/1(四)美股詭異行情!債市拉警報 基本面卻上修?八成個股下跌 AI能撐多久?【早晨財經速解讀】](yutinghaofinance_FsIraI_ezPI_keyframes.md) | 2026-10-01 |
 | [2026/9/30(三)利率越漲 美股越不跌？數兆美元豪賭 AI驗收期到了嗎?【早晨財經速解讀】](yutinghaofinance_eHz1_TGAo4I_keyframes.md) | 2026-09-30 |
 | [2026/9/29(二)10年美債殖利率 升破5.2%!債市會把股市 拖下水嗎?【早晨財經速解讀】](yutinghaofinance_wBb7G4Ifd34_keyframes.md) | 2026-09-29 |
+| [2026/9/24(四) 台灣富到流油!為何大家喊窮?AI爆發下一步 去哪找人?【早晨財經速解讀】](yutinghaofinance_TVKacGhmAm4_keyframes.md) | 2026-09-24 |
 | [2026/9/23(三)5%殖利率也擋不住FOMO？AI狂潮推那指再創新高【早晨財經速解讀】](yutinghaofinance_Xlj2cBFC7_s_keyframes.md) | 2026-09-23 |
 | [2026/9/22(二)那指創新高!個股沒跟上?美股重新押注AI 不怕高利率了？【早晨財經速解讀】](yutinghaofinance_U4RH_CPe3GQ_keyframes.md) | 2026-09-22 |
 | [2026/9/21(一)美股最危險組合:油價100美元+美債5% 川習會登場 利多還有戲?【早晨財經速解讀】](yutinghaofinance_EJdsmRgakkU_keyframes.md) | 2026-09-21 |

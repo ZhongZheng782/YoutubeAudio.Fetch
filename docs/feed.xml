@@ -9,12 +9,67 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_DQK3vMy1OMo_keyframes/yutinghaofinance_DQK3vMy1OMo_000045.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_DQK3vMy1OMo_keyframes/yutinghaofinance_DQK3vMy1OMo_000045.jpg</url>
+      <url>https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_CucqrpV27Ks</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=CucqrpV27Ks</link>
+      <description>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg" alt="【AI 101】陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg" alt="【AI 101】陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_CucqrpV27Ks.m4a" type="audio/mp4" length="2109351"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。
+
+影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:07</itunes:duration>
+      <itunes:keywords>AI, Anthropic, Claude, Kimi, Lean, Shorts, Terence Tao, 不變子空間問題, 數學, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1078"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_qTZUP-jgLS0</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=qTZUP-jgLS0</link>
+      <description>&lt;p&gt;原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;br/&gt;&lt;br/&gt;連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。&lt;br/&gt;他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。&lt;br/&gt;這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。&lt;br/&gt;從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。&lt;br/&gt;他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陶哲軒開鏡頭讀 AI 論文&lt;br/&gt;01:48 看點一：地表最強也會卡關&lt;br/&gt;04:10 看點二：這份證明有多難&lt;br/&gt;08:56 看點三：他讀完信了嗎&lt;br/&gt;11:59 他當年沒認真想過的方向&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg" alt="【AI 101】費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;br/&gt;&lt;br/&gt;連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。&lt;br/&gt;他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。&lt;br/&gt;這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。&lt;br/&gt;從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。&lt;br/&gt;他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陶哲軒開鏡頭讀 AI 論文&lt;br/&gt;01:48 看點一：地表最強也會卡關&lt;br/&gt;04:10 看點二：這份證明有多難&lt;br/&gt;08:56 看點三：他讀完信了嗎&lt;br/&gt;11:59 他當年沒認真想過的方向&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg" alt="【AI 101】費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_qTZUP-jgLS0.m4a" type="audio/mp4" length="24009894"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE
+
+連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。
+他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。
+這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。
+從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。
+他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。
+
+圖片署名：
+・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg
+
+章節
+00:00 陶哲軒開鏡頭讀 AI 論文
+01:48 看點一：地表最強也會卡關
+04:10 看點二：這份證明有多難
+08:56 看點三：他讀完信了嗎
+11:59 他當年沒認真想過的方向</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:keywords>AI, AI 大人說, Anthropic, Claude, Kimi, Lean, Terence Tao, 不變子空間問題, 數學, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg"/>
+      <media:community><media:statistics views="7621"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_qTZUP-jgLS0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【游庭皓的財經皓角】2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】</title>
       <guid isPermaLink="false">yutinghaofinance_DQK3vMy1OMo</guid>
@@ -399,8 +454,8 @@ Horowitz 提醒，舊系統若先被破解，新系統又來不及換上，整�
       <guid isPermaLink="false">yutinghaofinance_QKbaAihYQMQ</guid>
       <pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=QKbaAihYQMQ</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_QKbaAihYQMQ_keyframes/yutinghaofinance_QKbaAihYQMQ_000119.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;04:40 情緒放大&lt;br/&gt;07:00 比特幣衝擊&lt;br/&gt;11:00 美股位階&lt;br/&gt;14:00 超額流動性&lt;br/&gt;17:00 美股台股追蹤&lt;br/&gt;20:30 青樓韻語&lt;br/&gt;23:10 輝達風暴&lt;br/&gt;28:20 多重博弈&lt;br/&gt;31:10 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_QKbaAihYQMQ_keyframes/yutinghaofinance_QKbaAihYQMQ_000119.jpg" alt="【游庭皓的財經皓角】2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_QKbaAihYQMQ.m4a" type="audio/mp4" length="68697888"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -428,8 +483,8 @@ Horowitz 提醒，舊系統若先被破解，新系統又來不及換上，整�
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:33:07</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/QKbaAihYQMQ/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_QKbaAihYQMQ_keyframes/yutinghaofinance_QKbaAihYQMQ_000119.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_QKbaAihYQMQ_keyframes/yutinghaofinance_QKbaAihYQMQ_000119.jpg"/>
       <media:community><media:statistics views="116088"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_QKbaAihYQMQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2297,8 +2352,8 @@ https://reurl.cc/ZnaYDW</itunes:summary>
       <guid isPermaLink="false">yutinghaofinance_acf1fFhWSkQ</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=acf1fFhWSkQ</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;05:00 年內波動&lt;br/&gt;07:10 老黃聽證會&lt;br/&gt;09:10 晶片出口管制&lt;br/&gt;13:40 美中科技戰&lt;br/&gt;17:50 融資循環&lt;br/&gt;20:40 現金流挑戰&lt;br/&gt;22:30 長鞭效應&lt;br/&gt;25:50 美股追蹤&lt;br/&gt;29:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/acf1fFhWSkQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;05:00 年內波動&lt;br/&gt;07:10 老黃聽證會&lt;br/&gt;09:10 晶片出口管制&lt;br/&gt;13:40 美中科技戰&lt;br/&gt;17:50 融資循環&lt;br/&gt;20:40 現金流挑戰&lt;br/&gt;22:30 長鞭效應&lt;br/&gt;25:50 美股追蹤&lt;br/&gt;29:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/acf1fFhWSkQ/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;05:00 年內波動&lt;br/&gt;07:10 老黃聽證會&lt;br/&gt;09:10 晶片出口管制&lt;br/&gt;13:40 美中科技戰&lt;br/&gt;17:50 融資循環&lt;br/&gt;20:40 現金流挑戰&lt;br/&gt;22:30 長鞭效應&lt;br/&gt;25:50 美股追蹤&lt;br/&gt;29:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_acf1fFhWSkQ_keyframes/yutinghaofinance_acf1fFhWSkQ_000118.jpg" alt="【游庭皓的財經皓角】2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;05:00 年內波動&lt;br/&gt;07:10 老黃聽證會&lt;br/&gt;09:10 晶片出口管制&lt;br/&gt;13:40 美中科技戰&lt;br/&gt;17:50 融資循環&lt;br/&gt;20:40 現金流挑戰&lt;br/&gt;22:30 長鞭效應&lt;br/&gt;25:50 美股追蹤&lt;br/&gt;29:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_acf1fFhWSkQ_keyframes/yutinghaofinance_acf1fFhWSkQ_000118.jpg" alt="【游庭皓的財經皓角】2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_acf1fFhWSkQ.m4a" type="audio/mp4" length="65466594"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -2326,8 +2381,8 @@ https://reurl.cc/ZnaYDW</itunes:summary>
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:31:40</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/acf1fFhWSkQ/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/acf1fFhWSkQ/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_acf1fFhWSkQ_keyframes/yutinghaofinance_acf1fFhWSkQ_000118.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_acf1fFhWSkQ_keyframes/yutinghaofinance_acf1fFhWSkQ_000118.jpg"/>
       <media:community><media:statistics views="117315"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_acf1fFhWSkQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2499,8 +2554,8 @@ https://reurl.cc/OvQZGA
       <guid isPermaLink="false">yutinghaofinance_YykbXSl_7A0</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=YykbXSl_7A0</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/YykbXSl_7A0/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/YykbXSl_7A0/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_YykbXSl_7A0_keyframes/yutinghaofinance_YykbXSl_7A0_000034.jpg" alt="【游庭皓的財經皓角】2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_YykbXSl_7A0_keyframes/yutinghaofinance_YykbXSl_7A0_000034.jpg" alt="【游庭皓的財經皓角】2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_YykbXSl_7A0.m4a" type="audio/mp4" length="62346482"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -2517,8 +2572,8 @@ https://reurl.cc/OvQZGA
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:30:21</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/YykbXSl_7A0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/YykbXSl_7A0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_YykbXSl_7A0_keyframes/yutinghaofinance_YykbXSl_7A0_000034.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_YykbXSl_7A0_keyframes/yutinghaofinance_YykbXSl_7A0_000034.jpg"/>
       <media:community><media:statistics views="6275"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_YykbXSl_7A0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -5602,8 +5657,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">yutinghaofinance__h0gpc8s5jM</guid>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=_h0gpc8s5jM</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:10 股市概況&lt;br/&gt;04:00 資產績效&lt;br/&gt;06:00 輝達買盤&lt;br/&gt;10:40 回歸角力&lt;br/&gt;16:30 國安鷹派立場&lt;br/&gt;20:30 融資問題&lt;br/&gt;22:50 美股追蹤&lt;br/&gt;25:00 分散風險&lt;br/&gt;27:00 出口管制&lt;br/&gt;33:20 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/_h0gpc8s5jM/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:10 股市概況&lt;br/&gt;04:00 資產績效&lt;br/&gt;06:00 輝達買盤&lt;br/&gt;10:40 回歸角力&lt;br/&gt;16:30 國安鷹派立場&lt;br/&gt;20:30 融資問題&lt;br/&gt;22:50 美股追蹤&lt;br/&gt;25:00 分散風險&lt;br/&gt;27:00 出口管制&lt;br/&gt;33:20 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/_h0gpc8s5jM/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:10 股市概況&lt;br/&gt;04:00 資產績效&lt;br/&gt;06:00 輝達買盤&lt;br/&gt;10:40 回歸角力&lt;br/&gt;16:30 國安鷹派立場&lt;br/&gt;20:30 融資問題&lt;br/&gt;22:50 美股追蹤&lt;br/&gt;25:00 分散風險&lt;br/&gt;27:00 出口管制&lt;br/&gt;33:20 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance__h0gpc8s5jM_keyframes/yutinghaofinance__h0gpc8s5jM_000035.jpg" alt="【游庭皓的財經皓角】2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;02:10 股市概況&lt;br/&gt;04:00 資產績效&lt;br/&gt;06:00 輝達買盤&lt;br/&gt;10:40 回歸角力&lt;br/&gt;16:30 國安鷹派立場&lt;br/&gt;20:30 融資問題&lt;br/&gt;22:50 美股追蹤&lt;br/&gt;25:00 分散風險&lt;br/&gt;27:00 出口管制&lt;br/&gt;33:20 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance__h0gpc8s5jM_keyframes/yutinghaofinance__h0gpc8s5jM_000035.jpg" alt="【游庭皓的財經皓角】2026/11/16(一)輝達崩跌 散戶狂抄底 誰是贏家?矽谷對決華府!老黃復甦 華府大封殺?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance__h0gpc8s5jM.m4a" type="audio/mp4" length="71236614"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -5631,8 +5686,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:34:55</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/_h0gpc8s5jM/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/_h0gpc8s5jM/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance__h0gpc8s5jM_keyframes/yutinghaofinance__h0gpc8s5jM_000035.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance__h0gpc8s5jM_keyframes/yutinghaofinance__h0gpc8s5jM_000035.jpg"/>
       <media:community><media:statistics views="299571"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance__h0gpc8s5jM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -6316,8 +6371,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">yutinghaofinance_Vgi26nHgnpM</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=Vgi26nHgnpM</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：算力時代&lt;br/&gt;作者： 王伯達  &lt;br/&gt;出版社：天下雜誌  &lt;br/&gt;出版日期：2026/11/04&lt;br/&gt;https://reurl.cc/p8lG8a&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 雙11倒數&lt;br/&gt;02:55 黃仁勳閃辭&lt;br/&gt;06:15 市值衝擊&lt;br/&gt;07:48 輝達過渡期&lt;br/&gt;10:25 老黃回歸可能性&lt;br/&gt;12:00 投資承諾&lt;br/&gt;14:00 調查持續&lt;br/&gt;15:40 台美潤滑劑&lt;br/&gt;17:15 後續追殺&lt;br/&gt;20:30 鷹派表態&lt;br/&gt;22:40 台美產業&lt;br/&gt;26:00 美股追蹤&lt;br/&gt;27:45 輝達基期&lt;br/&gt;30:00 樂觀論者&lt;br/&gt;32:15 算力時代&lt;br/&gt;35:20 永遠的黃爸爸&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Vgi26nHgnpM/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：算力時代&lt;br/&gt;作者： 王伯達  &lt;br/&gt;出版社：天下雜誌  &lt;br/&gt;出版日期：2026/11/04&lt;br/&gt;https://reurl.cc/p8lG8a&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 雙11倒數&lt;br/&gt;02:55 黃仁勳閃辭&lt;br/&gt;06:15 市值衝擊&lt;br/&gt;07:48 輝達過渡期&lt;br/&gt;10:25 老黃回歸可能性&lt;br/&gt;12:00 投資承諾&lt;br/&gt;14:00 調查持續&lt;br/&gt;15:40 台美潤滑劑&lt;br/&gt;17:15 後續追殺&lt;br/&gt;20:30 鷹派表態&lt;br/&gt;22:40 台美產業&lt;br/&gt;26:00 美股追蹤&lt;br/&gt;27:45 輝達基期&lt;br/&gt;30:00 樂觀論者&lt;br/&gt;32:15 算力時代&lt;br/&gt;35:20 永遠的黃爸爸&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Vgi26nHgnpM/maxresdefault.jpg" alt="【游庭皓的財經皓角】2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：算力時代&lt;br/&gt;作者： 王伯達  &lt;br/&gt;出版社：天下雜誌  &lt;br/&gt;出版日期：2026/11/04&lt;br/&gt;https://reurl.cc/p8lG8a&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 雙11倒數&lt;br/&gt;02:55 黃仁勳閃辭&lt;br/&gt;06:15 市值衝擊&lt;br/&gt;07:48 輝達過渡期&lt;br/&gt;10:25 老黃回歸可能性&lt;br/&gt;12:00 投資承諾&lt;br/&gt;14:00 調查持續&lt;br/&gt;15:40 台美潤滑劑&lt;br/&gt;17:15 後續追殺&lt;br/&gt;20:30 鷹派表態&lt;br/&gt;22:40 台美產業&lt;br/&gt;26:00 美股追蹤&lt;br/&gt;27:45 輝達基期&lt;br/&gt;30:00 樂觀論者&lt;br/&gt;32:15 算力時代&lt;br/&gt;35:20 永遠的黃爸爸&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Vgi26nHgnpM_keyframes/yutinghaofinance_Vgi26nHgnpM_000309.jpg" alt="【游庭皓的財經皓角】2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;雙11優惠中 ~ 財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;書名：算力時代&lt;br/&gt;作者： 王伯達  &lt;br/&gt;出版社：天下雜誌  &lt;br/&gt;出版日期：2026/11/04&lt;br/&gt;https://reurl.cc/p8lG8a&lt;br/&gt;(YT抽書的朋友要公開訂閱我們財經皓角頻道唷♥️)&lt;br/&gt;(FB抽書的朋友要公開分享直播影片+您想要抽書留言♥️)&lt;br/&gt;&lt;br/&gt;00:00 雙11倒數&lt;br/&gt;02:55 黃仁勳閃辭&lt;br/&gt;06:15 市值衝擊&lt;br/&gt;07:48 輝達過渡期&lt;br/&gt;10:25 老黃回歸可能性&lt;br/&gt;12:00 投資承諾&lt;br/&gt;14:00 調查持續&lt;br/&gt;15:40 台美潤滑劑&lt;br/&gt;17:15 後續追殺&lt;br/&gt;20:30 鷹派表態&lt;br/&gt;22:40 台美產業&lt;br/&gt;26:00 美股追蹤&lt;br/&gt;27:45 輝達基期&lt;br/&gt;30:00 樂觀論者&lt;br/&gt;32:15 算力時代&lt;br/&gt;35:20 永遠的黃爸爸&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Vgi26nHgnpM_keyframes/yutinghaofinance_Vgi26nHgnpM_000309.jpg" alt="【游庭皓的財經皓角】2026/11/13(五)黃仁勳退位 輝達下一步?輝達股價最壞 時刻過了嗎?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_Vgi26nHgnpM.m4a" type="audio/mp4" length="77694218"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -6358,8 +6413,8 @@ https://reurl.cc/p8lG8a
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:37:56</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/Vgi26nHgnpM/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/Vgi26nHgnpM/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Vgi26nHgnpM_keyframes/yutinghaofinance_Vgi26nHgnpM_000309.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Vgi26nHgnpM_keyframes/yutinghaofinance_Vgi26nHgnpM_000309.jpg"/>
       <media:community><media:statistics views="378297"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_Vgi26nHgnpM.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -11477,16 +11532,16 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">yutinghaofinance_bQSonNebADo</guid>
       <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=bQSonNebADo</link>
-      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/bQSonNebADo/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談居住問題" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/bQSonNebADo/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談居住問題" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_bQSonNebADo_keyframes/yutinghaofinance_bQSonNebADo_000032.jpg" alt="【游庭皓的財經皓角】賴清德總統談居住問題" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_bQSonNebADo_keyframes/yutinghaofinance_bQSonNebADo_000032.jpg" alt="【游庭皓的財經皓角】賴清德總統談居住問題" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_bQSonNebADo.m4a" type="audio/mp4" length="3447720"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>精簡版 https://youtube.com/live/JiP3avKjocg
 完整版 https://youtu.be/nniTzekRB5A</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:49</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/bQSonNebADo/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/bQSonNebADo/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_bQSonNebADo_keyframes/yutinghaofinance_bQSonNebADo_000032.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_bQSonNebADo_keyframes/yutinghaofinance_bQSonNebADo_000032.jpg"/>
       <media:community><media:statistics views="15176"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_bQSonNebADo.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -11496,16 +11551,16 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">yutinghaofinance_biOxPqljHWU</guid>
       <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=biOxPqljHWU</link>
-      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/biOxPqljHWU/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談關稅談判" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/biOxPqljHWU/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談關稅談判" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_biOxPqljHWU_keyframes/yutinghaofinance_biOxPqljHWU_000009.jpg" alt="【游庭皓的財經皓角】賴清德總統談關稅談判" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_biOxPqljHWU_keyframes/yutinghaofinance_biOxPqljHWU_000009.jpg" alt="【游庭皓的財經皓角】賴清德總統談關稅談判" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_biOxPqljHWU.m4a" type="audio/mp4" length="5821632"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>精簡版 https://youtube.com/live/JiP3avKjocg
 完整版 https://youtu.be/nniTzekRB5A</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:58</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/biOxPqljHWU/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/biOxPqljHWU/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_biOxPqljHWU_keyframes/yutinghaofinance_biOxPqljHWU_000009.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_biOxPqljHWU_keyframes/yutinghaofinance_biOxPqljHWU_000009.jpg"/>
       <media:community><media:statistics views="13716"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_biOxPqljHWU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -11515,16 +11570,16 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">yutinghaofinance_qVzLCFpJ11U</guid>
       <pubDate>Sun, 18 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=qVzLCFpJ11U</link>
-      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/qVzLCFpJ11U/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談普發現金" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/qVzLCFpJ11U/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談普發現金" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_qVzLCFpJ11U_keyframes/yutinghaofinance_qVzLCFpJ11U_000025.jpg" alt="【游庭皓的財經皓角】賴清德總統談普發現金" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_qVzLCFpJ11U_keyframes/yutinghaofinance_qVzLCFpJ11U_000025.jpg" alt="【游庭皓的財經皓角】賴清德總統談普發現金" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_qVzLCFpJ11U.m4a" type="audio/mp4" length="4150907"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>精簡版 https://youtube.com/live/JiP3avKjocg
 完整版 https://youtu.be/nniTzekRB5A</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:09</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/qVzLCFpJ11U/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/qVzLCFpJ11U/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_qVzLCFpJ11U_keyframes/yutinghaofinance_qVzLCFpJ11U_000025.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_qVzLCFpJ11U_keyframes/yutinghaofinance_qVzLCFpJ11U_000025.jpg"/>
       <media:community><media:statistics views="21089"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_qVzLCFpJ11U.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -12010,16 +12065,16 @@ Readmoo：https://readmoo.com/book/210503759000101
       <guid isPermaLink="false">yutinghaofinance_Wvz5biIJOac</guid>
       <pubDate>Sat, 17 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=Wvz5biIJOac</link>
-      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Wvz5biIJOac/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談美光爭議" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Wvz5biIJOac/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談美光爭議" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Wvz5biIJOac_keyframes/yutinghaofinance_Wvz5biIJOac_000000.jpg" alt="【游庭皓的財經皓角】賴清德總統談美光爭議" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Wvz5biIJOac_keyframes/yutinghaofinance_Wvz5biIJOac_000000.jpg" alt="【游庭皓的財經皓角】賴清德總統談美光爭議" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_Wvz5biIJOac.m4a" type="audio/mp4" length="5566070"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>精簡版 https://youtube.com/live/JiP3avKjocg
 完整版 https://youtu.be/nniTzekRB5A</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:54</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/Wvz5biIJOac/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/Wvz5biIJOac/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Wvz5biIJOac_keyframes/yutinghaofinance_Wvz5biIJOac_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_Wvz5biIJOac_keyframes/yutinghaofinance_Wvz5biIJOac_000000.jpg"/>
       <media:community><media:statistics views="20156"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_Wvz5biIJOac.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -12029,16 +12084,16 @@ Readmoo：https://readmoo.com/book/210503759000101
       <guid isPermaLink="false">yutinghaofinance_ZPLYkGXLVx0</guid>
       <pubDate>Sat, 17 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=ZPLYkGXLVx0</link>
-      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ZPLYkGXLVx0/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談央行獨立" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ZPLYkGXLVx0/maxresdefault.jpg" alt="【游庭皓的財經皓角】賴清德總統談央行獨立" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_ZPLYkGXLVx0_keyframes/yutinghaofinance_ZPLYkGXLVx0_000000.jpg" alt="【游庭皓的財經皓角】賴清德總統談央行獨立" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;精簡版 https://youtube.com/live/JiP3avKjocg&lt;br/&gt;完整版 https://youtu.be/nniTzekRB5A&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_ZPLYkGXLVx0_keyframes/yutinghaofinance_ZPLYkGXLVx0_000000.jpg" alt="【游庭皓的財經皓角】賴清德總統談央行獨立" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_ZPLYkGXLVx0.m4a" type="audio/mp4" length="5818364"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>精簡版 https://youtube.com/live/JiP3avKjocg
 完整版 https://youtu.be/nniTzekRB5A</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:59</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/ZPLYkGXLVx0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/ZPLYkGXLVx0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_ZPLYkGXLVx0_keyframes/yutinghaofinance_ZPLYkGXLVx0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_ZPLYkGXLVx0_keyframes/yutinghaofinance_ZPLYkGXLVx0_000000.jpg"/>
       <media:community><media:statistics views="16571"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_ZPLYkGXLVx0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -12399,8 +12454,8 @@ GMoney 財經頻道
       <guid isPermaLink="false">yutinghaofinance_nniTzekRB5A</guid>
       <pubDate>Fri, 16 Oct 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=nniTzekRB5A</link>
-      <description>&lt;p&gt;製作團隊&lt;br/&gt;&lt;br/&gt;出品人 顧奎民&lt;br/&gt;總監製 陳昱辰&lt;br/&gt;監製 顧源宸、顧庭瑋&lt;br/&gt;&lt;br/&gt;製片 顧源宸&lt;br/&gt;導演 鄭楷&lt;br/&gt;攝影指導 劉書銓&lt;br/&gt;攝影助理 黃雨柔&lt;br/&gt;收音師 林瑀緹&lt;br/&gt;燈光師 梁敦學&lt;br/&gt;燈光助理 黃思宇&lt;br/&gt;剪輯師 柯晨希&lt;br/&gt;製片助理 姚有韋&lt;br/&gt;&lt;br/&gt;特別感謝&lt;br/&gt;&lt;br/&gt;GMoney 財經頻道&lt;br/&gt;凡諾創新數位行銷&lt;br/&gt;隨機影像有限公司&lt;br/&gt;&lt;br/&gt;00:00 總統分享&lt;br/&gt;01:50 AI政策平衡&lt;br/&gt;07:00 百工百業AI化&lt;br/&gt;09:00 AI金融風險&lt;br/&gt;11:10 K型經濟再分配&lt;br/&gt;18:50 中產階級衝擊&lt;br/&gt;21:00 年輕世代衝擊&lt;br/&gt;24:15 無力感來源&lt;br/&gt;26:25 產業政策國家隊&lt;br/&gt;30:10 國家隊退場機制&lt;br/&gt;32:40 對美關稅談判&lt;br/&gt;36:50 金融政策&lt;br/&gt;39:00 貨幣政策&lt;br/&gt;42:00 物價平穩政策&lt;br/&gt;43:45 能源政策&lt;br/&gt;47:00 電力政策&lt;br/&gt;49:15 移工政策&lt;br/&gt;51:40 移民政策&lt;br/&gt;54:15 經濟信心&lt;br/&gt;&lt;br/&gt;歡迎各界引用、轉載及評論本次專訪內容，也尊重不同立場的批評與討論。但請勿惡意剪輯、斷章取義，或以扭曲原意的方式呈現訪談內容，希望所有討論都能建立在完整脈絡與事實基礎之上。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/nniTzekRB5A/maxresdefault.jpg" alt="【游庭皓的財經皓角】【財經皓角專訪】賴清德總統談台灣經濟" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;製作團隊&lt;br/&gt;&lt;br/&gt;出品人 顧奎民&lt;br/&gt;總監製 陳昱辰&lt;br/&gt;監製 顧源宸、顧庭瑋&lt;br/&gt;&lt;br/&gt;製片 顧源宸&lt;br/&gt;導演 鄭楷&lt;br/&gt;攝影指導 劉書銓&lt;br/&gt;攝影助理 黃雨柔&lt;br/&gt;收音師 林瑀緹&lt;br/&gt;燈光師 梁敦學&lt;br/&gt;燈光助理 黃思宇&lt;br/&gt;剪輯師 柯晨希&lt;br/&gt;製片助理 姚有韋&lt;br/&gt;&lt;br/&gt;特別感謝&lt;br/&gt;&lt;br/&gt;GMoney 財經頻道&lt;br/&gt;凡諾創新數位行銷&lt;br/&gt;隨機影像有限公司&lt;br/&gt;&lt;br/&gt;00:00 總統分享&lt;br/&gt;01:50 AI政策平衡&lt;br/&gt;07:00 百工百業AI化&lt;br/&gt;09:00 AI金融風險&lt;br/&gt;11:10 K型經濟再分配&lt;br/&gt;18:50 中產階級衝擊&lt;br/&gt;21:00 年輕世代衝擊&lt;br/&gt;24:15 無力感來源&lt;br/&gt;26:25 產業政策國家隊&lt;br/&gt;30:10 國家隊退場機制&lt;br/&gt;32:40 對美關稅談判&lt;br/&gt;36:50 金融政策&lt;br/&gt;39:00 貨幣政策&lt;br/&gt;42:00 物價平穩政策&lt;br/&gt;43:45 能源政策&lt;br/&gt;47:00 電力政策&lt;br/&gt;49:15 移工政策&lt;br/&gt;51:40 移民政策&lt;br/&gt;54:15 經濟信心&lt;br/&gt;&lt;br/&gt;歡迎各界引用、轉載及評論本次專訪內容，也尊重不同立場的批評與討論。但請勿惡意剪輯、斷章取義，或以扭曲原意的方式呈現訪談內容，希望所有討論都能建立在完整脈絡與事實基礎之上。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/nniTzekRB5A/maxresdefault.jpg" alt="【游庭皓的財經皓角】【財經皓角專訪】賴清德總統談台灣經濟" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;製作團隊&lt;br/&gt;&lt;br/&gt;出品人 顧奎民&lt;br/&gt;總監製 陳昱辰&lt;br/&gt;監製 顧源宸、顧庭瑋&lt;br/&gt;&lt;br/&gt;製片 顧源宸&lt;br/&gt;導演 鄭楷&lt;br/&gt;攝影指導 劉書銓&lt;br/&gt;攝影助理 黃雨柔&lt;br/&gt;收音師 林瑀緹&lt;br/&gt;燈光師 梁敦學&lt;br/&gt;燈光助理 黃思宇&lt;br/&gt;剪輯師 柯晨希&lt;br/&gt;製片助理 姚有韋&lt;br/&gt;&lt;br/&gt;特別感謝&lt;br/&gt;&lt;br/&gt;GMoney 財經頻道&lt;br/&gt;凡諾創新數位行銷&lt;br/&gt;隨機影像有限公司&lt;br/&gt;&lt;br/&gt;00:00 總統分享&lt;br/&gt;01:50 AI政策平衡&lt;br/&gt;07:00 百工百業AI化&lt;br/&gt;09:00 AI金融風險&lt;br/&gt;11:10 K型經濟再分配&lt;br/&gt;18:50 中產階級衝擊&lt;br/&gt;21:00 年輕世代衝擊&lt;br/&gt;24:15 無力感來源&lt;br/&gt;26:25 產業政策國家隊&lt;br/&gt;30:10 國家隊退場機制&lt;br/&gt;32:40 對美關稅談判&lt;br/&gt;36:50 金融政策&lt;br/&gt;39:00 貨幣政策&lt;br/&gt;42:00 物價平穩政策&lt;br/&gt;43:45 能源政策&lt;br/&gt;47:00 電力政策&lt;br/&gt;49:15 移工政策&lt;br/&gt;51:40 移民政策&lt;br/&gt;54:15 經濟信心&lt;br/&gt;&lt;br/&gt;歡迎各界引用、轉載及評論本次專訪內容，也尊重不同立場的批評與討論。但請勿惡意剪輯、斷章取義，或以扭曲原意的方式呈現訪談內容，希望所有討論都能建立在完整脈絡與事實基礎之上。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_nniTzekRB5A_keyframes/yutinghaofinance_nniTzekRB5A_000114.jpg" alt="【游庭皓的財經皓角】【財經皓角專訪】賴清德總統談台灣經濟" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;製作團隊&lt;br/&gt;&lt;br/&gt;出品人 顧奎民&lt;br/&gt;總監製 陳昱辰&lt;br/&gt;監製 顧源宸、顧庭瑋&lt;br/&gt;&lt;br/&gt;製片 顧源宸&lt;br/&gt;導演 鄭楷&lt;br/&gt;攝影指導 劉書銓&lt;br/&gt;攝影助理 黃雨柔&lt;br/&gt;收音師 林瑀緹&lt;br/&gt;燈光師 梁敦學&lt;br/&gt;燈光助理 黃思宇&lt;br/&gt;剪輯師 柯晨希&lt;br/&gt;製片助理 姚有韋&lt;br/&gt;&lt;br/&gt;特別感謝&lt;br/&gt;&lt;br/&gt;GMoney 財經頻道&lt;br/&gt;凡諾創新數位行銷&lt;br/&gt;隨機影像有限公司&lt;br/&gt;&lt;br/&gt;00:00 總統分享&lt;br/&gt;01:50 AI政策平衡&lt;br/&gt;07:00 百工百業AI化&lt;br/&gt;09:00 AI金融風險&lt;br/&gt;11:10 K型經濟再分配&lt;br/&gt;18:50 中產階級衝擊&lt;br/&gt;21:00 年輕世代衝擊&lt;br/&gt;24:15 無力感來源&lt;br/&gt;26:25 產業政策國家隊&lt;br/&gt;30:10 國家隊退場機制&lt;br/&gt;32:40 對美關稅談判&lt;br/&gt;36:50 金融政策&lt;br/&gt;39:00 貨幣政策&lt;br/&gt;42:00 物價平穩政策&lt;br/&gt;43:45 能源政策&lt;br/&gt;47:00 電力政策&lt;br/&gt;49:15 移工政策&lt;br/&gt;51:40 移民政策&lt;br/&gt;54:15 經濟信心&lt;br/&gt;&lt;br/&gt;歡迎各界引用、轉載及評論本次專訪內容，也尊重不同立場的批評與討論。但請勿惡意剪輯、斷章取義，或以扭曲原意的方式呈現訪談內容，希望所有討論都能建立在完整脈絡與事實基礎之上。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_nniTzekRB5A_keyframes/yutinghaofinance_nniTzekRB5A_000114.jpg" alt="【游庭皓的財經皓角】【財經皓角專訪】賴清德總統談台灣經濟" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_nniTzekRB5A.m4a" type="audio/mp4" length="108949944"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>製作團隊
@@ -12448,8 +12503,8 @@ GMoney 財經頻道
 歡迎各界引用、轉載及評論本次專訪內容，也尊重不同立場的批評與討論。但請勿惡意剪輯、斷章取義，或以扭曲原意的方式呈現訪談內容，希望所有討論都能建立在完整脈絡與事實基礎之上。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:55:42</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/nniTzekRB5A/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/nniTzekRB5A/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_nniTzekRB5A_keyframes/yutinghaofinance_nniTzekRB5A_000114.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_nniTzekRB5A_keyframes/yutinghaofinance_nniTzekRB5A_000114.jpg"/>
       <media:community><media:statistics views="287823"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_nniTzekRB5A.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -17159,8 +17214,8 @@ Jim AI Notebook | Note the Future
       <guid isPermaLink="false">yutinghaofinance_TVKacGhmAm4</guid>
       <pubDate>Thu, 24 Sep 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=TVKacGhmAm4</link>
-      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;新友會員 https://jackalopelin.com &lt;br/&gt;老友會員 https://yutinghao.finance &lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 台灣經濟&lt;br/&gt;05:00 產業競爭&lt;br/&gt;09:00 市場資金&lt;br/&gt;15:00 人均產出&lt;br/&gt;19:00 薪資追趕&lt;br/&gt;22:00 購買力&lt;br/&gt;25:00 政府稅收&lt;br/&gt;28:00 缺工挑戰&lt;br/&gt;31:50 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/TVKacGhmAm4/maxresdefault.webp" alt="【游庭皓的財經皓角】2026/9/24(四) 台灣富到流油!為何大家喊窮?AI爆發下一步 去哪找人?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;新友會員 https://jackalopelin.com &lt;br/&gt;老友會員 https://yutinghao.finance &lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 台灣經濟&lt;br/&gt;05:00 產業競爭&lt;br/&gt;09:00 市場資金&lt;br/&gt;15:00 人均產出&lt;br/&gt;19:00 薪資追趕&lt;br/&gt;22:00 購買力&lt;br/&gt;25:00 政府稅收&lt;br/&gt;28:00 缺工挑戰&lt;br/&gt;31:50 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/TVKacGhmAm4/maxresdefault.webp" alt="【游庭皓的財經皓角】2026/9/24(四) 台灣富到流油!為何大家喊窮?AI爆發下一步 去哪找人?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;新友會員 https://jackalopelin.com &lt;br/&gt;老友會員 https://yutinghao.finance &lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 台灣經濟&lt;br/&gt;05:00 產業競爭&lt;br/&gt;09:00 市場資金&lt;br/&gt;15:00 人均產出&lt;br/&gt;19:00 薪資追趕&lt;br/&gt;22:00 購買力&lt;br/&gt;25:00 政府稅收&lt;br/&gt;28:00 缺工挑戰&lt;br/&gt;31:50 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_TVKacGhmAm4_keyframes/yutinghaofinance_TVKacGhmAm4_000038.jpg" alt="【游庭皓的財經皓角】2026/9/24(四) 台灣富到流油!為何大家喊窮?AI爆發下一步 去哪找人?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;新友會員 https://jackalopelin.com &lt;br/&gt;老友會員 https://yutinghao.finance &lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 台灣經濟&lt;br/&gt;05:00 產業競爭&lt;br/&gt;09:00 市場資金&lt;br/&gt;15:00 人均產出&lt;br/&gt;19:00 薪資追趕&lt;br/&gt;22:00 購買力&lt;br/&gt;25:00 政府稅收&lt;br/&gt;28:00 缺工挑戰&lt;br/&gt;31:50 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_TVKacGhmAm4_keyframes/yutinghaofinance_TVKacGhmAm4_000038.jpg" alt="【游庭皓的財經皓角】2026/9/24(四) 台灣富到流油!為何大家喊窮?AI爆發下一步 去哪找人?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_TVKacGhmAm4.m4a" type="audio/mp4" length="69826308"/>
       <itunes:author>游庭皓的財經皓角</itunes:author>
       <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
@@ -17186,8 +17241,8 @@ Jim AI Notebook | Note the Future
 免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:33:48</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/TVKacGhmAm4/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/TVKacGhmAm4/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_TVKacGhmAm4_keyframes/yutinghaofinance_TVKacGhmAm4_000038.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_TVKacGhmAm4_keyframes/yutinghaofinance_TVKacGhmAm4_000038.jpg"/>
       <media:community><media:statistics views="294816"/></media:community>
       <media:category>News &amp; Politics</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_TVKacGhmAm4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -18416,7 +18471,7 @@ Jim AI Notebook | Note the Future
       <link>https://www.youtube.com/watch?v=am1DCQjrTqc</link>
       <description>&lt;p&gt;原素材（Invest Like the Best，約 85 分鐘）：https://www.youtube.com/watch?v=h-0NZ-oIjlk&lt;br/&gt;&lt;br/&gt;「如果美國在 AI 上贏到底，中國賽局上最合理的一步，就是炸掉台積電。」&lt;br/&gt;說這句話的是 Ben Thompson。他 2013 年開始一個人寫一份叫 Stratechery 的付費電子報，專門拆解科技公司的商業模式，後來 Substack 那一整批付費電子報走的都是他先走通的路。他人住在台北，寫了十幾年。這場是今年八月他上《Invest Like the Best》的訪談，主持人第一題就問，美國贏了 AI 會怎樣。&lt;br/&gt;&lt;br/&gt;他的答案是：那才是最麻煩的情況。如果誰控制 AI 誰的軍事就壓過所有人，那對中國來說，賽局上最合理的一步就是讓台積電消失。主持人追問，真到那一天美國不是早就把晶圓廠搬回自己家了嗎，他說那是一廂情願，美國對中國供應鏈的依賴被嚴重低估。他自己的比喻是：AI 現在就像台海，現狀看起來沒那麼糟，問題是這個現狀還能撐多久。&lt;br/&gt;&lt;br/&gt;前半是地緣政治，後半他把矛頭轉向台積電自己。今年全球 AI 資本支出估計 8000 億美金、明年 1.3 兆，算力一上線就被用光，那為什麼還是不夠？他的帳從三年前算起：台積電不敢像過去那樣賭一把擴產。他拿記憶體當例子，三星當年在景氣谷底逆勢加碼、把日本廠商整批打出局，但市場只剩三家之後大家都學乖了，寧可少賺也不敢多蓋。&lt;br/&gt;&lt;br/&gt;他拿荷姆茲海峽打比方：那張牌不用的時候最有效，真的封過一次，其他人就會去蓋輸油管跟新港口，下次再封也沒用了。他怕記憶體那三家做了同樣的事，而台積電更糟，因為最先進製程只有一家。&lt;br/&gt;&lt;br/&gt;他那句骨架是：風險不會消失，它只是搬家。台積電不想扛的風險，最後被所有下單的大科技公司接住了。而接住另一半的，是一家被嫌棄了十年的公司：他 2013 年就寫文章勸 Intel 去做晶圓代工，Intel 沒理他。&lt;br/&gt;&lt;br/&gt;他開頭那一題到結尾才真的答完：讓美國不再只能押在台灣，辦法不是誰贏，是讓全世界都有理由去別的地方蓋廠。而照他的說法，這件事已經開始了。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 他是誰：住台北的美國分析師，還有他丟出來的那一題&lt;br/&gt;01:20 晶圓廠搬回美國就沒事了？他說那是一廂情願&lt;br/&gt;02:00 矽谷為什麼愛講一定要贏中國&lt;br/&gt;02:57 錢的帳：今年 8000 億、明年 1.3 兆，為什麼還是不夠&lt;br/&gt;03:58 台積電為什麼不敢擴：記憶體那三家像伊朗，海峽封過一次大家就繞路&lt;br/&gt;07:34 台積電不想扛的風險，最後被誰接住&lt;br/&gt;09:58 收尾：他開頭那一題，答案不是誰贏&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_am1DCQjrTqc_keyframes/ai-note-101_am1DCQjrTqc_000000.jpg" alt="【AI 101】住台北的美國分析師：美國贏了 AI，中國最合理的一步就是炸掉台積電【AI 大人說】" /&gt;&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;原素材（Invest Like the Best，約 85 分鐘）：https://www.youtube.com/watch?v=h-0NZ-oIjlk&lt;br/&gt;&lt;br/&gt;「如果美國在 AI 上贏到底，中國賽局上最合理的一步，就是炸掉台積電。」&lt;br/&gt;說這句話的是 Ben Thompson。他 2013 年開始一個人寫一份叫 Stratechery 的付費電子報，專門拆解科技公司的商業模式，後來 Substack 那一整批付費電子報走的都是他先走通的路。他人住在台北，寫了十幾年。這場是今年八月他上《Invest Like the Best》的訪談，主持人第一題就問，美國贏了 AI 會怎樣。&lt;br/&gt;&lt;br/&gt;他的答案是：那才是最麻煩的情況。如果誰控制 AI 誰的軍事就壓過所有人，那對中國來說，賽局上最合理的一步就是讓台積電消失。主持人追問，真到那一天美國不是早就把晶圓廠搬回自己家了嗎，他說那是一廂情願，美國對中國供應鏈的依賴被嚴重低估。他自己的比喻是：AI 現在就像台海，現狀看起來沒那麼糟，問題是這個現狀還能撐多久。&lt;br/&gt;&lt;br/&gt;前半是地緣政治，後半他把矛頭轉向台積電自己。今年全球 AI 資本支出估計 8000 億美金、明年 1.3 兆，算力一上線就被用光，那為什麼還是不夠？他的帳從三年前算起：台積電不敢像過去那樣賭一把擴產。他拿記憶體當例子，三星當年在景氣谷底逆勢加碼、把日本廠商整批打出局，但市場只剩三家之後大家都學乖了，寧可少賺也不敢多蓋。&lt;br/&gt;&lt;br/&gt;他拿荷姆茲海峽打比方：那張牌不用的時候最有效，真的封過一次，其他人就會去蓋輸油管跟新港口，下次再封也沒用了。他怕記憶體那三家做了同樣的事，而台積電更糟，因為最先進製程只有一家。&lt;br/&gt;&lt;br/&gt;他那句骨架是：風險不會消失，它只是搬家。台積電不想扛的風險，最後被所有下單的大科技公司接住了。而接住另一半的，是一家被嫌棄了十年的公司：他 2013 年就寫文章勸 Intel 去做晶圓代工，Intel 沒理他。&lt;br/&gt;&lt;br/&gt;他開頭那一題到結尾才真的答完：讓美國不再只能押在台灣，辦法不是誰贏，是讓全世界都有理由去別的地方蓋廠。而照他的說法，這件事已經開始了。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 他是誰：住台北的美國分析師，還有他丟出來的那一題&lt;br/&gt;01:20 晶圓廠搬回美國就沒事了？他說那是一廂情願&lt;br/&gt;02:00 矽谷為什麼愛講一定要贏中國&lt;br/&gt;02:57 錢的帳：今年 8000 億、明年 1.3 兆，為什麼還是不夠&lt;br/&gt;03:58 台積電為什麼不敢擴：記憶體那三家像伊朗，海峽封過一次大家就繞路&lt;br/&gt;07:34 台積電不想扛的風險，最後被誰接住&lt;br/&gt;09:58 收尾：他開頭那一題，答案不是誰贏&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_am1DCQjrTqc_keyframes/ai-note-101_am1DCQjrTqc_000000.jpg" alt="【AI 101】住台北的美國分析師：美國贏了 AI，中國最合理的一步就是炸掉台積電【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
-      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_am1DCQjrTqc.m4a" type="audio/mp4" length="21661471"/>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_am1DCQjrTqc.m4a" type="audio/mp4" length="0"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>原素材（Invest Like the Best，約 85 分鐘）：https://www.youtube.com/watch?v=h-0NZ-oIjlk
 

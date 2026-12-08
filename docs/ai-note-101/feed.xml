@@ -9,12 +9,67 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-UcOvUw1Ekw_keyframes/ai-note-101_-UcOvUw1Ekw_000036.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-UcOvUw1Ekw_keyframes/ai-note-101_-UcOvUw1Ekw_000036.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_CucqrpV27Ks</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=CucqrpV27Ks</link>
+      <description>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg" alt="陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg" alt="陶哲軒讀 AI 寫的不變子空間反例，說也許根本不需要 AI，紙筆就讀得懂 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_CucqrpV27Ks.m4a" type="audio/mp4" length="2109351"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>費爾茲獎得主陶哲軒 2026 年 12 月 6 日在自己的 YouTube 頻道開著鏡頭，現場讀 Anthropic 公布的不變子空間反例論文，Anthropic 說這個反例是內部一個 Claude 研究模型造出來的。讀到構造那段，他說這是很自然的做法：冪零矩陣本來就適合當積木，把一個冪零算子近似地嵌進更高維的冪零算子，再取極限。接著他說，自己也許根本不需要 AI 幫忙，用傳統的紙筆就讀得懂。
+
+影片來源：https://www.youtube.com/watch?v=uMrZxpr8gWE</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:07</itunes:duration>
+      <itunes:keywords>AI, Anthropic, Claude, Kimi, Lean, Shorts, Terence Tao, 不變子空間問題, 數學, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/CucqrpV27Ks/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1078"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_qTZUP-jgLS0</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=qTZUP-jgLS0</link>
+      <description>&lt;p&gt;原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;br/&gt;&lt;br/&gt;連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。&lt;br/&gt;他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。&lt;br/&gt;這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。&lt;br/&gt;從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。&lt;br/&gt;他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陶哲軒開鏡頭讀 AI 論文&lt;br/&gt;01:48 看點一：地表最強也會卡關&lt;br/&gt;04:10 看點二：這份證明有多難&lt;br/&gt;08:56 看點三：他讀完信了嗎&lt;br/&gt;11:59 他當年沒認真想過的方向&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg" alt="費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE&lt;br/&gt;&lt;br/&gt;連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。&lt;br/&gt;他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。&lt;br/&gt;這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。&lt;br/&gt;從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。&lt;br/&gt;他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陶哲軒開鏡頭讀 AI 論文&lt;br/&gt;01:48 看點一：地表最強也會卡關&lt;br/&gt;04:10 看點二：這份證明有多難&lt;br/&gt;08:56 看點三：他讀完信了嗎&lt;br/&gt;11:59 他當年沒認真想過的方向&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg" alt="費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_qTZUP-jgLS0.m4a" type="audio/mp4" length="24009894"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Terence Tao 個人頻道｜Reading the negative answer to the invariant subspace problem，1 小時 3 分 46 秒）：https://www.youtube.com/watch?v=uMrZxpr8gWE
+
+連陶哲軒讀 AI 寫的證明，也會符號跟丟、整頁跳過。
+他在自己的 YouTube 頻道開鏡頭，現場讀 Anthropic 公布的不變子空間反例論文。
+這集用三個看點帶你看：他怎麼卡關、證明到底多難，以及讀完為什麼接受有反例。
+從紙筆讀到打開 Kimi，他說意外地初等，也看出成品沒有留下的試錯過程。
+他的接受不等於逐行驗算；影片也交代論文尚未經期刊審查，以及 Per Enflo 的相反主張。
+
+圖片署名：
+・Per Enflo：Per Enflo 1972 (rescanned C, headshot).jpg © George Bergman（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Per_Enflo_1972_%28rescanned_C%2C_headshot%29.jpg
+
+章節
+00:00 陶哲軒開鏡頭讀 AI 論文
+01:48 看點一：地表最強也會卡關
+04:10 看點二：這份證明有多難
+08:56 看點三：他讀完信了嗎
+11:59 他當年沒認真想過的方向</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:44</itunes:duration>
+      <itunes:keywords>AI, AI 大人說, Anthropic, Claude, Kimi, Lean, Terence Tao, 不變子空間問題, 數學, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qTZUP-jgLS0_keyframes/ai-note-101_qTZUP-jgLS0_000000.jpg"/>
+      <media:community><media:statistics views="7621"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_qTZUP-jgLS0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>圖靈獎得主、RSA 發明人 Adleman 說他不信 AI 已經破解 RSA，除非有人能快速把大數拆成質數 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_-UcOvUw1Ekw</guid>
