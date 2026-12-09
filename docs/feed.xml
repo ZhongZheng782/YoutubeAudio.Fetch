@@ -9,12 +9,32 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/hqH2KUyn0IE/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYiBiKGIwDw==&amp;rs=AOn4CLBUzdncuQSANVxVzBLPQWrBuNRLAg"/>
+    <itunes:image href="https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg"/>
     <image>
-      <url>https://i.ytimg.com/vi/hqH2KUyn0IE/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYiBiKGIwDw==&amp;rs=AOn4CLBUzdncuQSANVxVzBLPQWrBuNRLAg</url>
+      <url>https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_LpO_thBqN6s</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=LpO_thBqN6s</link>
+      <description>&lt;p&gt;Tulsee Doshi 是 Google 前沿模型的產品負責人，Gemini、Nano Banana、Gemma 這些模型的產品都歸她管。她在 Lenny's Podcast〈Why PMs are suddenly valuable again〉被主持人 Lenny Rachitsky 問到她的 60-20-20 法則。她說模型一直在變，今天的能力不會是明天的能力，所以做 AI 產品不能只照傳統創業智慧，先做一個能用的 MVP 就好：做出來的東西 6 成現在就要能用，2 成雖然不完美但堪用、模型很快就追得上，剩下 2 成放在你希望模型走到、已經看到一點曙光的地方。這樣產品今天就能用，模型變強時也能跟著做出很神奇的體驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=qGf2Yvan4Wg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg" alt="【AI 101】管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Tulsee Doshi 是 Google 前沿模型的產品負責人，Gemini、Nano Banana、Gemma 這些模型的產品都歸她管。她在 Lenny's Podcast〈Why PMs are suddenly valuable again〉被主持人 Lenny Rachitsky 問到她的 60-20-20 法則。她說模型一直在變，今天的能力不會是明天的能力，所以做 AI 產品不能只照傳統創業智慧，先做一個能用的 MVP 就好：做出來的東西 6 成現在就要能用，2 成雖然不完美但堪用、模型很快就追得上，剩下 2 成放在你希望模型走到、已經看到一點曙光的地方。這樣產品今天就能用，模型變強時也能跟著做出很神奇的體驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=qGf2Yvan4Wg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg" alt="【AI 101】管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_LpO_thBqN6s.m4a" type="audio/mp4" length="2740605"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Tulsee Doshi 是 Google 前沿模型的產品負責人，Gemini、Nano Banana、Gemma 這些模型的產品都歸她管。她在 Lenny's Podcast〈Why PMs are suddenly valuable again〉被主持人 Lenny Rachitsky 問到她的 60-20-20 法則。她說模型一直在變，今天的能力不會是明天的能力，所以做 AI 產品不能只照傳統創業智慧，先做一個能用的 MVP 就好：做出來的東西 6 成現在就要能用，2 成雖然不完美但堪用、模型很快就追得上，剩下 2 成放在你希望模型走到、已經看到一點曙光的地方。這樣產品今天就能用，模型變強時也能跟著做出很神奇的體驗。
+
+影片來源：https://www.youtube.com/watch?v=qGf2Yvan4Wg</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:23</itunes:duration>
+      <itunes:keywords>60-20-20 法則, AI 大人說, AI 產品, Gemini, Google, Lenny Rachitsky, Lenny's Podcast, MVP, Shorts, Tulsee Doshi, 人工智慧, 產品經理</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/LpO_thBqN6s/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1902"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>【AI 101】博士生讓Claude不到五小時，在NASA舊影像標出矮行星候選天體 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_hqH2KUyn0IE</guid>
@@ -32,6 +52,181 @@
       <media:thumbnail url="https://i.ytimg.com/vi/hqH2KUyn0IE/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYiBiKGIwDw==&amp;rs=AOn4CLBUzdncuQSANVxVzBLPQWrBuNRLAg"/>
       <media:community><media:statistics views="578"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_hqH2KUyn0IE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】物聯網大廠資安工程師 Andrew Bellini 在 DEF CON 34 坦言：他花十年學的逆向，AI 幾秒做到，卻把會讓馬達起火的 bug 評成小問題 【AI 攻防：駭客大會現場】</title>
+      <guid isPermaLink="false">ai-note-101_mfU8JSfzebs</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=mfU8JSfzebs</link>
+      <description>&lt;p&gt;原素材（DEF CON 34 IoT Village｜Andrew Bellini，40 分 06 秒）：https://www.youtube.com/watch?v=N1hXKLAQh8k&lt;br/&gt;&lt;br/&gt;AI 已經能替人讀韌體、追漏洞，甚至接上真實裝置反覆測試。&lt;br/&gt;產品資安工程師 Andrew Bellini 在 DEF CON 34，分享他如何把 AI 放進物聯網漏洞研究。&lt;br/&gt;從 20 美元路由器、UART 與韌體，一路講到找漏洞、逆向工程和樹莓派測試台。&lt;br/&gt;他也用一次實例說明，AI 如何從挑裝置做到寫出能在真機上運作的攻擊。&lt;br/&gt;這是他在 2026 年 8 月的經驗：AI 擅長讀與反覆嘗試，嚴重度判斷、監督和最後驗證仍不能省。&lt;br/&gt;影片以中文旁白補充入門概念，原聲搭配中英雙語字幕。&lt;br/&gt;演講錄影：DEF CON 官方頻道（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 AI 如何改變物聯網漏洞研究&lt;br/&gt;00:44 一台 20 美元的路由器，要怎麼駭&lt;br/&gt;03:47 UART、韌體與兩類常見漏洞&lt;br/&gt;07:22 AI 接走了哪幾步&lt;br/&gt;11:56 把測試台接給 AI，讓它自己試&lt;br/&gt;13:25 一次 AI 做了九成的實戰&lt;br/&gt;15:16 哪幾步還得靠人&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/mfU8JSfzebs/maxresdefault.jpg" alt="【AI 101】物聯網大廠資安工程師 Andrew Bellini 在 DEF CON 34 坦言：他花十年學的逆向，AI 幾秒做到，卻把會讓馬達起火的 bug 評成小問題 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（DEF CON 34 IoT Village｜Andrew Bellini，40 分 06 秒）：https://www.youtube.com/watch?v=N1hXKLAQh8k&lt;br/&gt;&lt;br/&gt;AI 已經能替人讀韌體、追漏洞，甚至接上真實裝置反覆測試。&lt;br/&gt;產品資安工程師 Andrew Bellini 在 DEF CON 34，分享他如何把 AI 放進物聯網漏洞研究。&lt;br/&gt;從 20 美元路由器、UART 與韌體，一路講到找漏洞、逆向工程和樹莓派測試台。&lt;br/&gt;他也用一次實例說明，AI 如何從挑裝置做到寫出能在真機上運作的攻擊。&lt;br/&gt;這是他在 2026 年 8 月的經驗：AI 擅長讀與反覆嘗試，嚴重度判斷、監督和最後驗證仍不能省。&lt;br/&gt;影片以中文旁白補充入門概念，原聲搭配中英雙語字幕。&lt;br/&gt;演講錄影：DEF CON 官方頻道（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 AI 如何改變物聯網漏洞研究&lt;br/&gt;00:44 一台 20 美元的路由器，要怎麼駭&lt;br/&gt;03:47 UART、韌體與兩類常見漏洞&lt;br/&gt;07:22 AI 接走了哪幾步&lt;br/&gt;11:56 把測試台接給 AI，讓它自己試&lt;br/&gt;13:25 一次 AI 做了九成的實戰&lt;br/&gt;15:16 哪幾步還得靠人&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/mfU8JSfzebs/maxresdefault.jpg" alt="【AI 101】物聯網大廠資安工程師 Andrew Bellini 在 DEF CON 34 坦言：他花十年學的逆向，AI 幾秒做到，卻把會讓馬達起火的 bug 評成小問題 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_mfU8JSfzebs.m4a" type="audio/mp4" length="44652528"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（DEF CON 34 IoT Village｜Andrew Bellini，40 分 06 秒）：https://www.youtube.com/watch?v=N1hXKLAQh8k
+
+AI 已經能替人讀韌體、追漏洞，甚至接上真實裝置反覆測試。
+產品資安工程師 Andrew Bellini 在 DEF CON 34，分享他如何把 AI 放進物聯網漏洞研究。
+從 20 美元路由器、UART 與韌體，一路講到找漏洞、逆向工程和樹莓派測試台。
+他也用一次實例說明，AI 如何從挑裝置做到寫出能在真機上運作的攻擊。
+這是他在 2026 年 8 月的經驗：AI 擅長讀與反覆嘗試，嚴重度判斷、監督和最後驗證仍不能省。
+影片以中文旁白補充入門概念，原聲搭配中英雙語字幕。
+演講錄影：DEF CON 官方頻道（CC BY）
+
+章節
+00:00 AI 如何改變物聯網漏洞研究
+00:44 一台 20 美元的路由器，要怎麼駭
+03:47 UART、韌體與兩類常見漏洞
+07:22 AI 接走了哪幾步
+11:56 把測試台接給 AI，讓它自己試
+13:25 一次 AI 做了九成的實戰
+15:16 哪幾步還得靠人</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:19:24</itunes:duration>
+      <itunes:keywords>AI, AI agent, Andrew Bellini, DEF CON, IoT, 物聯網, 資安, 逆向工程</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/mfU8JSfzebs/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/mfU8JSfzebs/maxresdefault.jpg"/>
+      <media:community><media:statistics views="5340"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_mfU8JSfzebs.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】以色列 8200 情報部隊出身的 Sanaz Yashar：以前找一個零時差漏洞要一年，現在 AI 天天找 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_yf-E_6OwZw8</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=yf-E_6OwZw8</link>
+      <description>&lt;p&gt;Sanaz Yashar 出身以色列 8200 情報部隊，在那裡研究駭客怎麼入侵系統，也待過資安公司 FireEye，現在是資安公司 Zafran 的共同創辦人兼執行長。她上 How I Invest Podcast（主持人 David Weisburd）時說，以前在軍中，找到一個零時差漏洞要花整整一年，把它做成真的能拿去入侵的攻擊工具又要很久；現在 AI 掃描器每天都在找到零時差漏洞，攻擊工具甚至比修補程式還早出來，而且這種事只會越來越多。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=FsmMLGSiP4A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/yf-E_6OwZw8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyBCKCcwDw==&amp;amp;rs=AOn4CLBtbMayNNt7VDHYxF8dQZUFBRae0A" alt="【AI 101】以色列 8200 情報部隊出身的 Sanaz Yashar：以前找一個零時差漏洞要一年，現在 AI 天天找 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Sanaz Yashar 出身以色列 8200 情報部隊，在那裡研究駭客怎麼入侵系統，也待過資安公司 FireEye，現在是資安公司 Zafran 的共同創辦人兼執行長。她上 How I Invest Podcast（主持人 David Weisburd）時說，以前在軍中，找到一個零時差漏洞要花整整一年，把它做成真的能拿去入侵的攻擊工具又要很久；現在 AI 掃描器每天都在找到零時差漏洞，攻擊工具甚至比修補程式還早出來，而且這種事只會越來越多。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=FsmMLGSiP4A&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/yf-E_6OwZw8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyBCKCcwDw==&amp;amp;rs=AOn4CLBtbMayNNt7VDHYxF8dQZUFBRae0A" alt="【AI 101】以色列 8200 情報部隊出身的 Sanaz Yashar：以前找一個零時差漏洞要一年，現在 AI 天天找 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_yf-E_6OwZw8.m4a" type="audio/mp4" length="1919906"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Sanaz Yashar 出身以色列 8200 情報部隊，在那裡研究駭客怎麼入侵系統，也待過資安公司 FireEye，現在是資安公司 Zafran 的共同創辦人兼執行長。她上 How I Invest Podcast（主持人 David Weisburd）時說，以前在軍中，找到一個零時差漏洞要花整整一年，把它做成真的能拿去入侵的攻擊工具又要很久；現在 AI 掃描器每天都在找到零時差漏洞，攻擊工具甚至比修補程式還早出來，而且這種事只會越來越多。
+
+影片來源：https://www.youtube.com/watch?v=FsmMLGSiP4A</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:keywords>8200 部隊, AI 資安, How I Invest, Sanaz Yashar, Shorts, Zafran, zero-day, 人工智慧, 資安, 零時差漏洞, 駭客</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/yf-E_6OwZw8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyBCKCcwDw==&amp;rs=AOn4CLBtbMayNNt7VDHYxF8dQZUFBRae0A"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/yf-E_6OwZw8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyBCKCcwDw==&amp;rs=AOn4CLBtbMayNNt7VDHYxF8dQZUFBRae0A"/>
+      <media:community><media:statistics views="963"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【晨星 DayStar Brilliant】外資連 4 天賣超 1,126 億、成交量縮到 5,395 億｜明天 Fed、博通、輝達一起揭曉｜12/9 台股盤後</title>
+      <guid isPermaLink="false">themarketmemo_rxCSr6J8jBk</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=rxCSr6J8jBk</link>
+      <description>&lt;p&gt;12/9 台股加權指數收在 38,633 點，跌 343 點（−0.88%）。上市成交金額只有 5,395 億，是近兩個月少見的低量。盤中最低到 38,323 點，沒有跌破昨天的低點 38,243 點。&lt;br/&gt;&lt;br/&gt;今天聯發科、台積電兩檔就拉低指數快 160 點。外資連續 4 天賣超，累計 1,126 億，而且一天比一天賣得多。台指期的淨空單也來到 9 萬 7,463 口，很接近 10 萬口。&lt;br/&gt;&lt;br/&gt;美股昨晚漲的是軟體和資安股，費半小跌，輝達連跌 5 天。今天台股也是電子權值股被賣，資金轉向網通、資安和 11 月營收亮眼的個股。&lt;br/&gt;&lt;br/&gt;經濟部長龔明鑫提到，美國的審查可能讓 AI 伺服器出貨時間延遲。經濟部中午又出面澄清，目前沒有聽到台廠被客戶要求延遲出貨。&lt;br/&gt;&lt;br/&gt;明天（12/10）是超級星期四：&lt;br/&gt;&lt;br/&gt;凌晨 3 點 Fed 公布利率決策&lt;br/&gt;博通財報&lt;br/&gt;輝達 10-Q 季報文件期限&lt;br/&gt;台積電除息每股 7 元，平盤價 2,113 元&lt;br/&gt;&lt;br/&gt;📌 本集內容&lt;br/&gt;・開場：指數與成交量&lt;br/&gt;・美股昨晚：軟體漲、晶片跌&lt;br/&gt;・經濟部長談輝達出貨&lt;br/&gt;・類股與資金：網通、光通訊、資安&lt;br/&gt;・權值股與 AI 供應鏈：從族群到個股&lt;br/&gt;・記憶體&lt;br/&gt;・籌碼：外資、投信、期貨空單&lt;br/&gt;・金融股、融資、均線位置&lt;br/&gt;・明天的超級星期四怎麼看&lt;br/&gt;・觀念：消息公布前一天不追高&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #外資 #輝達 #Fed #博通 #台積電除息 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/rxCSr6J8jBk/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】外資連 4 天賣超 1,126 億、成交量縮到 5,395 億｜明天 Fed、博通、輝達一起揭曉｜12/9 台股盤後" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;12/9 台股加權指數收在 38,633 點，跌 343 點（−0.88%）。上市成交金額只有 5,395 億，是近兩個月少見的低量。盤中最低到 38,323 點，沒有跌破昨天的低點 38,243 點。&lt;br/&gt;&lt;br/&gt;今天聯發科、台積電兩檔就拉低指數快 160 點。外資連續 4 天賣超，累計 1,126 億，而且一天比一天賣得多。台指期的淨空單也來到 9 萬 7,463 口，很接近 10 萬口。&lt;br/&gt;&lt;br/&gt;美股昨晚漲的是軟體和資安股，費半小跌，輝達連跌 5 天。今天台股也是電子權值股被賣，資金轉向網通、資安和 11 月營收亮眼的個股。&lt;br/&gt;&lt;br/&gt;經濟部長龔明鑫提到，美國的審查可能讓 AI 伺服器出貨時間延遲。經濟部中午又出面澄清，目前沒有聽到台廠被客戶要求延遲出貨。&lt;br/&gt;&lt;br/&gt;明天（12/10）是超級星期四：&lt;br/&gt;&lt;br/&gt;凌晨 3 點 Fed 公布利率決策&lt;br/&gt;博通財報&lt;br/&gt;輝達 10-Q 季報文件期限&lt;br/&gt;台積電除息每股 7 元，平盤價 2,113 元&lt;br/&gt;&lt;br/&gt;📌 本集內容&lt;br/&gt;・開場：指數與成交量&lt;br/&gt;・美股昨晚：軟體漲、晶片跌&lt;br/&gt;・經濟部長談輝達出貨&lt;br/&gt;・類股與資金：網通、光通訊、資安&lt;br/&gt;・權值股與 AI 供應鏈：從族群到個股&lt;br/&gt;・記憶體&lt;br/&gt;・籌碼：外資、投信、期貨空單&lt;br/&gt;・金融股、融資、均線位置&lt;br/&gt;・明天的超級星期四怎麼看&lt;br/&gt;・觀念：消息公布前一天不追高&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #外資 #輝達 #Fed #博通 #台積電除息 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/rxCSr6J8jBk/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】外資連 4 天賣超 1,126 億、成交量縮到 5,395 億｜明天 Fed、博通、輝達一起揭曉｜12/9 台股盤後" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_rxCSr6J8jBk.m4a" type="audio/mp4" length="29333105"/>
+      <itunes:author>晨星 DayStar Brilliant</itunes:author>
+      <itunes:summary>12/9 台股加權指數收在 38,633 點，跌 343 點（−0.88%）。上市成交金額只有 5,395 億，是近兩個月少見的低量。盤中最低到 38,323 點，沒有跌破昨天的低點 38,243 點。
+
+今天聯發科、台積電兩檔就拉低指數快 160 點。外資連續 4 天賣超，累計 1,126 億，而且一天比一天賣得多。台指期的淨空單也來到 9 萬 7,463 口，很接近 10 萬口。
+
+美股昨晚漲的是軟體和資安股，費半小跌，輝達連跌 5 天。今天台股也是電子權值股被賣，資金轉向網通、資安和 11 月營收亮眼的個股。
+
+經濟部長龔明鑫提到，美國的審查可能讓 AI 伺服器出貨時間延遲。經濟部中午又出面澄清，目前沒有聽到台廠被客戶要求延遲出貨。
+
+明天（12/10）是超級星期四：
+
+凌晨 3 點 Fed 公布利率決策
+博通財報
+輝達 10-Q 季報文件期限
+台積電除息每股 7 元，平盤價 2,113 元
+
+📌 本集內容
+・開場：指數與成交量
+・美股昨晚：軟體漲、晶片跌
+・經濟部長談輝達出貨
+・類股與資金：網通、光通訊、資安
+・權值股與 AI 供應鏈：從族群到個股
+・記憶體
+・籌碼：外資、投信、期貨空單
+・金融股、融資、均線位置
+・明天的超級星期四怎麼看
+・觀念：消息公布前一天不追高
+
+#台股 #盤後分析 #外資 #輝達 #Fed #博通 #台積電除息 #小綾談世界財經</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:14:14</itunes:duration>
+      <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/rxCSr6J8jBk/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/rxCSr6J8jBk/maxresdefault.jpg"/>
+      <media:community><media:statistics views="20703"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【晨星 DayStar Brilliant】紐約地鐵華人廚師被打死｜踩頭的孩子最多只關18個月？川普：他在台灣也有親屬</title>
+      <guid isPermaLink="false">themarketmemo_zy-U4lDvlPI</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=zy-U4lDvlPI</link>
+      <description>&lt;p&gt;42 歲的廣東廚師梁傑財，感恩節前一晚下班搭紐約地鐵回家，被三個未成年人圍毆，九天後不治。&lt;br/&gt;&lt;br/&gt;踩下最後一腳的男孩，行兇時只有 12 歲。就因為差了幾天，就算被控謀殺，一開始最多也只能關 18 個月。這個案子為什麼讓全世界華人這麼憤怒？川普、中國外交部、馬斯克、楊紫瓊、周杰倫為什麼都出來表態？金融圈、科技圈的人又為什麼成了第一批出手捐款的人？&lt;br/&gt;&lt;br/&gt;這集把梁傑財是誰、那天晚上發生了什麼事、案子接下來會怎麼走，一次講清楚。&lt;br/&gt;&lt;br/&gt;📌 本集內容&lt;br/&gt;・梁傑財是誰&lt;br/&gt;・感恩節前一晚發生了什麼事&lt;br/&gt;・12 歲嫌犯為什麼只能關 18 個月&lt;br/&gt;・會不會用仇恨犯罪起訴&lt;br/&gt;・川普、曼達尼、中國外交部的反應&lt;br/&gt;・超過 700 萬美元的募款：誰先出手&lt;br/&gt;・馬斯克實際做了什麼&lt;br/&gt;・為什麼全世界華人都這麼憤怒&lt;br/&gt;&lt;br/&gt;#梁傑財 #JackyLiang #紐約地鐵 #華人 #川普 #馬斯克 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/zy-U4lDvlPI/maxresdefault.webp" alt="【晨星 DayStar Brilliant】紐約地鐵華人廚師被打死｜踩頭的孩子最多只關18個月？川普：他在台灣也有親屬" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;42 歲的廣東廚師梁傑財，感恩節前一晚下班搭紐約地鐵回家，被三個未成年人圍毆，九天後不治。&lt;br/&gt;&lt;br/&gt;踩下最後一腳的男孩，行兇時只有 12 歲。就因為差了幾天，就算被控謀殺，一開始最多也只能關 18 個月。這個案子為什麼讓全世界華人這麼憤怒？川普、中國外交部、馬斯克、楊紫瓊、周杰倫為什麼都出來表態？金融圈、科技圈的人又為什麼成了第一批出手捐款的人？&lt;br/&gt;&lt;br/&gt;這集把梁傑財是誰、那天晚上發生了什麼事、案子接下來會怎麼走，一次講清楚。&lt;br/&gt;&lt;br/&gt;📌 本集內容&lt;br/&gt;・梁傑財是誰&lt;br/&gt;・感恩節前一晚發生了什麼事&lt;br/&gt;・12 歲嫌犯為什麼只能關 18 個月&lt;br/&gt;・會不會用仇恨犯罪起訴&lt;br/&gt;・川普、曼達尼、中國外交部的反應&lt;br/&gt;・超過 700 萬美元的募款：誰先出手&lt;br/&gt;・馬斯克實際做了什麼&lt;br/&gt;・為什麼全世界華人都這麼憤怒&lt;br/&gt;&lt;br/&gt;#梁傑財 #JackyLiang #紐約地鐵 #華人 #川普 #馬斯克 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/zy-U4lDvlPI/maxresdefault.webp" alt="【晨星 DayStar Brilliant】紐約地鐵華人廚師被打死｜踩頭的孩子最多只關18個月？川普：他在台灣也有親屬" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_zy-U4lDvlPI.m4a" type="audio/mp4" length="32771314"/>
+      <itunes:author>晨星 DayStar Brilliant</itunes:author>
+      <itunes:summary>42 歲的廣東廚師梁傑財，感恩節前一晚下班搭紐約地鐵回家，被三個未成年人圍毆，九天後不治。
+
+踩下最後一腳的男孩，行兇時只有 12 歲。就因為差了幾天，就算被控謀殺，一開始最多也只能關 18 個月。這個案子為什麼讓全世界華人這麼憤怒？川普、中國外交部、馬斯克、楊紫瓊、周杰倫為什麼都出來表態？金融圈、科技圈的人又為什麼成了第一批出手捐款的人？
+
+這集把梁傑財是誰、那天晚上發生了什麼事、案子接下來會怎麼走，一次講清楚。
+
+📌 本集內容
+・梁傑財是誰
+・感恩節前一晚發生了什麼事
+・12 歲嫌犯為什麼只能關 18 個月
+・會不會用仇恨犯罪起訴
+・川普、曼達尼、中國外交部的反應
+・超過 700 萬美元的募款：誰先出手
+・馬斯克實際做了什麼
+・為什麼全世界華人都這麼憤怒
+
+#梁傑財 #JackyLiang #紐約地鐵 #華人 #川普 #馬斯克 #小綾談世界財經</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:15:10</itunes:duration>
+      <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi_webp/zy-U4lDvlPI/maxresdefault.webp"/>
+      <media:thumbnail url="https://i.ytimg.com/vi_webp/zy-U4lDvlPI/maxresdefault.webp"/>
+      <media:community><media:statistics views="20333"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【富邦證券】美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室</title>
+      <guid isPermaLink="false">fubonsec_0T0fbGKGHHw</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=0T0fbGKGHHw</link>
+      <description>&lt;p&gt;美股突然暫停交易，是發生了什麼事？新聞常說的「熔斷」，什麼時候會啟動，又會停多久？&lt;br/&gt;本集介紹美股熔斷機制的三個層級，說明啟動門檻、暫停時間與交易時段的限制，並透過歷史案例，帶你了解市場劇烈波動時，交易暫停機制如何運作。&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 本集重點&lt;br/&gt;00:49 熔斷機制是什麼?&lt;br/&gt;01:29 何時觸發熔斷?&lt;br/&gt;02:26 歷史熔斷事件回顧&lt;br/&gt;&lt;br/&gt;#富邦證券 #GlobalSight #美股小教室 #熔斷機制 #美股 #市場波動 #投資知識&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/0T0fbGKGHHw/maxresdefault.webp" alt="【富邦證券】美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;美股突然暫停交易，是發生了什麼事？新聞常說的「熔斷」，什麼時候會啟動，又會停多久？&lt;br/&gt;本集介紹美股熔斷機制的三個層級，說明啟動門檻、暫停時間與交易時段的限制，並透過歷史案例，帶你了解市場劇烈波動時，交易暫停機制如何運作。&lt;br/&gt;&lt;br/&gt;⚡️影片重點⚡️&lt;br/&gt;00:00 本集重點&lt;br/&gt;00:49 熔斷機制是什麼?&lt;br/&gt;01:29 何時觸發熔斷?&lt;br/&gt;02:26 歷史熔斷事件回顧&lt;br/&gt;&lt;br/&gt;#富邦證券 #GlobalSight #美股小教室 #熔斷機制 #美股 #市場波動 #投資知識&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/0T0fbGKGHHw/maxresdefault.webp" alt="【富邦證券】美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/fubonsec_0T0fbGKGHHw.m4a" type="audio/mp4" length="8633566"/>
+      <itunes:author>富邦證券</itunes:author>
+      <itunes:summary>美股突然暫停交易，是發生了什麼事？新聞常說的「熔斷」，什麼時候會啟動，又會停多久？
+本集介紹美股熔斷機制的三個層級，說明啟動門檻、暫停時間與交易時段的限制，並透過歷史案例，帶你了解市場劇烈波動時，交易暫停機制如何運作。
+
+⚡️影片重點⚡️
+00:00 本集重點
+00:49 熔斷機制是什麼?
+01:29 何時觸發熔斷?
+02:26 歷史熔斷事件回顧
+
+#富邦證券 #GlobalSight #美股小教室 #熔斷機制 #美股 #市場波動 #投資知識
+
+🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息
+YouTube頻道：https://www.youtube.com/@fubonsec
+Facebook粉絲頁：https://m.facebook.com/fubon.sec/
+LINE 搜尋：富邦FUBON
+看更多財經知識：https://pse.is/8nshnk
+連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz
+想看更多請上富投學苑：https://pse.is/8nshue
+ 
+富邦綜合證券股份有限公司
+許可證字號：112年金管證總字第0020號
+總公司地址：台北市大安區仁愛路四段169號3、4樓
+服務專線：0800-073-588 / 02-8178-3018</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:04:02</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi_webp/0T0fbGKGHHw/maxresdefault.webp"/>
+      <media:thumbnail url="https://i.ytimg.com/vi_webp/0T0fbGKGHHw/maxresdefault.webp"/>
+      <media:community><media:statistics views="1262"/></media:community>
+      <media:category>Education</media:category>
     </item>
     <item>
       <title>【LEI】從大賺 50% 到割肉離場，怎樣設定合理的盈利保護機制？</title>
@@ -137,6 +332,128 @@
       <media:community><media:statistics views="855"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_hnCYGuRakMw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】日本儲能市場 價格是怎麼跌的 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊</title>
+      <guid isPermaLink="false">wealth1974_MvcJzLPaZBw</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=MvcJzLPaZBw</link>
+      <description>&lt;p&gt;#儲能 #再生能源&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/DTylf9YSmE8&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/MvcJzLPaZBw/maxresdefault.jpg" alt="【財訊】日本儲能市場 價格是怎麼跌的 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#儲能 #再生能源&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/DTylf9YSmE8&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/MvcJzLPaZBw/maxresdefault.jpg" alt="【財訊】日本儲能市場 價格是怎麼跌的 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_MvcJzLPaZBw.m4a" type="audio/mp4" length="1460049"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#儲能 #再生能源
+
+點我觀看完整影片→https://youtu.be/DTylf9YSmE8
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:48</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 日本儲能市場, 日本儲能, 台灣儲能, 台灣儲能業者, 電力儲能, 儲能電廠, 儲能電池, 台電電力交易平台, dReg, 供需調整市場, 一次調整力, 併網容量, 儲能市場, JC-STAR, 非紅供應鏈, 泓德能源, 台普威, 熙特爾, 富安能源, 陳彥淳</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/MvcJzLPaZBw/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/MvcJzLPaZBw/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1337"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+    </item>
+    <item>
+      <title>【財訊】與黃仁勳長談一小時 黃欽勇端出台灣版五層蛋糕｜#老謝開講 EP305 精彩片段</title>
+      <guid isPermaLink="false">wealth1974_b4fD2czXaJY</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=b4fD2czXaJY</link>
+      <description>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/b4fD2czXaJY/maxresdefault.jpg" alt="【財訊】與黃仁勳長談一小時 黃欽勇端出台灣版五層蛋糕｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/b4fD2czXaJY/maxresdefault.jpg" alt="【財訊】與黃仁勳長談一小時 黃欽勇端出台灣版五層蛋糕｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_b4fD2czXaJY.m4a" type="audio/mp4" length="2586727"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#老謝 #老謝開講
+
+點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊
+攝影｜吳匡庭 吳尚哲
+剪輯｜吳匡庭
+後製｜吳雨軒
+錄影日期｜2026.11.25</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:18</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 老謝開講, 謝金河, 黃欽勇, DIGITIMES, 黃仁勳, Jensen Huang, 輝達, NVIDIA, AI供應鏈, 台灣半導體, 台積電, 台韓半導體, 韓國AI, AI伺服器, AI資料中心, AI用電, 先進封裝, HBM, 智慧製造, AI應用</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/b4fD2czXaJY/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/b4fD2czXaJY/maxresdefault.jpg"/>
+      <media:community><media:statistics views="38759"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+    </item>
+    <item>
+      <title>【財訊】網銀簡訊驗證碼明年要退場！轉帳改刷臉、按指紋？</title>
+      <guid isPermaLink="false">wealth1974_eASxOs0zhhc</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=eASxOs0zhhc</link>
+      <description>&lt;p&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;金管會 12 月 7 日宣布，網路銀行、行動銀行「非約定轉帳」的簡訊 OTP 驗證碼，預計明年第一季底逐步退場。&lt;br/&gt;&lt;br/&gt;簡訊驗證碼換成刷臉、按指紋，你覺得比較安全，還是比較麻煩？留言告訴我們！&lt;br/&gt;&lt;br/&gt;完整報導請看財訊官網&lt;br/&gt;👉 https://www.wealth.com.tw/articles/f3fcb7e8-26e9-4556-b67a-3e24fc710e63&lt;br/&gt;&lt;br/&gt;#網路銀行 #簡訊驗證碼 #OTP #金管會 #生物辨識 #財訊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/eASxOs0zhhc/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&amp;amp;rs=AOn4CLAvWEbaUa4SEF3fPwE9prSTt9y7LQ" alt="【財訊】網銀簡訊驗證碼明年要退場！轉帳改刷臉、按指紋？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;金管會 12 月 7 日宣布，網路銀行、行動銀行「非約定轉帳」的簡訊 OTP 驗證碼，預計明年第一季底逐步退場。&lt;br/&gt;&lt;br/&gt;簡訊驗證碼換成刷臉、按指紋，你覺得比較安全，還是比較麻煩？留言告訴我們！&lt;br/&gt;&lt;br/&gt;完整報導請看財訊官網&lt;br/&gt;👉 https://www.wealth.com.tw/articles/f3fcb7e8-26e9-4556-b67a-3e24fc710e63&lt;br/&gt;&lt;br/&gt;#網路銀行 #簡訊驗證碼 #OTP #金管會 #生物辨識 #財訊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/eASxOs0zhhc/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&amp;amp;rs=AOn4CLAvWEbaUa4SEF3fPwE9prSTt9y7LQ" alt="【財訊】網銀簡訊驗證碼明年要退場！轉帳改刷臉、按指紋？" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_eASxOs0zhhc.m4a" type="audio/mp4" length="1768494"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>成為這個頻道的會員並獲得福利：
+https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
+
+金管會 12 月 7 日宣布，網路銀行、行動銀行「非約定轉帳」的簡訊 OTP 驗證碼，預計明年第一季底逐步退場。
+
+簡訊驗證碼換成刷臉、按指紋，你覺得比較安全，還是比較麻煩？留言告訴我們！
+
+完整報導請看財訊官網
+👉 https://www.wealth.com.tw/articles/f3fcb7e8-26e9-4556-b67a-3e24fc710e63
+
+#網路銀行 #簡訊驗證碼 #OTP #金管會 #生物辨識 #財訊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:53</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 網路銀行, 簡訊, 驗證碼, 金管會, 生物辨識, 詐騙</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/eASxOs0zhhc/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&amp;rs=AOn4CLAvWEbaUa4SEF3fPwE9prSTt9y7LQ"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/eASxOs0zhhc/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBkwDw==&amp;rs=AOn4CLAvWEbaUa4SEF3fPwE9prSTt9y7LQ"/>
+      <media:community><media:statistics views="1580"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_eASxOs0zhhc.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】中國金雞母賣到只剩8%股權 力晶投控祭出新戰略｜#聽了財知道 EP393 #力晶 #黃崇仁</title>
+      <guid isPermaLink="false">wealth1974_uWENLZ4Hsdg</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=uWENLZ4Hsdg</link>
+      <description>&lt;p&gt;力晶投控董監改選，公司派大獲全勝，未來將延續過去30年的投資模式，透過資產活化、半導體布局及外部基金合作，打造創投平台，挑戰重返資本市場。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:27 力晶經營權大戰落幕&lt;br/&gt;06:40 三大布局打造創投平台&lt;br/&gt;12:53 重返資本市場的考驗&lt;br/&gt;15:30 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳雅潔&lt;br/&gt;來賓｜楊喻斐&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳匡庭  &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.12.03&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/uWENLZ4Hsdg/maxresdefault.webp" alt="【財訊】中國金雞母賣到只剩8%股權 力晶投控祭出新戰略｜#聽了財知道 EP393 #力晶 #黃崇仁" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;力晶投控董監改選，公司派大獲全勝，未來將延續過去30年的投資模式，透過資產活化、半導體布局及外部基金合作，打造創投平台，挑戰重返資本市場。&lt;br/&gt;&lt;br/&gt;影片章節：&lt;br/&gt;00:00 開場 章節說明&lt;br/&gt;00:27 力晶經營權大戰落幕&lt;br/&gt;06:40 三大布局打造創投平台&lt;br/&gt;12:53 重返資本市場的考驗&lt;br/&gt;15:30 留言 QA&lt;br/&gt;&lt;br/&gt;歡迎成為《財訊》頻道的會員並獲得專屬福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊 &lt;br/&gt;主持｜陳雅潔&lt;br/&gt;來賓｜楊喻斐&lt;br/&gt;企劃｜吳匡庭  &lt;br/&gt;攝影｜吳匡庭  &lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄製日期｜2026.12.03&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/uWENLZ4Hsdg/maxresdefault.webp" alt="【財訊】中國金雞母賣到只剩8%股權 力晶投控祭出新戰略｜#聽了財知道 EP393 #力晶 #黃崇仁" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_uWENLZ4Hsdg.m4a" type="audio/mp4" length="36098631"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>力晶投控董監改選，公司派大獲全勝，未來將延續過去30年的投資模式，透過資產活化、半導體布局及外部基金合作，打造創投平台，挑戰重返資本市場。
+
+影片章節：
+00:00 開場 章節說明
+00:27 力晶經營權大戰落幕
+06:40 三大布局打造創投平台
+12:53 重返資本市場的考驗
+15:30 留言 QA
+
+歡迎成為《財訊》頻道的會員並獲得專屬福利：
+https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
+
+★ 打電話也可以訂財訊→(02)2551-5228 轉 10。
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。
+
+製作｜財訊雙週刊 
+主持｜陳雅潔
+來賓｜楊喻斐
+企劃｜吳匡庭  
+攝影｜吳匡庭  
+剪輯｜吳尚哲
+後製｜吳尚哲
+錄製日期｜2026.12.03</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:17:27</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 力晶, 財訊雙週刊, 力積電, 半導體, 黃崇仁</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi_webp/uWENLZ4Hsdg/maxresdefault.webp"/>
+      <media:thumbnail url="https://i.ytimg.com/vi_webp/uWENLZ4Hsdg/maxresdefault.webp"/>
+      <media:community><media:statistics views="13754"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_uWENLZ4Hsdg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【游庭皓的財經皓角】2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】</title>
@@ -485,6 +802,119 @@
       <media:thumbnail url="https://i.ytimg.com/vi/t9Wy9EQNgU8/maxresdefault.jpg"/>
       <media:community><media:statistics views="1756"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【財訊】日本儲能市場有多好 台廠為什麼搶進 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊</title>
+      <guid isPermaLink="false">wealth1974_6a6f2H5kO5E</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=6a6f2H5kO5E</link>
+      <description>&lt;p&gt;#儲能 #再生能源&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/DTylf9YSmE8&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/6a6f2H5kO5E/maxresdefault.jpg" alt="【財訊】日本儲能市場有多好 台廠為什麼搶進 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#儲能 #再生能源&lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/DTylf9YSmE8&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/6a6f2H5kO5E/maxresdefault.jpg" alt="【財訊】日本儲能市場有多好 台廠為什麼搶進 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_6a6f2H5kO5E.m4a" type="audio/mp4" length="1416067"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#儲能 #再生能源
+
+點我觀看完整影片→https://youtu.be/DTylf9YSmE8
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 日本儲能市場, 日本儲能, 台灣儲能, 台灣儲能業者, 電力儲能, 儲能電廠, 儲能電池, 台電電力交易平台, dReg, 供需調整市場, 一次調整力, 併網容量, 儲能市場, JC-STAR, 非紅供應鏈, 泓德能源, 台普威, 熙特爾, 富安能源, 陳彥淳</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/6a6f2H5kO5E/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/6a6f2H5kO5E/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2576"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+    </item>
+    <item>
+      <title>【財訊】台灣對韓逆差 500 多億美元，誰占了便宜？｜#老謝開講 EP305 精彩片段</title>
+      <guid isPermaLink="false">wealth1974_7Wv2uScQK64</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=7Wv2uScQK64</link>
+      <description>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/7Wv2uScQK64/maxresdefault.jpg" alt="【財訊】台灣對韓逆差 500 多億美元，誰占了便宜？｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/7Wv2uScQK64/maxresdefault.jpg" alt="【財訊】台灣對韓逆差 500 多億美元，誰占了便宜？｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_7Wv2uScQK64.m4a" type="audio/mp4" length="2356705"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#老謝 #老謝開講
+
+點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊
+攝影｜吳匡庭 吳尚哲
+剪輯｜吳匡庭
+後製｜吳雨軒
+錄影日期｜2026.11.25</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:12</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 老謝開講, 謝金河, 黃欽勇, DIGITIMES, 黃仁勳, Jensen Huang, 輝達, NVIDIA, AI供應鏈, 台灣半導體, 台積電, 台韓半導體, 韓國AI, AI伺服器, AI資料中心, AI用電, 先進封裝, HBM, 智慧製造, AI應用</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/7Wv2uScQK64/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/7Wv2uScQK64/maxresdefault.jpg"/>
+      <media:community><media:statistics views="54330"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+    </item>
+    <item>
+      <title>【財訊】「還有比那更糟的事」一句話嚇崩比特幣　60小時蒸發 4 千億美元</title>
+      <guid isPermaLink="false">wealth1974_Fh4heJn2EuE</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=Fh4heJn2EuE</link>
+      <description>&lt;p&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;Cloudflare 執行長普林斯一句「還有比那更糟的事」，讓市場以為加密技術被破解，比特幣 60 小時蒸發將近 4000 億美元。&lt;br/&gt;&lt;br/&gt;你手上有加密貨幣嗎？留言告訴我們！&lt;br/&gt;&lt;br/&gt;完整報導請看財訊官網&lt;br/&gt;👉 https://www.wealth.com.tw/articles/30272600-fb8a-4adf-93ba-671077b7e518&lt;br/&gt;&lt;br/&gt;照片：Ramsey Cardy/Web Summit（CC BY 4.0）、財訊資料室、陳俊松攝&lt;br/&gt;&lt;br/&gt;※本影片內容僅供參考，不構成投資建議。&lt;br/&gt;&lt;br/&gt;#比特幣 #加密貨幣 #Cloudflare #後量子 #資安 #財訊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Fh4heJn2EuE/maxresdefault.jpg" alt="【財訊】「還有比那更糟的事」一句話嚇崩比特幣　60小時蒸發 4 千億美元" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;Cloudflare 執行長普林斯一句「還有比那更糟的事」，讓市場以為加密技術被破解，比特幣 60 小時蒸發將近 4000 億美元。&lt;br/&gt;&lt;br/&gt;你手上有加密貨幣嗎？留言告訴我們！&lt;br/&gt;&lt;br/&gt;完整報導請看財訊官網&lt;br/&gt;👉 https://www.wealth.com.tw/articles/30272600-fb8a-4adf-93ba-671077b7e518&lt;br/&gt;&lt;br/&gt;照片：Ramsey Cardy/Web Summit（CC BY 4.0）、財訊資料室、陳俊松攝&lt;br/&gt;&lt;br/&gt;※本影片內容僅供參考，不構成投資建議。&lt;br/&gt;&lt;br/&gt;#比特幣 #加密貨幣 #Cloudflare #後量子 #資安 #財訊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Fh4heJn2EuE/maxresdefault.jpg" alt="【財訊】「還有比那更糟的事」一句話嚇崩比特幣　60小時蒸發 4 千億美元" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_Fh4heJn2EuE.m4a" type="audio/mp4" length="2003905"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>成為這個頻道的會員並獲得福利：
+https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
+
+Cloudflare 執行長普林斯一句「還有比那更糟的事」，讓市場以為加密技術被破解，比特幣 60 小時蒸發將近 4000 億美元。
+
+你手上有加密貨幣嗎？留言告訴我們！
+
+完整報導請看財訊官網
+👉 https://www.wealth.com.tw/articles/30272600-fb8a-4adf-93ba-671077b7e518
+
+照片：Ramsey Cardy/Web Summit（CC BY 4.0）、財訊資料室、陳俊松攝
+
+※本影片內容僅供參考，不構成投資建議。
+
+#比特幣 #加密貨幣 #Cloudflare #後量子 #資安 #財訊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:01</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 比特幣, 加密貨幣, 數位資產, 後量子, 量子電腦, 資安, Cloudflare</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/Fh4heJn2EuE/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/Fh4heJn2EuE/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2749"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_Fh4heJn2EuE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】台灣垮了 韓國也會垮？｜#老謝開講 EP305 精彩片段</title>
+      <guid isPermaLink="false">wealth1974_TFfytsRx1Xs</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=TFfytsRx1Xs</link>
+      <description>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/TFfytsRx1Xs/maxresdefault.jpg" alt="【財訊】台灣垮了 韓國也會垮？｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#老謝 #老謝開講&lt;br/&gt;&lt;br/&gt;點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭 吳尚哲&lt;br/&gt;剪輯｜吳匡庭&lt;br/&gt;後製｜吳雨軒&lt;br/&gt;錄影日期｜2026.11.25&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/TFfytsRx1Xs/maxresdefault.jpg" alt="【財訊】台灣垮了 韓國也會垮？｜#老謝開講 EP305 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_TFfytsRx1Xs.m4a" type="audio/mp4" length="1634513"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#老謝 #老謝開講
+
+點我觀看完整影片 →  https://youtu.be/QRvi3kRVKBE
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊
+攝影｜吳匡庭 吳尚哲
+剪輯｜吳匡庭
+後製｜吳雨軒
+錄影日期｜2026.11.25</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:49</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 老謝開講, 謝金河, 黃欽勇, DIGITIMES, 黃仁勳, Jensen Huang, 輝達, NVIDIA, AI供應鏈, 台灣半導體, 台積電, 台韓半導體, 韓國AI, AI伺服器, AI資料中心, AI用電, 先進封裝, HBM, 智慧製造, AI應用</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/TFfytsRx1Xs/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/TFfytsRx1Xs/maxresdefault.jpg"/>
+      <media:community><media:statistics views="77806"/></media:community>
+      <media:category>News &amp; Politics</media:category>
     </item>
     <item>
       <title>【游庭皓的財經皓角】2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】</title>
@@ -17308,7 +17738,7 @@ Galloway 把中國低價模型比作傾銷，用東京與底特律的汽車產�
       <link>https://www.youtube.com/watch?v=YgRTpD7ftmc</link>
       <description>&lt;p&gt;原素材（MIT Stone Center 座談《What Happened to Liberal Democracy?》，77 分）：https://www.youtube.com/watch?v=FHrrp4vvrW4&lt;br/&gt;&lt;br/&gt;「Guilty as charged，我們認罪。」&lt;br/&gt;2024 年諾貝爾經濟學獎得主 Daron Acemoglu，在 MIT 跟《正義：一場思辨之旅》作者、哈佛政治哲學教授 Michael Sandel 對談。&lt;br/&gt;Sandel 先問經濟學家：新技術跟全球化的好處，為什麼沒分到大多數人手上？Acemoglu 認了，也講出補償輸家的承諾為什麼從來沒兌現。&lt;br/&gt;接著兩人從兩條路走到同一個答案：經濟學家拿薪資成長的歷史說話，哲學家說人最根本的需要是被需要，AI 時代光發錢不夠。&lt;br/&gt;兩人真正看法不同的是 AI 末日論：Sandel 覺得那聽起來很自利，Acemoglu 認為他們是真心的，只是整群人出自同一個圈子。&lt;br/&gt;最後在問答時間，Sandel 問了一句：AI 公司拿來賺錢的那些海量資料，到底是誰的？&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：經濟學家跟哲學家&lt;br/&gt;00:46 經濟學家認罪&lt;br/&gt;04:35 兩種不平等&lt;br/&gt;05:44 經濟學家從哲學家學到什麼&lt;br/&gt;06:46 發錢養人是災難&lt;br/&gt;08:12 人需要被需要&lt;br/&gt;10:45 末日論：自利還是真心&lt;br/&gt;13:29 那些資料到底是誰的&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YgRTpD7ftmc_keyframes/ai-note-101_YgRTpD7ftmc_000000.jpg" alt="【AI 101】AI 末日論是自利還是真心？《正義》作者 Sandel 跟諾貝爾經濟學家 Acemoglu 看法不同【AI 大人說】" /&gt;&lt;/p&gt;</description>
       <content:encoded>&lt;p&gt;原素材（MIT Stone Center 座談《What Happened to Liberal Democracy?》，77 分）：https://www.youtube.com/watch?v=FHrrp4vvrW4&lt;br/&gt;&lt;br/&gt;「Guilty as charged，我們認罪。」&lt;br/&gt;2024 年諾貝爾經濟學獎得主 Daron Acemoglu，在 MIT 跟《正義：一場思辨之旅》作者、哈佛政治哲學教授 Michael Sandel 對談。&lt;br/&gt;Sandel 先問經濟學家：新技術跟全球化的好處，為什麼沒分到大多數人手上？Acemoglu 認了，也講出補償輸家的承諾為什麼從來沒兌現。&lt;br/&gt;接著兩人從兩條路走到同一個答案：經濟學家拿薪資成長的歷史說話，哲學家說人最根本的需要是被需要，AI 時代光發錢不夠。&lt;br/&gt;兩人真正看法不同的是 AI 末日論：Sandel 覺得那聽起來很自利，Acemoglu 認為他們是真心的，只是整群人出自同一個圈子。&lt;br/&gt;最後在問答時間，Sandel 問了一句：AI 公司拿來賺錢的那些海量資料，到底是誰的？&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：經濟學家跟哲學家&lt;br/&gt;00:46 經濟學家認罪&lt;br/&gt;04:35 兩種不平等&lt;br/&gt;05:44 經濟學家從哲學家學到什麼&lt;br/&gt;06:46 發錢養人是災難&lt;br/&gt;08:12 人需要被需要&lt;br/&gt;10:45 末日論：自利還是真心&lt;br/&gt;13:29 那些資料到底是誰的&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YgRTpD7ftmc_keyframes/ai-note-101_YgRTpD7ftmc_000000.jpg" alt="【AI 101】AI 末日論是自利還是真心？《正義》作者 Sandel 跟諾貝爾經濟學家 Acemoglu 看法不同【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
-      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_YgRTpD7ftmc.m4a" type="audio/mp4" length="30268338"/>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_YgRTpD7ftmc.m4a" type="audio/mp4" length="0"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>原素材（MIT Stone Center 座談《What Happened to Liberal Democracy?》，77 分）：https://www.youtube.com/watch?v=FHrrp4vvrW4
 
