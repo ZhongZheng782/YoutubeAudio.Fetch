@@ -1,0 +1,26 @@
+[METADATA]
+Source: ai-note-101_LpO_thBqN6s_exp11
+Language: zh
+---
+(00:00.000) Tulsi Doshi是Google前沿模型的產品負責人,Gemini,這些模型從訓練到上線,每一步她都看得到。
+(00:07.650) 她上Lenny's Podcast被問到做AI產品該跑在模型前面多遠,她有自己的一套法則。
+(00:31.250) 都不一定會一直在今天工作
+(00:34.080) 所以通常當你談論傳統公司的智慧
+(00:39.560) 我認為你只需要建立一個有效的MVP
+(00:41.500) 但我認為你需要建立一個
+(00:43.500) 你建立的60%是現在有效的
+(00:47.580) 而你的模型至少是有效的
+(00:49.600) 然後可能有20%的設計
+(00:52.480) 你覺得它不是完美
+(00:54.120) 但它有效
+(00:55.340) 我可以看到這些模型
+(00:57.280) 將在很近的未來會成功
+(01:02.850) I see glimmers of light
+(01:04.650) and I feel like if I could crack this
+(01:06.530) 這會是一個很棒的產品經驗
+(01:08.430) and I think if you build in that way
+(01:10.470) 你正在建立一個今天有用的產品
+(01:12.530) but you're setting yourself up
+(01:14.290) to build a magical product experience
+(01:15.930) as the models become better
+(01:17.490) and also to grow as the models grow too
