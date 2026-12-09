@@ -31,7 +31,7 @@
       "youtube_sync_scope": "since_date:2026-08-10",
       "youtube_channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
       "youtube_uploads_playlist_id": "UU0lbAQVpenvfA2QqzsRtL_g",
-      "youtube_sync_cursor": "DQK3vMy1OMo"
+      "youtube_sync_cursor": "d6vS6KW4sWc"
     },
     {
       "id": "smartmonthly-bw",
@@ -135,7 +135,7 @@
           "id": "themarketmemo-playlist:UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_channel_id": "UCZyTcQHJGKkGeotf0vWA7Rg",
           "youtube_uploads_playlist_id": "UUZyTcQHJGKkGeotf0vWA7Rg",
-          "youtube_sync_cursor": "adZAcsyYelU",
+          "youtube_sync_cursor": "qWQ1Q_SCmcY",
           "youtube_sync_scope": "all",
           "storage_dir": "lei"
         },
