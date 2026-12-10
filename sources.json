@@ -47,7 +47,7 @@
       "youtube_sync_scope": "since_date:2026-08-01",
       "youtube_channel_id": "UC26mgnC13yyRANhG8bEf26g",
       "youtube_uploads_playlist_id": "UU26mgnC13yyRANhG8bEf26g",
-      "youtube_sync_cursor": "zUwslGenpUw"
+      "youtube_sync_cursor": "-EXiv0czZm8"
     },
     {
       "id": "wealth1974",
@@ -63,7 +63,7 @@
       "youtube_sync_scope": "since_date:2026-08-31",
       "youtube_channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
       "youtube_uploads_playlist_id": "UUh2hilgoPIY-kiy1yFCc-xA",
-      "youtube_sync_cursor": "gV74M0CmiXk"
+      "youtube_sync_cursor": "-IKASlmX3TQ"
     },
     {
       "id": "x",
@@ -249,7 +249,7 @@
           "date_after": "2026-12-01",
           "youtube_channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
           "youtube_uploads_playlist_id": "UU0SDKT4nH1JRYfPsAJV02yQ",
-          "youtube_sync_cursor": "rxCSr6J8jBk",
+          "youtube_sync_cursor": "Ofbm0F_X7jY",
           "sync_completed_scope": "since_date:2026-12-01",
           "youtube_sync_scope": "since_date:2026-12-01"
         },
