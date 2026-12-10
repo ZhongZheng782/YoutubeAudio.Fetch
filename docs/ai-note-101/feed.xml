@@ -34,6 +34,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/8m1xgCS0D44/maxresdefault.jpg"/>
       <media:community><media:statistics views="41"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_8m1xgCS0D44.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>Google Nano Banana 3 上線：點一下只改那個東西，免費方案也能用 #Shorts</title>
@@ -145,6 +146,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/nxGlRGD7E5k/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLBpNc-pXw3t8fn7Tsm1_k0ZSsh5Yg"/>
       <media:community><media:statistics views="659"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_nxGlRGD7E5k.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts</title>
