@@ -36,3 +36,4 @@
 | [我的故事：從設計師到職業投資人](themarketmemo_DRiYHzY83T0_keyframes.md) | 2025-10-01 |
 | [投資的自然科學原理｜慣性，動量，催化劑](themarketmemo_YtPfvTaSE8k_keyframes.md) | 2025-09-24 |
 | [投機的本質｜投機之王 Jesse Livermore 啟示錄 EP.1](themarketmemo_U1rRnRWnMz8_keyframes.md) | 2023-04-08 |
+| [From 50% Gains to Selling at a Loss: How to Set a Reasonable Profit Protection Mechanism?](https://www.youtube.com/watch?v=qWQ1Q_SCmcY) | 2026-12-09 |
