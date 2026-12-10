@@ -53,6 +53,7 @@ LINE 搜尋：富邦FUBON
       <media:thumbnail url="https://i.ytimg.com/vi_webp/0T0fbGKGHHw/maxresdefault.webp"/>
       <media:community><media:statistics views="1262"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/fubonsec/transcripts/fubonsec_0T0fbGKGHHw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>《考股學家》 預告片EP2 - 選手篇</title>
