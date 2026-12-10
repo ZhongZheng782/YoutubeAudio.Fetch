@@ -31,7 +31,7 @@
       "youtube_sync_scope": "since_date:2026-08-10",
       "youtube_channel_id": "UC0lbAQVpenvfA2QqzsRtL_g",
       "youtube_uploads_playlist_id": "UU0lbAQVpenvfA2QqzsRtL_g",
-      "youtube_sync_cursor": "d6vS6KW4sWc"
+      "youtube_sync_cursor": "5dzsqSb3o1M"
     },
     {
       "id": "smartmonthly-bw",
@@ -47,7 +47,7 @@
       "youtube_sync_scope": "since_date:2026-08-01",
       "youtube_channel_id": "UC26mgnC13yyRANhG8bEf26g",
       "youtube_uploads_playlist_id": "UU26mgnC13yyRANhG8bEf26g",
-      "youtube_sync_cursor": "6DYISssFhNU"
+      "youtube_sync_cursor": "zUwslGenpUw"
     },
     {
       "id": "wealth1974",
@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "hiW3mXBlXLM"
+      "youtube_sync_cursor": "8m1xgCS0D44"
     },
     {
       "id": "jimainotebook",
@@ -304,6 +304,19 @@
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCh2hilgoPIY-kiy1yFCc-xA",
           "storage_dir": "wealth-magazine"
+        },
+        {
+          "channel_id": "UClwGaXZZJ8mpmiDeThElqlQ",
+          "channel_name": "觀點101",
+          "channel_url": "https://www.youtube.com/channel/UClwGaXZZJ8mpmiDeThElqlQ",
+          "storage_dir": "101-ethelqlq",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "TiR_s-ZAi4Y"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UClwGaXZZJ8mpmiDeThElqlQ"
         }
       ],
       "videos": [
@@ -466,6 +479,22 @@
           "channel_name": "晨星 DayStar Brilliant",
           "channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
           "channel_url": "https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ"
+        },
+        {
+          "video_id": "qWQ1Q_SCmcY",
+          "title": "From 50% Gains to Selling at a Loss: How to Set a Reasonable Profit Protection Mechanism?",
+          "date": "2026-12-09",
+          "channel_name": "LEI",
+          "channel_id": "UCZyTcQHJGKkGeotf0vWA7Rg",
+          "channel_url": "https://www.youtube.com/channel/UCZyTcQHJGKkGeotf0vWA7Rg"
+        },
+        {
+          "video_id": "TiR_s-ZAi4Y",
+          "title": "【大人物說】台積電創辦人張忠謀：「我被明白告知，當不了德儀執行長」英特爾、德儀都說不，40 年後英特爾成了客戶",
+          "date": "2026-12-10",
+          "channel_name": "觀點101",
+          "channel_id": "UClwGaXZZJ8mpmiDeThElqlQ",
+          "channel_url": "https://www.youtube.com/channel/UClwGaXZZJ8mpmiDeThElqlQ"
         }
       ]
     }
