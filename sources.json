@@ -15,7 +15,7 @@
       "processing": "audio_and_frames",
       "youtube_channel_id": "UC-3CRxWiPbnjwOyuA2yDFUQ",
       "youtube_uploads_playlist_id": "UU-3CRxWiPbnjwOyuA2yDFUQ",
-      "youtube_sync_cursor": "0T0fbGKGHHw"
+      "youtube_sync_cursor": "tWKIiM8HlDQ"
     },
     {
       "id": "yutinghaofinance",
@@ -63,7 +63,7 @@
       "youtube_sync_scope": "since_date:2026-08-31",
       "youtube_channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
       "youtube_uploads_playlist_id": "UUh2hilgoPIY-kiy1yFCc-xA",
-      "youtube_sync_cursor": "5q814Ne_6R4"
+      "youtube_sync_cursor": "lVnTtNBcYAI"
     },
     {
       "id": "x",
@@ -249,7 +249,7 @@
           "date_after": "2026-12-01",
           "youtube_channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
           "youtube_uploads_playlist_id": "UU0SDKT4nH1JRYfPsAJV02yQ",
-          "youtube_sync_cursor": "QZCG1GtrS7U",
+          "youtube_sync_cursor": "q7UzR4MgxuI",
           "sync_completed_scope": "since_date:2026-12-01",
           "youtube_sync_scope": "since_date:2026-12-01"
         },
