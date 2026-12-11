@@ -63,7 +63,7 @@
       "youtube_sync_scope": "since_date:2026-08-31",
       "youtube_channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
       "youtube_uploads_playlist_id": "UUh2hilgoPIY-kiy1yFCc-xA",
-      "youtube_sync_cursor": "t4zKscaiUoQ"
+      "youtube_sync_cursor": "5q814Ne_6R4"
     },
     {
       "id": "x",
@@ -313,7 +313,8 @@
           "fetch_limit": 5,
           "retention": "selected",
           "selected_video_ids": [
-            "TiR_s-ZAi4Y"
+            "TiR_s-ZAi4Y",
+            "WR3bpOhB1Xg"
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UClwGaXZZJ8mpmiDeThElqlQ"
@@ -492,6 +493,14 @@
           "video_id": "TiR_s-ZAi4Y",
           "title": "【大人物說】台積電創辦人張忠謀：「我被明白告知，當不了德儀執行長」英特爾、德儀都說不，40 年後英特爾成了客戶",
           "date": "2026-12-10",
+          "channel_name": "觀點101",
+          "channel_id": "UClwGaXZZJ8mpmiDeThElqlQ",
+          "channel_url": "https://www.youtube.com/channel/UClwGaXZZJ8mpmiDeThElqlQ"
+        },
+        {
+          "video_id": "WR3bpOhB1Xg",
+          "title": "【大人物說】台積電創辦人張忠謀：「台灣會失去優勢，輸給另一個國家」美國 50 年代也有過，20 年後輪到誰？",
+          "date": "2026-12-11",
           "channel_name": "觀點101",
           "channel_id": "UClwGaXZZJ8mpmiDeThElqlQ",
           "channel_url": "https://www.youtube.com/channel/UClwGaXZZJ8mpmiDeThElqlQ"
