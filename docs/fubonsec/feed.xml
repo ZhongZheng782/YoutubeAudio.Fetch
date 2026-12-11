@@ -39,6 +39,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/OUvphvd_4CA/maxresdefault.jpg"/>
       <media:community><media:statistics views="185"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/fubonsec/transcripts/fubonsec_OUvphvd_4CA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室</title>

@@ -37,6 +37,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi_webp/-ZEvBDD8FMA/maxresdefault.webp"/>
       <media:community><media:statistics views="154"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_-ZEvBDD8FMA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>領了配息卻賠了價差？配息型ETF更要注意的是填息能力！</title>
