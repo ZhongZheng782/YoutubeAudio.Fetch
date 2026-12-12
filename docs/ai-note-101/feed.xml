@@ -52,6 +52,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/MEmBSr85U_c/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYVyBbKGUwDw==&amp;rs=AOn4CLClKv0Eye06xEJgAE5jAkRPNB-Z5A"/>
       <media:community><media:statistics views="30"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_MEmBSr85U_c.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>GPT-6.3 Astra 推出：額度翻三倍，影音理解還有一道考驗 #Shorts</title>
