@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "5vR_WktwzE8"
+      "youtube_sync_cursor": "58Hl_DDxu8w"
     },
     {
       "id": "jimainotebook",
@@ -318,6 +318,19 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UClwGaXZZJ8mpmiDeThElqlQ"
+        },
+        {
+          "channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
+          "channel_name": "AI 101",
+          "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+          "storage_dir": "ai-101-bxe0g1zg",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "hO0U7gGu85A"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UC1q6LKlcco02dF0BxE0G1zg"
         }
       ],
       "videos": [
@@ -504,6 +517,14 @@
           "channel_name": "觀點101",
           "channel_id": "UClwGaXZZJ8mpmiDeThElqlQ",
           "channel_url": "https://www.youtube.com/channel/UClwGaXZZJ8mpmiDeThElqlQ"
+        },
+        {
+          "video_id": "hO0U7gGu85A",
+          "title": "Windows 95 首席架構師中島聰：在美國，覺得有 AI 就不需要設計師的工程師直接離職自己開公司，最強的人先走，大企業叫每個人都用 AI，只快兩三成 【AI 大人說】",
+          "date": "2026-12-03",
+          "channel_name": "AI 101",
+          "channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
+          "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg"
         }
       ]
     }
