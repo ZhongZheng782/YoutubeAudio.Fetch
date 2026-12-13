@@ -1329,6 +1329,30 @@
     "title": "Anthropic 把末日風險與兩兆美元 IPO 綁在一起【AI新聞快報 2026/09/30】",
     "view_count": 6179
   },
+  "50yQ384ubP4": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-13",
+    "description": "Bun 創辦人 Jarred Sumner 2026 年 11 月在 AI Engineer Code Summit 上，分享他帶上百個 Claude 替 Bun 寫 JavaScript 編譯器的經驗。其中一版讓 Claude Code 啟動快了兩倍、記憶體少用約三倍，他讀了程式碼卻說是一堆垃圾：只要有物件讀了叫 archive 的屬性，程式就當成可能用到了 Bun.archive 這個功能。他看完說，這版不能出貨。Claude Code 就跑在 Bun 上，Anthropic 在 2025 年底買下了 Bun。\n\n影片來源：https://www.youtube.com/watch?v=TvsF67C2F54",
+    "duration": 44,
+    "tags": [
+      "AI",
+      "AI Engineer",
+      "Bun",
+      "Claude Code",
+      "Jarred Sumner",
+      "JavaScript",
+      "Rust",
+      "Shorts",
+      "軟體測試"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/50yQ384ubP4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLCIXylf77h9fPU4jH5qAwMXYKCDRQ",
+    "title": "Bun 創辦人 Jarred Sumner：AI 寫的編譯器讓 Claude Code 啟動快兩倍，他讀完程式碼說不能出貨 #Shorts",
+    "view_count": 112
+  },
   "51_0RVrSMOc": {
     "channel_name": "財訊",
     "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
@@ -1359,6 +1383,31 @@
     "thumbnail": "https://i.ytimg.com/vi/560B-9Sua7s/maxresdefault.jpg",
     "title": "兩千年前的孫子，算對了幾題？",
     "view_count": 36912
+  },
+  "58Hl_DDxu8w": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-13",
+    "description": "原素材（CNN《Anderson Cooper 360》專訪 Brad Smith，9 分 8 秒）：https://www.youtube.com/watch?v=SX5bS9kyXn0\n\nBrad Smith 說，一個人帶一千個 AI agent，已能完成過去國家級駭客的攻擊。\n微軟總裁兼副董事長 Brad Smith 在 CNN《Anderson Cooper 360》專訪中，說明他發出 AI 網攻警告的三個根據。\n訪談於 2026 年 12 月 12 日上架；他在 12 月 8 日發表〈AI safety can’t wait〉，呼籲加強防護。\n他提到歐洲超市冷凍櫃停擺、澳洲零售商供應鏈受阻，以及修補量增加讓 IT 團隊累垮。\n網攻翻倍、修補量為去年的 20 倍等數字，都是他根據微軟收到的訊號提出的說法，並非獨立驗證的公開統計。\n部落格原文：https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\n\n章節\n00:00 Brad Smith 與 AI 網攻警告\n00:30 CNN 專訪：微軟看到的三個訊號\n03:33 人把技術當武器\n03:44 安全性更新別再按稍後",
+    "duration": 263,
+    "tags": [
+      "AI",
+      "AI agent",
+      "AI大人說",
+      "Brad Smith",
+      "CNN",
+      "Microsoft",
+      "微軟",
+      "網攻",
+      "資安",
+      "軟體更新"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/58Hl_DDxu8w/maxresdefault.jpg",
+    "title": "微軟總裁 Brad Smith 上 CNN：一個人帶 1000 個 AI agent，3 小時到 1 天就做完兩年前國家級駭客要 3 週的攻擊，他說修補量是去年 20 倍 【AI 大人說】",
+    "view_count": 149
   },
   "5_poweJsVBA": {
     "channel_name": "游庭皓的財經皓角",
@@ -5429,6 +5478,29 @@
     "thumbnail": "https://i.ytimg.com/vi/MkUNKKCzuC0/maxresdefault.jpg",
     "title": "遇到外星人，人類該先開槍嗎？｜黑暗森林法則",
     "view_count": 11773
+  },
+  "Mp0m9JuJtgo": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-13",
+    "description": "原素材（AI Engineer Code Summit 2026，22 分 29 秒）：https://www.youtube.com/watch?v=TvsF67C2F54\n\nAI 寫出幾百萬行程式，測試全過，仍然可能不能出貨。\nBun 創辦人 Jarred Sumner 在 AI Engineer Code Summit 2026，分享他帶上百個 Claude 開發 JavaScript 編譯器的經過。\nBun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還能不能用。\n我們用深底示意動畫解釋記憶體錯誤、JIT 與 AOT，並補上 Bun 團隊的部落格說法及 Zig 作者 Andrew Kelley 的反駁。\n從三個版本對答案、大量模糊測試，到五次重寫，測試能抓錯，卻不能代替人讀程式碼。\n片中的效能數字是講者或 Bun 團隊的測試結果；演講時編譯器仍在內部試用。\n\n圖片署名：\n・Bun：Bun js logo.png © Jarred Summer（MIT）｜https://commons.wikimedia.org/wiki/File:Bun_js_logo.png\n・Zig：Zig logo 2020.svg © KeyboardRage（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Zig_logo_2020.svg\n・Andrew Kelley：andrewkelley.me｜https://andrewkelley.me/\n\n章節\n00:00 AI 寫的百萬行程式怎麼驗收\n02:05 Bun 改 Rust，Claude Code 為什麼不改\n04:54 舊測試、三個版本與模糊測試\n08:18 測試全過，為什麼還重寫五次\n11:49 測試抓不到爛設計",
+    "duration": 750,
+    "tags": [
+      "AI",
+      "AI Engineer",
+      "Bun",
+      "Claude Code",
+      "Jarred Sumner",
+      "JavaScript",
+      "Rust",
+      "軟體測試"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Mp0m9JuJtgo/maxresdefault.jpg",
+    "title": "Bun 創辦人 Jarred Sumner：上百個 Claude 寫了 46 天，考卷為什麼不能讓 AI 自己出？ 【AI 大人說】",
+    "view_count": 442
   },
   "Mq5Lv7I708k": {
     "categories": [
@@ -9974,6 +10046,31 @@
     "thumbnail": "https://i.ytimg.com/vi/dM0YQsRunAg/maxresdefault.jpg",
     "title": "菲爾茲獎得主陶哲軒在美國國會說，數學的新瓶頸不是解題，是看懂 AI 給的答案 #Shorts",
     "view_count": 197
+  },
+  "dQh9Y2f3Q60": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-13",
+    "description": "微軟總裁兼副董事長 Brad Smith 接受 CNN《Anderson Cooper 360》專訪時說，發動網攻的門檻已經垮了：一個人帶著 1000 個 AI agent，3 小時到 1 天就能做到 2 年前只有全世界最強的國家才辦得到、還要花 3 週到 1 個月的事。他也舉例，歐洲超市的冷凍櫃區被網攻打到停擺，澳洲一家他形容是「澳洲沃爾瑪」的零售商供應鏈被打斷，靠它供應食物的地方得準備面對缺貨。這些是他根據每天流進微軟的訊號提出的說法。\n\n影片來源：https://www.youtube.com/watch?v=SX5bS9kyXn0",
+    "duration": 67,
+    "tags": [
+      "AI",
+      "AI agent",
+      "Brad Smith",
+      "CNN",
+      "Microsoft",
+      "Shorts",
+      "微軟",
+      "網攻",
+      "資安",
+      "軟體更新"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/dQh9Y2f3Q60/maxresdefault.jpg",
+    "title": "微軟總裁 Brad Smith 說，一個人帶 1000 個 AI agent，一天就能做到 2 年前強國要花一個月的網攻 #Shorts",
+    "view_count": 48
   },
   "dVnETuDm1bg": {
     "categories": [
