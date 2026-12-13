@@ -34,6 +34,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/50yQ384ubP4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLCIXylf77h9fPU4jH5qAwMXYKCDRQ"/>
       <media:community><media:statistics views="112"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_50yQ384ubP4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】微軟總裁 Brad Smith 上 CNN：一個人帶 1000 個 AI agent，3 小時到 1 天就做完兩年前國家級駭客要 3 週的攻擊，他說修補量是去年 20 倍 【AI 大人說】</title>
@@ -106,6 +107,26 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_Mp0m9JuJtgo.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
+      <title>【AI 101】神經外科醫師讓 AI 寫病歷，15 分鐘變 2 分鐘，她坦承已經不像以前逐字檢查 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_Uf0IYt_58Ek</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=Uf0IYt_58Ek</link>
+      <description>&lt;p&gt;哈佛醫學院生命倫理中心的線上座談上，神經外科醫師 Theresa Williamson 說，她看診讓 AI 錄音寫紀錄之後，寫一份紀錄從大概 15 分鐘變成 2 分鐘，看診也更專心，但她坦承已經不像剛開始那樣逐字檢查。主持 NYU 健康 AI 研究室的神經外科醫師 Eric Oermann 先說自己不是律師、這不是法律意見，再說紀錄是醫師簽名的，內容就歸醫師負責，沒讀就等於在法律責任上冒險。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=opcqykgnYC4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Uf0IYt_58Ek/maxresdefault.jpg" alt="【AI 101】神經外科醫師讓 AI 寫病歷，15 分鐘變 2 分鐘，她坦承已經不像以前逐字檢查 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;哈佛醫學院生命倫理中心的線上座談上，神經外科醫師 Theresa Williamson 說，她看診讓 AI 錄音寫紀錄之後，寫一份紀錄從大概 15 分鐘變成 2 分鐘，看診也更專心，但她坦承已經不像剛開始那樣逐字檢查。主持 NYU 健康 AI 研究室的神經外科醫師 Eric Oermann 先說自己不是律師、這不是法律意見，再說紀錄是醫師簽名的，內容就歸醫師負責，沒讀就等於在法律責任上冒險。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=opcqykgnYC4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Uf0IYt_58Ek/maxresdefault.jpg" alt="【AI 101】神經外科醫師讓 AI 寫病歷，15 分鐘變 2 分鐘，她坦承已經不像以前逐字檢查 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_Uf0IYt_58Ek.m4a" type="audio/mp4" length="2592346"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>哈佛醫學院生命倫理中心的線上座談上，神經外科醫師 Theresa Williamson 說，她看診讓 AI 錄音寫紀錄之後，寫一份紀錄從大概 15 分鐘變成 2 分鐘，看診也更專心，但她坦承已經不像剛開始那樣逐字檢查。主持 NYU 健康 AI 研究室的神經外科醫師 Eric Oermann 先說自己不是律師、這不是法律意見，再說紀錄是醫師簽名的，內容就歸醫師負責，沒讀就等於在法律責任上冒險。
+
+影片來源：https://www.youtube.com/watch?v=opcqykgnYC4</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:20</itunes:duration>
+      <itunes:keywords>AI, AI 倫理, AI 寫病歷, AI 醫療, AI大人說, Eric Oermann, Harvard, NYU, Theresa Williamson, 神經外科, 醫療 AI, 醫療責任</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/Uf0IYt_58Ek/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/Uf0IYt_58Ek/maxresdefault.jpg"/>
+      <media:community><media:statistics views="40"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>【AI 101】微軟總裁 Brad Smith 說，一個人帶 1000 個 AI agent，一天就能做到 2 年前強國要花一個月的網攻 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_dQh9Y2f3Q60</guid>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
@@ -124,6 +145,7 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <media:thumbnail url="https://i.ytimg.com/vi/dQh9Y2f3Q60/maxresdefault.jpg"/>
       <media:community><media:statistics views="48"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_dQh9Y2f3Q60.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】馬斯克說，與其當 Uber 司機，不如擁有 20 台自駕車 24 小時替你跑 #Shorts</title>
