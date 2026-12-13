@@ -125,6 +125,7 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <media:thumbnail url="https://i.ytimg.com/vi/Uf0IYt_58Ek/maxresdefault.jpg"/>
       <media:community><media:statistics views="40"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_Uf0IYt_58Ek.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】微軟總裁 Brad Smith 說，一個人帶 1000 個 AI agent，一天就能做到 2 年前強國要花一個月的網攻 #Shorts</title>
