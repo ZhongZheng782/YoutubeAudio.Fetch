@@ -1,0 +1,20 @@
+[METADATA]
+Source: ai-note-101_dQh9Y2f3Q60_exp11
+Language: zh
+---
+(00:00.000) 微軟總裁兼副董事長Brad Smith每天看得到流進微軟的網攻訊號,
+(00:04.420) 他上CNN專訪說明為什麼發出AI網攻警告,
+(00:08.100) 先講現在發動一次網攻要多少人、多少時間。
+(00:30.400) You don't have to imagine this
+(00:32.040) 你看到澳洲今天發生的事情
+(00:34.840) Where we have customers
+(00:35.960) where we have customers
+(00:39.180) 食品商場被通過智能攻擊
+(00:41.980) 在歐洲的食品商場的冷凍層
+(00:45.420) Where there's frozen food
+(00:47.220) Were taken offline
+(00:48.620) In Australia, a retailer
+(00:51.360) Basically the Walmart of Australia
+(00:53.720) Has had its supply chain disrupted
+(00:56.600) 那些依靠食品供應的地區
+(00:59.600) 是要解決矛盾的風險
