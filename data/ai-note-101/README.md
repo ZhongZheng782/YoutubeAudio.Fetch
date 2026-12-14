@@ -13,6 +13,20 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [史丹佛醫師 Bryant Lin 肺癌第四期，用家裡跑的免費開源 AI 讀自己的腫瘤定序，建議跟主治醫師一樣 #Shorts](ai-note-101_2tqsB6EMGAY_keyframes.md) | 2026-12-14 |
+| [Anthropic共同創辦人布朗承諾送出約24億美元股票，分到一個美國孩子手上約120美元，還不到戴爾給的一半](ai-note-101_HDh0ttTCgZ4_keyframes.md) | 2026-12-14 |
+| [Shopify 執行長 Tobi Lütke 跟 AI 說朋友講這段程式能快 10 倍，AI 道歉說找不到，卻把程式弄快了 6 倍 #Shorts](ai-note-101_M28AgnjCusc_keyframes.md) | 2026-12-14 |
+| [Bun 創辦人 Jarred Sumner：AI 寫的編譯器讓 Claude Code 啟動快兩倍，他讀完程式碼說不能出貨 #Shorts](ai-note-101_50yQ384ubP4_keyframes.md) | 2026-12-13 |
+| [微軟總裁 Brad Smith 上 CNN：一個人帶 1000 個 AI agent，3 小時到 1 天就做完兩年前國家級駭客要 3 週的攻擊，他說修補量是去年 20 倍 【AI 大人說】](ai-note-101_58Hl_DDxu8w_keyframes.md) | 2026-12-13 |
+| [史丹佛數學教授 Emmanuel Candès：同事讓學生分兩組、都能用 AI 寫功課，其中一組每週得把解法講給老師或助教聽，結果差距大到實驗只好停掉 【AI 大人說】](ai-note-101_9nQ9F7MwglE_keyframes.md) | 2026-12-13 |
+| [資安研究員 Mike Raggo 在 DEF CON 33 拆解假照片：他說普丁那隻比讚的手是貼上去的，路透社在巴黎拍的影片裡，普丁卻真的對川普豎起大拇指 【AI 攻防：駭客大會現場】](ai-note-101_CeCEoUb-GQc_keyframes.md) | 2026-12-13 |
+| [DeepSeek V3訓練成本只列557.6萬美元，梁文鋒卻要帶它去科創板喊價2500億美元【AI新聞快報 2026/12/13】](ai-note-101_5vR_WktwzE8_keyframes.md) | 2026-12-12 |
+| [Meta 首席 AI 長 Alexandr Wang 讓 AI 讀他的信箱和照片做心理分析，他說等於三年心理諮商 #Shorts](ai-note-101_1G6uB5ev0JU_keyframes.md) | 2026-12-11 |
+| [Meta 首席 AI 長 Alexandr Wang：信箱相簿交給 OpenClaw，分析起來像 3 年心理諮商；agent 大多時候會壞，Muse 磨 7 個月才上線 【AI 大人說】](ai-note-101_6HmtwR4vOE0_keyframes.md) | 2026-12-11 |
+| [夢工廠共同創辦人 Katzenberg：拍一部動畫片要 1.5 到 2.5 億美元，他說 AI 會讓一年 5 部變 25 部、工作變多 #Shorts](ai-note-101_8m1xgCS0D44_keyframes.md) | 2026-12-10 |
+| [管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts](ai-note-101_LpO_thBqN6s_keyframes.md) | 2026-12-09 |
+| [參與開發將棋 AI 的棋士山下數毅說，AI 的分數說你領先，換你自己下未必有那麼高的勝率 #Shorts](ai-note-101_0zDQIjyu1ss_keyframes.md) | 2026-12-08 |
+| [Jane Street跟CoreWeave租算力，還多付25%買它的股票，房客為什麼想當房東？【AI新聞快報 2026/12/09】](ai-note-101_Ejpb2mPADhI_keyframes.md) | 2026-12-08 |
 | [費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】](ai-note-101_qTZUP-jgLS0_keyframes.md) | 2026-12-08 |
 | [圖靈獎得主、RSA 發明人 Adleman 說他不信 AI 已經破解 RSA，除非有人能快速把大數拆成質數 #Shorts](ai-note-101_-UcOvUw1Ekw_keyframes.md) | 2026-12-07 |
 | [a16z 共同創辦人 Horowitz 對 Sam Altman 說：現在的加密只是人類還沒破解，AI 太快可能舊的先垮、新的來不及換上 #Shorts](ai-note-101_LfW5Lk12t3M_keyframes.md) | 2026-12-07 |

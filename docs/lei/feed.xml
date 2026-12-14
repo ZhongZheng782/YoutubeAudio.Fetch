@@ -80,6 +80,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/qWQ1Q_SCmcY/maxresdefault.jpg"/>
       <media:community><media:statistics views="652"/></media:community>
       <media:category>People &amp; Blogs</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/lei/transcripts/themarketmemo_qWQ1Q_SCmcY.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？</title>
