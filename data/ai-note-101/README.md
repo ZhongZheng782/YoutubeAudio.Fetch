@@ -16,15 +16,28 @@
 | [史丹佛醫師 Bryant Lin 肺癌第四期，用家裡跑的免費開源 AI 讀自己的腫瘤定序，建議跟主治醫師一樣 #Shorts](ai-note-101_2tqsB6EMGAY_keyframes.md) | 2026-12-14 |
 | [Anthropic共同創辦人布朗承諾送出約24億美元股票，分到一個美國孩子手上約120美元，還不到戴爾給的一半](ai-note-101_HDh0ttTCgZ4_keyframes.md) | 2026-12-14 |
 | [Shopify 執行長 Tobi Lütke 跟 AI 說朋友講這段程式能快 10 倍，AI 道歉說找不到，卻把程式弄快了 6 倍 #Shorts](ai-note-101_M28AgnjCusc_keyframes.md) | 2026-12-14 |
+| [肺癌第四期的史丹佛醫師 Bryant Lin：把腫瘤定序丟給家裡跑的開源模型，建議跟腫瘤科醫師一樣；他說是不是巧合很難講，AI 是幫你搞懂狀況，問到什麼都要跟醫師談 【AI 大人說】](ai-note-101_mM1E1lrIIz0_keyframes.md) | 2026-12-14 |
 | [Bun 創辦人 Jarred Sumner：AI 寫的編譯器讓 Claude Code 啟動快兩倍，他讀完程式碼說不能出貨 #Shorts](ai-note-101_50yQ384ubP4_keyframes.md) | 2026-12-13 |
 | [微軟總裁 Brad Smith 上 CNN：一個人帶 1000 個 AI agent，3 小時到 1 天就做完兩年前國家級駭客要 3 週的攻擊，他說修補量是去年 20 倍 【AI 大人說】](ai-note-101_58Hl_DDxu8w_keyframes.md) | 2026-12-13 |
 | [史丹佛數學教授 Emmanuel Candès：同事讓學生分兩組、都能用 AI 寫功課，其中一組每週得把解法講給老師或助教聽，結果差距大到實驗只好停掉 【AI 大人說】](ai-note-101_9nQ9F7MwglE_keyframes.md) | 2026-12-13 |
 | [資安研究員 Mike Raggo 在 DEF CON 33 拆解假照片：他說普丁那隻比讚的手是貼上去的，路透社在巴黎拍的影片裡，普丁卻真的對川普豎起大拇指 【AI 攻防：駭客大會現場】](ai-note-101_CeCEoUb-GQc_keyframes.md) | 2026-12-13 |
+| [Bun 創辦人 Jarred Sumner：上百個 Claude 寫了 46 天，考卷為什麼不能讓 AI 自己出？ 【AI 大人說】](ai-note-101_Mp0m9JuJtgo_keyframes.md) | 2026-12-13 |
+| [神經外科醫師讓 AI 寫病歷，15 分鐘變 2 分鐘，她坦承已經不像以前逐字檢查 #Shorts](ai-note-101_Uf0IYt_58Ek_keyframes.md) | 2026-12-13 |
+| [微軟總裁 Brad Smith 說，一個人帶 1000 個 AI agent，一天就能做到 2 年前強國要花一個月的網攻 #Shorts](ai-note-101_dQh9Y2f3Q60_keyframes.md) | 2026-12-13 |
 | [DeepSeek V3訓練成本只列557.6萬美元，梁文鋒卻要帶它去科創板喊價2500億美元【AI新聞快報 2026/12/13】](ai-note-101_5vR_WktwzE8_keyframes.md) | 2026-12-12 |
+| [Plaud One耳機盒也能接任務，會後成果才是關鍵 #Shorts](ai-note-101_MEmBSr85U_c_keyframes.md) | 2026-12-12 |
 | [Meta 首席 AI 長 Alexandr Wang 讓 AI 讀他的信箱和照片做心理分析，他說等於三年心理諮商 #Shorts](ai-note-101_1G6uB5ev0JU_keyframes.md) | 2026-12-11 |
 | [Meta 首席 AI 長 Alexandr Wang：信箱相簿交給 OpenClaw，分析起來像 3 年心理諮商；agent 大多時候會壞，Muse 磨 7 個月才上線 【AI 大人說】](ai-note-101_6HmtwR4vOE0_keyframes.md) | 2026-12-11 |
+| [Meta AI代理Muse台灣上線，App關掉後的祕密 #Shorts](ai-note-101_Pok1D9WUQ6E_keyframes.md) | 2026-12-11 |
+| [耶魯勞動經濟學家 Martha Gimbel 說，學會 AI 保不住飯碗：19 世紀織布工就算學會動力織布機，收入照樣被打垮 #Shorts](ai-note-101_U2MoMd_vkkQ_keyframes.md) | 2026-12-11 |
+| [聯準會3個月升息2次，甲骨文一口氣募200億美元，Nscale卻準備讓工地停下來，機房的錢誰出？](ai-note-101_ax2gkFNW2lw_keyframes.md) | 2026-12-11 |
+| [AI 資安研究員 Harriet Farlow 在 DEF CON 32 示範：不碰臉，臉旁加兩顆一分鐘算出的星星，開源人臉模型就查無此人，換成真的賭場呢？ 【AI 攻防：駭客大會現場】](ai-note-101_kc2laN2jMBk_keyframes.md) | 2026-12-11 |
 | [夢工廠共同創辦人 Katzenberg：拍一部動畫片要 1.5 到 2.5 億美元，他說 AI 會讓一年 5 部變 25 部、工作變多 #Shorts](ai-note-101_8m1xgCS0D44_keyframes.md) | 2026-12-10 |
+| [前迪士尼電影主管 Katzenberg：他說 AI 能讓動畫片一年 5 部變 25 部、工作跟著變多，但作品沒經同意、沒付錢就拿去訓練，大家就完蛋了 【AI 大人說】](ai-note-101_bnbme8gNbD8_keyframes.md) | 2026-12-10 |
 | [管 Gemini 產品的 Google 負責人說，做 AI 產品別只做今天能用的：6 成現在能用、2 成堪用、2 成押給下一代模型 #Shorts](ai-note-101_LpO_thBqN6s_keyframes.md) | 2026-12-09 |
+| [黃仁勳1月才說AI機房用不到冰水主機，做這台機器的百年老店，12月就被三星整間買走](ai-note-101_hiW3mXBlXLM_keyframes.md) | 2026-12-09 |
+| [博士生讓Claude不到五小時，在NASA舊影像標出矮行星候選天體 #Shorts](ai-note-101_hqH2KUyn0IE_keyframes.md) | 2026-12-09 |
+| [物聯網大廠資安工程師 Andrew Bellini 在 DEF CON 34 坦言：他花十年學的逆向，AI 幾秒做到，卻把會讓馬達起火的 bug 評成小問題 【AI 攻防：駭客大會現場】](ai-note-101_mfU8JSfzebs_keyframes.md) | 2026-12-09 |
 | [參與開發將棋 AI 的棋士山下數毅說，AI 的分數說你領先，換你自己下未必有那麼高的勝率 #Shorts](ai-note-101_0zDQIjyu1ss_keyframes.md) | 2026-12-08 |
 | [Jane Street跟CoreWeave租算力，還多付25%買它的股票，房客為什麼想當房東？【AI新聞快報 2026/12/09】](ai-note-101_Ejpb2mPADhI_keyframes.md) | 2026-12-08 |
 | [費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】](ai-note-101_qTZUP-jgLS0_keyframes.md) | 2026-12-08 |
