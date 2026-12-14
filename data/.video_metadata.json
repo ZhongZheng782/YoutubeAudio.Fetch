@@ -928,6 +928,30 @@
     "title": "馬斯克說，與其當 Uber 司機，不如擁有 20 台自駕車 24 小時替你跑 #Shorts",
     "view_count": 432
   },
+  "2tqsB6EMGAY": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-14",
+    "description": "在史丹佛教生成式 AI 與醫學的內科醫師 Bryant Lin，自己也是肺癌第四期病人。他在 The Free Press 接受 Maya Sulkin 專訪時說，他把自己的腫瘤定序資料交給家中伺服器上的免費開源模型，得到的治療建議跟腫瘤科醫師一樣；他說很難講這是巧合，還是因為那本來就是 FDA 核准的療法，也提醒病人可以用 AI 搞懂病情，但別只聽 AI，有問題要跟醫師談。\n\n影片來源：https://www.youtube.com/watch?v=qz4ZUdvMZCU",
+    "duration": 99,
+    "tags": [
+      "AI 大人說",
+      "AI 醫療",
+      "Bryant Lin",
+      "Shorts",
+      "史丹佛",
+      "生成式 AI",
+      "肺癌",
+      "醫病溝通",
+      "開源模型"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/2tqsB6EMGAY/maxresdefault.jpg",
+    "title": "史丹佛醫師 Bryant Lin 肺癌第四期，用家裡跑的免費開源 AI 讀自己的腫瘤定序，建議跟主治醫師一樣 #Shorts",
+    "view_count": 32
+  },
   "31ZHu4vVukA": {
     "categories": [
       "News & Politics"
@@ -4362,6 +4386,28 @@
     "title": "亞馬遜一邊推自家Trainium，一邊還得部署超過100萬顆輝達GPU【AI新聞快報 2026/12/02】",
     "view_count": 3041
   },
+  "HDh0ttTCgZ4": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-14",
+    "description": "【AI新聞快報 2026/12/14】\n\nAnthropic 共同創辦人布朗夫婦承諾捐出近兩千萬股股票，讓符合出生年份的美國兒童每人獲得一股。依指定時間的市場報價，承諾總值約二十四億美元，單個孩子對應的股票約值一百二十美元。這項安排與戴爾捐款、政府種子金各有不同資格，也涉及家長認領、接受捐贈協議與股票轉讓程序。從公開承諾到孩子實際持有資產，交付日期與後續持有規則仍是追蹤重點。\n\n片中照片：Michael Dell © mikeandryan（CC BY 2.0）／Michelle Valentine（Orchid Health：https://www.orchidhealth.com/podcasts/on-becoming-a-co-founder-an-angel-investor-and-family-planning-with-anrok-ceo-michelle-valentine）\n\n00:00 每個孩子一股\n01:19 布朗拿出8%\n02:29 川普帳戶來接\n04:22 還在半路上\n05:23 轉進帳戶後先鎖住\n06:32 AI財富誰來分\n\n資料來源：\n・sfstandard.com｜https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/\n・techcrunch.com｜https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\n・fortune.com｜https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/\n・axios.com｜https://www.axios.com/2026/12/11/anthropic-shares-trump-announts\n・fastcompany.com｜https://www.fastcompany.com/91657002/anthropic-founder-giving-stock-shares-to-children-via-trump-accounts\n・irs.gov｜https://www.irs.gov/irb/2026-44_irb\n・irs.gov｜https://www.irs.gov/irb/2026-13_IRB\n・whitehouse.gov｜https://www.whitehouse.gov/releases/2025/12/landmark-dell-gift-supercharges-trump-accounts-for-americas-kids/\n・govinfo.gov｜https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-20026.htm\n・anthropic.com｜https://www.anthropic.com/news/public-benefit-fund\n・sec.gov｜https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm\n・anthropic.com｜https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+    "duration": 468,
+    "tags": [
+      "AI新聞",
+      "AI財富分配",
+      "Anthropic",
+      "兒童投資",
+      "川普帳戶",
+      "湯姆布朗",
+      "股票捐贈"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/HDh0ttTCgZ4/maxresdefault.webp",
+    "title": "Anthropic共同創辦人布朗承諾送出約24億美元股票，分到一個美國孩子手上約120美元，還不到戴爾給的一半",
+    "view_count": 661
+  },
   "HLeipjrNbik": {
     "categories": [
       "Education"
@@ -7668,6 +7714,20 @@
     "thumbnail": "https://i.ytimg.com/vi/Uz1HiKBYLgI/maxresdefault.jpg",
     "title": "Hassabis 傳記作者 Mallaby：Hassabis 凌晨四點做的決定，Brin 五點就推翻，可能是他卸下 DeepMind 執行長的原因之一 #Shorts",
     "view_count": 1895
+  },
+  "V1OowMl34Yg": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-14",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n03:55 流動性改善\n08:00 資產績效\n12:00 美銀保守觀點\n16:00 反身性與波動\n19:30 亞洲市場\n24:40 聯準會購債\n27:25 安全意識\n31:30 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 1952,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/V1OowMl34Yg/maxresdefault.jpg",
+    "title": "2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】",
+    "view_count": 117344
   },
   "V35DrgT3U7w": {
     "categories": [
@@ -12023,6 +12083,29 @@
     "thumbnail": "https://i.ytimg.com/vi/lws-t7yr5gQ/maxresdefault.jpg",
     "title": "從零開始訓練一個大型語言模型 ｜ Stanford 公開課 ｜下集",
     "view_count": 7639
+  },
+  "mM1E1lrIIz0": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-14",
+    "description": "原素材（The Free Press，24 分 50 秒）：https://www.youtube.com/watch?v=qz4ZUdvMZCU\n\nAI 給出的治療建議，跟他的腫瘤科醫師一樣；Bryant Lin 仍提醒，別只聽 AI。\n在史丹佛教生成式 AI 與醫學的內科醫師 Bryant Lin，自己也是肺癌第四期病人。\n這場 The Free Press 專訪中，他向 Maya Sulkin 說明如何整理腫瘤資料、用家中伺服器執行開源模型。\n他保留了對相同答案的疑問，也談到 AI 能幫病人理解狀況，卻不能省下臨床驗證。\n訪問者分享自己的就醫經驗，兩人最後談回坦白溝通，以及醫病之間的信任。\n\n圖片署名：\n・The Free Press：The Free Press logo.png © BigEyedWish（Public domain）｜https://commons.wikimedia.org/wiki/File:The_Free_Press_logo.png\n\n章節\n00:00 醫師、AI 課老師，也是肺癌病人\n00:36 AI 還不能縮短臨床試驗\n01:55 他怎麼把 AI 用在自己的治療\n03:19 本機 AI 給出跟腫瘤科醫師相同的建議\n05:26 問過 AI，更要對醫師坦白\n08:45 醫病之間，人的信任很難取代\n09:26 把 AI 提出的問題帶回診間",
+    "duration": 607,
+    "tags": [
+      "AI 大人說",
+      "AI 醫療",
+      "Bryant Lin",
+      "史丹佛",
+      "生成式 AI",
+      "肺癌",
+      "醫病溝通",
+      "開源模型"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/mM1E1lrIIz0/maxresdefault.jpg",
+    "title": "肺癌第四期的史丹佛醫師 Bryant Lin：把腫瘤定序丟給家裡跑的開源模型，建議跟腫瘤科醫師一樣；他說是不是巧合很難講，AI 是幫你搞懂狀況，問到什麼都要跟醫師談 【AI 大人說】",
+    "view_count": 148
   },
   "mPb3BC9Z1OM": {
     "channel_name": "財訊",
