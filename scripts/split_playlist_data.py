@@ -147,6 +147,12 @@ def split_playlist_data(*, apply: bool) -> int:
                     if item.get("storage_dir", source["channel_dir"]) == destination.parent.name
                 ), {})
                 preferred_language = policy.get("transcript_language", source.get("transcript_language", preferred_language))
+                if path.is_file() and destination.is_file() and path.read_bytes() == destination.read_bytes():
+                    print(f"[split_playlist_data] identical file already exists; removing duplicate: {path.relative_to(ROOT)}")
+                    if apply:
+                        path.unlink()
+                    moved += 1
+                    continue
                 replace_existing = should_replace_transcript(path, destination, preferred_language) if path.is_file() and destination.is_file() else None
                 if replace_existing is not None:
                     if replace_existing:
