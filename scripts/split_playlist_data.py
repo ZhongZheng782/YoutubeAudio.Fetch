@@ -106,6 +106,31 @@ def playlist_channel_map() -> tuple[dict[str, str], dict[str, str]]:
     return by_url, by_video
 
 
+def should_replace_keyframe_index(incoming: Path, existing: Path) -> bool | None:
+    """Prefer the keyframe index tied to the more authoritative transcript."""
+    def transcript_link(path: Path) -> str:
+        try:
+            for line in path.read_text(encoding="utf-8").splitlines()[:8]:
+                if line.startswith("- 來源逐字稿:"):
+                    match = re.search(r"\(([^)]+\.srt)\)", line)
+                    return match.group(1) if match else ""
+        except (OSError, UnicodeError):
+            pass
+        return ""
+
+    incoming_source = transcript_link(incoming)
+    existing_source = transcript_link(existing)
+    if not incoming_source or not existing_source:
+        return None
+    if incoming_source == existing_source:
+        return True
+    if incoming_source.endswith("_GT.srt") and existing_source.endswith("_FIN.srt"):
+        return True
+    if incoming_source.endswith("_FIN.srt") and existing_source.endswith("_GT.srt"):
+        return False
+    return None
+
+
 def destination_for(path: Path, source_dir: str, by_url: dict[str, str], by_video: dict[str, str]) -> Path | None:
     prefix = f"{source_dir}_"
     if not path.name.startswith(prefix):
@@ -185,6 +210,20 @@ def split_playlist_data(*, apply: bool) -> int:
                         shutil.rmtree(path)
                     moved += 1
                     continue
+                if path.is_file() and destination.is_file() and path.name.endswith("_keyframes.md"):
+                    replace_index = should_replace_keyframe_index(path, destination)
+                    if replace_index is not None:
+                        if replace_index:
+                            print(f"[split_playlist_data] replacing keyframe index with preferred incoming version: {destination.relative_to(ROOT)}")
+                            if apply:
+                                destination.unlink()
+                                path.rename(destination)
+                        else:
+                            print(f"[split_playlist_data] keeping existing keyframe index: {destination.relative_to(ROOT)}")
+                            if apply:
+                                path.unlink()
+                        moved += 1
+                        continue
                 raise FileExistsError(f"refusing to overwrite {destination.relative_to(ROOT)}")
             print(f"[split_playlist_data] {path.relative_to(ROOT)} -> {destination.relative_to(ROOT)}")
             if apply:
