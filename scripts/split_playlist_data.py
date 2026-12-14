@@ -111,7 +111,7 @@ def should_replace_keyframe_index(incoming: Path, existing: Path) -> bool | None
     def transcript_link(path: Path) -> str:
         try:
             for line in path.read_text(encoding="utf-8").splitlines()[:8]:
-                if line.startswith("- 來源逐字稿:"):
+                if line.startswith("- 來源逐字稿"):
                     match = re.search(r"\(([^)]+\.srt)\)", line)
                     return match.group(1) if match else ""
         except (OSError, UnicodeError):
