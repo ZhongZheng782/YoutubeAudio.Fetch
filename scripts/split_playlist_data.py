@@ -28,30 +28,35 @@ def transcript_source(path: Path) -> str:
     return ""
 
 
+def transcript_language(path: Path) -> str:
+    """Return the language recorded in an SRT's metadata header, if present."""
+    try:
+        for line in path.read_text(encoding="utf-8").splitlines()[:8]:
+            if line.startswith("Language:"):
+                return line.partition(":")[2].strip()
+    except (OSError, UnicodeError):
+        pass
+    return ""
+
+
 def should_replace_transcript(incoming: Path, existing: Path, language: str = "zh") -> bool | None:
-    """Prefer a matching-language YouTube caption; otherwise prefer Whisper."""
+    """Prefer current source transcripts and matching-language YouTube captions."""
     if not incoming.name.endswith("_FIN.srt") or not existing.name.endswith("_FIN.srt"):
         return None
     incoming_source = transcript_source(incoming)
     existing_source = transcript_source(existing)
-    incoming_whisper = re.search(r"_exp\d+$", incoming_source) is not None
-    existing_whisper = re.search(r"_exp\d+$", existing_source) is not None
+    incoming_whisper = re.search(r"_exp\\d+$", incoming_source) is not None
+    existing_whisper = re.search(r"_exp\\d+$", existing_source) is not None
     incoming_youtube = "_youtube-transcript-" in incoming_source
     existing_youtube = "_youtube-transcript-" in existing_source
+    if incoming_whisper and existing_whisper and incoming_source and incoming_source == existing_source:
+        incoming_language = transcript_language(incoming)
+        return bool(incoming_language) and incoming_language == transcript_language(existing)
     if incoming_whisper and existing_youtube:
-        existing_language = next(
-            (line.partition(":")[2].strip() for line in existing.read_text(encoding="utf-8").splitlines()[:8] if line.startswith("Language:")),
-            "",
-        )
-        return not language_matches(existing_language, language)
+        return not language_matches(transcript_language(existing), language)
     if incoming_youtube and existing_whisper:
-        incoming_language = next(
-            (line.partition(":")[2].strip() for line in incoming.read_text(encoding="utf-8").splitlines()[:8] if line.startswith("Language:")),
-            "",
-        )
-        return language_matches(incoming_language, language)
+        return language_matches(transcript_language(incoming), language)
     return None
-
 
 def language_matches(actual: str, expected: str) -> bool:
     """Compare a transcript language tag with the configured single language."""
@@ -156,7 +161,7 @@ def split_playlist_data(*, apply: bool) -> int:
                 replace_existing = should_replace_transcript(path, destination, preferred_language) if path.is_file() and destination.is_file() else None
                 if replace_existing is not None:
                     if replace_existing:
-                        print(f"[split_playlist_data] Whisper transcript replaces non-{preferred_language} YouTube caption: {destination.relative_to(ROOT)}")
+                        print(f"[split_playlist_data] replacing existing transcript with preferred incoming version: {destination.relative_to(ROOT)}")
                         if apply:
                             destination.unlink()
                             path.rename(destination)
@@ -167,7 +172,7 @@ def split_playlist_data(*, apply: bool) -> int:
                             if stale_frames.is_dir():
                                 shutil.rmtree(stale_frames)
                     else:
-                        print(f"[split_playlist_data] keeping {preferred_language} YouTube caption; removing Whisper duplicate: {path.relative_to(ROOT)}")
+                        print(f"[split_playlist_data] keeping existing transcript; removing duplicate incoming file: {path.relative_to(ROOT)}")
                         if apply:
                             path.unlink()
                     moved += 1
