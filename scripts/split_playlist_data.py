@@ -178,6 +178,13 @@ def split_playlist_data(*, apply: bool) -> int:
                             path.unlink()
                     moved += 1
                     continue
+                if path.is_dir() and destination.is_dir():
+                    print(f"[split_playlist_data] merging incoming directory into existing: {destination.relative_to(ROOT)}")
+                    if apply:
+                        shutil.copytree(path, destination, dirs_exist_ok=True)
+                        shutil.rmtree(path)
+                    moved += 1
+                    continue
                 raise FileExistsError(f"refusing to overwrite {destination.relative_to(ROOT)}")
             print(f"[split_playlist_data] {path.relative_to(ROOT)} -> {destination.relative_to(ROOT)}")
             if apply:
