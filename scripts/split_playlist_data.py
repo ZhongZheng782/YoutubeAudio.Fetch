@@ -45,8 +45,8 @@ def should_replace_transcript(incoming: Path, existing: Path, language: str = "z
         return None
     incoming_source = transcript_source(incoming)
     existing_source = transcript_source(existing)
-    incoming_whisper = re.search(r"_exp\\d+$", incoming_source) is not None
-    existing_whisper = re.search(r"_exp\\d+$", existing_source) is not None
+    incoming_whisper = re.search(r"_exp\d+$", incoming_source) is not None
+    existing_whisper = re.search(r"_exp\d+$", existing_source) is not None
     incoming_youtube = "_youtube-transcript-" in incoming_source
     existing_youtube = "_youtube-transcript-" in existing_source
     if incoming_whisper and existing_whisper and incoming_source and incoming_source == existing_source:
