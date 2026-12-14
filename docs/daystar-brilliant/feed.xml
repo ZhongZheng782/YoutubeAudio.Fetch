@@ -42,6 +42,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg"/>
       <media:community><media:statistics views="9948"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_1aZNbaGlHZw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>台股史上第 6 大跌點！不是 CPI，是 AI 機房借不到錢｜台積電守住 2000 元</title>

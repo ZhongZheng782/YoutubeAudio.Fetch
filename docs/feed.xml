@@ -236,6 +236,7 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <media:thumbnail url="https://i.ytimg.com/vi/qvzV4sEIl3M/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciA-KDcwDw==&amp;rs=AOn4CLAZJrsvE1EsK0md_TzNisaxj55OUA"/>
       <media:community><media:statistics views="275"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_qvzV4sEIl3M.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】史丹佛教授坎戴斯：用 AI 寫作業、每週還要講給真人聽的那組，期末考跟另一組差到像白天和黑夜 #Shorts</title>
@@ -256,6 +257,7 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <media:thumbnail url="https://i.ytimg.com/vi/r9EG7G8US0Y/maxresdefault.jpg"/>
       <media:community><media:statistics views="1798"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_r9EG7G8US0Y.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【晨星 DayStar Brilliant】困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上</title>
@@ -284,6 +286,7 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <media:thumbnail url="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg"/>
       <media:community><media:statistics views="9948"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_1aZNbaGlHZw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】馬斯克說，與其當 Uber 司機，不如擁有 20 台自駕車 24 小時替你跑 #Shorts</title>
