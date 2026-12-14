@@ -58,6 +58,7 @@ def should_replace_transcript(incoming: Path, existing: Path, language: str = "z
         return language_matches(transcript_language(incoming), language)
     return None
 
+
 def language_matches(actual: str, expected: str) -> bool:
     """Compare a transcript language tag with the configured single language."""
     aliases = {
