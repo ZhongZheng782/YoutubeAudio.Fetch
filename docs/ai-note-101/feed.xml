@@ -34,6 +34,7 @@
       <media:thumbnail url="https://i.ytimg.com/vi/2tqsB6EMGAY/maxresdefault.jpg"/>
       <media:community><media:statistics views="32"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_2tqsB6EMGAY.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>Anthropic共同創辦人布朗承諾送出約24億美元股票，分到一個美國孩子手上約120美元，還不到戴爾給的一半</title>
@@ -80,6 +81,26 @@ Anthropic 共同創辦人布朗夫婦承諾捐出近兩千萬股股票，讓符�
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_HDh0ttTCgZ4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
+      <title>Cloudflare 執行長 Matthew Prince 說，AI 挖出一堆老漏洞，接下來兩年會很嚇人，但軟體會越來越安全 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_ZgdwZYw_NnA</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ZgdwZYw_NnA</link>
+      <description>&lt;p&gt;Matthew Prince 是網路基礎服務公司 Cloudflare 的共同創辦人兼執行長，很多大網站的流量都經過 Cloudflare，新發現的軟體漏洞也常常最早通報給他們。他 12 月 1 日上《Fortune》的 AI 週報節目（Fortune AI Weekly），主持人問他，AI 這麼會找軟體漏洞，他有多擔心。他打了個比方：房子裡每張床底下、每個衣櫃都藏著怪獸，你不知道就照樣過日子；一隻一隻找出來殺掉，感覺更可怕，其實越來越安全。他說現在被找到的漏洞大多在軟體裡躲了好幾年，錄影前大約四週爆出來的 PHP 漏洞就待了十幾年；大家手忙腳亂修補時會出錯、造成停機，也會有補得不夠快而被駭的公司，接下來兩年會有不少嚇人的漏洞揭露，大概兩年後會安靜下來，因為寫軟體、維護軟體的工具會讓這類漏洞很難再寫進去。他說 AI 在這件事裡是英雄。PHP 漏洞待了十幾年、兩年這個時間點，都是他在節目上口述。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=E4hQLiwf9U8&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ZgdwZYw_NnA/maxresdefault.jpg" alt="Cloudflare 執行長 Matthew Prince 說，AI 挖出一堆老漏洞，接下來兩年會很嚇人，但軟體會越來越安全 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Matthew Prince 是網路基礎服務公司 Cloudflare 的共同創辦人兼執行長，很多大網站的流量都經過 Cloudflare，新發現的軟體漏洞也常常最早通報給他們。他 12 月 1 日上《Fortune》的 AI 週報節目（Fortune AI Weekly），主持人問他，AI 這麼會找軟體漏洞，他有多擔心。他打了個比方：房子裡每張床底下、每個衣櫃都藏著怪獸，你不知道就照樣過日子；一隻一隻找出來殺掉，感覺更可怕，其實越來越安全。他說現在被找到的漏洞大多在軟體裡躲了好幾年，錄影前大約四週爆出來的 PHP 漏洞就待了十幾年；大家手忙腳亂修補時會出錯、造成停機，也會有補得不夠快而被駭的公司，接下來兩年會有不少嚇人的漏洞揭露，大概兩年後會安靜下來，因為寫軟體、維護軟體的工具會讓這類漏洞很難再寫進去。他說 AI 在這件事裡是英雄。PHP 漏洞待了十幾年、兩年這個時間點，都是他在節目上口述。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=E4hQLiwf9U8&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ZgdwZYw_NnA/maxresdefault.jpg" alt="Cloudflare 執行長 Matthew Prince 說，AI 挖出一堆老漏洞，接下來兩年會很嚇人，但軟體會越來越安全 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_ZgdwZYw_NnA.m4a" type="audio/mp4" length="5058751"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Matthew Prince 是網路基礎服務公司 Cloudflare 的共同創辦人兼執行長，很多大網站的流量都經過 Cloudflare，新發現的軟體漏洞也常常最早通報給他們。他 12 月 1 日上《Fortune》的 AI 週報節目（Fortune AI Weekly），主持人問他，AI 這麼會找軟體漏洞，他有多擔心。他打了個比方：房子裡每張床底下、每個衣櫃都藏著怪獸，你不知道就照樣過日子；一隻一隻找出來殺掉，感覺更可怕，其實越來越安全。他說現在被找到的漏洞大多在軟體裡躲了好幾年，錄影前大約四週爆出來的 PHP 漏洞就待了十幾年；大家手忙腳亂修補時會出錯、造成停機，也會有補得不夠快而被駭的公司，接下來兩年會有不少嚇人的漏洞揭露，大概兩年後會安靜下來，因為寫軟體、維護軟體的工具會讓這類漏洞很難再寫進去。他說 AI 在這件事裡是英雄。PHP 漏洞待了十幾年、兩年這個時間點，都是他在節目上口述。
+
+影片來源：https://www.youtube.com/watch?v=E4hQLiwf9U8</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:27</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 資安, Cloudflare, Fortune, Matthew Prince, PHP, Shorts, 網路停機, 資安, 軟體漏洞</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/ZgdwZYw_NnA/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/ZgdwZYw_NnA/maxresdefault.jpg"/>
+      <media:community><media:statistics views="45"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>肺癌第四期的史丹佛醫師 Bryant Lin：把腫瘤定序丟給家裡跑的開源模型，建議跟腫瘤科醫師一樣；他說是不是巧合很難講，AI 是幫你搞懂狀況，問到什麼都要跟醫師談 【AI 大人說】</title>
       <guid isPermaLink="false">ai-note-101_mM1E1lrIIz0</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
@@ -115,6 +136,24 @@ AI 給出的治療建議，跟他的腫瘤科醫師一樣；Bryant Lin 仍提醒
       <media:community><media:statistics views="148"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_mM1E1lrIIz0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>Antigravity 寫入異常，背景任務藏著資源成本 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_xqiFNMOPCsM</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=xqiFNMOPCsM</link>
+      <description>&lt;p&gt;有使用者測試 Google 的 AI 寫程式工具 Antigravity，發現背景任務每秒只新增兩個位元組，程序寫入量卻約四 MB。使用者推測，工具可能在收到新輸出時重寫整份累積紀錄。正在使用的人，可以留意任務紀錄是否異常膨脹，避免讓大量輸出的背景工作長時間無人看管。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/xqiFNMOPCsM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBRKEkwDw==&amp;amp;rs=AOn4CLA4i_uqBrO2nK7K08DwwhizLaPRAg" alt="Antigravity 寫入異常，背景任務藏著資源成本 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;有使用者測試 Google 的 AI 寫程式工具 Antigravity，發現背景任務每秒只新增兩個位元組，程序寫入量卻約四 MB。使用者推測，工具可能在收到新輸出時重寫整份累積紀錄。正在使用的人，可以留意任務紀錄是否異常膨脹，避免讓大量輸出的背景工作長時間無人看管。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/xqiFNMOPCsM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBRKEkwDw==&amp;amp;rs=AOn4CLA4i_uqBrO2nK7K08DwwhizLaPRAg" alt="Antigravity 寫入異常，背景任務藏著資源成本 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_xqiFNMOPCsM.m4a" type="audio/mp4" length="1606712"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>有使用者測試 Google 的 AI 寫程式工具 Antigravity，發現背景任務每秒只新增兩個位元組，程序寫入量卻約四 MB。使用者推測，工具可能在收到新輸出時重寫整份累積紀錄。正在使用的人，可以留意任務紀錄是否異常膨脹，避免讓大量輸出的背景工作長時間無人看管。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:46</itunes:duration>
+      <itunes:keywords>Shorts</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/xqiFNMOPCsM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBRKEkwDw==&amp;rs=AOn4CLA4i_uqBrO2nK7K08DwwhizLaPRAg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/xqiFNMOPCsM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBRKEkwDw==&amp;rs=AOn4CLA4i_uqBrO2nK7K08DwwhizLaPRAg"/>
+      <media:community><media:statistics views="94"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
       <title>Bun 創辦人 Jarred Sumner：AI 寫的編譯器讓 Claude Code 啟動快兩倍，他讀完程式碼說不能出貨 #Shorts</title>

@@ -8896,6 +8896,31 @@
     "date": "2026-09-23",
     "title": "OpenAI早見槍擊警訊卻未報警【AI新聞快報 2026/09/24】"
   },
+  "ZgdwZYw_NnA": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-14",
+    "description": "Matthew Prince 是網路基礎服務公司 Cloudflare 的共同創辦人兼執行長，很多大網站的流量都經過 Cloudflare，新發現的軟體漏洞也常常最早通報給他們。他 12 月 1 日上《Fortune》的 AI 週報節目（Fortune AI Weekly），主持人問他，AI 這麼會找軟體漏洞，他有多擔心。他打了個比方：房子裡每張床底下、每個衣櫃都藏著怪獸，你不知道就照樣過日子；一隻一隻找出來殺掉，感覺更可怕，其實越來越安全。他說現在被找到的漏洞大多在軟體裡躲了好幾年，錄影前大約四週爆出來的 PHP 漏洞就待了十幾年；大家手忙腳亂修補時會出錯、造成停機，也會有補得不夠快而被駭的公司，接下來兩年會有不少嚇人的漏洞揭露，大概兩年後會安靜下來，因為寫軟體、維護軟體的工具會讓這類漏洞很難再寫進去。他說 AI 在這件事裡是英雄。PHP 漏洞待了十幾年、兩年這個時間點，都是他在節目上口述。\n\n影片來源：https://www.youtube.com/watch?v=E4hQLiwf9U8",
+    "duration": 147,
+    "tags": [
+      "AI 大人說",
+      "AI 資安",
+      "Cloudflare",
+      "Fortune",
+      "Matthew Prince",
+      "PHP",
+      "Shorts",
+      "網路停機",
+      "資安",
+      "軟體漏洞"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ZgdwZYw_NnA/maxresdefault.jpg",
+    "title": "Cloudflare 執行長 Matthew Prince 說，AI 挖出一堆老漏洞，接下來兩年會很嚇人，但軟體會越來越安全 #Shorts",
+    "view_count": 45
+  },
   "ZjNh2vCpX4A": {
     "categories": [
       "Science & Technology"
@@ -14987,6 +15012,22 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/xhlGpZNk3WU/maxresdefault.webp",
     "title": "三件瓷器為何拍出天價？從宮廷工藝到收藏價值｜盧泰康專訪｜今天不聊股票",
     "view_count": 224
+  },
+  "xqiFNMOPCsM": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-14",
+    "description": "有使用者測試 Google 的 AI 寫程式工具 Antigravity，發現背景任務每秒只新增兩個位元組，程序寫入量卻約四 MB。使用者推測，工具可能在收到新輸出時重寫整份累積紀錄。正在使用的人，可以留意任務紀錄是否異常膨脹，避免讓大量輸出的背景工作長時間無人看管。",
+    "duration": 46,
+    "tags": [
+      "Shorts"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/xqiFNMOPCsM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBRKEkwDw==&rs=AOn4CLA4i_uqBrO2nK7K08DwwhizLaPRAg",
+    "title": "Antigravity 寫入異常，背景任務藏著資源成本 #Shorts",
+    "view_count": 94
   },
   "xwFtBOGWAks": {
     "categories": [
