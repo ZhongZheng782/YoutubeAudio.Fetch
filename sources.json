@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "ZgdwZYw_NnA"
+      "youtube_sync_cursor": "ubrNhQhL83g"
     },
     {
       "id": "jimainotebook",
@@ -249,7 +249,7 @@
           "date_after": "2026-12-01",
           "youtube_channel_id": "UC0SDKT4nH1JRYfPsAJV02yQ",
           "youtube_uploads_playlist_id": "UU0SDKT4nH1JRYfPsAJV02yQ",
-          "youtube_sync_cursor": "1aZNbaGlHZw",
+          "youtube_sync_cursor": "Ep3y-szhJPI",
           "sync_completed_scope": "since_date:2026-12-01",
           "youtube_sync_scope": "since_date:2026-12-01"
         },
