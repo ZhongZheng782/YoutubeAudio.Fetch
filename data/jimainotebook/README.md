@@ -22,6 +22,7 @@
 | [軟體工廠來了，工程師變廠長？](jimainotebook_SBO5VsoPNE4_keyframes.md) | 2026-12-12 |
 | [哈佛教授：美國國債會違約｜Ken Rogoff](jimainotebook_XfKCTnLDU24_keyframes.md) | 2026-12-11 |
 | [2026 AI Skill 排行榜：誰崛起、誰殞落？（1月→12月）](jimainotebook_77VZm-7yGpY_keyframes.md) | 2026-12-10 |
+| [超級聖嬰76年來最強，2027會最熱嗎？](jimainotebook_zsDNhtYAi04_keyframes.md) | 2026-12-09 |
 | [比爾蓋茲公開信：AI 時鐘一月開始倒數](jimainotebook_K05RUlWpeKw_keyframes.md) | 2026-12-08 |
 | [如果你對很多事都有興趣，別浪費接下來兩三年](jimainotebook_RUIAd4EqylQ_keyframes.md) | 2026-12-07 |
 | [超級智慧，明年就來還是再等二十年？｜Daniel Kokotajlo × Ege Erdil](jimainotebook_265LTan3axg_keyframes.md) | 2026-12-06 |

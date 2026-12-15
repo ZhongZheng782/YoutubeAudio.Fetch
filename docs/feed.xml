@@ -9,12 +9,30 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_D3IwshTnjJg_keyframes/ai-note-101_D3IwshTnjJg_000000.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_D3IwshTnjJg_keyframes/ai-note-101_D3IwshTnjJg_000000.jpg</url>
+      <url>https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】Claude手機小工具：移除後，排程仍會消耗額度 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_2Lgp25TUU2s</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=2Lgp25TUU2s</link>
+      <description>&lt;p&gt;Claude開放Pro、Max、Ultra方案測試自製手機小工具，用文字就能描述需求、修改外觀。建立小工具，以及小工具向Claude發出的請求，都會消耗方案額度。七天沒開App會暫停部分更新，但搭配的排程任務仍會執行；移除小工具也不會停止排程。想停用，要到Scheduled檢查並刪除相關任務。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA" alt="【AI 101】Claude手機小工具：移除後，排程仍會消耗額度 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Claude開放Pro、Max、Ultra方案測試自製手機小工具，用文字就能描述需求、修改外觀。建立小工具，以及小工具向Claude發出的請求，都會消耗方案額度。七天沒開App會暫停部分更新，但搭配的排程任務仍會執行；移除小工具也不會停止排程。想停用，要到Scheduled檢查並刪除相關任務。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA" alt="【AI 101】Claude手機小工具：移除後，排程仍會消耗額度 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_2Lgp25TUU2s.m4a" type="audio/mp4" length="1586826"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Claude開放Pro、Max、Ultra方案測試自製手機小工具，用文字就能描述需求、修改外觀。建立小工具，以及小工具向Claude發出的請求，都會消耗方案額度。七天沒開App會暫停部分更新，但搭配的排程任務仍會執行；移除小工具也不會停止排程。想停用，要到Scheduled檢查並刪除相關任務。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:keywords>Shorts</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/2Lgp25TUU2s/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBXKEswDw==&amp;rs=AOn4CLDc2AolRx1sJg6A6p0KR1fGyefdTA"/>
+      <media:community><media:statistics views="36"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>【AI 101】ChatGPT Skydive 操作 Mac，指令還沒說完就動手 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_D3IwshTnjJg</guid>
@@ -54,6 +72,62 @@
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_OpRCHY6JoW8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
+      <title>【AI 101】OpenAI 執行長 Sam Altman：ChatGPT 改成一路看著你的螢幕、聽你講話，當場替你點滑鼠，跟 Gemini 差在哪？ 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_RFeRCi9NTgs</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=RFeRCi9NTgs</link>
+      <description>&lt;p&gt;原素材（OpenAI 官方直播：Introducing Skydive in ChatGPT，23 分 13 秒）：https://www.youtube.com/watch?v=suIHOhNhgao&lt;br/&gt;&lt;br/&gt;這次換 ChatGPT 來用你的電腦。&lt;br/&gt;OpenAI 在 2026 年 12 月 14 日的官方直播發表 Skydive，示範邊看螢幕、邊聽人說話，直接操作 Mac。&lt;br/&gt;Sam Altman 開場介紹，Ari Weinstein、Ryan Hileman 與 Luke Miles 接著示範遊戲、白板與 Illustrator。&lt;br/&gt;這支片用動畫說明，從一張張截圖改成即時串流之後，模型怎麼邊想邊動手。&lt;br/&gt;旁白依官方資料補上與 Mac 版 Gemini 電腦操作的差別，以及目前的方案、地區和用量限制。&lt;br/&gt;速度與測試數字均為 OpenAI 自報，片中會交代比較的對象與量法。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Skydive：換 ChatGPT 來用你的電腦&lt;br/&gt;02:35 看點一：從逐張截圖到即時操作&lt;br/&gt;03:56 影像與聲音如何一路進模型&lt;br/&gt;06:56 OpenAI 自測的速度數字&lt;br/&gt;07:34 看點二：跟 Gemini 差在哪&lt;br/&gt;08:22 看點三：用講的操作 Illustrator&lt;br/&gt;10:34 Ryan 的手傷與無障礙工具&lt;br/&gt;11:45 誰現在能用&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_RFeRCi9NTgs_keyframes/ai-note-101_RFeRCi9NTgs_000000.jpg" alt="【AI 101】OpenAI 執行長 Sam Altman：ChatGPT 改成一路看著你的螢幕、聽你講話，當場替你點滑鼠，跟 Gemini 差在哪？ 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（OpenAI 官方直播：Introducing Skydive in ChatGPT，23 分 13 秒）：https://www.youtube.com/watch?v=suIHOhNhgao&lt;br/&gt;&lt;br/&gt;這次換 ChatGPT 來用你的電腦。&lt;br/&gt;OpenAI 在 2026 年 12 月 14 日的官方直播發表 Skydive，示範邊看螢幕、邊聽人說話，直接操作 Mac。&lt;br/&gt;Sam Altman 開場介紹，Ari Weinstein、Ryan Hileman 與 Luke Miles 接著示範遊戲、白板與 Illustrator。&lt;br/&gt;這支片用動畫說明，從一張張截圖改成即時串流之後，模型怎麼邊想邊動手。&lt;br/&gt;旁白依官方資料補上與 Mac 版 Gemini 電腦操作的差別，以及目前的方案、地區和用量限制。&lt;br/&gt;速度與測試數字均為 OpenAI 自報，片中會交代比較的對象與量法。&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 Skydive：換 ChatGPT 來用你的電腦&lt;br/&gt;02:35 看點一：從逐張截圖到即時操作&lt;br/&gt;03:56 影像與聲音如何一路進模型&lt;br/&gt;06:56 OpenAI 自測的速度數字&lt;br/&gt;07:34 看點二：跟 Gemini 差在哪&lt;br/&gt;08:22 看點三：用講的操作 Illustrator&lt;br/&gt;10:34 Ryan 的手傷與無障礙工具&lt;br/&gt;11:45 誰現在能用&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_RFeRCi9NTgs_keyframes/ai-note-101_RFeRCi9NTgs_000000.jpg" alt="【AI 101】OpenAI 執行長 Sam Altman：ChatGPT 改成一路看著你的螢幕、聽你講話，當場替你點滑鼠，跟 Gemini 差在哪？ 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_RFeRCi9NTgs.m4a" type="audio/mp4" length="26373808"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（OpenAI 官方直播：Introducing Skydive in ChatGPT，23 分 13 秒）：https://www.youtube.com/watch?v=suIHOhNhgao
+
+這次換 ChatGPT 來用你的電腦。
+OpenAI 在 2026 年 12 月 14 日的官方直播發表 Skydive，示範邊看螢幕、邊聽人說話，直接操作 Mac。
+Sam Altman 開場介紹，Ari Weinstein、Ryan Hileman 與 Luke Miles 接著示範遊戲、白板與 Illustrator。
+這支片用動畫說明，從一張張截圖改成即時串流之後，模型怎麼邊想邊動手。
+旁白依官方資料補上與 Mac 版 Gemini 電腦操作的差別，以及目前的方案、地區和用量限制。
+速度與測試數字均為 OpenAI 自報，片中會交代比較的對象與量法。
+
+章節
+00:00 Skydive：換 ChatGPT 來用你的電腦
+02:35 看點一：從逐張截圖到即時操作
+03:56 影像與聲音如何一路進模型
+06:56 OpenAI 自測的速度數字
+07:34 看點二：跟 Gemini 差在哪
+08:22 看點三：用講的操作 Illustrator
+10:34 Ryan 的手傷與無障礙工具
+11:45 誰現在能用</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:59</itunes:duration>
+      <itunes:keywords>AI101, Ari Weinstein, ChatGPT, Gemini, Luke Miles, OpenAI, Ryan Hileman, Sam Altman, Skydive, 無障礙科技, 電腦操作</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_RFeRCi9NTgs_keyframes/ai-note-101_RFeRCi9NTgs_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_RFeRCi9NTgs_keyframes/ai-note-101_RFeRCi9NTgs_000000.jpg"/>
+      <media:community><media:statistics views="2352"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_RFeRCi9NTgs.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】做了十年無障礙科技的 Talon 開發者 Ryan Hileman 說，用 OpenAI 的 Skydive 操作電腦已經比鍵盤滑鼠還快 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_hS-rn8arfCI</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=hS-rn8arfCI</link>
+      <description>&lt;p&gt;聲控軟體 Talon 的開發者 Ryan Hileman，在 OpenAI 2026 年 12 月 14 日發表 Skydive 的官方直播上，談起大約十年前他做資安時雙手開始出現症狀，一年內惡化成刺痛，工作一天就可能痛上好幾個禮拜；花了好幾千美元買當時的科技產品，還是沒辦法好好工作。之後他花了十年做無障礙科技，他說有了 Skydive，操作電腦已經比鍵盤滑鼠還快。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=suIHOhNhgao&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hS-rn8arfCI/maxresdefault.jpg" alt="【AI 101】做了十年無障礙科技的 Talon 開發者 Ryan Hileman 說，用 OpenAI 的 Skydive 操作電腦已經比鍵盤滑鼠還快 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;聲控軟體 Talon 的開發者 Ryan Hileman，在 OpenAI 2026 年 12 月 14 日發表 Skydive 的官方直播上，談起大約十年前他做資安時雙手開始出現症狀，一年內惡化成刺痛，工作一天就可能痛上好幾個禮拜；花了好幾千美元買當時的科技產品，還是沒辦法好好工作。之後他花了十年做無障礙科技，他說有了 Skydive，操作電腦已經比鍵盤滑鼠還快。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=suIHOhNhgao&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hS-rn8arfCI/maxresdefault.jpg" alt="【AI 101】做了十年無障礙科技的 Talon 開發者 Ryan Hileman 說，用 OpenAI 的 Skydive 操作電腦已經比鍵盤滑鼠還快 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_hS-rn8arfCI.m4a" type="audio/mp4" length="3082211"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>聲控軟體 Talon 的開發者 Ryan Hileman，在 OpenAI 2026 年 12 月 14 日發表 Skydive 的官方直播上，談起大約十年前他做資安時雙手開始出現症狀，一年內惡化成刺痛，工作一天就可能痛上好幾個禮拜；花了好幾千美元買當時的科技產品，還是沒辦法好好工作。之後他花了十年做無障礙科技，他說有了 Skydive，操作電腦已經比鍵盤滑鼠還快。
+
+影片來源：https://www.youtube.com/watch?v=suIHOhNhgao</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:29</itunes:duration>
+      <itunes:keywords>AI101, Ari Weinstein, ChatGPT, Gemini, Luke Miles, OpenAI, Ryan Hileman, Sam Altman, Shorts, Skydive</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/hS-rn8arfCI/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/hS-rn8arfCI/maxresdefault.jpg"/>
+      <media:community><media:statistics views="186"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>【晨星 DayStar Brilliant】黃仁勳警告美國:讓中國追上來的不是晶片</title>
       <guid isPermaLink="false">themarketmemo_IUXepKLbqkE</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
@@ -82,12 +156,59 @@ FB：facebook.com/daystarbrilliant
       <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
+      <title>【晨星 DayStar Brilliant】台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？</title>
+      <guid isPermaLink="false">themarketmemo_PBp96roxIIs</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=PBp96roxIIs</link>
+      <description>&lt;p&gt;今天台股大跌 926 點，收在 36,102 點，盤中一度跌破 36,000 點。這次最大的賣方不是外資，而是投信，一天賣超 214 億，是這兩個月以來最多的一天。&lt;br/&gt;&lt;br/&gt;甲骨文財報營收、雲端都大成長，也把資金來源講清楚了，為什麼台股還是撐不住？今天也整理了 AI 族群的分化：ASIC 撐住，載板、散熱、南亞這些跟機房綁最緊的股票還在被賣。最後看外資期貨、技術面位置，以及這週 PPI、川習會、台指期結算、央行、美光財報這幾個時間點。&lt;br/&gt;&lt;br/&gt;⚠️ 防詐提醒&lt;br/&gt;最近 FB 上有假帳號盜用我們的頻道、冒用小綾的名字，再私訊追蹤者、邀請加入 LINE 群組，這是詐騙手法。我們不會私訊大家，也不會邀請大家加入 LINE 群組。&lt;br/&gt;正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;00:00 開場與防詐提醒&lt;br/&gt;00:37 台股重挫 926 點&lt;br/&gt;01:25 美股開高走低、Fed 還在升息&lt;br/&gt;02:08 甲骨文財報：好的與壞的&lt;br/&gt;03:54 台積電拖累大盤快 400 點&lt;br/&gt;04:22 AI 族群分化：ASIC 撐住、機房硬體重摔&lt;br/&gt;05:17 南亞三天跌掉快四分之一&lt;br/&gt;06:04 台玻成交量全市場第一&lt;br/&gt;06:23 記憶體分歧、美光財報前瞻&lt;br/&gt;06:53 航空股漲一天就退回&lt;br/&gt;07:17 逆勢族群：電信、資安、無人機&lt;br/&gt;07:49 三大法人：投信賣超 214 億&lt;br/&gt;08:33 外資台指期空單&lt;br/&gt;09:02 融資與匯率&lt;br/&gt;09:27 金融股也跌&lt;br/&gt;09:48 技術面：壓著 36,033 收盤&lt;br/&gt;10:20 這週大事&lt;br/&gt;11:01 明天台股怎麼看&lt;br/&gt;11:43 總結&lt;br/&gt;&lt;br/&gt;#台股 #加權指數 #甲骨文 #投信 #台積電 #南亞 #AI #外資 #台指期 #美光&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PBp96roxIIs/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天台股大跌 926 點，收在 36,102 點，盤中一度跌破 36,000 點。這次最大的賣方不是外資，而是投信，一天賣超 214 億，是這兩個月以來最多的一天。&lt;br/&gt;&lt;br/&gt;甲骨文財報營收、雲端都大成長，也把資金來源講清楚了，為什麼台股還是撐不住？今天也整理了 AI 族群的分化：ASIC 撐住，載板、散熱、南亞這些跟機房綁最緊的股票還在被賣。最後看外資期貨、技術面位置，以及這週 PPI、川習會、台指期結算、央行、美光財報這幾個時間點。&lt;br/&gt;&lt;br/&gt;⚠️ 防詐提醒&lt;br/&gt;最近 FB 上有假帳號盜用我們的頻道、冒用小綾的名字，再私訊追蹤者、邀請加入 LINE 群組，這是詐騙手法。我們不會私訊大家，也不會邀請大家加入 LINE 群組。&lt;br/&gt;正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;00:00 開場與防詐提醒&lt;br/&gt;00:37 台股重挫 926 點&lt;br/&gt;01:25 美股開高走低、Fed 還在升息&lt;br/&gt;02:08 甲骨文財報：好的與壞的&lt;br/&gt;03:54 台積電拖累大盤快 400 點&lt;br/&gt;04:22 AI 族群分化：ASIC 撐住、機房硬體重摔&lt;br/&gt;05:17 南亞三天跌掉快四分之一&lt;br/&gt;06:04 台玻成交量全市場第一&lt;br/&gt;06:23 記憶體分歧、美光財報前瞻&lt;br/&gt;06:53 航空股漲一天就退回&lt;br/&gt;07:17 逆勢族群：電信、資安、無人機&lt;br/&gt;07:49 三大法人：投信賣超 214 億&lt;br/&gt;08:33 外資台指期空單&lt;br/&gt;09:02 融資與匯率&lt;br/&gt;09:27 金融股也跌&lt;br/&gt;09:48 技術面：壓著 36,033 收盤&lt;br/&gt;10:20 這週大事&lt;br/&gt;11:01 明天台股怎麼看&lt;br/&gt;11:43 總結&lt;br/&gt;&lt;br/&gt;#台股 #加權指數 #甲骨文 #投信 #台積電 #南亞 #AI #外資 #台指期 #美光&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PBp96roxIIs/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_PBp96roxIIs.m4a" type="audio/mp4" length="25353170"/>
+      <itunes:author>晨星 DayStar Brilliant</itunes:author>
+      <itunes:summary>今天台股大跌 926 點，收在 36,102 點，盤中一度跌破 36,000 點。這次最大的賣方不是外資，而是投信，一天賣超 214 億，是這兩個月以來最多的一天。
+
+甲骨文財報營收、雲端都大成長，也把資金來源講清楚了，為什麼台股還是撐不住？今天也整理了 AI 族群的分化：ASIC 撐住，載板、散熱、南亞這些跟機房綁最緊的股票還在被賣。最後看外資期貨、技術面位置，以及這週 PPI、川習會、台指期結算、央行、美光財報這幾個時間點。
+
+⚠️ 防詐提醒
+最近 FB 上有假帳號盜用我們的頻道、冒用小綾的名字，再私訊追蹤者、邀請加入 LINE 群組，這是詐騙手法。我們不會私訊大家，也不會邀請大家加入 LINE 群組。
+正版 YouTube：youtube.com/@DayStarBrilliant
+正版 FB：facebook.com/daystarbrilliant
+
+00:00 開場與防詐提醒
+00:37 台股重挫 926 點
+01:25 美股開高走低、Fed 還在升息
+02:08 甲骨文財報：好的與壞的
+03:54 台積電拖累大盤快 400 點
+04:22 AI 族群分化：ASIC 撐住、機房硬體重摔
+05:17 南亞三天跌掉快四分之一
+06:04 台玻成交量全市場第一
+06:23 記憶體分歧、美光財報前瞻
+06:53 航空股漲一天就退回
+07:17 逆勢族群：電信、資安、無人機
+07:49 三大法人：投信賣超 214 億
+08:33 外資台指期空單
+09:02 融資與匯率
+09:27 金融股也跌
+09:48 技術面：壓著 36,033 收盤
+10:20 這週大事
+11:01 明天台股怎麼看
+11:43 總結
+
+#台股 #加權指數 #甲骨文 #投信 #台積電 #南亞 #AI #外資 #台指期 #美光</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:20</itunes:duration>
+      <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/PBp96roxIIs/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/PBp96roxIIs/maxresdefault.jpg"/>
+      <media:community><media:statistics views="4435"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>【Smart智富月刊】政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字</title>
       <guid isPermaLink="false">smartmonthly-bw_XfPj1H18OGE</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=XfPj1H18OGE</link>
-      <description>&lt;p&gt;2026下半年房市回溫，成屋交易量小增、房價走勢趨於持平，加上青安3.0上路、換屋族第二戶房貸成數放寬，房市最緊縮的階段是否已經過去？現在想買房，究竟該怎麼挑、什麼時候進場？本集《房產關鍵字》特別邀請永慶房屋業管部協理陳賜傑，帶你掌握房市三大趨勢，從市場變化、政策鬆綁到購屋選擇，找出適合自己的買房策略！&lt;br/&gt;&lt;br/&gt;00:52成屋市場回溫？買房不能只看大盤！&lt;br/&gt;04:44青安3.0、房貸鬆綁！首購換屋族機會來了？&lt;br/&gt;10:03預售屋量縮價漲！中古屋反而更划算？&lt;br/&gt;14:17 2026掌握2026房市三大重點&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb 開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47 &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;#房產關鍵字 #青安3.0 #房市趨勢 &lt;br/&gt;#2026房市 #買房攻略 #預售屋 #中古屋 #房貸 &lt;br/&gt;#陳賜傑 #永慶房屋&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/XfPj1H18OGE/maxresdefault.jpg" alt="【Smart智富月刊】政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2026下半年房市回溫，成屋交易量小增、房價走勢趨於持平，加上青安3.0上路、換屋族第二戶房貸成數放寬，房市最緊縮的階段是否已經過去？現在想買房，究竟該怎麼挑、什麼時候進場？本集《房產關鍵字》特別邀請永慶房屋業管部協理陳賜傑，帶你掌握房市三大趨勢，從市場變化、政策鬆綁到購屋選擇，找出適合自己的買房策略！&lt;br/&gt;&lt;br/&gt;00:52成屋市場回溫？買房不能只看大盤！&lt;br/&gt;04:44青安3.0、房貸鬆綁！首購換屋族機會來了？&lt;br/&gt;10:03預售屋量縮價漲！中古屋反而更划算？&lt;br/&gt;14:17 2026掌握2026房市三大重點&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb 開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47 &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;#房產關鍵字 #青安3.0 #房市趨勢 &lt;br/&gt;#2026房市 #買房攻略 #預售屋 #中古屋 #房貸 &lt;br/&gt;#陳賜傑 #永慶房屋&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/XfPj1H18OGE/maxresdefault.jpg" alt="【Smart智富月刊】政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;2026下半年房市回溫，成屋交易量小增、房價走勢趨於持平，加上青安3.0上路、換屋族第二戶房貸成數放寬，房市最緊縮的階段是否已經過去？現在想買房，究竟該怎麼挑、什麼時候進場？本集《房產關鍵字》特別邀請永慶房屋業管部協理陳賜傑，帶你掌握房市三大趨勢，從市場變化、政策鬆綁到購屋選擇，找出適合自己的買房策略！&lt;br/&gt;&lt;br/&gt;00:52成屋市場回溫？買房不能只看大盤！&lt;br/&gt;04:44青安3.0、房貸鬆綁！首購換屋族機會來了？&lt;br/&gt;10:03預售屋量縮價漲！中古屋反而更划算？&lt;br/&gt;14:17 2026掌握2026房市三大重點&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb 開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47 &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;#房產關鍵字 #青安3.0 #房市趨勢 &lt;br/&gt;#2026房市 #買房攻略 #預售屋 #中古屋 #房貸 &lt;br/&gt;#陳賜傑 #永慶房屋&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_XfPj1H18OGE_keyframes/smartmonthly-bw_XfPj1H18OGE_000142.jpg" alt="【Smart智富月刊】政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2026下半年房市回溫，成屋交易量小增、房價走勢趨於持平，加上青安3.0上路、換屋族第二戶房貸成數放寬，房市最緊縮的階段是否已經過去？現在想買房，究竟該怎麼挑、什麼時候進場？本集《房產關鍵字》特別邀請永慶房屋業管部協理陳賜傑，帶你掌握房市三大趨勢，從市場變化、政策鬆綁到購屋選擇，找出適合自己的買房策略！&lt;br/&gt;&lt;br/&gt;00:52成屋市場回溫？買房不能只看大盤！&lt;br/&gt;04:44青安3.0、房貸鬆綁！首購換屋族機會來了？&lt;br/&gt;10:03預售屋量縮價漲！中古屋反而更划算？&lt;br/&gt;14:17 2026掌握2026房市三大重點&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb 開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報：&lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A&lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47 &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE&lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;#房產關鍵字 #青安3.0 #房市趨勢 &lt;br/&gt;#2026房市 #買房攻略 #預售屋 #中古屋 #房貸 &lt;br/&gt;#陳賜傑 #永慶房屋&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_XfPj1H18OGE_keyframes/smartmonthly-bw_XfPj1H18OGE_000142.jpg" alt="【Smart智富月刊】政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_XfPj1H18OGE.m4a" type="audio/mp4" length="40000989"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>2026下半年房市回溫，成屋交易量小增、房價走勢趨於持平，加上青安3.0上路、換屋族第二戶房貸成數放寬，房市最緊縮的階段是否已經過去？現在想買房，究竟該怎麼挑、什麼時候進場？本集《房產關鍵字》特別邀請永慶房屋業管部協理陳賜傑，帶你掌握房市三大趨勢，從市場變化、政策鬆綁到購屋選擇，找出適合自己的買房策略！
@@ -108,8 +229,8 @@ FB：facebook.com/daystarbrilliant
 #陳賜傑 #永慶房屋</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:16:29</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/XfPj1H18OGE/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/XfPj1H18OGE/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_XfPj1H18OGE_keyframes/smartmonthly-bw_XfPj1H18OGE_000142.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_XfPj1H18OGE_keyframes/smartmonthly-bw_XfPj1H18OGE_000142.jpg"/>
       <media:community><media:statistics views="152"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_XfPj1H18OGE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -511,8 +632,8 @@ AI 給出的治療建議，跟他的腫瘤科醫師一樣；Bryant Lin 仍提醒
       <guid isPermaLink="false">themarketmemo_Ep3y-szhJPI</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=Ep3y-szhJPI</link>
-      <description>&lt;p&gt;12/14 台股加權指數收在 37,028 點，漲 214 點。早盤一度大漲 997 點，收盤吐回八成，櫃買指數更從紅翻黑。&lt;br/&gt;&lt;br/&gt;今天光台積電一檔就貢獻約 325 點，比大盤漲的還多，大部分股票其實沒有跟上。資金跟美股上週五一樣在挑股票：有客戶、有訂單的 AI 晶片回來了，漲多的板材，還有跟 AI 機房連在一起的南亞，還在被賣。外資終結連 6 賣、期貨空單減少，但這只是從大賣變成回補，還不能說是看多。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;✔ 今天為什麼我說是弱勢反彈，還不是止跌&lt;br/&gt;✔ 南亞 300 億投資案的真相，以及市場為什麼這麼敏感&lt;br/&gt;✔ 油價大跌，對塑化和航空股的不同影響&lt;br/&gt;✔ 美光大漲，台灣記憶體為什麼沒跟&lt;br/&gt;✔ 本週大事，以及甲骨文財報後台股可能的兩個方向&lt;br/&gt;&lt;br/&gt;📢 正版頻道只有這兩個，小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款&lt;br/&gt;YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;※ 影片內容為個人市場分析與資訊分享，提到的個股只是說明市場現象，不代表推薦任何股票，投資前請自行評估風險。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #南亞 #甲骨文 #外資 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Ep3y-szhJPI/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;12/14 台股加權指數收在 37,028 點，漲 214 點。早盤一度大漲 997 點，收盤吐回八成，櫃買指數更從紅翻黑。&lt;br/&gt;&lt;br/&gt;今天光台積電一檔就貢獻約 325 點，比大盤漲的還多，大部分股票其實沒有跟上。資金跟美股上週五一樣在挑股票：有客戶、有訂單的 AI 晶片回來了，漲多的板材，還有跟 AI 機房連在一起的南亞，還在被賣。外資終結連 6 賣、期貨空單減少，但這只是從大賣變成回補，還不能說是看多。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;✔ 今天為什麼我說是弱勢反彈，還不是止跌&lt;br/&gt;✔ 南亞 300 億投資案的真相，以及市場為什麼這麼敏感&lt;br/&gt;✔ 油價大跌，對塑化和航空股的不同影響&lt;br/&gt;✔ 美光大漲，台灣記憶體為什麼沒跟&lt;br/&gt;✔ 本週大事，以及甲骨文財報後台股可能的兩個方向&lt;br/&gt;&lt;br/&gt;📢 正版頻道只有這兩個，小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款&lt;br/&gt;YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;※ 影片內容為個人市場分析與資訊分享，提到的個股只是說明市場現象，不代表推薦任何股票，投資前請自行評估風險。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #南亞 #甲骨文 #外資 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Ep3y-szhJPI/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;12/14 台股加權指數收在 37,028 點，漲 214 點。早盤一度大漲 997 點，收盤吐回八成，櫃買指數更從紅翻黑。&lt;br/&gt;&lt;br/&gt;今天光台積電一檔就貢獻約 325 點，比大盤漲的還多，大部分股票其實沒有跟上。資金跟美股上週五一樣在挑股票：有客戶、有訂單的 AI 晶片回來了，漲多的板材，還有跟 AI 機房連在一起的南亞，還在被賣。外資終結連 6 賣、期貨空單減少，但這只是從大賣變成回補，還不能說是看多。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;✔ 今天為什麼我說是弱勢反彈，還不是止跌&lt;br/&gt;✔ 南亞 300 億投資案的真相，以及市場為什麼這麼敏感&lt;br/&gt;✔ 油價大跌，對塑化和航空股的不同影響&lt;br/&gt;✔ 美光大漲，台灣記憶體為什麼沒跟&lt;br/&gt;✔ 本週大事，以及甲骨文財報後台股可能的兩個方向&lt;br/&gt;&lt;br/&gt;📢 正版頻道只有這兩個，小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款&lt;br/&gt;YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;※ 影片內容為個人市場分析與資訊分享，提到的個股只是說明市場現象，不代表推薦任何股票，投資前請自行評估風險。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #南亞 #甲骨文 #外資 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ep3y-szhJPI_keyframes/themarketmemo_Ep3y-szhJPI_000002.jpg" alt="【晨星 DayStar Brilliant】台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;12/14 台股加權指數收在 37,028 點，漲 214 點。早盤一度大漲 997 點，收盤吐回八成，櫃買指數更從紅翻黑。&lt;br/&gt;&lt;br/&gt;今天光台積電一檔就貢獻約 325 點，比大盤漲的還多，大部分股票其實沒有跟上。資金跟美股上週五一樣在挑股票：有客戶、有訂單的 AI 晶片回來了，漲多的板材，還有跟 AI 機房連在一起的南亞，還在被賣。外資終結連 6 賣、期貨空單減少，但這只是從大賣變成回補，還不能說是看多。&lt;br/&gt;&lt;br/&gt;這支影片會講：&lt;br/&gt;✔ 今天為什麼我說是弱勢反彈，還不是止跌&lt;br/&gt;✔ 南亞 300 億投資案的真相，以及市場為什麼這麼敏感&lt;br/&gt;✔ 油價大跌，對塑化和航空股的不同影響&lt;br/&gt;✔ 美光大漲，台灣記憶體為什麼沒跟&lt;br/&gt;✔ 本週大事，以及甲骨文財報後台股可能的兩個方向&lt;br/&gt;&lt;br/&gt;📢 正版頻道只有這兩個，小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款&lt;br/&gt;YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;FB：facebook.com/daystarbrilliant&lt;br/&gt;&lt;br/&gt;※ 影片內容為個人市場分析與資訊分享，提到的個股只是說明市場現象，不代表推薦任何股票，投資前請自行評估風險。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #南亞 #甲骨文 #外資 #AI #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ep3y-szhJPI_keyframes/themarketmemo_Ep3y-szhJPI_000002.jpg" alt="【晨星 DayStar Brilliant】台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_Ep3y-szhJPI.m4a" type="audio/mp4" length="20885695"/>
       <itunes:author>晨星 DayStar Brilliant</itunes:author>
       <itunes:summary>12/14 台股加權指數收在 37,028 點，漲 214 點。早盤一度大漲 997 點，收盤吐回八成，櫃買指數更從紅翻黑。
@@ -536,8 +657,8 @@ FB：facebook.com/daystarbrilliant
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:10:17</itunes:duration>
       <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/Ep3y-szhJPI/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/Ep3y-szhJPI/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ep3y-szhJPI_keyframes/themarketmemo_Ep3y-szhJPI_000002.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ep3y-szhJPI_keyframes/themarketmemo_Ep3y-szhJPI_000002.jpg"/>
       <media:community><media:statistics views="20510"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_Ep3y-szhJPI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -871,8 +992,8 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <guid isPermaLink="false">themarketmemo_1aZNbaGlHZw</guid>
       <pubDate>Sun, 13 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=1aZNbaGlHZw</link>
-      <description>&lt;p&gt;11 月 20 號，Anthropic 的數學家和 Claude 一起交出了困擾數學界 167 年的黎曼猜想證明，電腦已經一行一行驗證通過。&lt;br/&gt;&lt;br/&gt;短短兩個多禮拜，馬斯克在 Tim Pool 的節目上說「我們已經在奇點裡了」；菲爾茲獎得主陶哲軒在美國國會作證，說人類已經跟不上 AI 產出答案的速度。&lt;br/&gt;&lt;br/&gt;聽起來一個很興奮、一個很擔心，但把兩段原片完整聽完，他們其實有不少共同點。這集用白話講清楚黎曼猜想在問什麼、這次的證明為什麼不一樣、「AI 破解 RSA」的謠言是怎麼回事，以及兩人眼中下一個瓶頸到底在哪裡。&lt;br/&gt;&lt;br/&gt;✅ 正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;✅ 正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款，請小心冒充帳號。&lt;br/&gt;&lt;br/&gt;#黎曼猜想 #陶哲軒 #馬斯克 #AI #Anthropic #Claude #奇點 #後量子密碼 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;11 月 20 號，Anthropic 的數學家和 Claude 一起交出了困擾數學界 167 年的黎曼猜想證明，電腦已經一行一行驗證通過。&lt;br/&gt;&lt;br/&gt;短短兩個多禮拜，馬斯克在 Tim Pool 的節目上說「我們已經在奇點裡了」；菲爾茲獎得主陶哲軒在美國國會作證，說人類已經跟不上 AI 產出答案的速度。&lt;br/&gt;&lt;br/&gt;聽起來一個很興奮、一個很擔心，但把兩段原片完整聽完，他們其實有不少共同點。這集用白話講清楚黎曼猜想在問什麼、這次的證明為什麼不一樣、「AI 破解 RSA」的謠言是怎麼回事，以及兩人眼中下一個瓶頸到底在哪裡。&lt;br/&gt;&lt;br/&gt;✅ 正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;✅ 正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款，請小心冒充帳號。&lt;br/&gt;&lt;br/&gt;#黎曼猜想 #陶哲軒 #馬斯克 #AI #Anthropic #Claude #奇點 #後量子密碼 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;11 月 20 號，Anthropic 的數學家和 Claude 一起交出了困擾數學界 167 年的黎曼猜想證明，電腦已經一行一行驗證通過。&lt;br/&gt;&lt;br/&gt;短短兩個多禮拜，馬斯克在 Tim Pool 的節目上說「我們已經在奇點裡了」；菲爾茲獎得主陶哲軒在美國國會作證，說人類已經跟不上 AI 產出答案的速度。&lt;br/&gt;&lt;br/&gt;聽起來一個很興奮、一個很擔心，但把兩段原片完整聽完，他們其實有不少共同點。這集用白話講清楚黎曼猜想在問什麼、這次的證明為什麼不一樣、「AI 破解 RSA」的謠言是怎麼回事，以及兩人眼中下一個瓶頸到底在哪裡。&lt;br/&gt;&lt;br/&gt;✅ 正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;✅ 正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款，請小心冒充帳號。&lt;br/&gt;&lt;br/&gt;#黎曼猜想 #陶哲軒 #馬斯克 #AI #Anthropic #Claude #奇點 #後量子密碼 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_1aZNbaGlHZw_keyframes/themarketmemo_1aZNbaGlHZw_000013.jpg" alt="【晨星 DayStar Brilliant】困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;11 月 20 號，Anthropic 的數學家和 Claude 一起交出了困擾數學界 167 年的黎曼猜想證明，電腦已經一行一行驗證通過。&lt;br/&gt;&lt;br/&gt;短短兩個多禮拜，馬斯克在 Tim Pool 的節目上說「我們已經在奇點裡了」；菲爾茲獎得主陶哲軒在美國國會作證，說人類已經跟不上 AI 產出答案的速度。&lt;br/&gt;&lt;br/&gt;聽起來一個很興奮、一個很擔心，但把兩段原片完整聽完，他們其實有不少共同點。這集用白話講清楚黎曼猜想在問什麼、這次的證明為什麼不一樣、「AI 破解 RSA」的謠言是怎麼回事，以及兩人眼中下一個瓶頸到底在哪裡。&lt;br/&gt;&lt;br/&gt;✅ 正版 YouTube：youtube.com/@DayStarBrilliant&lt;br/&gt;✅ 正版 FB：facebook.com/daystarbrilliant&lt;br/&gt;小綾與晨星團隊不會私訊、不會拉 LINE 群、不會要你匯款，請小心冒充帳號。&lt;br/&gt;&lt;br/&gt;#黎曼猜想 #陶哲軒 #馬斯克 #AI #Anthropic #Claude #奇點 #後量子密碼 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_1aZNbaGlHZw_keyframes/themarketmemo_1aZNbaGlHZw_000013.jpg" alt="【晨星 DayStar Brilliant】困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_1aZNbaGlHZw.m4a" type="audio/mp4" length="58882881"/>
       <itunes:author>晨星 DayStar Brilliant</itunes:author>
       <itunes:summary>11 月 20 號，Anthropic 的數學家和 Claude 一起交出了困擾數學界 167 年的黎曼猜想證明，電腦已經一行一行驗證通過。
@@ -889,8 +1010,8 @@ Bun 能改成 Rust，Claude Code 卻決定不改，關鍵是原本的測試還�
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:27:31</itunes:duration>
       <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/1aZNbaGlHZw/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_1aZNbaGlHZw_keyframes/themarketmemo_1aZNbaGlHZw_000013.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_1aZNbaGlHZw_keyframes/themarketmemo_1aZNbaGlHZw_000013.jpg"/>
       <media:community><media:statistics views="9948"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_1aZNbaGlHZw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1038,8 +1159,8 @@ Tim Pool 說，公司很多工作已交給 Grok Bot，讓他擔心自己的工�
       <guid isPermaLink="false">smartmonthly-bw_GZ9P0HLNH4w</guid>
       <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=GZ9P0HLNH4w</link>
-      <description>&lt;p&gt;本集重點&lt;br/&gt;🔹不獨押台美股，如何分散布局？&lt;br/&gt;🔹歐日股市有哪些潛力題材？&lt;br/&gt;🔹怎麼看中國機器人超車日本？&lt;br/&gt;🔹歐股也有AI題材？&lt;br/&gt;🔹日圓貶值會吃掉日股獲利嗎？&lt;br/&gt;🔹成長偏慢，歐洲投資怎麼看？&lt;br/&gt;🔹為何歐洲銀行股成功復甦？&lt;br/&gt;🔹歐洲基礎建設發展觀察？&lt;br/&gt;🔹2027年投資配置重點？&lt;br/&gt;&lt;br/&gt;＊本集影片錄影時間為2026年12月7日&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;峰哥唯一粉專 ：峰哥的投資思考筆記&lt;br/&gt;⚠️峰哥沒有開立社團，請勿受騙⚠️&lt;br/&gt;👉 https://www.facebook.com/ThinkingofFeng&lt;br/&gt;&lt;br/&gt;#資產配置 #分散配置 #黃珈瑜 #基礎建設 #日股投資 #歐股投資 #摩根 #歐洲銀行股 #半導體設備 #AI機器人 #投資的一千零一夜 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/GZ9P0HLNH4w/maxresdefault.webp" alt="【Smart智富月刊】避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;本集重點&lt;br/&gt;🔹不獨押台美股，如何分散布局？&lt;br/&gt;🔹歐日股市有哪些潛力題材？&lt;br/&gt;🔹怎麼看中國機器人超車日本？&lt;br/&gt;🔹歐股也有AI題材？&lt;br/&gt;🔹日圓貶值會吃掉日股獲利嗎？&lt;br/&gt;🔹成長偏慢，歐洲投資怎麼看？&lt;br/&gt;🔹為何歐洲銀行股成功復甦？&lt;br/&gt;🔹歐洲基礎建設發展觀察？&lt;br/&gt;🔹2027年投資配置重點？&lt;br/&gt;&lt;br/&gt;＊本集影片錄影時間為2026年12月7日&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;峰哥唯一粉專 ：峰哥的投資思考筆記&lt;br/&gt;⚠️峰哥沒有開立社團，請勿受騙⚠️&lt;br/&gt;👉 https://www.facebook.com/ThinkingofFeng&lt;br/&gt;&lt;br/&gt;#資產配置 #分散配置 #黃珈瑜 #基礎建設 #日股投資 #歐股投資 #摩根 #歐洲銀行股 #半導體設備 #AI機器人 #投資的一千零一夜 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/GZ9P0HLNH4w/maxresdefault.webp" alt="【Smart智富月刊】避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;本集重點&lt;br/&gt;🔹不獨押台美股，如何分散布局？&lt;br/&gt;🔹歐日股市有哪些潛力題材？&lt;br/&gt;🔹怎麼看中國機器人超車日本？&lt;br/&gt;🔹歐股也有AI題材？&lt;br/&gt;🔹日圓貶值會吃掉日股獲利嗎？&lt;br/&gt;🔹成長偏慢，歐洲投資怎麼看？&lt;br/&gt;🔹為何歐洲銀行股成功復甦？&lt;br/&gt;🔹歐洲基礎建設發展觀察？&lt;br/&gt;🔹2027年投資配置重點？&lt;br/&gt;&lt;br/&gt;＊本集影片錄影時間為2026年12月7日&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;峰哥唯一粉專 ：峰哥的投資思考筆記&lt;br/&gt;⚠️峰哥沒有開立社團，請勿受騙⚠️&lt;br/&gt;👉 https://www.facebook.com/ThinkingofFeng&lt;br/&gt;&lt;br/&gt;#資產配置 #分散配置 #黃珈瑜 #基礎建設 #日股投資 #歐股投資 #摩根 #歐洲銀行股 #半導體設備 #AI機器人 #投資的一千零一夜 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_GZ9P0HLNH4w_keyframes/smartmonthly-bw_GZ9P0HLNH4w_000003.jpg" alt="【Smart智富月刊】避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;本集重點&lt;br/&gt;🔹不獨押台美股，如何分散布局？&lt;br/&gt;🔹歐日股市有哪些潛力題材？&lt;br/&gt;🔹怎麼看中國機器人超車日本？&lt;br/&gt;🔹歐股也有AI題材？&lt;br/&gt;🔹日圓貶值會吃掉日股獲利嗎？&lt;br/&gt;🔹成長偏慢，歐洲投資怎麼看？&lt;br/&gt;🔹為何歐洲銀行股成功復甦？&lt;br/&gt;🔹歐洲基礎建設發展觀察？&lt;br/&gt;🔹2027年投資配置重點？&lt;br/&gt;&lt;br/&gt;＊本集影片錄影時間為2026年12月7日&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;峰哥唯一粉專 ：峰哥的投資思考筆記&lt;br/&gt;⚠️峰哥沒有開立社團，請勿受騙⚠️&lt;br/&gt;👉 https://www.facebook.com/ThinkingofFeng&lt;br/&gt;&lt;br/&gt;#資產配置 #分散配置 #黃珈瑜 #基礎建設 #日股投資 #歐股投資 #摩根 #歐洲銀行股 #半導體設備 #AI機器人 #投資的一千零一夜 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_GZ9P0HLNH4w_keyframes/smartmonthly-bw_GZ9P0HLNH4w_000003.jpg" alt="【Smart智富月刊】避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_GZ9P0HLNH4w.m4a" type="audio/mp4" length="48959724"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>本集重點
@@ -1063,8 +1184,8 @@ Tim Pool 說，公司很多工作已交給 Grok Bot，讓他擔心自己的工�
 #資產配置 #分散配置 #黃珈瑜 #基礎建設 #日股投資 #歐股投資 #摩根 #歐洲銀行股 #半導體設備 #AI機器人 #投資的一千零一夜 #峰哥 #林正峰 #智富 #Smart智富 #投資的一千零一夜 #1001夜 #一千零一夜</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:24:22</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/GZ9P0HLNH4w/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/GZ9P0HLNH4w/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_GZ9P0HLNH4w_keyframes/smartmonthly-bw_GZ9P0HLNH4w_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_GZ9P0HLNH4w_keyframes/smartmonthly-bw_GZ9P0HLNH4w_000003.jpg"/>
       <media:community><media:statistics views="7043"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_GZ9P0HLNH4w.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1562,8 +1683,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">smartmonthly-bw_-ZEvBDD8FMA</guid>
       <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=-ZEvBDD8FMA</link>
-      <description>&lt;p&gt;AI 浪潮來襲，你的職涯可能比想像中更短，退休後的長壽生活卻更長！面對「累積期縮短、退休期拉長」的雙重衝擊，該怎麼超前部署？🤔&lt;br/&gt; &lt;br/&gt;本集《Smart投資教室》邀請到 安達人壽總經理 張志杰 Jack，揭密「分紅保單」如何透過彈性股權配置，在保守與積極間找到最佳平衡點！&lt;br/&gt; &lt;br/&gt;精彩內容請看完整影片🎬 https://youtu.be/kCkplwywjpQ?si=UvT6GGBxvQ9oGB-V&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI #高齡化 #少子化 #資產累積 #雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/-ZEvBDD8FMA/maxresdefault.webp" alt="【Smart智富月刊】AI時代下，如何用分紅保單兼顧保障與資產累積？" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;AI 浪潮來襲，你的職涯可能比想像中更短，退休後的長壽生活卻更長！面對「累積期縮短、退休期拉長」的雙重衝擊，該怎麼超前部署？🤔&lt;br/&gt; &lt;br/&gt;本集《Smart投資教室》邀請到 安達人壽總經理 張志杰 Jack，揭密「分紅保單」如何透過彈性股權配置，在保守與積極間找到最佳平衡點！&lt;br/&gt; &lt;br/&gt;精彩內容請看完整影片🎬 https://youtu.be/kCkplwywjpQ?si=UvT6GGBxvQ9oGB-V&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI #高齡化 #少子化 #資產累積 #雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi_webp/-ZEvBDD8FMA/maxresdefault.webp" alt="【Smart智富月刊】AI時代下，如何用分紅保單兼顧保障與資產累積？" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;AI 浪潮來襲，你的職涯可能比想像中更短，退休後的長壽生活卻更長！面對「累積期縮短、退休期拉長」的雙重衝擊，該怎麼超前部署？🤔&lt;br/&gt; &lt;br/&gt;本集《Smart投資教室》邀請到 安達人壽總經理 張志杰 Jack，揭密「分紅保單」如何透過彈性股權配置，在保守與積極間找到最佳平衡點！&lt;br/&gt; &lt;br/&gt;精彩內容請看完整影片🎬 https://youtu.be/kCkplwywjpQ?si=UvT6GGBxvQ9oGB-V&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI #高齡化 #少子化 #資產累積 #雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-ZEvBDD8FMA_keyframes/smartmonthly-bw_-ZEvBDD8FMA_000000.jpg" alt="【Smart智富月刊】AI時代下，如何用分紅保單兼顧保障與資產累積？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;AI 浪潮來襲，你的職涯可能比想像中更短，退休後的長壽生活卻更長！面對「累積期縮短、退休期拉長」的雙重衝擊，該怎麼超前部署？🤔&lt;br/&gt; &lt;br/&gt;本集《Smart投資教室》邀請到 安達人壽總經理 張志杰 Jack，揭密「分紅保單」如何透過彈性股權配置，在保守與積極間找到最佳平衡點！&lt;br/&gt; &lt;br/&gt;精彩內容請看完整影片🎬 https://youtu.be/kCkplwywjpQ?si=UvT6GGBxvQ9oGB-V&lt;br/&gt; &lt;br/&gt;#分紅保單 #安達人壽 #AI #高齡化 #少子化 #資產累積 #雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-ZEvBDD8FMA_keyframes/smartmonthly-bw_-ZEvBDD8FMA_000000.jpg" alt="【Smart智富月刊】AI時代下，如何用分紅保單兼顧保障與資產累積？" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_-ZEvBDD8FMA.m4a" type="audio/mp4" length="2940897"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>AI 浪潮來襲，你的職涯可能比想像中更短，退休後的長壽生活卻更長！面對「累積期縮短、退休期拉長」的雙重衝擊，該怎麼超前部署？🤔
@@ -1575,8 +1696,8 @@ LINE 搜尋：富邦FUBON
 #分紅保單 #安達人壽 #AI #高齡化 #少子化 #資產累積 #雪寶 #商周 #Smart智富 #投資教室</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:00</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi_webp/-ZEvBDD8FMA/maxresdefault.webp"/>
-      <media:thumbnail url="https://i.ytimg.com/vi_webp/-ZEvBDD8FMA/maxresdefault.webp"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-ZEvBDD8FMA_keyframes/smartmonthly-bw_-ZEvBDD8FMA_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-ZEvBDD8FMA_keyframes/smartmonthly-bw_-ZEvBDD8FMA_000000.jpg"/>
       <media:community><media:statistics views="154"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_-ZEvBDD8FMA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1965,8 +2086,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">themarketmemo_Ofbm0F_X7jY</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=Ofbm0F_X7jY</link>
-      <description>&lt;p&gt;特斯拉和 SpaceX 在 12 月 7 日同時宣布，合併談判終止，理由是「估值等條件談不攏」。但真正的原因是什麼？&lt;br/&gt;這支影片分享我跟團隊在破局前就討論出來的看法：合併消息提早曝光，讓特斯拉吸引了想賺合併溢價的資金，股價一路墊高，SpaceX 要付的價格越來越貴。SpaceX 的股東不是冤大頭，怎麼可能接受？所以我們認為這次破局只是暫時的，下一次很可能是不預告、直接宣布合併條件。&lt;br/&gt;後來我們也發現，華爾街也有機構跟我們有同樣的想法。影片最後也帶大家看網友怎麼用「馬斯克跟馬斯克談判」的梗圖笑這件事。&lt;br/&gt;影片內容是我跟團隊的個人觀點分享，請大家依自己的判斷做投資決定。&lt;br/&gt;#特斯拉 #SpaceX #馬斯克 #合併 #美股 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Ofbm0F_X7jY/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;特斯拉和 SpaceX 在 12 月 7 日同時宣布，合併談判終止，理由是「估值等條件談不攏」。但真正的原因是什麼？&lt;br/&gt;這支影片分享我跟團隊在破局前就討論出來的看法：合併消息提早曝光，讓特斯拉吸引了想賺合併溢價的資金，股價一路墊高，SpaceX 要付的價格越來越貴。SpaceX 的股東不是冤大頭，怎麼可能接受？所以我們認為這次破局只是暫時的，下一次很可能是不預告、直接宣布合併條件。&lt;br/&gt;後來我們也發現，華爾街也有機構跟我們有同樣的想法。影片最後也帶大家看網友怎麼用「馬斯克跟馬斯克談判」的梗圖笑這件事。&lt;br/&gt;影片內容是我跟團隊的個人觀點分享，請大家依自己的判斷做投資決定。&lt;br/&gt;#特斯拉 #SpaceX #馬斯克 #合併 #美股 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Ofbm0F_X7jY/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;特斯拉和 SpaceX 在 12 月 7 日同時宣布，合併談判終止，理由是「估值等條件談不攏」。但真正的原因是什麼？&lt;br/&gt;這支影片分享我跟團隊在破局前就討論出來的看法：合併消息提早曝光，讓特斯拉吸引了想賺合併溢價的資金，股價一路墊高，SpaceX 要付的價格越來越貴。SpaceX 的股東不是冤大頭，怎麼可能接受？所以我們認為這次破局只是暫時的，下一次很可能是不預告、直接宣布合併條件。&lt;br/&gt;後來我們也發現，華爾街也有機構跟我們有同樣的想法。影片最後也帶大家看網友怎麼用「馬斯克跟馬斯克談判」的梗圖笑這件事。&lt;br/&gt;影片內容是我跟團隊的個人觀點分享，請大家依自己的判斷做投資決定。&lt;br/&gt;#特斯拉 #SpaceX #馬斯克 #合併 #美股 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ofbm0F_X7jY_keyframes/themarketmemo_Ofbm0F_X7jY_000027.jpg" alt="【晨星 DayStar Brilliant】1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;特斯拉和 SpaceX 在 12 月 7 日同時宣布，合併談判終止，理由是「估值等條件談不攏」。但真正的原因是什麼？&lt;br/&gt;這支影片分享我跟團隊在破局前就討論出來的看法：合併消息提早曝光，讓特斯拉吸引了想賺合併溢價的資金，股價一路墊高，SpaceX 要付的價格越來越貴。SpaceX 的股東不是冤大頭，怎麼可能接受？所以我們認為這次破局只是暫時的，下一次很可能是不預告、直接宣布合併條件。&lt;br/&gt;後來我們也發現，華爾街也有機構跟我們有同樣的想法。影片最後也帶大家看網友怎麼用「馬斯克跟馬斯克談判」的梗圖笑這件事。&lt;br/&gt;影片內容是我跟團隊的個人觀點分享，請大家依自己的判斷做投資決定。&lt;br/&gt;#特斯拉 #SpaceX #馬斯克 #合併 #美股 #小綾談世界財經&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ofbm0F_X7jY_keyframes/themarketmemo_Ofbm0F_X7jY_000027.jpg" alt="【晨星 DayStar Brilliant】1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_Ofbm0F_X7jY.m4a" type="audio/mp4" length="21159700"/>
       <itunes:author>晨星 DayStar Brilliant</itunes:author>
       <itunes:summary>特斯拉和 SpaceX 在 12 月 7 日同時宣布，合併談判終止，理由是「估值等條件談不攏」。但真正的原因是什麼？
@@ -1977,8 +2098,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:10:03</itunes:duration>
       <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/Ofbm0F_X7jY/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/Ofbm0F_X7jY/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ofbm0F_X7jY_keyframes/themarketmemo_Ofbm0F_X7jY_000027.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_Ofbm0F_X7jY_keyframes/themarketmemo_Ofbm0F_X7jY_000027.jpg"/>
       <media:community><media:statistics views="3310"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_Ofbm0F_X7jY.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -1988,8 +2109,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">themarketmemo_QZCG1GtrS7U</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=QZCG1GtrS7U</link>
-      <description>&lt;p&gt;今天台股上漲的股票是下跌的將近六倍，櫃買指數也大漲將近 3%，加權指數卻從早盤大漲近千點，一路縮到收盤只漲 247 點。&lt;br/&gt;&lt;br/&gt;問題卡在台積電，還有輝達昨晚補交的季報。台積電除息當天一開盤就填息，最後卻收在全天最低。輝達季報寫到一家客戶在台灣的出貨正在審查，伺服器族群幾乎都沒有跟上反彈。&lt;br/&gt;&lt;br/&gt;這集會說明：&lt;br/&gt;・台積電為什麼營收創同期新高，股價卻開高走低&lt;br/&gt;・輝達季報裡「台灣出貨」和 neocloud 這兩段，對台廠代表什麼&lt;br/&gt;・PCB 上游玻纖布漲停、下游板廠下跌，市場在分辨什麼&lt;br/&gt;・博通、美光的利多，反映在台股的哪些族群&lt;br/&gt;・外資現貨賣超縮小，期貨空單卻突破 10 萬口&lt;br/&gt;・今晚 CPI 和黃仁勳作證之後，星期五台股怎麼看&lt;br/&gt;&lt;br/&gt;影片中提到的個股，是用來說明當天盤面資金的流向，不是推薦買賣，大家還是自己審慎評估。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #輝達 #外資 #PCB #玻纖布 #美股 #CPI&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QZCG1GtrS7U/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;今天台股上漲的股票是下跌的將近六倍，櫃買指數也大漲將近 3%，加權指數卻從早盤大漲近千點，一路縮到收盤只漲 247 點。&lt;br/&gt;&lt;br/&gt;問題卡在台積電，還有輝達昨晚補交的季報。台積電除息當天一開盤就填息，最後卻收在全天最低。輝達季報寫到一家客戶在台灣的出貨正在審查，伺服器族群幾乎都沒有跟上反彈。&lt;br/&gt;&lt;br/&gt;這集會說明：&lt;br/&gt;・台積電為什麼營收創同期新高，股價卻開高走低&lt;br/&gt;・輝達季報裡「台灣出貨」和 neocloud 這兩段，對台廠代表什麼&lt;br/&gt;・PCB 上游玻纖布漲停、下游板廠下跌，市場在分辨什麼&lt;br/&gt;・博通、美光的利多，反映在台股的哪些族群&lt;br/&gt;・外資現貨賣超縮小，期貨空單卻突破 10 萬口&lt;br/&gt;・今晚 CPI 和黃仁勳作證之後，星期五台股怎麼看&lt;br/&gt;&lt;br/&gt;影片中提到的個股，是用來說明當天盤面資金的流向，不是推薦買賣，大家還是自己審慎評估。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #輝達 #外資 #PCB #玻纖布 #美股 #CPI&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/QZCG1GtrS7U/maxresdefault.jpg" alt="【晨星 DayStar Brilliant】早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;今天台股上漲的股票是下跌的將近六倍，櫃買指數也大漲將近 3%，加權指數卻從早盤大漲近千點，一路縮到收盤只漲 247 點。&lt;br/&gt;&lt;br/&gt;問題卡在台積電，還有輝達昨晚補交的季報。台積電除息當天一開盤就填息，最後卻收在全天最低。輝達季報寫到一家客戶在台灣的出貨正在審查，伺服器族群幾乎都沒有跟上反彈。&lt;br/&gt;&lt;br/&gt;這集會說明：&lt;br/&gt;・台積電為什麼營收創同期新高，股價卻開高走低&lt;br/&gt;・輝達季報裡「台灣出貨」和 neocloud 這兩段，對台廠代表什麼&lt;br/&gt;・PCB 上游玻纖布漲停、下游板廠下跌，市場在分辨什麼&lt;br/&gt;・博通、美光的利多，反映在台股的哪些族群&lt;br/&gt;・外資現貨賣超縮小，期貨空單卻突破 10 萬口&lt;br/&gt;・今晚 CPI 和黃仁勳作證之後，星期五台股怎麼看&lt;br/&gt;&lt;br/&gt;影片中提到的個股，是用來說明當天盤面資金的流向，不是推薦買賣，大家還是自己審慎評估。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #輝達 #外資 #PCB #玻纖布 #美股 #CPI&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_QZCG1GtrS7U_keyframes/themarketmemo_QZCG1GtrS7U_000001.jpg" alt="【晨星 DayStar Brilliant】早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;今天台股上漲的股票是下跌的將近六倍，櫃買指數也大漲將近 3%，加權指數卻從早盤大漲近千點，一路縮到收盤只漲 247 點。&lt;br/&gt;&lt;br/&gt;問題卡在台積電，還有輝達昨晚補交的季報。台積電除息當天一開盤就填息，最後卻收在全天最低。輝達季報寫到一家客戶在台灣的出貨正在審查，伺服器族群幾乎都沒有跟上反彈。&lt;br/&gt;&lt;br/&gt;這集會說明：&lt;br/&gt;・台積電為什麼營收創同期新高，股價卻開高走低&lt;br/&gt;・輝達季報裡「台灣出貨」和 neocloud 這兩段，對台廠代表什麼&lt;br/&gt;・PCB 上游玻纖布漲停、下游板廠下跌，市場在分辨什麼&lt;br/&gt;・博通、美光的利多，反映在台股的哪些族群&lt;br/&gt;・外資現貨賣超縮小，期貨空單卻突破 10 萬口&lt;br/&gt;・今晚 CPI 和黃仁勳作證之後，星期五台股怎麼看&lt;br/&gt;&lt;br/&gt;影片中提到的個股，是用來說明當天盤面資金的流向，不是推薦買賣，大家還是自己審慎評估。&lt;br/&gt;&lt;br/&gt;#台股 #盤後分析 #台積電 #輝達 #外資 #PCB #玻纖布 #美股 #CPI&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_QZCG1GtrS7U_keyframes/themarketmemo_QZCG1GtrS7U_000001.jpg" alt="【晨星 DayStar Brilliant】早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_QZCG1GtrS7U.m4a" type="audio/mp4" length="26232039"/>
       <itunes:author>晨星 DayStar Brilliant</itunes:author>
       <itunes:summary>今天台股上漲的股票是下跌的將近六倍，櫃買指數也大漲將近 3%，加權指數卻從早盤大漲近千點，一路縮到收盤只漲 247 點。
@@ -2010,8 +2131,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:12:43</itunes:duration>
       <itunes:keywords>AI, 投資, 財經, 知識, 科技</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/QZCG1GtrS7U/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/QZCG1GtrS7U/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_QZCG1GtrS7U_keyframes/themarketmemo_QZCG1GtrS7U_000001.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/daystar-brilliant/themarketmemo_QZCG1GtrS7U_keyframes/themarketmemo_QZCG1GtrS7U_000001.jpg"/>
       <media:community><media:statistics views="30439"/></media:community>
       <media:category>Science &amp; Technology</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/daystar-brilliant/transcripts/themarketmemo_QZCG1GtrS7U.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2021,8 +2142,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">smartmonthly-bw_-EXiv0czZm8</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=-EXiv0czZm8</link>
-      <description>&lt;p&gt;想知道更多投資理財影片嗎？開啟🔔新影片上架不漏接！&lt;br/&gt;&lt;br/&gt;追蹤我們獲得理財投資的最新情報：&lt;br/&gt;&lt;br/&gt;👉Smart智富月刊 FB►► https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;👉Smart自學網 官網►► https://smart.businessweekly.com.tw/&lt;br/&gt;&lt;br/&gt;👉Smart課程好學 官網►► https://reurl.cc/0j4g29&lt;br/&gt;&lt;br/&gt;👉商周財富網 FB►► http://bit.ly/3kh6kBO&lt;br/&gt;&lt;br/&gt;👉商周財富網 官網►► https://wealth.businessweekly.com.tw/&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/-EXiv0czZm8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKCEwDw==&amp;amp;rs=AOn4CLAlmLmXxya1hkHGNLIANBUNXeaD3A" alt="【Smart智富月刊】領了配息卻賠了價差？配息型ETF更要注意的是填息能力！" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;想知道更多投資理財影片嗎？開啟🔔新影片上架不漏接！&lt;br/&gt;&lt;br/&gt;追蹤我們獲得理財投資的最新情報：&lt;br/&gt;&lt;br/&gt;👉Smart智富月刊 FB►► https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;👉Smart自學網 官網►► https://smart.businessweekly.com.tw/&lt;br/&gt;&lt;br/&gt;👉Smart課程好學 官網►► https://reurl.cc/0j4g29&lt;br/&gt;&lt;br/&gt;👉商周財富網 FB►► http://bit.ly/3kh6kBO&lt;br/&gt;&lt;br/&gt;👉商周財富網 官網►► https://wealth.businessweekly.com.tw/&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/-EXiv0czZm8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKCEwDw==&amp;amp;rs=AOn4CLAlmLmXxya1hkHGNLIANBUNXeaD3A" alt="【Smart智富月刊】領了配息卻賠了價差？配息型ETF更要注意的是填息能力！" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;想知道更多投資理財影片嗎？開啟🔔新影片上架不漏接！&lt;br/&gt;&lt;br/&gt;追蹤我們獲得理財投資的最新情報：&lt;br/&gt;&lt;br/&gt;👉Smart智富月刊 FB►► https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;👉Smart自學網 官網►► https://smart.businessweekly.com.tw/&lt;br/&gt;&lt;br/&gt;👉Smart課程好學 官網►► https://reurl.cc/0j4g29&lt;br/&gt;&lt;br/&gt;👉商周財富網 FB►► http://bit.ly/3kh6kBO&lt;br/&gt;&lt;br/&gt;👉商周財富網 官網►► https://wealth.businessweekly.com.tw/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-EXiv0czZm8_keyframes/smartmonthly-bw_-EXiv0czZm8_000000.jpg" alt="【Smart智富月刊】領了配息卻賠了價差？配息型ETF更要注意的是填息能力！" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;想知道更多投資理財影片嗎？開啟🔔新影片上架不漏接！&lt;br/&gt;&lt;br/&gt;追蹤我們獲得理財投資的最新情報：&lt;br/&gt;&lt;br/&gt;👉Smart智富月刊 FB►► https://reurl.cc/O0pK77&lt;br/&gt;&lt;br/&gt;👉Smart自學網 官網►► https://smart.businessweekly.com.tw/&lt;br/&gt;&lt;br/&gt;👉Smart課程好學 官網►► https://reurl.cc/0j4g29&lt;br/&gt;&lt;br/&gt;👉商周財富網 FB►► http://bit.ly/3kh6kBO&lt;br/&gt;&lt;br/&gt;👉商周財富網 官網►► https://wealth.businessweekly.com.tw/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-EXiv0czZm8_keyframes/smartmonthly-bw_-EXiv0czZm8_000000.jpg" alt="【Smart智富月刊】領了配息卻賠了價差？配息型ETF更要注意的是填息能力！" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_-EXiv0czZm8.m4a" type="audio/mp4" length="2889563"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>想知道更多投資理財影片嗎？開啟🔔新影片上架不漏接！
@@ -2040,8 +2161,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
 👉商周財富網 官網►► https://wealth.businessweekly.com.tw/</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:57</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/-EXiv0czZm8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKCEwDw==&amp;rs=AOn4CLAlmLmXxya1hkHGNLIANBUNXeaD3A"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/-EXiv0czZm8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKCEwDw==&amp;rs=AOn4CLAlmLmXxya1hkHGNLIANBUNXeaD3A"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-EXiv0czZm8_keyframes/smartmonthly-bw_-EXiv0czZm8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_-EXiv0czZm8_keyframes/smartmonthly-bw_-EXiv0czZm8_000000.jpg"/>
       <media:community><media:statistics views="244"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_-EXiv0czZm8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2051,8 +2172,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
       <guid isPermaLink="false">smartmonthly-bw_zUwslGenpUw</guid>
       <pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=zUwslGenpUw</link>
-      <description>&lt;p&gt;台股劇烈震盪，投資人的心臟也跟著上沖下洗！短時間內指數大跌又急速反彈，單日波動甚至達到5%、6%，市場不確定性持續升高。面對這樣的行情，投資人究竟該如何調整布局，才能避免市場震盪打亂自己的投資節奏？&lt;br/&gt;過去兩年，AI浪潮帶動科技股大幅成長，也讓市場對相關企業的未來獲利抱持高度期待。然而，隨著產業發展逐漸進入新的階段，市場開始出現估值過高、資安疑慮、國安管制等不同聲音。AI長線趨勢雖然不變，但短期行情是否還能一路暢旺？當市場從過度樂觀走向重新評價，投資人又該如何看待接下來的投資機會？&lt;br/&gt;本集《Smart投資教室》邀請投資達人「超馬芭樂」，從馬拉松長跑的經驗出發，分享投資與跑步之間的相似之處。面對市場高低起伏，投資不只是追求速度，更重要的是掌握節奏、控制風險，並且提前做好資產配置。除了科技股之外，金融股也是資產配置中值得關注的一環。台灣金融股與國際金融股有什麼不同？國際金融機構的獲利與配息特色又有哪些？當市場波動加劇，如何透過不同產業配置，兼顧投資組合的穩定性與現金流？&lt;br/&gt;&lt;br/&gt;📌 本集精彩重點&lt;br/&gt;00:00 台股劇烈震盪，投資人該如何因應？&lt;br/&gt;01:57 AI產業長線趨勢不變，短期行情有哪些隱憂？&lt;br/&gt;06:28 市場波動加劇，如何透過資產配置避震？&lt;br/&gt;08:54 為什麼金融股可以成為防禦型資產？&lt;br/&gt;11:57 復華00998A與台灣金融ETF有何差異？&lt;br/&gt;14:28 國際金融股的配息能力與填息表現&lt;br/&gt;16:03 不同年齡層，避險資產應該配置多少？&lt;br/&gt;17:18 兼顧抗震與收益，如何掌握投資配置？&lt;br/&gt;&lt;br/&gt;#Smart投資教室  #主動式ETF #金融股 #資產配置 #ETF投資 #台股 #AI投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/zUwslGenpUw/maxresdefault.jpg" alt="【Smart智富月刊】台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;台股劇烈震盪，投資人的心臟也跟著上沖下洗！短時間內指數大跌又急速反彈，單日波動甚至達到5%、6%，市場不確定性持續升高。面對這樣的行情，投資人究竟該如何調整布局，才能避免市場震盪打亂自己的投資節奏？&lt;br/&gt;過去兩年，AI浪潮帶動科技股大幅成長，也讓市場對相關企業的未來獲利抱持高度期待。然而，隨著產業發展逐漸進入新的階段，市場開始出現估值過高、資安疑慮、國安管制等不同聲音。AI長線趨勢雖然不變，但短期行情是否還能一路暢旺？當市場從過度樂觀走向重新評價，投資人又該如何看待接下來的投資機會？&lt;br/&gt;本集《Smart投資教室》邀請投資達人「超馬芭樂」，從馬拉松長跑的經驗出發，分享投資與跑步之間的相似之處。面對市場高低起伏，投資不只是追求速度，更重要的是掌握節奏、控制風險，並且提前做好資產配置。除了科技股之外，金融股也是資產配置中值得關注的一環。台灣金融股與國際金融股有什麼不同？國際金融機構的獲利與配息特色又有哪些？當市場波動加劇，如何透過不同產業配置，兼顧投資組合的穩定性與現金流？&lt;br/&gt;&lt;br/&gt;📌 本集精彩重點&lt;br/&gt;00:00 台股劇烈震盪，投資人該如何因應？&lt;br/&gt;01:57 AI產業長線趨勢不變，短期行情有哪些隱憂？&lt;br/&gt;06:28 市場波動加劇，如何透過資產配置避震？&lt;br/&gt;08:54 為什麼金融股可以成為防禦型資產？&lt;br/&gt;11:57 復華00998A與台灣金融ETF有何差異？&lt;br/&gt;14:28 國際金融股的配息能力與填息表現&lt;br/&gt;16:03 不同年齡層，避險資產應該配置多少？&lt;br/&gt;17:18 兼顧抗震與收益，如何掌握投資配置？&lt;br/&gt;&lt;br/&gt;#Smart投資教室  #主動式ETF #金融股 #資產配置 #ETF投資 #台股 #AI投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/zUwslGenpUw/maxresdefault.jpg" alt="【Smart智富月刊】台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;台股劇烈震盪，投資人的心臟也跟著上沖下洗！短時間內指數大跌又急速反彈，單日波動甚至達到5%、6%，市場不確定性持續升高。面對這樣的行情，投資人究竟該如何調整布局，才能避免市場震盪打亂自己的投資節奏？&lt;br/&gt;過去兩年，AI浪潮帶動科技股大幅成長，也讓市場對相關企業的未來獲利抱持高度期待。然而，隨著產業發展逐漸進入新的階段，市場開始出現估值過高、資安疑慮、國安管制等不同聲音。AI長線趨勢雖然不變，但短期行情是否還能一路暢旺？當市場從過度樂觀走向重新評價，投資人又該如何看待接下來的投資機會？&lt;br/&gt;本集《Smart投資教室》邀請投資達人「超馬芭樂」，從馬拉松長跑的經驗出發，分享投資與跑步之間的相似之處。面對市場高低起伏，投資不只是追求速度，更重要的是掌握節奏、控制風險，並且提前做好資產配置。除了科技股之外，金融股也是資產配置中值得關注的一環。台灣金融股與國際金融股有什麼不同？國際金融機構的獲利與配息特色又有哪些？當市場波動加劇，如何透過不同產業配置，兼顧投資組合的穩定性與現金流？&lt;br/&gt;&lt;br/&gt;📌 本集精彩重點&lt;br/&gt;00:00 台股劇烈震盪，投資人該如何因應？&lt;br/&gt;01:57 AI產業長線趨勢不變，短期行情有哪些隱憂？&lt;br/&gt;06:28 市場波動加劇，如何透過資產配置避震？&lt;br/&gt;08:54 為什麼金融股可以成為防禦型資產？&lt;br/&gt;11:57 復華00998A與台灣金融ETF有何差異？&lt;br/&gt;14:28 國際金融股的配息能力與填息表現&lt;br/&gt;16:03 不同年齡層，避險資產應該配置多少？&lt;br/&gt;17:18 兼顧抗震與收益，如何掌握投資配置？&lt;br/&gt;&lt;br/&gt;#Smart投資教室  #主動式ETF #金融股 #資產配置 #ETF投資 #台股 #AI投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_zUwslGenpUw_keyframes/smartmonthly-bw_zUwslGenpUw_000023.jpg" alt="【Smart智富月刊】台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;台股劇烈震盪，投資人的心臟也跟著上沖下洗！短時間內指數大跌又急速反彈，單日波動甚至達到5%、6%，市場不確定性持續升高。面對這樣的行情，投資人究竟該如何調整布局，才能避免市場震盪打亂自己的投資節奏？&lt;br/&gt;過去兩年，AI浪潮帶動科技股大幅成長，也讓市場對相關企業的未來獲利抱持高度期待。然而，隨著產業發展逐漸進入新的階段，市場開始出現估值過高、資安疑慮、國安管制等不同聲音。AI長線趨勢雖然不變，但短期行情是否還能一路暢旺？當市場從過度樂觀走向重新評價，投資人又該如何看待接下來的投資機會？&lt;br/&gt;本集《Smart投資教室》邀請投資達人「超馬芭樂」，從馬拉松長跑的經驗出發，分享投資與跑步之間的相似之處。面對市場高低起伏，投資不只是追求速度，更重要的是掌握節奏、控制風險，並且提前做好資產配置。除了科技股之外，金融股也是資產配置中值得關注的一環。台灣金融股與國際金融股有什麼不同？國際金融機構的獲利與配息特色又有哪些？當市場波動加劇，如何透過不同產業配置，兼顧投資組合的穩定性與現金流？&lt;br/&gt;&lt;br/&gt;📌 本集精彩重點&lt;br/&gt;00:00 台股劇烈震盪，投資人該如何因應？&lt;br/&gt;01:57 AI產業長線趨勢不變，短期行情有哪些隱憂？&lt;br/&gt;06:28 市場波動加劇，如何透過資產配置避震？&lt;br/&gt;08:54 為什麼金融股可以成為防禦型資產？&lt;br/&gt;11:57 復華00998A與台灣金融ETF有何差異？&lt;br/&gt;14:28 國際金融股的配息能力與填息表現&lt;br/&gt;16:03 不同年齡層，避險資產應該配置多少？&lt;br/&gt;17:18 兼顧抗震與收益，如何掌握投資配置？&lt;br/&gt;&lt;br/&gt;#Smart投資教室  #主動式ETF #金融股 #資產配置 #ETF投資 #台股 #AI投資&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_zUwslGenpUw_keyframes/smartmonthly-bw_zUwslGenpUw_000023.jpg" alt="【Smart智富月刊】台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_zUwslGenpUw.m4a" type="audio/mp4" length="57701938"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>台股劇烈震盪，投資人的心臟也跟著上沖下洗！短時間內指數大跌又急速反彈，單日波動甚至達到5%、6%，市場不確定性持續升高。面對這樣的行情，投資人究竟該如何調整布局，才能避免市場震盪打亂自己的投資節奏？
@@ -2072,8 +2193,8 @@ https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
 #Smart投資教室  #主動式ETF #金融股 #資產配置 #ETF投資 #台股 #AI投資</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:20:07</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/zUwslGenpUw/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/zUwslGenpUw/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_zUwslGenpUw_keyframes/smartmonthly-bw_zUwslGenpUw_000023.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_zUwslGenpUw_keyframes/smartmonthly-bw_zUwslGenpUw_000023.jpg"/>
       <media:community><media:statistics views="176"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_zUwslGenpUw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
@@ -2548,8 +2669,8 @@ LINE 搜尋：富邦FUBON
       <guid isPermaLink="false">smartmonthly-bw_hnCYGuRakMw</guid>
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=hnCYGuRakMw</link>
-      <description>&lt;p&gt;以為分紅保單只有高資產族才買得起？其實從剛出社會的小資族、上有老下有小的夾心世代，到50+準退休族，都能找到適合自己的配置位置！本集《Smart投資教室》特別邀請到最貼近市場第一線專家，拆解不同人生階段該如何排出財務優先序，精彩內容請看影片🎬&lt;br/&gt;&lt;br/&gt;01:07 第一線真實心聲！民眾最常遇到的3大理財痛點&lt;br/&gt;02:58 迷思破解：分紅保單只有有錢人能買嗎？先問自己3件事&lt;br/&gt;04:20 小資族及新鮮人預算有限怎麼開始？建立紀律第一步&lt;br/&gt;05:58 上有老下有小的夾心餅乾族，家庭保障缺口怎麼補？&lt;br/&gt;07:15 50+ 準退休族先盤點生活費與醫療，打造有底氣的退休現金流&lt;br/&gt;10:04 打開保單前必問這3題！秉持「先看需求，再看商品」選購法則&lt;br/&gt;13:26影片三大重點快速了解&lt;br/&gt;&lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb &lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報： &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE &lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77 &lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A &lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt;&lt;br/&gt;#安達人壽 #分紅保單 #退休規劃 &lt;br/&gt;#小資理財 #夾心族 #退休族 #資產配置 #家庭保障&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hnCYGuRakMw/maxresdefault.jpg" alt="【Smart智富月刊】分紅保單是有錢人專利？夾心族、新鮮人該怎麼買？3步驟排出財務優先序｜雪寶、安達人壽面銷通路長陳莉芳｜Smart投資教室" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;以為分紅保單只有高資產族才買得起？其實從剛出社會的小資族、上有老下有小的夾心世代，到50+準退休族，都能找到適合自己的配置位置！本集《Smart投資教室》特別邀請到最貼近市場第一線專家，拆解不同人生階段該如何排出財務優先序，精彩內容請看影片🎬&lt;br/&gt;&lt;br/&gt;01:07 第一線真實心聲！民眾最常遇到的3大理財痛點&lt;br/&gt;02:58 迷思破解：分紅保單只有有錢人能買嗎？先問自己3件事&lt;br/&gt;04:20 小資族及新鮮人預算有限怎麼開始？建立紀律第一步&lt;br/&gt;05:58 上有老下有小的夾心餅乾族，家庭保障缺口怎麼補？&lt;br/&gt;07:15 50+ 準退休族先盤點生活費與醫療，打造有底氣的退休現金流&lt;br/&gt;10:04 打開保單前必問這3題！秉持「先看需求，再看商品」選購法則&lt;br/&gt;13:26影片三大重點快速了解&lt;br/&gt;&lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb &lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報： &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE &lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77 &lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A &lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt;&lt;br/&gt;#安達人壽 #分紅保單 #退休規劃 &lt;br/&gt;#小資理財 #夾心族 #退休族 #資產配置 #家庭保障&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hnCYGuRakMw/maxresdefault.jpg" alt="【Smart智富月刊】分紅保單是有錢人專利？夾心族、新鮮人該怎麼買？3步驟排出財務優先序｜雪寶、安達人壽面銷通路長陳莉芳｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;以為分紅保單只有高資產族才買得起？其實從剛出社會的小資族、上有老下有小的夾心世代，到50+準退休族，都能找到適合自己的配置位置！本集《Smart投資教室》特別邀請到最貼近市場第一線專家，拆解不同人生階段該如何排出財務優先序，精彩內容請看影片🎬&lt;br/&gt;&lt;br/&gt;01:07 第一線真實心聲！民眾最常遇到的3大理財痛點&lt;br/&gt;02:58 迷思破解：分紅保單只有有錢人能買嗎？先問自己3件事&lt;br/&gt;04:20 小資族及新鮮人預算有限怎麼開始？建立紀律第一步&lt;br/&gt;05:58 上有老下有小的夾心餅乾族，家庭保障缺口怎麼補？&lt;br/&gt;07:15 50+ 準退休族先盤點生活費與醫療，打造有底氣的退休現金流&lt;br/&gt;10:04 打開保單前必問這3題！秉持「先看需求，再看商品」選購法則&lt;br/&gt;13:26影片三大重點快速了解&lt;br/&gt;&lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb &lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報： &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE &lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77 &lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A &lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt;&lt;br/&gt;#安達人壽 #分紅保單 #退休規劃 &lt;br/&gt;#小資理財 #夾心族 #退休族 #資產配置 #家庭保障&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_hnCYGuRakMw_keyframes/smartmonthly-bw_hnCYGuRakMw_000003.jpg" alt="【Smart智富月刊】分紅保單是有錢人專利？夾心族、新鮮人該怎麼買？3步驟排出財務優先序｜雪寶、安達人壽面銷通路長陳莉芳｜Smart投資教室" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;以為分紅保單只有高資產族才買得起？其實從剛出社會的小資族、上有老下有小的夾心世代，到50+準退休族，都能找到適合自己的配置位置！本集《Smart投資教室》特別邀請到最貼近市場第一線專家，拆解不同人生階段該如何排出財務優先序，精彩內容請看影片🎬&lt;br/&gt;&lt;br/&gt;01:07 第一線真實心聲！民眾最常遇到的3大理財痛點&lt;br/&gt;02:58 迷思破解：分紅保單只有有錢人能買嗎？先問自己3件事&lt;br/&gt;04:20 小資族及新鮮人預算有限怎麼開始？建立紀律第一步&lt;br/&gt;05:58 上有老下有小的夾心餅乾族，家庭保障缺口怎麼補？&lt;br/&gt;07:15 50+ 準退休族先盤點生活費與醫療，打造有底氣的退休現金流&lt;br/&gt;10:04 打開保單前必問這3題！秉持「先看需求，再看商品」選購法則&lt;br/&gt;13:26影片三大重點快速了解&lt;br/&gt;&lt;br/&gt;了解更多安達人壽分紅保單資訊👉https://life.chubb.com/tw-zh/products/protection/participating-insurance.html&lt;br/&gt;&lt;br/&gt;📣投資自己！請至「Smart自學網｜課程好學」，掌握更多投資理財、職場進修資訊：https://reurl.cc/knK0Kb &lt;br/&gt;開啟🔔新影片上架不漏接！或追蹤我們獲得最新情報： &lt;br/&gt;👉Smart自學網：https://reurl.cc/yrk5nE &lt;br/&gt;👉Smart智富月刊FB：https://reurl.cc/O0pK77 &lt;br/&gt;👉商周財富網：https://reurl.cc/mkrV2A &lt;br/&gt;👉商周財富網FB：https://reurl.cc/83Wx47&lt;br/&gt;&lt;br/&gt;#安達人壽 #分紅保單 #退休規劃 &lt;br/&gt;#小資理財 #夾心族 #退休族 #資產配置 #家庭保障&lt;br/&gt;#雪寶 #商周 #Smart智富 #投資教室&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_hnCYGuRakMw_keyframes/smartmonthly-bw_hnCYGuRakMw_000003.jpg" alt="【Smart智富月刊】分紅保單是有錢人專利？夾心族、新鮮人該怎麼買？3步驟排出財務優先序｜雪寶、安達人壽面銷通路長陳莉芳｜Smart投資教室" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_hnCYGuRakMw.m4a" type="audio/mp4" length="36671607"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>以為分紅保單只有高資產族才買得起？其實從剛出社會的小資族、上有老下有小的夾心世代，到50+準退休族，都能找到適合自己的配置位置！本集《Smart投資教室》特別邀請到最貼近市場第一線專家，拆解不同人生階段該如何排出財務優先序，精彩內容請看影片🎬
@@ -2576,8 +2697,8 @@ LINE 搜尋：富邦FUBON
 #雪寶 #商周 #Smart智富 #投資教室</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:14:27</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/hnCYGuRakMw/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/hnCYGuRakMw/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_hnCYGuRakMw_keyframes/smartmonthly-bw_hnCYGuRakMw_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_hnCYGuRakMw_keyframes/smartmonthly-bw_hnCYGuRakMw_000003.jpg"/>
       <media:community><media:statistics views="855"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_hnCYGuRakMw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>

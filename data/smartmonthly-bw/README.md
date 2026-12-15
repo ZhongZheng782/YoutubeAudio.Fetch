@@ -17,6 +17,12 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字](smartmonthly-bw_XfPj1H18OGE_keyframes.md) | 2026-12-15 |
+| [避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262](smartmonthly-bw_GZ9P0HLNH4w_keyframes.md) | 2026-12-12 |
+| [AI時代下，如何用分紅保單兼顧保障與資產累積？](smartmonthly-bw_-ZEvBDD8FMA_keyframes.md) | 2026-12-11 |
+| [領了配息卻賠了價差？配息型ETF更要注意的是填息能力！](smartmonthly-bw_-EXiv0czZm8_keyframes.md) | 2026-12-10 |
+| [台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室](smartmonthly-bw_zUwslGenpUw_keyframes.md) | 2026-12-10 |
+| [分紅保單是有錢人專利？夾心族、新鮮人該怎麼買？3步驟排出財務優先序｜雪寶、安達人壽面銷通路長陳莉芳｜Smart投資教室](smartmonthly-bw_hnCYGuRakMw_keyframes.md) | 2026-12-09 |
 | [投資最貴的學費，就是花錢買教訓](smartmonthly-bw_6DYISssFhNU_keyframes.md) | 2026-12-07 |
 | [杜金龍：股災買到99.9%，2027台股上看53000點、台積電挑戰3000元！聯發科、台達電、鴻海，下一波該如何操作？｜峰哥ft. 杜金龍｜Smart智富．投資的一千零一夜261](smartmonthly-bw_MiJlNB-hjOg_keyframes.md) | 2026-12-05 |
 | [AI股跌深就能買？產業隊長：EPS打8折，保留安全邊際！](smartmonthly-bw_BDWdYECPUhg_keyframes.md) | 2026-12-04 |

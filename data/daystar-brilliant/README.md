@@ -15,5 +15,9 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫](themarketmemo_Ep3y-szhJPI_keyframes.md) | 2026-12-14 |
+| [困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上](themarketmemo_1aZNbaGlHZw_keyframes.md) | 2026-12-13 |
+| [1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭](themarketmemo_Ofbm0F_X7jY_keyframes.md) | 2026-12-10 |
+| [早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口](themarketmemo_QZCG1GtrS7U_keyframes.md) | 2026-12-10 |
 | [美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看](themarketmemo_ef0bouqaX-Y_keyframes.md) | 2026-12-06 |
 | [Taiwan Stocks Close Up, but Individual Stocks Are in the Red! A 198-Point Surge in the Final Auct...](https://www.youtube.com/watch?v=3c6kmQax2KU) | 2026-11-27 |
