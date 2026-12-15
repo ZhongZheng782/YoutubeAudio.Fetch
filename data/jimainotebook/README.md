@@ -15,6 +15,14 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [Skydive 是什麼？ChatGPT 開始自己用電腦｜OpenAI 執行長 Altman](jimainotebook_Pyt2PlKCfAQ_keyframes.md) | 2026-12-15 |
+| [JEPA 是什麼？下一代 AI 的新路線｜圖靈獎得主 LeCun](jimainotebook_sXi8aqXPatw_keyframes.md) | 2026-12-15 |
+| [台積電保護得了台灣嗎？｜台積電創辦人張忠謀](jimainotebook_ZgABRubdY20_keyframes.md) | 2026-12-14 |
+| [AI，是我們造出來的外星人嗎？](jimainotebook_njvwszeWNZ0_keyframes.md) | 2026-12-13 |
+| [軟體工廠來了，工程師變廠長？](jimainotebook_SBO5VsoPNE4_keyframes.md) | 2026-12-12 |
+| [哈佛教授：美國國債會違約｜Ken Rogoff](jimainotebook_XfKCTnLDU24_keyframes.md) | 2026-12-11 |
+| [2026 AI Skill 排行榜：誰崛起、誰殞落？（1月→12月）](jimainotebook_77VZm-7yGpY_keyframes.md) | 2026-12-10 |
+| [比爾蓋茲公開信：AI 時鐘一月開始倒數](jimainotebook_K05RUlWpeKw_keyframes.md) | 2026-12-08 |
 | [如果你對很多事都有興趣，別浪費接下來兩三年](jimainotebook_RUIAd4EqylQ_keyframes.md) | 2026-12-07 |
 | [超級智慧，明年就來還是再等二十年？｜Daniel Kokotajlo × Ege Erdil](jimainotebook_265LTan3axg_keyframes.md) | 2026-12-06 |
 | [OpenAI 怎麼知道 AI 變聰明了？](jimainotebook_1F-wLanH98A_keyframes.md) | 2026-12-05 |

@@ -2093,6 +2093,30 @@
     "title": "2026/11/26(四)急漲急跌!多空大屠殺?外資提款無底洞 國家隊能守住台股嗎?【早晨財經速解讀】",
     "view_count": 253094
   },
+  "77VZm-7yGpY": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-10",
+    "description": "2026年1月，GitHub 上星星最多的 AI 技能，前兩名都是大公司做的；到了12月，前十名有八個是個人寫的。這集先看 GitHub 星星榜一整年的賽跑，再沿著這一年的趨勢變化，介紹今年最受關注的十個 AI Skill：誰做的、在教 AI 什麼。最後比較星星榜和 skills.sh 安裝榜。\n\n0:00 先看整年賽跑：GitHub 星星最多的 AI Skill\n1:15 今天的前十名\n1:26 1 月：spec-kit 和 Anthropic，大公司先定規矩\n2:02 3 月：Superpowers（Jesse Vincent）\n2:30 4 月：ECC 和 Karpathy 那個檔案\n3:18 6 月：ponytail 和 UI UX Pro Max\n3:59 10 月：REA 成為第一名，還有 Graphify\n4:51 11 月：Matt Pocock 的 grill-me\n5:32 不在榜上的：pstack 和 gstack\n6:04 最多星星 vs 最多安裝（skills.sh）\n6:54 接下來會怎麼走\n\n【說明】排名照 GitHub 星星（收藏數）排，收錄規則：給 AI 代理用的技能或「技能＋工具」，本身是 AI 代理／App、技能目錄、主產品是開發者服務的不收（例：firecrawl、agency-agents、orca）。星星數是 2026-12-09 讀取；一年的曲線用 Wayback Machine 存下來的 GitHub 頁面讀數，兩張快照之間以直線內插（例：ECC 在 4/5–4/25 短暫第一是內插結果，那段時間 Superpowers 沒有快照）。旁白只講快照直接讀到的數字。片中提到的爆紅原因只講有出處的；REA 10 月的成長只講快照數字，不評論原因。\n【AI 揭露】旁白為 AI 配音（ElevenLabs），製作流程有使用 AI 工具；背景音樂為自有音樂庫（AI 生成）。片中網頁畫面是真實網頁的截圖（評論引用），3D 長條圖與圖示由本頻道依公開資料製作。\n\n📎 資料來源\n• GitHub｜morluto/rea（星星數 2026-12-09 讀取） https://github.com/morluto/rea\n• GitHub｜mattpocock/skills（星星數 2026-12-09 讀取） https://github.com/mattpocock/skills\n• GitHub｜obra/superpowers（星星數 2026-12-09 讀取） https://github.com/obra/superpowers\n• GitHub｜affaan-m/ECC（星星數 2026-12-09 讀取） https://github.com/affaan-m/ECC\n• GitHub｜multica-ai/andrej-karpathy-skills（星星數 2026-12-09 讀取） https://github.com/multica-ai/andrej-karpathy-skills\n• GitHub｜DietrichGebert/ponytail（星星數 2026-12-09 讀取） https://github.com/DietrichGebert/ponytail\n• GitHub｜anthropics/skills（星星數 2026-12-09 讀取） https://github.com/anthropics/skills\n• GitHub｜nextlevelbuilder/ui-ux-pro-max-skill（星星數 2026-12-09 讀取） https://github.com/nextlevelbuilder/ui-ux-pro-max-skill\n• GitHub｜Graphify-Labs/graphify（星星數 2026-12-09 讀取） https://github.com/Graphify-Labs/graphify\n• GitHub｜github/spec-kit（星星數 2026-12-09 讀取） https://github.com/github/spec-kit\n• 一年曲線：Wayback Machine 的 GitHub repo 頁面快照（例：morluto/rea 2026-10-20） https://web.archive.org/web/20261020005704/https://github.com/morluto/rea\n• Wayback Machine｜github/spec-kit（2025-12-28） https://web.archive.org/web/20251228151157/https://github.com/github/spec-kit\n• Wayback Machine｜anthropics/skills（2026-01-01） https://web.archive.org/web/20260101070633/https://github.com/anthropics/skills\n• Andrej Karpathy 2026-01-26 串文（Thread Reader） https://threadreaderapp.com/thread/2015883857489522876.html\n• Trendshift｜andrej-karpathy-skills（4/8 登上 GitHub 熱門第一） https://trendshift.io/repositories/21654\n• pstack（Lauren Tan，Cursor 官方外掛庫） https://github.com/cursor/plugins/tree/main/pstack\n• Lauren Tan〈All Code Is Slop (Except Mine)〉逐字稿 https://sozai.app/transcript/all-code-is-slop-lauren-tan-spacexsi/\n• gstack（Garry Tan） https://github.com/garrytan/gstack\n• GitHub 部落格｜Spec-driven development with AI（2025-09-02） https://github.blog/ai-and-ml/generative-ai/spec-driven-development-with-ai-get-started-with-a-new-open-source-toolkit/\n• Simon Willison｜Superpowers（2025-10-10） https://simonwillison.net/2025/Oct/10/superpowers/\n• Anthropic｜Equipping agents for the real world with Agent Skills（2025-10-16） https://claude.com/blog/equipping-agents-for-the-real-world-with-agent-skills\n• Anthropic｜Donating Agent Skills to the Agentic AI Foundation（2026-10-22） https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation\n• skills.sh（All Time 安裝排名，2026-12-07／12-09 讀取） https://skills.sh/\n• Vercel｜State of agent skills（2026-09-25） https://vercel.com/blog/state-of-agent-skills\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#AI技能 #AgentSkills #ClaudeCode #GitHub #Karpathy #AI代理 #JimAINotebook",
+    "duration": 468,
+    "tags": [
+      "AI代理",
+      "AI技能",
+      "Agent Skills",
+      "Claude Code",
+      "GitHub",
+      "JimAINotebook",
+      "Karpathy",
+      "SKILL.md",
+      "yt:cc=on"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/77VZm-7yGpY/maxresdefault_en.jpg",
+    "title": "2026 AI Skill 排行榜：誰崛起、誰殞落？（1月→12月）",
+    "view_count": 5257
+  },
   "79aYa7r-qeI": {
     "categories": [
       "Science & Technology"
@@ -2941,6 +2965,24 @@
     "thumbnail": "https://i.ytimg.com/vi/ANTk633bmGc/maxresdefault.jpg",
     "title": "川普、司法部長力挺，議員卻要他下台！黃仁勳明年再下台機率衝破 5 成",
     "view_count": 53530
+  },
+  "AX0V8559mIc": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-15",
+    "description": "# 老謝開講 EP306 #財訊 feat. 台南市市長黃偉哲 https://www.wealth.com.tw/videos/71e1f868-7fa4-44e2-ab87-9319b864d3f4\n★ 專訪文章連結：黃偉哲2900天的台南告白　文化古都如何躍升為全球AI重鎮？ https://www.wealth.com.tw/articles/ed9e2d74-33a3-4355-8bbc-1c0af5c0dff7\n# 臺南市政府\n(臺南市政府廣告)\n\n成為這個頻道的會員並獲得福利：\nhttps://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join",
+    "duration": 35,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/AX0V8559mIc/maxresdefault.jpg",
+    "title": "從古都變全球AI重鎮！ 8年有成臺南正在加速",
+    "view_count": 347
   },
   "Adc2r2EgXkM": {
     "categories": [
@@ -4998,6 +5040,35 @@
     "date": "2026-10-05",
     "title": "Anthropic為AI意識槓上教宗【AI新聞快報 2026/10/06】"
   },
+  "K05RUlWpeKw": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-08",
+    "description": "0:00 比爾蓋茲寫信給美國新國會\n0:37 這是誰寫的：Bill Gates（微軟、蓋茲基金會）\n1:09 AI 不是下一台個人電腦：「我的感覺不一樣了」\n2:45 第一、二步：國會自己用 AI、用 AI 幫人民（Medicaid）\n4:31 第三、四步：單一負責人、準備工作的衝擊\n6:20 第五步：公開安全資料（Amodei、OpenAI 兩篇文章）\n8:08 第六、七步：保護孩子、ARTEX 與網路防禦\n10:02 兩個好處與更難的問題\n11:21 各方反應與結論\n\n2026年12月3日，比爾蓋茲寫了一封公開信給美國國會，收件人包括明年1月才上任的新議員。一個一輩子希望科技越快越好的人，這次說：「對 AI，我的感覺不一樣了。」他要新國會在頭一百天先做七件事：自己用 AI、用 AI 替人民辦事、找一個負責的人、準備好工作的衝擊、要求公開安全資料、保護孩子、補強資訊安全和生物安全。這一集照信的順序一段一段讀，最後補上各方的反應和批評。\n\n【公平揭露】本片是 Bill Gates 公開信的導讀，片中七個建議是他的看法。蓋茲 2020 年離開微軟董事會，但在 2026年8月的文章中表示仍與科技業有財務關係；蓋茲基金會與 OpenAI、Anthropic、Google、微軟都有合作（例如與 OpenAI 的 Horizon1000）；信中點名的好例子 NextLadder Ventures 由蓋茲基金會出資，Anthropic 是它的 AI 合作夥伴；微軟是 OpenAI 的大股東（約 27%）。Anthropic 延後訓練六週、OpenAI 的能力上限都是公司自述，外界無法查證。信中「會用 AI 的國會辦公室效率兩倍以上」是作者的估計。\n\n【聲明】本頻道與微軟、蓋茲基金會、OpenAI、Anthropic、Google 及片中提到的其他公司或機構均無任何合作、業配或贊助關係。文件段落為本頻道重新排版的短句引用（評論與教育目的），不是原網站截圖。3D 動畫為示意。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像授權（已調色裁切）\n• Italy Lockdown - IMG 6469 (49727983063).jpg：N i c o l a from Fiumicino (Rome), Italy，CC BY 2.0（Wikimedia Commons）\n• Bill Gates 2017 (cropped).jpg：Kuhlmann /MSC，CC BY 3.0 de（Wikimedia Commons）\n• Bill Gates - 2023 - P062021-967902 (cropped).jpg：European Commission - Photographer: Lukasz Kobus，CC BY 4.0（Wikimedia Commons）\n• 公有領域：United States Capitol west front edit2.j、U.S. Capitol Rotunda (30336273112).jpg、Civilian Conservation Corps - NARA - 195、Bill Gates - Nov. 8, 2019.jpg、American veteran art students in Paris –、Cotton Shipments) - (Arrival of Cotton S、President Bush signs H.R. 1298, the Unit、Cerenkov Effect.jpg\n• Pexels：MART PRODUCTION、RDNE Stock project、SHVETS production、Usman AbdulrasheedGambo、Yan Krukau、olia danilevich\n🖼 封面照片：歐洲議會 DEVE 委員會與 Bill Gates 座談（2025-06-24），攝影 Philippe Buissin，© European Union 2025 – Source: EP（Wikimedia Commons「Bill Gates - DEVE Extraordinary meeting - 2025 - EP-186612C PB9 643／673／743.jpg」）。\n\n📎 主要資料來源\n• Bill Gates：An open letter to Congress（Gates Notes，2026年12月3日） https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress\n• Bill Gates：The turbulent AI era is here（Gates Notes，2026年8月26日） https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/a-turbulent-ai-era-and-critical-choices-to-make\n• Dario Amodei：We Must Pace the Frontier, Part 2（2026年11月30日） https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n• Sam Altman、Greg Brockman：People must remain in control of the future（OpenAI，2026年11月30日） https://openai.com/index/people-must-remain-in-control-of-the-future/\n• KFF：2025 年預算調和法的 Medicaid 工作要求 https://www.kff.org/medicaid/issue-brief/a-closer-look-at-the-work-requirement-provisions-in-the-2025-federal-budget-reconciliation-law/\n• Gates Foundation：NextLadder Ventures（2025年7月） https://www.gatesfoundation.org/about/newsroom/press-releases/2025/07/nextladder-ventures-economic-mobility\n• Qualys：ARTEX Moves at Machine Speed（2026年11月15日） https://blog.qualys.com/product-tech/2026/11/15/artex-moves-at-machine-speed-what-risk-owners-need-to-change\n• Pew Research Center：34% of U.S. adults have used ChatGPT（2025年6月25日；大學 51%、高中以下 18%） https://www.pewresearch.org/short-reads/2025/06/25/34-of-us-adults-have-used-chatgpt-about-double-the-share-in-2023/\n• Fox Baltimore：Gates urges new Congress to make AI top priority（2026年12月4日） https://foxbaltimore.com/news/nation-world/bill-gates-urges-new-congress-make-ai-top-priority-in-7-specific-steps-government-agencies-artificial-intelligence\n• Fox News：Senators split on Gates' AI warning（2026年10月5日） https://foxnews.com/politics/gop-senators-skeptical-bill-gates-fearmongering-ai-warning-democrats-sound-alarm\n• ABC7：Expert questions Gates's prescription（2026年8月27日） https://abc7news.com/story/bill-gates-diagnoses-problems-ai-expert-questions-prescription/19743763/\n• CNBC：Bill Gates, The Age of AI has begun（2023年3月21日） https://www.cnbc.com/2023/03/21/bill-gates-openai-gpt-most-important-advance-in-technology-since-1980.html\n• Microsoft：Microsoft announces change to its board of directors（2020年3月13日） https://news.microsoft.com/2020/03/13/microsoft-announces-change-to-its-board-of-directors/\n• Microsoft：The next chapter of the Microsoft–OpenAI partnership（2025年10月28日；微軟持有約 27%） https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/\n\n#比爾蓋茲 #人工智慧 #JimAINotebook",
+    "duration": 789,
+    "tags": [
+      "AI",
+      "AI 安全",
+      "AI 政策",
+      "AI 監管",
+      "Anthropic",
+      "Bill Gates",
+      "JimAINotebook",
+      "Medicaid",
+      "OpenAI",
+      "yt:cc=on",
+      "公開信",
+      "比爾蓋茲",
+      "比爾蓋茲公開信",
+      "美國國會"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/K05RUlWpeKw/maxresdefault_en.jpg",
+    "title": "比爾蓋茲公開信：AI 時鐘一月開始倒數",
+    "view_count": 4410
+  },
   "K1cnH5DBplY": {
     "categories": [
       "Science & Technology"
@@ -6638,6 +6709,32 @@
     "title": "普通投資者（散戶）的優勢是什麼？",
     "view_count": 1748
   },
+  "Pyt2PlKCfAQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-15",
+    "description": "0:00 示範：ChatGPT 自己玩 2048\n0:39 Sam Altman（OpenAI）：用電腦的方式又要變了\n1:59 電腦操作為什麼一直很慢：一張一張截圖\n2:32 Skydive 怎麼變快：即時影片＋聲音（寫信、白板示範）\n5:04 安全檢查，以及 17 倍、5 倍各是什麼\n6:02 示範：找影片、猜拳、Illustrator 畫時鐘\n8:33 Ryan Hileman 與 Steve：手不方便，用講的剪片\n11:58 限制：只有 Mac、高價方案、一週約 5 小時\n13:02 隱私、副煞車、Apple 的新警告\n13:53 結論：三個可以自己觀察的訊號\n\nOpenAI 2026年12月14日發表 Skydive：ChatGPT 的 Mac 版直接看著你的螢幕、聽你講話、自己動滑鼠和鍵盤。這一集用官方示範畫面看它能做到哪裡、為什麼這次快這麼多，再看限制：只有 Mac、要付高價方案、一週能用的時間有限、還要把整個螢幕給它看。\n\n【數字口徑】\n• 17 倍＝反應時間：點一個在螢幕上移動的目標，從看到畫面到點下去（Default 模式；Fastest 模式約 26 倍）。比較對象是 ChatGPT 現有的電腦操作。OpenAI 自測。\n• 5 倍＝整件工作：OpenAI 用 OSWorld 2.1 自測，舊做法平均每題約 11 分鐘、Skydive 約 2 分鐘，答對比例差不多（人類中位數約 1.6 小時）。\n• 官方頁與 Altman 也說「快 10 倍以上」，是比較籠統的口徑；片中只用 17 倍並說明是反應時間。\n• 一週約 5 小時＝最便宜的 Pro 方案（Pro 100），把整週 ChatGPT＋Codex 額度全部拿來用 Skydive 的 OpenAI 估算；Pro 200 約 10 小時、Pro 500 約 25 小時（Fastest 模式約 2.7 小時）、Business Premium 約 5 小時。\n• 模型：官方頁寫建立在 GPT-6 系列上；發表會中工程師 Hanson（約 20:50）口頭提到以 Terra 為基礎。\n• Apple macOS 將加警告：只有彭博社報導（經 The Next Web 轉述），片中標「照彭博社的報導」。\n\n🎬 示範畫面與講者原聲取自 OpenAI 官方發表影片（評論引用，加上中英字幕；部分示範為加速播放，畫面右上有標示）\n• OpenAI｜Skydive 發表會（2026-12-14，YouTube 官方頻道） https://www.youtube.com/watch?v=suIHOhNhgao\n講者：Sam Altman（OpenAI 執行長）、Ari Weinstein、Ryan Hileman、Luke（OpenAI Skydive 團隊）、Tomer（OpenAI 安全團隊）。\n原聲片段：0:17.1–0:34.3；17:10.8–17:41.5；11:32.6–11:49.1；22:15.3–22:33.9\n示範片段：2:40.3–3:12.3；2:12.5–2:25.6；3:48.7–4:36.0；6:03.5–6:17.3；7:14.6–7:45.4；9:44.5–9:50.7；10:08.8–10:26.9；10:39.7–10:54.0；13:00.9–14:10.2；15:19.9–16:39.7；2:25.7–2:40.3；3:29.5–3:48.6；5:11.0–5:37.5；5:37.5–6:03.4；6:31.0–7:02.0；8:18.0–8:47.0；9:07.0–9:37.0；10:27.0–10:39.6；4:36.1–4:47.0\nPremiere 短片：Danny Kurtzman 與 Steve Way（The Good Bad Things），收錄於 OpenAI 發表影片。\n\n【說明】本頻道與 OpenAI、The Good Bad Things 及片中提到的公司均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📎 資料來源\n• OpenAI｜Skydive 發表會（2026-12-14，YouTube 官方頻道） https://www.youtube.com/watch?v=suIHOhNhgao\n• OpenAI｜Meet Skydive（官方介紹頁） https://openai.com/index/meet-skydive/\n• OpenAI｜Skydive 系統卡附錄（Deployment Safety Hub） https://deploymentsafety.openai.com/gpt-6-1-terra/skydive\n• MacRumors｜OpenAI Skydive：即時控制 Mac、用量與方案（2026-12-14） https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/\n• 9to5Mac｜OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT（2026-12-14） https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/\n• The Next Web｜OpenAI Skydive（轉述 Bloomberg：Apple macOS 將加控制警告）（2026-12-14） https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#OpenAI #Skydive #ChatGPT #SamAltman #電腦操作 #ComputerUse #AI代理 #Mac #演講訪談系列 #JimAINotebook",
+    "duration": 898,
+    "tags": [
+      "AI代理",
+      "ChatGPT",
+      "ComputerUse",
+      "JimAINotebook",
+      "Mac",
+      "OpenAI",
+      "SamAltman",
+      "Skydive",
+      "yt:cc=on",
+      "演講訪談系列",
+      "電腦操作"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/Pyt2PlKCfAQ/maxresdefault.jpg",
+    "title": "Skydive 是什麼？ChatGPT 開始自己用電腦｜OpenAI 執行長 Altman",
+    "view_count": 257
+  },
   "Q0o_qMtMzBc": {
     "categories": [
       "News & Politics"
@@ -7099,6 +7196,33 @@
     "thumbnail": "https://i.ytimg.com/vi/S59hLVaZmQ8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLBvWA7YvgPRDRoufz6aKClN7oeibg",
     "title": "三星 Google AI 眼鏡正式開賣，下單前還有兩件事要確認 #Shorts",
     "view_count": 288
+  },
+  "SBO5VsoPNE4": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-12",
+    "description": "0:00 Dex Horthy：關燈的軟體工廠開始出現裂縫\n1:15 軟體工廠是什麼：從工單到上線的一條生產線\n2:19 Uber（Adam Huda、Ty Smith）：Minion 工廠走一遍萬聖節功能\n5:11 Factory（Dex Horthy、Kyle Mistele）：兩個 PR 規則、十萬行遷移\n6:52 Warp：開放工廠規格與五座範例工廠\n9:37 StrongDM：程式碼不准人寫、也不准人審\n11:08 為什麼關燈工廠會出問題：審查塞車與可維護性\n12:34 強化學習只看測試，看不到爛架構\n14:07 Dex Horthy：在 AI 動工前做決定、審計畫\n15:26 把判斷寫成規則和閘門：lint、綠色通道、核心架構\n\n一群 AI 自己接工單、寫程式、跑測試、審查、合併——這就是最近很常聽到的「軟體工廠」。這一集跟著 Uber 的 Minion 工廠走一遍真的上線過的萬聖節功能，再看 Factory 的工作線、Warp 寫成設定檔的開放工廠規格和五座範例工廠，以及 StrongDM 不准人寫、也不准人審的「關燈工廠」。最後用 Dex Horthy 的演講回答：讓一群 AI 自己寫軟體，人還要做什麼？\n\n🎤 演講原片（講者原聲為短段剪輯，加上中英字幕，用於評論與介紹）\n• Dex Horthy｜Harness Engineering is Not Enough: Why Software Factories Fail（AI Engineer World's Fair 2026） https://www.youtube.com/watch?v=Ib5GBkD555M\n• Ross Cefalu, Dex Horthy, Kyle Mistele（Factory）｜Stop Prompting, Start Delegating（AI Engineer Code Summit 2026） https://www.youtube.com/watch?v=OU0iA4Xo3Xw\n• Adam Huda & Ty Smith（Uber）｜The Infinite Improbability of Factory Engineering at Uber（PortCon 2026） https://www.youtube.com/watch?v=EBh4TtQi7Qs\n原聲片段：Dex Horthy 1:06.3–1:25.4；Uber 22:09.4–22:32.4；Dex Horthy 26:43.0–26:58.5；Uber 4:29.3–4:52.1；Dex Horthy 16:49.8–17:15.2；Dex Horthy 36:56.2–37:13.3 ＋ 37:16.4–37:21.0\n\n【說明】數字與做法以各講者、各公司公開的說法為準（例如 Uber 的 15%、Horthy 的「三到六個月」是他們自己的經驗與估計）。投影片與網頁截圖為短段引用（評論與教育目的）。本頻道與 Uber、Factory、HumanLayer、Warp、StrongDM 及片中講者均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像與截圖出處\n• Slide: Uber · PortCon 2026\n• Slide: Factory · AI Engineer Code Summit\n• Video: AI Engineer · Factory demo\n• Slide: Dex Horthy · AI Engineer World's Fair\n• Video: Port · PortCon\n• Video: AI Engineer\n• Video: Usman AbdulrasheedGambo / Pexels（Pexels License (free to use, attribution not required) — Usman AbdulrasheedGambo）\n• Screenshot: github.com/warpdotdev/warp-factory-examples（Screenshot of public GitHub repo (warpdotdev/warp-factory-examples; see repo LICENSE) — commentary use）\n• Screenshot: github.com/warpdotdev/open-factory-spec（Screenshot of public GitHub repo README — commentary use）\n• Screenshot: github.com/warpdotdev/warp-factory-examples（Screenshot of public GitHub repo — commentary use）\n• Screenshot: factory.strongdm.ai（Screenshot of public web page — commentary use）\n• 封面照片：BMW Werk Leipzig 車身產線（Wikimedia Commons，CC BY-SA 2.0 de，已裁切調色）https://commons.wikimedia.org/wiki/File:BMW_Leipzig_MEDIA_050719_Download_Karosseriebau_max.jpg\n\n📎 資料來源\n• Dex Horthy｜Harness Engineering is Not Enough: Why Software Factories Fail（AI Engineer World's Fair 2026） https://www.youtube.com/watch?v=Ib5GBkD555M\n• Ross Cefalu, Dex Horthy, Kyle Mistele（Factory）｜Stop Prompting, Start Delegating（AI Engineer Code Summit 2026） https://www.youtube.com/watch?v=OU0iA4Xo3Xw\n• Adam Huda & Ty Smith（Uber）｜The Infinite Improbability of Factory Engineering at Uber（PortCon 2026） https://www.youtube.com/watch?v=EBh4TtQi7Qs\n• Warp｜Introducing the Open Factory Spec（2026-12-10） https://x.com/warpdotdev/status/2131089309084029166\n• GitHub｜warpdotdev/open-factory-spec https://github.com/warpdotdev/open-factory-spec\n• GitHub｜warpdotdev/warp-factory-examples https://github.com/warpdotdev/warp-factory-examples\n• StrongDM AI｜Software Factories And The Agentic Moment（2026-02-06） https://factory.strongdm.ai/\n• Simon Willison｜How StrongDM's AI team build serious software without even looking at the code（2026-02-07） https://simonwillison.net/2026/Feb/7/software-factory/\n• Addy Osmani｜Software Factories, Light and Dark（2026-07-20） https://addyosmani.com/blog/software-factories/\n• The New Stack｜Factory acquires HumanLayer（2026-11-04） https://thenewstack.io/factory-acquires-humanlayer-agents\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#軟體工廠 #AI寫程式 #agent #DexHorthy #Uber #Factory #Warp #StrongDM #程式碼審查 #演講訪談系列 #JimAINotebook",
+    "duration": 1098,
+    "tags": [
+      "AI寫程式",
+      "DexHorthy",
+      "Factory",
+      "JimAINotebook",
+      "StrongDM",
+      "Uber",
+      "Warp",
+      "agent",
+      "yt:cc=on",
+      "演講訪談系列",
+      "程式碼審查",
+      "軟體工廠"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/SBO5VsoPNE4/maxresdefault_en.jpg",
+    "title": "軟體工廠來了，工程師變廠長？",
+    "view_count": 6164
   },
   "SEYe_Cq5DO4": {
     "categories": [
@@ -8472,6 +8596,31 @@
     "title": "吃播聊投資，峰哥怎麼看債券ETF？長期資金，選0050或台積電？市場反彈，佑佑加碼部位的資產翻正了嗎？｜佑佑，峰哥｜人人都能學會",
     "view_count": 8523
   },
+  "XfKCTnLDU24": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-11",
+    "description": "0:00 1933年，羅斯福要民眾交出黃金\n0:55 Ken Rogoff（哈佛）：美國違約過\n1:40 違約是什麼？黃金條款\n3:34 1935年 Perry 案：違憲，卻沒有賠償\n5:51 不用宣布的違約：通貨膨脹\n8:57 誰在付？存錢的人和欠錢的政府\n10:52 美國現在的債、利率回升與日本\n14:59 金融壓抑：二戰後怎麼把債降下來\n16:49 中央銀行獨立，和下一次危機\n\n美國欠了 40.8 兆美元，會違約嗎？哈佛經濟學家 Ken Rogoff 說：美國以前就違約過，以後真的需要，也會再做一次。這一集從 1933 年的黃金條款和 1935 年 Perry 案講起，再看「不用宣布的違約」——通貨膨脹和金融壓抑——到底是誰在付；也把訪談裡的數字拿去跟美國財政部、勞工統計局、國會預算辦公室的資料比對。\n\n⚠️ 本片整理 Rogoff 的看法與歷史資料；他對未來的判斷是個人估計。本片不構成任何投資建議。\n\n🎤 原片：Felix Prehn × Kenneth Rogoff〈Harvard Economist Ken Rogoff: 'The US WILL Default'〉（2026-12）https://www.youtube.com/watch?v=DcX51SwBMp4\n講者原聲為短段剪輯並加上中英字幕，用於評論與介紹：2:03.5–2:34.0、4:25.6–4:56.7、21:32.7–22:00.8、24:27.8–24:55.8、31:17.8–31:31.9；介紹畫面 2:20–2:27、4:26–4:33。\n\n【說明】主持人 Felix Prehn 經營投資教學頻道；片中他的提問與說法（例如穩定幣、通貨膨脹比加稅容易）都標明是主持人的話。文件段落為本頻道重新排版的短句引用（評論與教育目的）。本頻道與 Kenneth Rogoff、Felix Prehn 及片中提到的機構均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像授權（已調色裁切）\n• Notice: U.S. Government, 1933 · Public domain\n• Banknote: U.S. Treasury, 1928 · Public domain\n• Banknote: National Museum of American History · Public domain\n• Photo: Harris & Ewing, 1930s · Public domain\n• Photo: U.S. Government, 1944 · Public domain\n• Photo: White House / National Archives, 1971 · Public domain\n• Photo: Warren K. Leffler / Library of Congress, 1979 · Public domain\n• Photo: MeanieHyaena / Wikimedia Commons · CC BY 4.0\n• Photo: Federal Reserve · Public domain\n• Photo: Architect of the Capitol · Public domain\n• Photo: Syced / Wikimedia Commons · CC0\n• Photo: David Iliff · CC BY-SA 3.0\n• Footage: Universal Newsreel, 1933 · Public domain\n• Footage: Richard Nixon Presidential Library, 1971 · Public domain\n• Footage: Pexels\n• Footage: Pixabay\n\n📎 資料來源\n• Felix Prehn × Kenneth Rogoff｜Harvard Economist Ken Rogoff: 'The US WILL Default'（2026-12） https://www.youtube.com/watch?v=DcX51SwBMp4\n• Perry v. United States, 294 U.S. 330（1935） https://www.law.cornell.edu/supremecourt/text/294/330\n• Executive Order 6102（1933-04-05，American Presidency Project） https://www.presidency.ucsb.edu/documents/executive-order-6102-requiring-gold-coin-gold-bullion-and-gold-certificates-be-delivered\n• FDR Library｜Master Speech File #790（1935 年未發表的黃金條款判決講稿） http://www.fdrlibrary.marist.edu/_resources/images/msf/msf00790\n• U.S. Treasury｜Debt to the Penny（2026-12-08） https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/\n• U.S. Treasury｜Monthly Treasury Statement（2026 會計年度） https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/\n• CBO｜The Budget and Economic Outlook: 2026 to 2036 https://www.cbo.gov/publication/61882\n• BLS｜CPI-U（CUUR0000SA0） https://data.bls.gov/timeseries/CUUR0000SA0\n• BLS｜Consumer prices up 9.1 percent over the year ended June 2022 https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm\n• FRED｜10-Year Treasury Constant Maturity Rate（DGS10） https://fred.stlouisfed.org/series/DGS10\n• FRED｜Federal Debt Held by the Public as Percent of GDP（FYPUGDA188S） https://fred.stlouisfed.org/series/FYPUGDA188S\n• Cruces & Trebesch｜Sovereign Defaults: The Price of Haircuts https://www.cesifo.org/DocDL/cesifo1_wp3604.pdf\n• Reinhart & Sbrancia｜The Liquidation of Government Debt（NBER WP 16893） https://www.nber.org/papers/w16893\n• Federal Reserve History｜The Treasury-Fed Accord, 1951 https://www.federalreservehistory.org/essays/treasury-fed-accord\n• IMF｜Japan: 2026 Article IV Mission Concluding Statement https://www.imf.org/en/news/articles/2026/02/13/imf-cs-02172026-japan-staff-concluding-statement-of-the-2026-article-iv-mission\n• St. Louis Fed｜Regulated Payment Stablecoins Become Reality（GENIUS Act） https://www.stlouisfed.org/on-the-economy/2025/dec/regulated-payment-stablecoins-become-reality-us\n• Kenneth Rogoff｜Our Dollar, Your Problem（Yale University Press, 2025） https://rogoff.scholars.harvard.edu/publications/our-dollar-your-problem-insiders-view-seven-turbulent-decades-global-finance-and\n• Rogoff (1985)｜The Optimal Degree of Commitment to an Intermediate Monetary Target（QJE） https://doi.org/10.2307/1885679\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#美國債務 #違約 #通貨膨脹 #KenRogoff #金融壓抑 #美國公債 #黃金條款 #演講訪談系列 #JimAINotebook",
+    "duration": 1242,
+    "tags": [
+      "JimAINotebook",
+      "KenRogoff",
+      "yt:cc=on",
+      "演講訪談系列",
+      "美國債務",
+      "美國公債",
+      "通貨膨脹",
+      "違約",
+      "金融壓抑",
+      "黃金條款"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/XfKCTnLDU24/maxresdefault_en.jpg",
+    "title": "哈佛教授：美國國債會違約｜Ken Rogoff",
+    "view_count": 15432
+  },
   "XfPj1H18OGE": {
     "categories": [
       "Education"
@@ -9098,6 +9247,35 @@
     "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
     "date": "2026-09-23",
     "title": "OpenAI早見槍擊警訊卻未報警【AI新聞快報 2026/09/24】"
+  },
+  "ZgABRubdY20": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-14",
+    "description": "0:00 張忠謀（台積電創辦人）：矽盾？「我不這樣想」\n1:26 全世界有多依賴台積電：九成以上的先進晶片\n2:01 晶圓代工：不跟客戶競爭的商業模式\n2:43 信任：英特爾訂單與分擔罰款\n3:55 人與運氣：日本廠良率、全球化的時機\n4:43 依賴能不能變成保護：停產衝擊與矽盾由來\n5:32 張忠謀 2022 vs 2026：兩次怎麼看矽盾\n6:07 矽盾為什麼可能沒用？兩派看法與十兆美元\n7:55 全球化已死：往外搬，核心留台灣\n8:44 美國成本約兩倍、毛利率與德州計畫\n9:49 AI 不是泡沫，以及這集的答案\n\n台積電創辦人張忠謀 2026年12月上哈佛商業評論的 podcast《HBR IdeaCast》。主持人問：很多人覺得台積電能保護台灣不被中國拿下，他怎麼看？他說：「我不這樣想。」這一集分三步看：全世界為什麼離不開台積電（不跟客戶競爭、說到做到、留得住的工程師）；這種依賴能不能變成保護（矽盾的由來、他 2022 與 2026 的兩次說法、外界兩派看法）；全球化結束以後，台積電怎麼走（往外分散、核心留台灣、美國成本約兩倍、AI）。\n\n🎧 節目原音（講者原聲為短段剪輯，加上中英字幕，用於評論與介紹）\n• HBR IdeaCast 第 1108 集｜TSMC Founder Morris Chang on Building a Company the World Depends On（2026-12-08，主持 Adi Ignatius、Alison Beard） https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on\n原聲片段著作權屬 Harvard Business School Publishing；原聲片段：21:26.6–21:44.6 ＋ 21:46.0–21:55.7；16:42.7–16:59.6；28:03.6–28:33.4\n\n【說明】「九成以上先進晶片由台積電製造」是主持人在節目中的說法；美國單位成本「約兩倍」是張忠謀本集的說法；用電「約全台一成」是媒體依台積電永續報告換算。自傳下冊的 40 奈米經歷依媒體對該書的轉述。「約十兆美元」是彭博經濟研究 2026年2月模型中，美中為台灣開戰第一年的全球損失估計。文件畫面為重新排版的引用卡。本頻道與張忠謀、台積電、哈佛商業評論及片中提到的公司均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 照片出處\n• Photo: Office of the President, Taiwan · CC BY 2.0（https://commons.wikimedia.org/wiki/File:11.09_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9D%8E%E5%9C%8B%E9%BC%8E%E7%8D%8E%E9%A0%92%E7%8D%8E%E5%85%B8%E7%A6%AE%E3%80%8D_-_53319959711_(cropped).jpg）\n• Photo: Office of the President, Taiwan · CC BY 2.0（https://commons.wikimedia.org/wiki/File:Morris_Chang_20171123.jpg）\n• Photo: Office of the President, Taiwan · CC BY 2.0（https://commons.wikimedia.org/wiki/File:Morris_Chang_at_the_Office_of_President,_Taiwan_20181112.jpg）\n• Photo: Office of the President, Taiwan · CC BY 2.0（https://commons.wikimedia.org/wiki/File:Morris_Chang_2021APEC.jpg）\n• MIT yearbook, 1951 · public domain（https://commons.wikimedia.org/wiki/File:Morris_Chang_1951_MIT_yearbook_portrait.jpg）\n• Photo: The White House · public domain（https://commons.wikimedia.org/wiki/File:Joe_Biden_at_the_TSMC_Semiconductor_Plant_in_Phoenix_(P20221206AS-0794).jpg）\n• Photo: Hunter Trick · CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:231105-1_TSMC_Fab_21_construction.jpg）\n\n📎 資料來源\n• HBR IdeaCast 第 1108 集｜TSMC Founder Morris Chang on Building a Company the World Depends On（2026-12-08，主持 Adi Ignatius、Alison Beard） https://hbr.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on\n• Apple Podcasts｜HBR IdeaCast https://podcasts.apple.com/hk/podcast/hbr-ideacast/id152022135\n• Focus Taiwan｜張忠謀談往外搬、核心留台灣（2026-12-10） https://focustaiwan.tw/business/202612100006\n• Taipei Times｜Morris Chang on 60 Minutes: silicon shield（2022-10-12） https://taipeitimes.com/News/taiwan/archives/2022/10/12/2003786874\n• Taiwan News｜TSMC founder on CBS 60 Minutes（2022-10） https://www.taiwannews.com.tw/en/news/4683036\n• The Register｜TSMC founder: globalization almost dead（2022-12-08） https://www.theregister.com/2022/12/08/tsmc_founder_globalization/\n• Fortune｜Chang at TSMC Arizona: \"Globalization is almost dead\"（2022-12-17） https://fortune.com/2022/12/17/semiconductor-exports-free-trade-subsidies-china-ban-biden-morris-chang-tsmc/\n• The Register｜Morris Chang: in chips, globalization is dead（2023-03-16） https://www.theregister.com/2023/03/16/globalization_morris_chang_tsmc/\n• Fortune｜US pulls TSMC waiver (VEU) for Nanjing（2025-09-03） https://fortune.com/asia/2025/09/03/us-pulls-tsmc-waiver-china-shipments-chip-supplies/\n• The Register｜US revokes TSMC Nanjing fast-track status（2025-09-03） https://www.theregister.com/2025/09/03/trump_tsmc_china/\n• TSMC｜November 2026 revenue report（2026-12-10） https://pr.tsmc.com/english/news/3361\n• CFR｜David Sacks: Will China’s Reliance on Taiwanese Chips Prevent a War?（2023-07-06） https://www.cfr.org/articles/will-chinas-reliance-taiwanese-chips-prevent-war\n• Reuters via Yahoo Finance｜US orders TSMC to halt advanced AI chip shipments to China（2024-11-10） https://finance.yahoo.com/news/us-orders-tsmc-stop-sending-093000712.html\n• Lawfare｜Taiwan’s Silicon Shield Is Turning Into a Target（2025-08-21） https://www.lawfaremedia.org/article/taiwan-s-silicon-shield-is-turning-into-a-target\n• Fortune｜TSMC chairman Mark Liu on CNN: no winners in a war（2022-08-02） https://fortune.com/2022/08/02/tsmc-mark-liu-china-invasion-of-taiwan-over-nancy-pelosi-visit-disaster-no-winners/\n• The Register｜TSMC chairman: nobody can control TSMC by force（2022-08-03） https://www.theregister.com/2022/08/03/tsmc_chairman_interview/\n• Bloomberg｜The $10 Trillion Fight: Modeling a US-China War Over Taiwan（2026-02-10） https://www.bloomberg.com/news/articles/2026-02-10/the-10-trillion-fight-modeling-a-us-china-war-over-taiwan\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#張忠謀 #MorrisChang #台積電 #TSMC #矽盾 #SiliconShield #半導體 #晶圓代工 #全球化 #亞利桑那 #HBRIdeaCast #演講訪談系列 #JimAINotebook",
+    "duration": 700,
+    "tags": [
+      "HBRIdeaCast",
+      "JimAINotebook",
+      "MorrisChang",
+      "SiliconShield",
+      "TSMC",
+      "yt:cc=on",
+      "亞利桑那",
+      "全球化",
+      "半導體",
+      "台積電",
+      "張忠謀",
+      "晶圓代工",
+      "演講訪談系列",
+      "矽盾"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/ZgABRubdY20/maxresdefault_en.jpg",
+    "title": "台積電保護得了台灣嗎？｜台積電創辦人張忠謀",
+    "view_count": 1002
   },
   "ZgdwZYw_NnA": {
     "categories": [
@@ -12518,6 +12696,34 @@
     "title": "沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF",
     "view_count": 59932
   },
+  "njvwszeWNZ0": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-13",
+    "description": "0:00 Geoffrey Hinton：我們正處在一場跟哥白尼一樣大的革命\n1:20 兩派 AI：一個字的意思＝一組特徵\n2:19 手與手套：AI 怎麼理解一句話\n3:50 主觀經驗：AI 有沒有感覺？\n6:01 數位 vs 類比：會死的計算、999 個同學\n8:41 子目標：AI 為什麼會想要更多控制\n10:27 小老虎：停不下來，就讓它不想傷害我們\n11:00 功能性情緒與母性本能\n12:41 養雞實驗：獎勵合作，以及 1% 的研究經費\n\n諾貝爾物理獎、圖靈獎得主 Geoffrey Hinton 2026年11月在劍橋大學的演講，講題只有一句：我們是不是正在創造外星生物？這一集跟著他的三步看：AI 懂語言的方式跟我們有多像（手與手套、主觀經驗）；它哪裡不像我們（會死的計算、999 個同學）；如果它比我們聰明，我們要怎麼跟它住在同一顆星球上（子目標、小老虎、媽媽與嬰兒）。\n\n🎤 演講原片（講者原聲為短段剪輯，加上中英字幕，用於評論與介紹）\n• Geoffrey Hinton｜Are we Creating Alien Beings?（CUPS Maxwell Talk 2026，劍橋大學物理學會，與 Archimedeans 合辦） https://www.youtube.com/watch?v=JVuSYB9iqwo\n原片：Cambridge University Physics Society（CUPS）頻道；畫面：Geoffrey Hinton｜University of Cambridge (2026)；原片說明註明部分畫面由 Royal Society 與 Jason Brooks 提供。\n原聲片段：22:18.5–22:39.8 ＋ 23:15.2–23:20.3；10:50.9–11:19.2；42:07.8–42:32.1；20:40.2–21:01.3；27:56.3–28:01.7 ＋ 28:25.4–28:43.7；31:55.9–32:25.6\n\n【說明】觀點與估算（例如「一句話約一百位元」「效率高出幾十億倍」「研究經費 1% 對 30%」）以 Hinton 本人的說法為準；Anthropic 的勒索實驗是刻意設計的模擬測試。網頁截圖為短段引用（評論與教育目的）。本頻道與片中講者、劍橋大學物理學會（CUPS）及片中提到的公司均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像與截圖出處\n• Copernicus · De revolutionibus manuscript · public domain（https://commons.wikimedia.org/wiki/File:De_Revolutionibus_manuscript_p9b.jpg）\n• On the Origin of Species, 1859 · public domain（https://commons.wikimedia.org/wiki/File:Origin_of_Species_title_page.jpg）\n• Photo: Florian Hirzinger · CC BY-SA 3.0（https://commons.wikimedia.org/wiki/File:CERN_Server_03.jpg）\n• Photo: John Tuggle · CC BY 2.0（https://commons.wikimedia.org/wiki/File:Tiger_Cubs_(4761599494).jpg）\n• Photo: Joselodos · CC0（https://commons.wikimedia.org/wiki/File:Bengal_tiger_walking_on_the_grass.jpg）\n• Anthropic · Jun 2025\n• OpenAI · Aug 2026\n• Anthropic · Apr 2026\n\n📎 資料來源\n• Geoffrey Hinton｜Are we Creating Alien Beings?（CUPS Maxwell Talk 2026，劍橋大學物理學會，與 Archimedeans 合辦） https://www.youtube.com/watch?v=JVuSYB9iqwo\n• Nobel Prize｜The Nobel Prize in Physics 2024 press release https://www.nobelprize.org/prizes/physics/2024/press-release/\n• ACM｜2018 ACM A.M. Turing Award https://awards.acm.org/about/2018-turing\n• New York Times｜‘The Godfather of A.I.’ Leaves Google and Warns of Danger Ahead（2023-05-01） https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html\n• Hinton｜Learning distributed representations of concepts（Cognitive Science Society 1986） https://escholarship.org/uc/item/79w838g1\n• Michael et al.｜What Do NLP Researchers Believe? Results of the NLP Community Metasurvey（2022） https://arxiv.org/abs/2208.12852\n• David Chalmers｜Could a Large Language Model be Conscious?（2023） https://arxiv.org/abs/2303.07103\n• Hinton｜The Forward-Forward Algorithm（mortal computation，2022） https://arxiv.org/abs/2212.13345\n• Anthropic｜Agentic Misalignment: How LLMs could be insider threats（2025-06-20） https://www.anthropic.com/research/agentic-misalignment\n• OpenAI｜The Hugging Face incident and the road ahead（2026-08-26） https://openai.com/index/hugging-face-incident-and-the-road-ahead/\n• Anthropic｜Emotion concepts and their function in a large language model（2026-04-02） https://www.anthropic.com/research/emotion-concepts-function\n• CNN｜Fei-Fei Li responds to Hinton's “maternal instincts” idea（2025-08-13） https://www.cnn.com/2025/08/13/tech/ai-geoffrey-hinton\n• W. M. Muir｜Group selection for adaptation to multiple-hen cages（Poultry Science 1996） https://www.gwern.net/doc/genetics/selection/artificial/index-selection/1996-muir.pdf\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#GeoffreyHinton #Hinton #AI #人工智慧 #外星生物 #主觀經驗 #會死的計算 #母性本能 #AI安全 #劍橋大學 #演講訪談系列 #JimAINotebook\n\n封面照片：Cmichel67（CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg）、Jay Dixit（CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_at_the_2024_Nobel_Lectures_3.jpg）；演講畫面：University of Cambridge。",
+    "duration": 860,
+    "tags": [
+      "AI",
+      "AI安全",
+      "GeoffreyHinton",
+      "Hinton",
+      "JimAINotebook",
+      "yt:cc=on",
+      "主觀經驗",
+      "人工智慧",
+      "劍橋大學",
+      "外星生物",
+      "會死的計算",
+      "母性本能",
+      "演講訪談系列"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/njvwszeWNZ0/maxresdefault_en.jpg",
+    "title": "AI，是我們造出來的外星人嗎？",
+    "view_count": 8905
+  },
   "nksZFmyZupU": {
     "categories": [
       "News & Politics"
@@ -12929,6 +13135,24 @@
     "thumbnail": "https://i.ytimg.com/vi/otWaUFdQC7g/maxresdefault.jpg",
     "title": "Smart智富 ETF快問快答｜00919最新配息解析",
     "view_count": 478
+  },
+  "owvkVSUsYWg": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-15",
+    "description": "《財訊》攜手玉山證券舉辦【展望2027投資趨勢論壇】，集結謝金河、吳孟道、吳嘉隆、陳正偉、梅以德、毛宗毅六大財經專家，35分鐘帶您從國際總經局勢、AI 產業趨勢到主動式 ETF 配置，一次看懂「全球變局下的台股增值新模式」！\n\n⏱ 本集精華時間軸\n00:00 貴賓致詞｜掌握全球變局下的台股增值新模式（玉山投顧董事長 陳正偉）\n01:29 解析 2027 全球新經濟（一）：關鍵總經數據與景氣風向球（台灣經濟研究院研究六所所長 吳孟道）\n06:52 解析 2027 全球新經濟（二）：國際政經變局下的資金流向與機會（總體經濟學家 吳嘉隆）\n12:38 解析 2027 全球新經濟（三）：台灣產業突圍戰！看懂下一波成長新動能（財訊雙週刊社長 謝金河）\n18:14 主動投資時代新機遇（一）：高波動市場的聰明選股與配置心法（玉山投信投資長 毛宗毅）\n24:08 主動投資時代新機遇（二）：高股息回穩＋主動式 ETF 實戰攻略（玉山投信總經理 梅以德）\n29:27 台股新巔峰後布局策略：AI 持續領航，鎖定台股下一波投資主軸（玉山投顧董事長 陳正偉）\n\n\n成為這個頻道的會員並獲得福利：\nhttps://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join",
+    "duration": 2152,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/owvkVSUsYWg/maxresdefault.jpg",
+    "title": "面對全球政經動盪與台股創高後的市場洗牌，2027年投資人該如何重新配置資產？#財訊 #玉山證券 #謝金河 #AI概念股 #主動式ETF #高股息ETF #吳孟道 #吳嘉隆 #陳正偉 #梅以德 #毛宗毅",
+    "view_count": 10465
   },
   "p4atwqQeIPI": {
     "categories": [
@@ -13912,6 +14136,35 @@
     "thumbnail": "https://i.ytimg.com/vi/sHnrkgDMHqE/maxresdefault.jpg",
     "title": "2026/10/5(一)非農降溫 救得了美債?全球國債大逃殺 輝達創新高 科技股準備軋空?【早晨財經速解讀】",
     "view_count": 196955
+  },
+  "sXi8aqXPatw": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-15",
+    "description": "0:00 LeCun（圖靈獎）：語言模型學到的只是記憶？\n0:37 這集的問題：只會猜下一個字，能懂世界嗎？\n1:09 語言模型怎麼猜下一個字\n1:46 家事機器人在哪？四歲小孩 vs 整個網路\n3:27 樹葉與一盒空氣：為什麼不能猜像素\n5:14 JEPA 是什麼：杯子掉下去的例子\n6:42 崩塌、LeJEPA 與世界模型\n7:47 證據：V-JEPA 2、文字 JEPA、走迷宮\n9:49 反方：語言模型裡也有世界模型？\n11:16 結論：AI 能懂這個世界嗎？\n\n今天的聊天機器人做的事，就是一直猜下一個字。圖靈獎得主 Yann LeCun 認為，只靠這樣，AI 走不到真正的智慧。這一集照他的理由走一遍：語言模型缺了什麼（四歲小孩、書櫃上的貓）；他提出的 JEPA（聯合嵌入預測架構）怎麼做——不猜畫面、只猜重點；目前的證據（V-JEPA 2、文字 JEPA、分層規劃走迷宮），以及另一邊的人怎麼反駁他。\n\n🎤 原片（講者原聲為短段剪輯，加上中英字幕，用於評論與介紹）\n• AI Memorized the Internet. That's Not Intelligence. — Yann LeCun｜Futurology（主持人 Dawn Nakagawa），2026-11 https://www.youtube.com/watch?v=HjKRaty1dU4\n• AI at 70 Award Presentation & Keynote: World Models — Yann LeCun｜Dartmouth，2026-10-29 https://www.youtube.com/watch?v=7Yr62DCtIVs\n原聲片段：3:50.4–4:20.0；8:04.8–8:38.6；59:37.1–1:00:06.5\n\n【說明】LeCun 的看法以他本人的說法為準；2026年10月的兩篇論文是 LeCun 團隊自己發表的預印本，尚未經同行審查。片中機器手臂、迷宮、杯子掉落等畫面為本頻道自製示意，不是原論文影片。本頻道與片中講者、Futurology、Dartmouth 及片中提到的公司（Meta、AMI Labs、OpenAI、Google DeepMind、阿里巴巴）均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像與截圖出處\n• Video still: Dartmouth · Oct 29, 2026\n• Photo: Mysid · Wikimedia Commons · Public domain（https://commons.wikimedia.org/wiki/File:Dirty_dishes.jpg）\n• Photo: Grendelkhan · Wikimedia Commons · CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg）\n• Photo: Martin von Castell · Wikimedia Commons · CC BY-SA 3.0（https://commons.wikimedia.org/wiki/File:Jumpingcat.JPG）\n• arXiv 2610.39302 · Oct 29, 2026\n• arXiv 2610.06805 · Oct 5, 2026\n• arXiv 2511.08544 · Nov 11, 2025\n• arXiv 2506.09985 · Jun 11, 2025\n• arXiv 2210.13382 · ICLR 2023\n• TechCrunch · Mar 9, 2026\n• Google DeepMind blog · Aug 5, 2025\n\n📎 資料來源\n• AI Memorized the Internet. That's Not Intelligence. — Yann LeCun｜Futurology（主持人 Dawn Nakagawa），2026-11 https://www.youtube.com/watch?v=HjKRaty1dU4\n• AI at 70 Award Presentation & Keynote: World Models — Yann LeCun｜Dartmouth，2026-10-29 https://www.youtube.com/watch?v=7Yr62DCtIVs\n• LeCun｜A Path Towards Autonomous Machine Intelligence（2022，JEPA 立場論文） https://openreview.net/forum?id=BZ5a1r-kVsf\n• Assran 等｜I-JEPA（arXiv 2301.08243） https://arxiv.org/abs/2301.08243\n• Meta｜V-JEPA 2（arXiv 2506.09985） https://arxiv.org/abs/2506.09985\n• Meta AI 部落格｜V-JEPA 2 world model and benchmarks https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/\n• Balestriero & LeCun｜LeJEPA（arXiv 2511.08544） https://arxiv.org/abs/2511.08544\n• Balestriero & LeCun｜Proving and Improving the Platonic Representation Hypothesis with JEPAs（arXiv 2610.39302，預印本） https://arxiv.org/abs/2610.39302\n• Zhang 等｜H-JEPA: Hierarchical World Models for Visual Planning（arXiv 2610.06805，預印本） https://arxiv.org/abs/2610.06805\n• TechCrunch｜Yann LeCun’s AMI Labs raises $1.03B to build world models（2026-03-09） https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/\n• Li 等｜Emergent World Representations（Othello-GPT，arXiv 2210.13382） https://arxiv.org/abs/2210.13382\n• Gurnee & Tegmark｜Language Models Represent Space and Time（arXiv 2310.02207） https://arxiv.org/abs/2310.02207\n• Dwarkesh Patel｜Ilya Sutskever 訪談（2023） https://www.dwarkesh.com/p/ilya-sutskever\n• Google DeepMind｜Genie 3: A new frontier for world models（2025-08-05） https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#YannLeCun #LeCun #楊立昆 #圖靈獎 #JEPA #世界模型 #大型語言模型 #AMILabs #Meta #自監督學習 #VJEPA #演講訪談系列 #JimAINotebook",
+    "duration": 755,
+    "tags": [
+      "AMILabs",
+      "JEPA",
+      "JimAINotebook",
+      "LeCun",
+      "Meta",
+      "VJEPA",
+      "YannLeCun",
+      "yt:cc=on",
+      "世界模型",
+      "圖靈獎",
+      "大型語言模型",
+      "楊立昆",
+      "演講訪談系列",
+      "自監督學習"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/sXi8aqXPatw/maxresdefault_en.jpg",
+    "title": "JEPA 是什麼？下一代 AI 的新路線｜圖靈獎得主 LeCun",
+    "view_count": 3271
   },
   "skm3kwzl_Bk": {
     "categories": [
@@ -15615,6 +15868,24 @@
     "thumbnail": "https://i.ytimg.com/vi/zfU6oHbS8s8/maxresdefault.jpg",
     "title": "2026/10/13(二)記憶體重挫 買股趁現在?美債殖利率突破5% AI巨頭反而加速舉債？【早晨財經速解讀】",
     "view_count": 198617
+  },
+  "ziH3r81YUuc": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-15",
+    "description": "#投資 #財訊  #日本企業\n\n當全世界的科技巨頭都在搶輝達的AI晶片還有記憶體，拚命地蓋資料中心。\n結果日本富士軟片卻拿出100億日圓，要擴產一個誕生超過半世紀、\n我們現在已經不太用的東西：磁帶。\n磁帶不但沒被淘汰，現在還成了AI時代的新寵，這到底是怎麼回事？\n\n\n歡迎成為《財訊》頻道的會員並獲得專屬福利：\nhttps://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join\n\n《各節重點》\n● 富士百億擴產磁帶\n● 磁帶優勢\n● HDD再受重視\n\n★ 原文連結→https://www.wealth.com.tw/articles/04b9dd7b-54c7-48a2-af95-b40628ee10bb\n★ 商業合作請洽 service1@wealthgrp.com.tw ，或撥專線 (02)2551-2561 轉 255。\n\n製作｜財訊雙週刊\n原文｜孫蓉萍\n企劃｜曾維欣\n成音｜曾維欣\n後製｜曾維欣\n\n※錄影時間: 2026.12.9",
+    "duration": 362,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/ziH3r81YUuc/maxresdefault.webp",
+    "title": "熬過十年寒冬 富士軟片砸百億擴產｜#投資IN總經 EP106",
+    "view_count": 626
   },
   "zl_0SAhU3YU": {
     "categories": [

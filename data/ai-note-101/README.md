@@ -13,6 +13,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [ChatGPT Skydive 操作 Mac，指令還沒說完就動手 #Shorts](ai-note-101_D3IwshTnjJg_keyframes.md) | 2026-12-15 |
+| [富士相機非官方韌體，加功能之前要看清代價 #Shorts](ai-note-101_OpRCHY6JoW8_keyframes.md) | 2026-12-15 |
 | [SK海力士2倍商品7709每天重設，股價漲完再跌回原點，它就先少一截；韓國後來要散戶先模擬交易5小時才准買【AI新聞快報 2026/12/15】](ai-note-101_-w8D7rJz_ms_keyframes.md) | 2026-12-14 |
 | [史丹佛醫師 Bryant Lin 肺癌第四期，用家裡跑的免費開源 AI 讀自己的腫瘤定序，建議跟主治醫師一樣 #Shorts](ai-note-101_2tqsB6EMGAY_keyframes.md) | 2026-12-14 |
 | [Anthropic共同創辦人布朗承諾送出約24億美元股票，分到一個美國孩子手上約120美元，還不到戴爾給的一半](ai-note-101_HDh0ttTCgZ4_keyframes.md) | 2026-12-14 |
