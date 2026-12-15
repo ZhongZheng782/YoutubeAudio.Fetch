@@ -1,0 +1,267 @@
+[METADATA]
+Source: jimainotebook_Pyt2PlKCfAQ_youtube-transcript-manual
+Language: zh-TW
+---
+(00:07.550) 按新遊戲。左、下、左、上， Press New Game. Left, down, left, up,
+(00:14.510) 上、左、下、右、上、左、下、右。 up, left, down, right, up, left, down, right.
+(00:21.870) 好，Skydive，你可以自己玩嗎？ Okay, so Skydive, can you actually play the game yourself?
+(00:27.390) 可以玩得更好嗎？對，可以更快嗎？ Can you do better than that? Yeah, can you go faster?
+(00:30.650) 再快一點？ Can you go even faster?
+(00:31.970) 對，用你最快的速度，讓大家看看你多快。 Yeah, go as fast as you possibly can. Show us how fast you can go.
+(00:37.090) 好，還不錯。可以把視窗關掉嗎？ Okay, pretty good. Can you close the window?
+(00:39.946) 大家好，我是 Jim，這裡是 AI Notebook。
+(00:42.486) 剛剛在玩 2048 的，沒有人在按鍵盤。
+(00:45.166) 是 ChatGPT 自己看著螢幕，自己在按。
+(00:47.906) 這是 OpenAI 12月14日發表的新功能，叫 Skydive，
+(00:51.786) 英文是跳傘的意思。它放在 ChatGPT 的 Mac 版裡，
+(00:55.206) 你用講的或打字告訴它要做什麼，
+(00:57.486) 它就直接動你的滑鼠和鍵盤。發表會開頭，
+(01:00.366) 是 OpenAI 執行長 Sam Altman 的一段預錄。
+(01:03.616) 歷史上， There have been a small number of times in history
+(01:06.066) 用電腦的方式徹底改變的次數不多。 when the way to use a computer has totally changed.
+(01:08.706) 從鍵盤滑鼠到多點觸控是一次； Going from keyboard and mouse to multi-touch was one of those.
+(01:12.406) 我覺得 ChatGPT， I think ChatGPT, when people could start using computers in ways
+(01:15.366) 讓電腦聽得懂人話，是另一次。 where it just understood natural language, was another one.
+(01:18.446) 現在，我們讓 ChatGPT 來用你的電腦。 And now we're letting ChatGPT use your computer.
+(01:20.832) 照 Altman 的說法，
+(01:22.132) 用電腦的方式只徹底改變過幾次，這是下一次。
+(01:25.592) 這引出一個每個人都可以問的問題：
+(01:28.012) 如果 AI 可以替你點、替你打字，
+(01:30.412) 以後還需要自己用電腦嗎？
+(01:32.742) 嘿，Skydive，你聽得到嗎？ Hey, Skydive, can you hear me?
+(01:36.142) 很好。可以把字改成紅色嗎？ Cool. Can you actually write that in red?
+(01:39.642) 可以放大很多嗎？ Can you make it way bigger?
+(01:43.362) 好，不錯。把它清掉。 Okay, nice. Get rid of that.
+(01:45.607) 這集分三步。第一步，AI 操作電腦其實不是新東西，
+(01:49.447) 這次到底哪裡不一樣。第二步，
+(01:51.927) 用官方的示範看它現在能替你做多少。第三步，
+(01:55.507) 看看限制，現在到底能不能放心交給它。
+(01:58.996) 先講名詞。讓 AI 自己看螢幕、自己點滑鼠的能力，
+(02:02.636) 業界叫電腦操作，英文是 computer use。OpenAI、
+(02:06.696) Anthropic、Google 這兩年都做過，
+(02:09.296) ChatGPT 裡本來也有。
+(02:10.936) 用過的人大多有同一個感想：太慢了，
+(02:14.176) 點一下要等好幾秒。
+(02:15.926) 慢的原因在它看螢幕的方式。
+(02:18.066) 舊的做法是一回合一回合來：先截一張圖，
+(02:20.986) 把圖傳給模型，模型想好要點哪裡，點下去，
+(02:24.046) 再截下一張圖。
+(02:25.166) 就像你在電話裡請朋友幫你操作電腦，每走一步，
+(02:28.406) 他都要先拍一張照片傳給你，
+(02:30.206) 你看完才告訴他下一步點哪裡。
+(02:32.866) Skydive 換了一種看法。它把你整個桌面的畫面，
+(02:35.906) 用即時影片的方式一直傳給模型，
+(02:38.026) 你講的話也直接一路傳進去。用剛剛的比方，
+(02:41.446) 朋友不用再拍照片了，他直接坐在你旁邊，
+(02:44.306) 一邊看著螢幕、一邊聽你說話、一邊動手。另外，
+(02:47.646) OpenAI 也重寫了模型連到電腦的那套軟體，
+(02:50.626) 讓模型回應得更快。
+(02:52.634) 所以在示範裡，他們跟它講話的方式，
+(02:55.034) 很像跟坐在旁邊的人講話。叫它寫一封信給同事，
+(02:58.474) 講到一半又說，
+(02:59.554) 在信裡加一首有 Skydive 這個字的俳句。
+(03:03.124) 然後加一個冒號，寫一首關於這個產品的俳句？ And then can you put a colon and write a haiku about the product?
+(03:11.344) 俳句裡要用到 Skydive 這個字。 Can you use the word Skydive in the haiku?
+(03:14.344) 然後把信裡每一個 Skydive 都畫底線？ And then can you underline every instance of Skydive in the email?
+(03:19.424) 好，還要寫什麼？ Okay, what else should we say?
+(03:20.804) 我要再加一個 Skydive 來畫底線。 I need to add another Skydive to underline.
+(03:24.564) 可以加一些很誇張的字型嗎？ Can we add some crazy fonts?
+(03:26.844) 信裡來點 Comic Sans，大大的 Comic Sans。 Let's see some Comic Sans in the email, some big Comic Sans.
+(03:32.144) 很好。每一段都換一種字型？ Yeah, great. Can you make each paragraph its own font?
+(03:35.484) 大小也不一樣，盡量誇張。 And a different size. Really go crazy with it.
+(03:40.624) 好，這絕對是我看過最好的一封信。 Okay, definitely the best email I've ever seen.
+(03:44.024) 署名 Ari、Luke 和 Ryan？ Can you sign it Ari, Luke, and Ryan?
+(03:48.804) 要加牛津逗號。 With an Oxford comma.
+(03:50.674) 接著他們打開一個白板，跟它說：
+(03:52.514) 「把我們等一下聊的東西畫出來。」
+(03:54.434) 然後工程師開始解釋 Skydive 怎麼運作。
+(03:57.074) 他講到速度、聲音、畫面三件事要同時進行，
+(04:00.874) 白板上就長出三個方塊。
+(04:03.313) 他講到模型、網路、使用者的電腦，
+(04:05.673) 三個只要有一個慢，整個就慢，白板上又多了一排。
+(04:09.713) 這段話是人跟人在聊天，沒有對 Skydive 下指令，
+(04:12.893) 它也聽得出來，照著內容一路畫下去。
+(04:16.016) 另外，因為它聽得懂聲音，你可能看得出來， Also, because of the audio understanding, you may be able to tell,
+(04:19.376) 剛剛是 Ari 在給它下指令。 Ari was giving it a bunch of commands.
+(04:20.516) 我現在沒有在對它下指令。這個模型很聰明， I'm not currently giving it commands. It's a pretty smart model.
+(04:23.536) 它分得出來，聽得懂旁邊的聊天是什麼意思。 It can tell the difference. It can tell what background conversation means.
+(04:26.756) 它知道我們還在聊它該畫在白板上的東西。 It knows we're still talking about the thing it's supposed to Excalidraw.
+(04:29.885) 一直看、一直聽，安全團隊就碰到一個麻煩。
+(04:33.582) 以前 ChatGPT 的電腦操作，是一回合一回合的。 So in prior versions of ChatGPT, computer use was all turn-based.
+(04:37.982) 你會先截一張圖， So you would start off by taking a screenshot,
+(04:40.722) 再決定要做什麼，真的去做，然後重來。 then deciding what action to take, actually go and take that action, and repeat.
+(04:45.782) 這些回合剛好讓我們 And so these turns sort of gave us a natural opportunity
+(04:48.702) 可以跑各種安全檢查。 to run all of our various safety checks.
+(04:51.362) 但在 Skydive 裡，就像大家剛剛看到的，一切都是即時的。 But in Skydive, as you all have just seen, everything is real time.
+(04:55.902) 影片一直傳進來，你在跟模型講話， You have a continuous stream of video. You're talking to the model.
+(04:58.942) 電腦在動作，我們再也沒有那些自然的中斷點了。 The computer's taking actions, and we don't have those natural breakpoints anymore.
+(05:04.616) 舊做法每一回合都會停一下，剛好可以檢查。
+(05:07.776) 現在沒有停的地方了，他們重做了一套：
+(05:10.256) 先用一個很快的系統一路篩，覺得可疑的，
+(05:13.236) 再交給第二個系統仔細看。寄信、
+(05:15.656) 付款這類動作之前，它也會停下來等你確認，
+(05:18.536) 第三部分會再看到。
+(05:20.595) 那它到底快多少？OpenAI 給的數字是 17 倍。
+(05:24.235) 這個測驗是讓模型去點一個在螢幕上移動的目標，
+(05:27.315) 看它從看到畫面到點下去要多久，
+(05:29.695) 也就是反應時間。
+(05:31.579) 換成整件工作，例如在電腦上寫一份文件，
+(05:34.319) OpenAI 用一套測電腦工作的考題來比。
+(05:37.099) 舊做法平均一題要 11 分鐘，Skydive 大約 2 分鐘，
+(05:41.239) 快了 5 倍多，答對的比例差不多。
+(05:43.639) 兩個倍數差這麼多，是因為一件工作裡，
+(05:46.099) 有很多時間是在等網頁跟 App 自己載入。
+(05:49.458) 整理一下。Skydive 快，
+(05:51.198) 是因為它從一張一張看照片，
+(05:53.098) 改成一直看著你的螢幕、一直聽著你說話。
+(05:56.078) 反應快了 17 倍，整件工作快了 5 倍。接下來看看，
+(06:00.098) 這個速度能拿來做什麼。
+(06:02.320) 先看一個失手的例子。
+(06:03.560) 他們叫它打開 OpenAI 之前一場發表會的影片，
+(06:06.480) 找出台上一個戴墨鏡的人。它第一次拖錯地方，
+(06:09.940) 看了一眼，又拖回去找，最後停在對的畫面。
+(06:13.280) 它看得到自己點錯，所以可以自己修。
+(06:16.481) 好，我們入鏡了，調整一下。 Okay, we're in frame, let's adjust.
+(06:20.801) 這是 Luke，可以在他頭上放個名字嗎？ This is Luke, can you put a label above his head?
+(06:23.481) 這是 Ryan。也幫我們記分，從 0 分開始。 And this is Ryan. Also give us a score of zero,
+(06:26.861) 如果 Luke 猜拳贏了，不要倒數，直接拍照。 and then if Luke wins Rock, Paper, Scissors, I want you to take a photo without a countdown.
+(06:32.321) 準備好了嗎？剪刀、石頭、布！ Are you ready? On shoot. Rock, paper, scissors, shoot.
+(06:36.621) 好，再來一次。可以把贏的那一手也畫在畫面上嗎？ All right, let's do it again. Can you draw the winning move on screen also?
+(06:40.841) 沒問題。剪刀、石頭、布！ Sounds good to me. Rock, paper, scissors, shoot.
+(06:44.681) Luke，你也太會猜拳了。 All right, Luke, you're way too good at this.
+(06:47.133) 剛剛是兩個工程師在電腦鏡頭前猜拳。
+(06:49.493) 它要在兩人頭上標名字、記分數，有人贏了就拍照，
+(06:53.273) 還要把贏的那一手畫在畫面上。用舊的截圖做法，
+(06:56.793) 等它截完圖、想好，拳早就出完了。
+(07:00.411) 再來是專業軟體。他們打開 Adobe Illustrator，
+(07:03.871) 一個做設計的軟體。
+(07:04.891) 先叫它開一個正方形的新文件，
+(07:07.291) 畫一個學校教室裡那種時鐘，加上數字，
+(07:10.171) 再把指針轉到現在的時間。
+(07:12.681) 接著請它想想看，
+(07:13.761) 怎麼把這個鐘改得像瑞士火車站的鐘。
+(07:16.421) 它先在螢幕上寫出一張改法清單，
+(07:18.461) 然後一條一條在 Illustrator 裡做，
+(07:20.581) 做完一條就打一個勾。中間畫錯了一次，
+(07:23.421) 它自己看到，自己修回來。
+(07:25.782) 這也有點神奇，因為我不會用 Adobe Illustrator。 It's also kind of magical, because I don't know how to use Adobe Illustrator.
+(07:28.712) 我這輩子從來沒用過，但現在我覺得我可以做出很有意思的東西。 I've never used it in my life, but now I feel like I could make something really interesting.
+(07:32.558) 好，那加上分鐘的刻度，再修一下指針的形狀。 Okay, yeah, why don't you add in the minute ticks and refine the hand shapes.
+(07:36.818) 我也喜歡。 I like that too.
+(07:38.778) 它自己在中間補了分鐘刻度。 Just noticed it drew the minute ticks itself between. Yeah.
+(07:43.418) 你在螢幕上看到的這些圖， So the drawings you're seeing on the screen,
+(07:45.238) Skydive 可以畫在電腦上任何地方，就像前面幾個示範， Skydive can draw anywhere on your computer, as you've seen in some of these demos,
+(07:48.158) 但它也在用 Illustrator 畫。 but it's using Illustrator as well.
+(07:50.466) 最後他們請它讓秒針動起來。
+(07:52.756) Illustrator 是畫圖的軟體，本身不會走時間，
+(07:55.526) 是 Skydive 自己看著時間，
+(07:57.246) 一秒一秒去移動那根紅色的秒針。
+(07:59.646) 它看的是連續的影片，感覺得到時間在過去，
+(08:02.906) 前面的猜拳和 2048 做得到，也是這個原因。
+(08:06.706) Skydive 很厲害的一點，是它知道時間在走， The really neat thing about Skydive is Skydive is aware of the passage of time,
+(08:11.106) 這對即時的應用很有用。 and this is really great for real-time applications.
+(08:14.086) 所以它可以讓 Illustrator 裡的時鐘走起來。 So it can take a clock in Illustrator...
+(08:18.966) 太好了。 This is great. Cool.
+(08:21.412) 我們前陣子做過一集〈以後還需要打開 App 嗎？〉，
+(08:24.652) 討論 AI 會不會讓 App 消失。在這些示範裡，Gmail、
+(08:28.732) Illustrator、Photo Booth 都還在用，
+(08:30.512) Skydive 是去操作這些 App，沒有取代它們。
+(08:33.863) 示範裡有一個人，對「用電腦」這件事特別有感受。
+(08:37.183) 負責 Skydive 研究和產品的 Ryan Hileman，
+(08:39.803) 十年前在做資訊安全，雙手開始發麻、刺痛，
+(08:43.223) 後來嚴重到做一天的工作，就可能痛好幾個禮拜。
+(08:47.129) 我去看了很多醫生，花了好幾千美元 And I sought doctors, and I spent thousands of dollars
+(08:50.579) 買當時的輔助科技， on the existing technology of the time,
+(08:53.019) 還是完全沒辦法好好工作。 and was completely unable to effectively do my job.
+(08:56.819) 沒有一樣夠快，沒有一樣做得到。 Nothing was fast enough. Nothing was capable enough.
+(08:59.019) 技術上的缺口太多了，我覺得完全沒有希望。 There were so many gaps in the technology that I felt completely hopeless.
+(09:04.172) 之後十年，
+(09:05.192) 他都在做幫助身體不方便的人使用電腦的技術。
+(09:08.352) 發表會裡也放了一支短片，
+(09:09.892) 主角 Steve 受傷以後就沒辦法用鍵盤了，
+(09:12.632) 他用講的，打開剪輯軟體 Premiere。
+(09:15.546) 打開 Premiere。 Open Premiere.
+(09:20.316) 把播放頭放到 15 分 50 秒。 Put the playhead at 15 minutes and 50 seconds.
+(09:26.256) 從這裡剪開。 Cut there.
+(09:28.896) 把剛剪的移到新的序列。 Take what we just cut and move it to a new sequence.
+(09:36.316) 把 Danny 放大一點。 Let's zoom in on Danny a little bit.
+(09:48.016) 我想調一下飽和度，調到 130。 I wanna play with the saturation. Let's put it at 130.
+(09:56.226) 曝光調到 1。 And let's put the exposure at 1.
+(10:01.036) 不，我不喜歡，改回去。 No, I don't like that. Go back.
+(10:04.816) 把 Steve 的聲音調高 2。 Let's raise Steve's audio by two.
+(10:11.956) 匯出，檔名叫「I Love Me」。 Let's export this and title it "I Love Me."
+(10:19.276) 打開那個片段。 Open that clip.
+(10:23.776) 播放。 Play it.
+(10:25.434) 受傷以後，我就沒辦法用鍵盤了。 And after my injury, I couldn't use a keyboard anymore.
+(10:36.434) 我從來沒想過把它當職業，它就只是我熱愛的事。 I never wanted to do this as a career because it was just a passion.
+(10:47.194) 我也從來沒想過，還能回到剛開始剪片時的速度。 And I never thought that I could ever get back to the pace that I did when I first started.
+(11:01.094) 如果在我身體開始退化的時候就有這個， If I had this when my body started to decline,
+(11:08.014) 我就不會經歷那麼多心理上的煎熬和自我否定。 I would not have had all the mental anguish and self-deprecation that I had.
+(11:22.694) 但我很感謝，35 歲的我， But I'm so grateful that at 35,
+(11:30.114) 拿回了一樣我以為永遠失去的東西。 I now have something I lost forever.
+(11:37.894) 能跟我最好的朋友一起做這件事，是一份禮物。 And to do this with my best friend is such a gift.
+(11:45.864) 整理一下。它能看影片、看鏡頭、
+(11:48.204) 用沒學過的專業軟體，會出錯，也會自己修。
+(11:51.264) 對手不方便的人，用講的就能剪片、修圖。
+(11:55.204) 那現在真的能把電腦交給它嗎？
+(11:58.109) 先看誰能用。發表的時候，只有 Mac，
+(12:00.749) 而且只開給付最貴方案的人：個人的 Pro 方案，
+(12:03.989) 和企業版的 Business Premium。歐盟、英國、
+(12:07.149) 瑞士的 Pro 用戶還不能用，
+(12:08.529) Windows 版只說很快會來。
+(12:11.030) 用 Skydive 會扣你原本 ChatGPT 和 Codex 的額度。
+(12:14.360) 照 OpenAI 的估算，最便宜的 Pro 方案，
+(12:17.130) 就算整週的額度全部拿來用 Skydive，
+(12:19.430) 大約也只有 5 小時。為什麼這麼少？
+(12:22.130) 發表會最後是這樣說的。
+(12:24.099) Skydive 跑起來有點吃算力， Skydive is a bit compute-intensive to run,
+(12:26.739) 但我們想讓越多人用到越好。 but we want to get it out to as many people as we possibly can.
+(12:29.419) 很高興，今天 Skydive 開放給 We're excited that today, Skydive is going to be available to everyone
+(12:33.039) 所有 Pro 和 Business Premium 方案的用戶，只限 Mac。 on our Pro plans as well as our Business Premium plans, specifically on Mac.
+(12:37.499) 我們也在努力盡快帶到 Windows， We're also working soon to bring it to Windows,
+(12:39.739) 也在努力讓歐洲的用戶用得到。 and we're working to bring it to people in Europe as well.
+(12:42.906) 他們也提到，
+(12:43.906) 假期期間會給 Plus 等方案的用戶一些免費時間試用，
+(12:47.126) 細節還沒公布。
+(12:48.843) 速度也有上限。OpenAI 自己寫得很清楚，
+(12:51.603) Skydive 還是要等 App 和網頁回應。網頁載入慢、
+(12:55.723) 軟體跑得慢，它也只能跟著等。
+(12:57.803) 示範裡一句話就完成的流暢感，
+(13:00.043) 是在反應很快的軟體上。
+(13:02.304) 再來是隱私。用剛剛的比方，
+(13:04.684) 它等於一直坐在你旁邊看著你的螢幕。
+(13:07.164) 螢幕上的信、聊天視窗、甚至視訊鏡頭的畫面，
+(13:10.584) 它都看得到，麥克風開著也聽得到。OpenAI 說，
+(13:14.424) 螢幕的影片和你的聲音不會保存，
+(13:16.624) 也不會拿來訓練。官方頁面也寫了，
+(13:19.264) 如果安全檢查覺得有疑慮，
+(13:21.024) 可能會保留你講過的話的文字紀錄、
+(13:23.104) 螢幕內容的文字摘要，還有它做過哪些動作。
+(13:26.531) 它的控制方式，有點像駕訓班的教練車，
+(13:28.931) 教練那一邊多一個煞車。你一動滑鼠，
+(13:32.011) 它就讓你接手；連按兩次 Esc 鍵就停下來；寄信、
+(13:35.711) 永久刪掉檔案這種收不回來的動作，
+(13:37.951) 它會先停幾秒等你確認。
+(13:40.394) Apple 那邊也有動作。照彭博社的報導，
+(13:43.014) Apple 之後的 macOS 更新，
+(13:44.874) 會在外部軟體想控制其他 App 之前，多跳警告、
+(13:48.214) 多要一次授權。Skydive 能做多少，
+(13:50.594) 有一部分也要看 Apple 的規定。
+(13:53.113) 回到一開始的問題：以後還需要自己用電腦嗎？
+(13:56.493) 看完這些示範，我的看法是，短期內還是需要。
+(13:59.613) 它很快，但要你在旁邊看著；它會點錯，
+(14:02.713) 要你發現；收不回來的動作，
+(14:04.673) 要你按確認；而且最便宜的方案，
+(14:06.933) 一週只能用大約 5 小時。現在比較實際的用法，
+(14:10.173) 是你一邊講、一邊看它做，
+(14:11.813) 做錯了隨時把滑鼠拿回來。
+(14:13.673) 如果你想自己判斷它會不會走進你的日常，
+(14:16.313) 可以看三件事。第一，Windows 版什麼時候出來，
+(14:19.473) 台灣大部分人用的還是 Windows。第二，
+(14:22.053) 一般的 Plus 方案，最後一週能用幾個小時。第三，
+(14:25.413) 你常用的網站和 App，願不願意讓 AI 來操作，
+(14:28.413) Apple 的新警告就是其中一個例子。最後想問你：
+(14:31.393) 如果可以把電腦交給它一個小時，
+(14:33.233) 你最想讓它幫你做哪一件事？歡迎在留言跟我說。
+(14:36.333) 如果你喜歡這集，也可以訂閱 AI Notebook。
+(14:38.673) 我是 Jim，我們下次見。
