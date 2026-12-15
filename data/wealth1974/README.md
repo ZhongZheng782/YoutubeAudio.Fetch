@@ -39,6 +39,9 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [想在北部蓋 AI 資料中心？台電：電不夠，先暫緩](wealth1974_539TV1z2GeQ_keyframes.md) | 2026-12-15 |
+| [AI 駭客來了！資安長半夜求救：到底什麼時候會停？](wealth1974_5q814Ne_6R4_keyframes.md) | 2026-12-11 |
+| [【會員影片節選】揭開 AI 風暴！中國算力繞道的真相｜#聽了財投資 EP10 #AI晶片管制 #台灣供應鏈](wealth1974_-IKASlmX3TQ_keyframes.md) | 2026-12-10 |
 | [日本儲能暴利時代落幕 台廠壓力加劇｜#聽了財知道 EP392 #儲能 #再生能源](wealth1974_DTylf9YSmE8_keyframes.md) | 2026-12-07 |
 | [黃仁勳事件後 台灣的勝算在哪裡？｜#老謝開講 EP305 #財訊 feat. DIGITIMES 董事長黃欽勇](wealth1974_QRvi3kRVKBE_keyframes.md) | 2026-12-05 |
 | [歐洲要再工業化 為什麼非找台灣？｜#老謝開講 EP304 #財訊 feat. 外交部長林佳龍](wealth1974_8pjQsKwQK4o_keyframes.md) | 2026-12-04 |

@@ -17,7 +17,12 @@
 | --- | --- |
 | [台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫](themarketmemo_Ep3y-szhJPI_keyframes.md) | 2026-12-14 |
 | [困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上](themarketmemo_1aZNbaGlHZw_keyframes.md) | 2026-12-13 |
+| [台股史上第 6 大跌點！不是 CPI，是 AI 機房借不到錢｜台積電守住 2000 元](themarketmemo_q7UzR4MgxuI_keyframes.md) | 2026-12-11 |
 | [1.  特斯拉 SpaceX 合併破局的真正原因！SpaceX 股東不是冤大頭](themarketmemo_Ofbm0F_X7jY_keyframes.md) | 2026-12-10 |
 | [早盤大漲近千點、收盤只剩 247 點！台積電填息卻收最低，外資期貨空單破 10 萬口](themarketmemo_QZCG1GtrS7U_keyframes.md) | 2026-12-10 |
+| [外資連 4 天賣超 1,126 億、成交量縮到 5,395 億｜明天 Fed、博通、輝達一起揭曉｜12/9 台股盤後](themarketmemo_rxCSr6J8jBk_keyframes.md) | 2026-12-09 |
+| [紐約地鐵華人廚師被打死｜踩頭的孩子最多只關18個月？川普：他在台灣也有親屬](themarketmemo_zy-U4lDvlPI_keyframes.md) | 2026-12-09 |
+| [台股千點震盪收紅 90 點，是止跌嗎？外資連 3 賣 768 億｜AI 供應鏈開始分化，星期四 3 大考驗](themarketmemo_UJ5S28YMyCQ_keyframes.md) | 2026-12-08 |
+| [台灣白天就能買美股了！23 小時交易怎麼下單？](themarketmemo_t9Wy9EQNgU8_keyframes.md) | 2026-12-08 |
 | [美股大跌真正原因不是輝達？OpenAI才是主因｜比特幣今年腰斬｜星期一台股怎麼看](themarketmemo_ef0bouqaX-Y_keyframes.md) | 2026-12-06 |
 | [Taiwan Stocks Close Up, but Individual Stocks Are in the Red! A 198-Point Surge in the Final Auct...](https://www.youtube.com/watch?v=3c6kmQax2KU) | 2026-11-27 |
