@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室](fubonsec_0T0fbGKGHHw_keyframes.md) | 2026-12-09 |
 | [《考股學家》 預告片EP2 - 選手篇](fubonsec_CcVkfVaw_1Y_keyframes.md) | 2026-12-04 |
 | [《考股學家》 預告片EP1 - 12/18 正式開播!](fubonsec_D7nE3YZ_GZU_keyframes.md) | 2026-12-04 |
 | [《考股學家》 預告片EP3 - 使者篇](fubonsec_hY3aFKysc6o_keyframes.md) | 2026-12-04 |
