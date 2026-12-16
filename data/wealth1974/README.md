@@ -41,11 +41,21 @@
 | --- | --- |
 | [想在北部蓋 AI 資料中心？台電：電不夠，先暫緩](wealth1974_539TV1z2GeQ_keyframes.md) | 2026-12-15 |
 | [從古都變全球AI重鎮！ 8年有成臺南正在加速](wealth1974_AX0V8559mIc_keyframes.md) | 2026-12-15 |
+| [面對全球政經動盪與台股創高後的市場洗牌，2027年投資人該如何重新配置資產？#財訊 #玉山證券 #謝金河 #AI概念股 #主動式ETF #高股息ETF #吳孟道 #吳嘉隆 #陳正偉 #梅以德 #毛宗毅](wealth1974_owvkVSUsYWg_keyframes.md) | 2026-12-15 |
+| [熬過十年寒冬 富士軟片砸百億擴產｜#投資IN總經 EP106](wealth1974_ziH3r81YUuc_keyframes.md) | 2026-12-15 |
 | [星相科技靠獨家晶片 搶攻衛星通訊商機｜#聽了財知道 EP394  feat. 新北市青年局](wealth1974_X3OZng5vUHI_keyframes.md) | 2026-12-14 |
 | [業績暴衝、股價卻跌三分之一？博通：客戶要先付錢排隊](wealth1974_9o05hVcK6z4_keyframes.md) | 2026-12-12 |
+| [郭元益第五代扮推手 傳統大餅變時尚甜點｜#財訊不漏接 EP072 #財訊podcast #郭元益](wealth1974__C5FewbREgg_keyframes.md) | 2026-12-12 |
 | [AI 駭客來了！資安長半夜求救：到底什麼時候會停？](wealth1974_5q814Ne_6R4_keyframes.md) | 2026-12-11 |
+| [南科產值大於竹科+中科 台南從古都變科技之都｜#老謝開講 EP306 #財訊 feat. 台南市市長黃偉哲](wealth1974_lVnTtNBcYAI_keyframes.md) | 2026-12-11 |
+| [力晶召開股東臨時會 密切關注董事會席次｜#聽了財知道 EP393 精彩片段 #聽了財知道 #財訊](wealth1974_t4zKscaiUoQ_keyframes.md) | 2026-12-11 |
 | [【會員影片節選】揭開 AI 風暴！中國算力繞道的真相｜#聽了財投資 EP10 #AI晶片管制 #台灣供應鏈](wealth1974_-IKASlmX3TQ_keyframes.md) | 2026-12-10 |
+| [AI會取代理財規劃顧問嗎？信任是演算法無法取代的競爭力](wealth1974_gV74M0CmiXk_keyframes.md) | 2026-12-10 |
+| [力晶小股東同樂會出手！收購價格喊得比公司派更高？｜#聽了財知道 EP393 精彩片段 #聽了財知道 #財訊](wealth1974_n--xnQ0bCQ4_keyframes.md) | 2026-12-10 |
 | [日本儲能市場 價格是怎麼跌的 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊](wealth1974_MvcJzLPaZBw_keyframes.md) | 2026-12-09 |
+| [與黃仁勳長談一小時 黃欽勇端出台灣版五層蛋糕｜#老謝開講 EP305 精彩片段](wealth1974_b4fD2czXaJY_keyframes.md) | 2026-12-09 |
+| [網銀簡訊驗證碼明年要退場！轉帳改刷臉、按指紋？](wealth1974_eASxOs0zhhc_keyframes.md) | 2026-12-09 |
+| [中國金雞母賣到只剩8%股權 力晶投控祭出新戰略｜#聽了財知道 EP393 #力晶 #黃崇仁](wealth1974_uWENLZ4Hsdg_keyframes.md) | 2026-12-09 |
 | [日本儲能市場有多好 台廠為什麼搶進 ?｜#聽了財知道 EP392 精彩片段 #聽了財知道 #財訊](wealth1974_6a6f2H5kO5E_keyframes.md) | 2026-12-08 |
 | [台灣對韓逆差 500 多億美元，誰占了便宜？｜#老謝開講 EP305 精彩片段](wealth1974_7Wv2uScQK64_keyframes.md) | 2026-12-08 |
 | [「還有比那更糟的事」一句話嚇崩比特幣　60小時蒸發 4 千億美元](wealth1974_Fh4heJn2EuE_keyframes.md) | 2026-12-08 |

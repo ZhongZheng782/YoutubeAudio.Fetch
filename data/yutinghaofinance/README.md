@@ -29,6 +29,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】](yutinghaofinance_5buf2yZ8TKM_keyframes.md) | 2026-12-16 |
+| [2026/12/10(四)華許鷹派升息!美股跌不完?最後一次升息有多遠？【早晨財經速解讀】](yutinghaofinance_5dzsqSb3o1M_keyframes.md) | 2026-12-10 |
 | [2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】](yutinghaofinance_DQK3vMy1OMo_keyframes.md) | 2026-12-08 |
 | [2026/12/7(一)輝達跌出價值 還是跌出危機?反彈遇阻 年底行情還有戲?【早晨財經速解讀】](yutinghaofinance_QKbaAihYQMQ_keyframes.md) | 2026-12-07 |
 | [2026/12/4(五)老黃闖關 美股脫險了?幣圈重挫 流動性告急?美股漲勢能持續?【早晨財經速解讀】](yutinghaofinance_7FXOUkCMzDQ_keyframes.md) | 2026-12-04 |
