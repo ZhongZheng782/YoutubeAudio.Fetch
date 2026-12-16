@@ -15,6 +15,10 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [12 16台股劇震2100點 反彈是川習會還是其他原因 #台股 #小綾談世界財經 #台積電 #美股 #聯準會 #外資 #盤後分析](themarketmemo_50dOrEkbGGc_keyframes.md) | 2026-12-16 |
+| [台股一天上下 2,100 點！長下影線是止穩，還是跌深反彈？｜12/16 盤後](themarketmemo_DWPFVQ0_ZFE_keyframes.md) | 2026-12-16 |
+| [12 16台股劇震2100點 外資空單10萬口真相 #台股 #小綾談世界財經 #聯準會 #美股 #外資 #台積電 #盤後分析](themarketmemo_QU5KfGcpplE_keyframes.md) | 2026-12-16 |
+| [美國廠成本為何貴2倍 張忠謀揭搬不走真相 #台股 #小綾談世界財經 #台積電 #美股 #外資#張忠謀](themarketmemo_ZnSFtDGdSho_keyframes.md) | 2026-12-16 |
 | [台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？](themarketmemo_PBp96roxIIs_keyframes.md) | 2026-12-15 |
 | [台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫](themarketmemo_Ep3y-szhJPI_keyframes.md) | 2026-12-14 |
 | [困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上](themarketmemo_1aZNbaGlHZw_keyframes.md) | 2026-12-13 |

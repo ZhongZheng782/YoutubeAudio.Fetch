@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [為什麼看景氣要先問採購經理人？一次看懂PMI的3大關鍵｜富邦Global Sight 美股小教室](fubonsec_K7HClro_zvI_keyframes.md) | 2026-12-16 |
 | [富邦證券突破 50 萬訂閱！送給投資人的一句話](fubonsec_OUvphvd_4CA_keyframes.md) | 2026-12-11 |
 | [黃金回檔哪些買盤值得觀察？從央行儲備到黃金ETF｜ishares貝皞晨專訪 EP1](fubonsec_tWKIiM8HlDQ_keyframes.md) | 2026-12-11 |
 | [美股跌多少會暫停交易？一次看懂熔斷機制三個層級｜富邦Global Sight 美股小教室](fubonsec_0T0fbGKGHHw_keyframes.md) | 2026-12-09 |
