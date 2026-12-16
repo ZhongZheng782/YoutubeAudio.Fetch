@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [首爾大學消費者學教授金蘭都說，拿 AI 砍掉一半客服，成本也許降了，客訴會大到不行 #Shorts](ai-note-101_1b9d6rRfcgg_keyframes.md) | 2026-12-16 |
 | [俄羅斯招募網絡涉嫌用AI騙人，赴俄工作承諾藏陷阱 #Shorts](ai-note-101_hHwoq53yW6U_keyframes.md) | 2026-12-16 |
 | [華頓教授格蘭特說，37 萬份大學申請文章用了 ChatGPT 後，用字更多樣、內容卻更一樣 #Shorts](ai-note-101_jC_ffCyAm3Q_keyframes.md) | 2026-12-16 |
 | [Claude手機小工具：移除後，排程仍會消耗額度 #Shorts](ai-note-101_2Lgp25TUU2s_keyframes.md) | 2026-12-15 |
