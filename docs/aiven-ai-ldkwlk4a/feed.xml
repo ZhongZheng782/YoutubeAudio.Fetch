@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Aiven聊AI</title>
+    <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    <atom:link href="https://zhongzheng782.github.io/YoutubeAudio.Fetch/aiven-ai-ldkwlk4a/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-tw</language>
+    <itunes:author>Aiven聊AI</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
+    <description>Aiven聊AI — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg"/>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg</url>
+      <title>Aiven聊AI</title>
+      <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
+    </image>
+    <item>
+      <title>马斯克为什么点名 YouTube？拆解 Google 的 4 张 AI 底牌</title>
+      <guid isPermaLink="false">themarketmemo_BMdk13QV2eE</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=BMdk13QV2eE</link>
+      <description>&lt;p&gt;马斯克在 Tim Pool 的访谈里说，他认为 Google 手里的牌更好，并特地点名了 YouTube 和 Gmail。但他看中的到底是什么？这期从那段原话出发，拆开 Google 在 AI 竞争中的四项优势：视频数据、产品入口、自研 TPU 和 DeepMind 的研究积累。Gmail 是 AI 的使用入口，和拿私人邮件来训练模型，是两回事。&lt;br/&gt;&lt;br/&gt;00:00 马斯克为什么觉得 Google 牌更好？&lt;br/&gt;01:19 YouTube 的视频数据与 Gmail 的产品入口&lt;br/&gt;04:39 自研 TPU：为什么对手也用 Google 的算力？&lt;br/&gt;07:35 布林回归与 DeepMind 的研究积累&lt;br/&gt;09:18 Google、X、OpenAI 和 Anthropic 各有什么优势？&lt;br/&gt;10:52 Google 的反转靠什么？&lt;br/&gt;&lt;br/&gt;访谈原片及封面画面：Tim Pool，The Singularity is Here with Elon Musk&lt;br/&gt;https://www.youtube.com/watch?v=JtqP8AufO64&lt;br/&gt;&lt;br/&gt;#马斯克 #Google #YouTube #AI #Aiven聊AI&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg" alt="马斯克为什么点名 YouTube？拆解 Google 的 4 张 AI 底牌" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;马斯克在 Tim Pool 的访谈里说，他认为 Google 手里的牌更好，并特地点名了 YouTube 和 Gmail。但他看中的到底是什么？这期从那段原话出发，拆开 Google 在 AI 竞争中的四项优势：视频数据、产品入口、自研 TPU 和 DeepMind 的研究积累。Gmail 是 AI 的使用入口，和拿私人邮件来训练模型，是两回事。&lt;br/&gt;&lt;br/&gt;00:00 马斯克为什么觉得 Google 牌更好？&lt;br/&gt;01:19 YouTube 的视频数据与 Gmail 的产品入口&lt;br/&gt;04:39 自研 TPU：为什么对手也用 Google 的算力？&lt;br/&gt;07:35 布林回归与 DeepMind 的研究积累&lt;br/&gt;09:18 Google、X、OpenAI 和 Anthropic 各有什么优势？&lt;br/&gt;10:52 Google 的反转靠什么？&lt;br/&gt;&lt;br/&gt;访谈原片及封面画面：Tim Pool，The Singularity is Here with Elon Musk&lt;br/&gt;https://www.youtube.com/watch?v=JtqP8AufO64&lt;br/&gt;&lt;br/&gt;#马斯克 #Google #YouTube #AI #Aiven聊AI&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg" alt="马斯克为什么点名 YouTube？拆解 Google 的 4 张 AI 底牌" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/themarketmemo_BMdk13QV2eE.m4a" type="audio/mp4" length="31421138"/>
+      <itunes:author>Aiven聊AI</itunes:author>
+      <itunes:summary>马斯克在 Tim Pool 的访谈里说，他认为 Google 手里的牌更好，并特地点名了 YouTube 和 Gmail。但他看中的到底是什么？这期从那段原话出发，拆开 Google 在 AI 竞争中的四项优势：视频数据、产品入口、自研 TPU 和 DeepMind 的研究积累。Gmail 是 AI 的使用入口，和拿私人邮件来训练模型，是两回事。
+
+00:00 马斯克为什么觉得 Google 牌更好？
+01:19 YouTube 的视频数据与 Gmail 的产品入口
+04:39 自研 TPU：为什么对手也用 Google 的算力？
+07:35 布林回归与 DeepMind 的研究积累
+09:18 Google、X、OpenAI 和 Anthropic 各有什么优势？
+10:52 Google 的反转靠什么？
+
+访谈原片及封面画面：Tim Pool，The Singularity is Here with Elon Musk
+https://www.youtube.com/watch?v=JtqP8AufO64
+
+#马斯克 #Google #YouTube #AI #Aiven聊AI</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:32</itunes:duration>
+      <itunes:keywords>AI, 人工智能, Aiven聊AI</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/aiven-ai-ldkwlk4a/themarketmemo_BMdk13QV2eE_keyframes/themarketmemo_BMdk13QV2eE_000000.jpg"/>
+      <media:community><media:statistics views="137468"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/aiven-ai-ldkwlk4a/transcripts/themarketmemo_BMdk13QV2eE.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+  </channel>
+</rss>
