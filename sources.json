@@ -331,6 +331,19 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UC1q6LKlcco02dF0BxE0G1zg"
+        },
+        {
+          "channel_id": "UCoIV0DWYTyrl5gCLDKWLK4A",
+          "channel_name": "Aiven聊AI",
+          "channel_url": "https://www.youtube.com/channel/UCoIV0DWYTyrl5gCLDKWLK4A",
+          "storage_dir": "aiven-ai-ldkwlk4a",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "BMdk13QV2eE"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCoIV0DWYTyrl5gCLDKWLK4A"
         }
       ],
       "videos": [
@@ -525,6 +538,14 @@
           "channel_name": "AI 101",
           "channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
           "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg"
+        },
+        {
+          "video_id": "BMdk13QV2eE",
+          "title": "Why Musk Singled Out YouTube: Google’s Four AI Advantages",
+          "date": "2026-12-09",
+          "channel_name": "Aiven聊AI",
+          "channel_id": "UCoIV0DWYTyrl5gCLDKWLK4A",
+          "channel_url": "https://www.youtube.com/channel/UCoIV0DWYTyrl5gCLDKWLK4A"
         }
       ]
     }
