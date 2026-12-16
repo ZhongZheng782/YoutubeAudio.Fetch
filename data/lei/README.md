@@ -23,6 +23,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [從大賺 50% 到割肉離場，怎樣設定合理的盈利保護機制？](themarketmemo_qWQ1Q_SCmcY_keyframes.md) | 2026-12-09 |
 | [中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？](themarketmemo_adZAcsyYelU_keyframes.md) | 2026-12-05 |
 | [普通投資者（散戶）的優勢是什麼？](themarketmemo_PxsLbouxejg_keyframes.md) | 2026-12-03 |
 | [海外華人投資美股ETF，選擇美元計價還是本地貨幣計價比較好？](themarketmemo_R_9MRo1QQ80_keyframes.md) | 2026-12-01 |
@@ -36,4 +37,3 @@
 | [我的故事：從設計師到職業投資人](themarketmemo_DRiYHzY83T0_keyframes.md) | 2025-10-01 |
 | [投資的自然科學原理｜慣性，動量，催化劑](themarketmemo_YtPfvTaSE8k_keyframes.md) | 2025-09-24 |
 | [投機的本質｜投機之王 Jesse Livermore 啟示錄 EP.1](themarketmemo_U1rRnRWnMz8_keyframes.md) | 2023-04-08 |
-| [From 50% Gains to Selling at a Loss: How to Set a Reasonable Profit Protection Mechanism?](https://www.youtube.com/watch?v=qWQ1Q_SCmcY) | 2026-12-09 |

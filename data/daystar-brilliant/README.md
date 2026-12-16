@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？](themarketmemo_PBp96roxIIs_keyframes.md) | 2026-12-15 |
 | [台股大漲近千點，收盤只剩 214 點！止跌還是弱勢反彈？明天先看甲骨文｜台積電撐盤、南亞重挫](themarketmemo_Ep3y-szhJPI_keyframes.md) | 2026-12-14 |
 | [困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上](themarketmemo_1aZNbaGlHZw_keyframes.md) | 2026-12-13 |
 | [台股史上第 6 大跌點！不是 CPI，是 AI 機房借不到錢｜台積電守住 2000 元](themarketmemo_q7UzR4MgxuI_keyframes.md) | 2026-12-11 |
