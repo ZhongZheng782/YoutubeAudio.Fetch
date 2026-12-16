@@ -14,6 +14,7 @@
 | 影片 | 日期 |
 | --- | --- |
 | [俄羅斯招募網絡涉嫌用AI騙人，赴俄工作承諾藏陷阱 #Shorts](ai-note-101_hHwoq53yW6U_keyframes.md) | 2026-12-16 |
+| [華頓教授格蘭特說，37 萬份大學申請文章用了 ChatGPT 後，用字更多樣、內容卻更一樣 #Shorts](ai-note-101_jC_ffCyAm3Q_keyframes.md) | 2026-12-16 |
 | [Claude手機小工具：移除後，排程仍會消耗額度 #Shorts](ai-note-101_2Lgp25TUU2s_keyframes.md) | 2026-12-15 |
 | [ChatGPT Skydive 操作 Mac，指令還沒說完就動手 #Shorts](ai-note-101_D3IwshTnjJg_keyframes.md) | 2026-12-15 |
 | [富士相機非官方韌體，加功能之前要看清代價 #Shorts](ai-note-101_OpRCHY6JoW8_keyframes.md) | 2026-12-15 |
