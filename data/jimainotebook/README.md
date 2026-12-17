@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [歷史的輪盤，下一格停在誰？聊聊文明循環](jimainotebook_19wmB2OBDDY_keyframes.md) | 2026-12-17 |
 | [AI 總說你對，為什麼反而危險？｜AI 倫理哲學家 Vallor](jimainotebook_pz7vjSw3WRc_keyframes.md) | 2026-12-16 |
 | [Skydive 是什麼？ChatGPT 開始自己用電腦｜OpenAI 執行長 Altman](jimainotebook_Pyt2PlKCfAQ_keyframes.md) | 2026-12-15 |
 | [JEPA 是什麼？下一代 AI 的新路線｜圖靈獎得主 LeCun](jimainotebook_sXi8aqXPatw_keyframes.md) | 2026-12-15 |

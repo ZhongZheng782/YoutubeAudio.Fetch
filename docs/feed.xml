@@ -9,29 +9,155 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
+    <itunes:image href="https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg"/>
     <image>
-      <url>https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA</url>
+      <url>https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_FKBE2RA7AMU</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=FKBE2RA7AMU</link>
+      <description>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 16 日在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。他說數學家原本的做法，是從猜想之塔最底層的掛谷猜想開始，一層一層往上推；OpenAI 10 月底宣稱的那份 AI 證明，卻直接證出塔頂講波動方程的局部光滑猜想，底下的猜想全變成推論。他覺得用偏微分方程的方法順便推出幾何定理非常奇怪，也坦白說那篇論文他試著讀了，沒讀多遠。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uvwozyIOOU4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg" alt="【AI 101】費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;費爾茲獎得主陶哲軒 2026 年 12 月 16 日在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。他說數學家原本的做法，是從猜想之塔最底層的掛谷猜想開始，一層一層往上推；OpenAI 10 月底宣稱的那份 AI 證明，卻直接證出塔頂講波動方程的局部光滑猜想，底下的猜想全變成推論。他覺得用偏微分方程的方法順便推出幾何定理非常奇怪，也坦白說那篇論文他試著讀了，沒讀多遠。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=uvwozyIOOU4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg" alt="【AI 101】費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_FKBE2RA7AMU.m4a" type="audio/mp4" length="2435151"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>費爾茲獎得主陶哲軒 2026 年 12 月 16 日在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。他說數學家原本的做法，是從猜想之塔最底層的掛谷猜想開始，一層一層往上推；OpenAI 10 月底宣稱的那份 AI 證明，卻直接證出塔頂講波動方程的局部光滑猜想，底下的猜想全變成推論。他覺得用偏微分方程的方法順便推出幾何定理非常奇怪，也坦白說那篇論文他試著讀了，沒讀多遠。
+
+影片來源：https://www.youtube.com/watch?v=uvwozyIOOU4</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:19</itunes:duration>
+      <itunes:keywords>AI 數學, Alex Cohen, Kakeya, OpenAI, Shorts, Terence Tao, 人工智慧, 四元數, 掛谷猜想, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg"/>
+      <media:community><media:statistics views="963"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_KDcW7gHpFZk</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=KDcW7gHpFZk</link>
+      <description>&lt;p&gt;原素材（Terence Tao 個人頻道，79 分 30 秒）：https://www.youtube.com/watch?v=uvwozyIOOU4&lt;br/&gt;&lt;br/&gt;陶哲軒說，AI 走的這條路，人類自己要撞見得花很久。&lt;br/&gt;2026 年 12 月 16 日，他在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。&lt;br/&gt;這支影片先從掛谷針、維度與猜想之塔講起，再跟著他的原聲看兩個轉彎。&lt;br/&gt;一個是跳過整座塔，另一個是借用四元數上的 Monge-Ampère 能量，把兩群數學家的工具接起來。&lt;br/&gt;旁白依 OpenAI 公布的宣稱交代進度，結尾保留他對證明仍缺動機解說的判斷。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・掛谷宗一：Sōichi Kakeya, circa 1937.jpg © Unknown photographer（Public domain）｜https://commons.wikimedia.org/wiki/File:S%C5%8Dichi_Kakeya%2C_circa_1937.jpg&lt;br/&gt;・Abram Besicovitch：mathshistory.st-andrews.ac.uk｜https://mathshistory.st-andrews.ac.uk/Biographies/Besicovitch/poster/lived/&lt;br/&gt;・王虹：Hong Wang1 c.Simons Foundation.jpg © Simons Foundation（CC BY 4.0）｜https://commons.wikimedia.org/wiki/File:Hong_Wang1_c.Simons_Foundation.jpg&lt;br/&gt;・Joshua Zahl：Chern Institute of Mathematics｜http://en.cim.nankai.edu.cn/About_CIM/Faculty/Joshua_Zahl.htm&lt;br/&gt;・Alex Cohen：Courant Institute of Mathematical Sciences｜https://cims.nyu.edu/~ac6074/&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 從 AI 的 5 頁到陶哲軒的 35 頁&lt;br/&gt;00:46 一根針與掛谷集的維度&lt;br/&gt;01:49 猜想之塔與波動方程&lt;br/&gt;04:17 第一個轉彎：跳過整座塔&lt;br/&gt;06:03 第二個轉彎：借另一群人的工具&lt;br/&gt;07:21 青蛙、鳥與四元數&lt;br/&gt;09:25 人類要很久才撞得到的連結&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_KDcW7gHpFZk_keyframes/ai-note-101_KDcW7gHpFZk_000030.jpg" alt="【AI 101】AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Terence Tao 個人頻道，79 分 30 秒）：https://www.youtube.com/watch?v=uvwozyIOOU4&lt;br/&gt;&lt;br/&gt;陶哲軒說，AI 走的這條路，人類自己要撞見得花很久。&lt;br/&gt;2026 年 12 月 16 日，他在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。&lt;br/&gt;這支影片先從掛谷針、維度與猜想之塔講起，再跟著他的原聲看兩個轉彎。&lt;br/&gt;一個是跳過整座塔，另一個是借用四元數上的 Monge-Ampère 能量，把兩群數學家的工具接起來。&lt;br/&gt;旁白依 OpenAI 公布的宣稱交代進度，結尾保留他對證明仍缺動機解說的判斷。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・掛谷宗一：Sōichi Kakeya, circa 1937.jpg © Unknown photographer（Public domain）｜https://commons.wikimedia.org/wiki/File:S%C5%8Dichi_Kakeya%2C_circa_1937.jpg&lt;br/&gt;・Abram Besicovitch：mathshistory.st-andrews.ac.uk｜https://mathshistory.st-andrews.ac.uk/Biographies/Besicovitch/poster/lived/&lt;br/&gt;・王虹：Hong Wang1 c.Simons Foundation.jpg © Simons Foundation（CC BY 4.0）｜https://commons.wikimedia.org/wiki/File:Hong_Wang1_c.Simons_Foundation.jpg&lt;br/&gt;・Joshua Zahl：Chern Institute of Mathematics｜http://en.cim.nankai.edu.cn/About_CIM/Faculty/Joshua_Zahl.htm&lt;br/&gt;・Alex Cohen：Courant Institute of Mathematical Sciences｜https://cims.nyu.edu/~ac6074/&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 從 AI 的 5 頁到陶哲軒的 35 頁&lt;br/&gt;00:46 一根針與掛谷集的維度&lt;br/&gt;01:49 猜想之塔與波動方程&lt;br/&gt;04:17 第一個轉彎：跳過整座塔&lt;br/&gt;06:03 第二個轉彎：借另一群人的工具&lt;br/&gt;07:21 青蛙、鳥與四元數&lt;br/&gt;09:25 人類要很久才撞得到的連結&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_KDcW7gHpFZk_keyframes/ai-note-101_KDcW7gHpFZk_000030.jpg" alt="【AI 101】AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_KDcW7gHpFZk.m4a" type="audio/mp4" length="23057261"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Terence Tao 個人頻道，79 分 30 秒）：https://www.youtube.com/watch?v=uvwozyIOOU4
+
+陶哲軒說，AI 走的這條路，人類自己要撞見得花很久。
+2026 年 12 月 16 日，他在自己的 YouTube 頻道讀 Alex Cohen 整理的掛谷極大猜想證明。
+這支影片先從掛谷針、維度與猜想之塔講起，再跟著他的原聲看兩個轉彎。
+一個是跳過整座塔，另一個是借用四元數上的 Monge-Ampère 能量，把兩群數學家的工具接起來。
+旁白依 OpenAI 公布的宣稱交代進度，結尾保留他對證明仍缺動機解說的判斷。
+
+圖片署名：
+・掛谷宗一：Sōichi Kakeya, circa 1937.jpg © Unknown photographer（Public domain）｜https://commons.wikimedia.org/wiki/File:S%C5%8Dichi_Kakeya%2C_circa_1937.jpg
+・Abram Besicovitch：mathshistory.st-andrews.ac.uk｜https://mathshistory.st-andrews.ac.uk/Biographies/Besicovitch/poster/lived/
+・王虹：Hong Wang1 c.Simons Foundation.jpg © Simons Foundation（CC BY 4.0）｜https://commons.wikimedia.org/wiki/File:Hong_Wang1_c.Simons_Foundation.jpg
+・Joshua Zahl：Chern Institute of Mathematics｜http://en.cim.nankai.edu.cn/About_CIM/Faculty/Joshua_Zahl.htm
+・Alex Cohen：Courant Institute of Mathematical Sciences｜https://cims.nyu.edu/~ac6074/
+
+章節
+00:00 從 AI 的 5 頁到陶哲軒的 35 頁
+00:46 一根針與掛谷集的維度
+01:49 猜想之塔與波動方程
+04:17 第一個轉彎：跳過整座塔
+06:03 第二個轉彎：借另一群人的工具
+07:21 青蛙、鳥與四元數
+09:25 人類要很久才撞得到的連結</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:07</itunes:duration>
+      <itunes:keywords>AI 數學, Alex Cohen, Kakeya, OpenAI, Terence Tao, 人工智慧, 四元數, 掛谷猜想, 陶哲軒</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_KDcW7gHpFZk_keyframes/ai-note-101_KDcW7gHpFZk_000030.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_KDcW7gHpFZk_keyframes/ai-note-101_KDcW7gHpFZk_000030.jpg"/>
+      <media:community><media:statistics views="22671"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_KDcW7gHpFZk.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_pwpWs1K5cRk</guid>
       <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=pwpWs1K5cRk</link>
-      <description>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_pwpWs1K5cRk_keyframes/ai-note-101_pwpWs1K5cRk_000000.jpg" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_pwpWs1K5cRk_keyframes/ai-note-101_pwpWs1K5cRk_000000.jpg" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_pwpWs1K5cRk.m4a" type="audio/mp4" length="1484065"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:44</itunes:duration>
       <itunes:keywords>Shorts</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_pwpWs1K5cRk_keyframes/ai-note-101_pwpWs1K5cRk_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_pwpWs1K5cRk_keyframes/ai-note-101_pwpWs1K5cRk_000000.jpg"/>
       <media:community><media:statistics views="139"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_pwpWs1K5cRk.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】【會員影片節選】AI 機櫃價值重分配 散熱需求不減｜ #產業投資通 EP10</title>
+      <guid isPermaLink="false">wealth1974_hS56qMIl2Zc</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=hS56qMIl2Zc</link>
+      <description>&lt;p&gt;#產業投資通 #財訊 #AI散熱 #液冷&lt;br/&gt;&lt;br/&gt;AI 伺服器機櫃改用液冷後，單櫃散熱零組件的價值為什麼跟著提高？本集從機櫃液冷升級談起，再看兩家散熱指標廠商如何切入晶片封裝與伺服器散熱。&lt;br/&gt;&lt;br/&gt;影片章節&lt;br/&gt;00:00 開場｜AI 散熱為何成為關鍵？&lt;br/&gt;00:42 單櫃液冷價值上升&lt;br/&gt;03:25 兩大散熱指標廠商  &lt;br/&gt;&lt;br/&gt;🔒 加入《財訊》頻道會員，接著看後四段：&lt;br/&gt;・ASIC 自研晶片帶來多少液冷商機？&lt;br/&gt;・液冷快接頭為什麼成了關鍵零件？&lt;br/&gt;・液冷從機櫃延伸到機房，商機在哪裡？&lt;br/&gt;・車用零件廠如何跨足 AI 液冷與低軌衛星？&lt;br/&gt;&lt;br/&gt;完整影片連結｜ https://youtu.be/_6VBDJX4Zr4&lt;br/&gt;&lt;br/&gt;---&lt;br/&gt;🎄《財訊》年終大回饋！新舊會員皆可參加，最高送 10 期《財訊》電子雜誌！&lt;br/&gt;&lt;br/&gt;👉 加入《財訊》YouTube 頻道會員&lt;br/&gt;https://lihi1.me/Fn3zN&lt;br/&gt;&lt;br/&gt;👉 填寫活動表單，領取會員專屬好禮&lt;br/&gt;https://lihi1.me/oyzvN&lt;br/&gt;&lt;br/&gt;📅 活動期間｜2026/12/16～2027/1/15&lt;br/&gt;活動期間內，現有會員或新加入的會員，填完表單即可依會員等級獲得《財訊》ZINIO 版電子雜誌。&lt;br/&gt;&lt;br/&gt;🎁 粉絲會員｜送 2 期&lt;br/&gt;🎁 鐵粉會員｜送 6 期&lt;br/&gt;🎁 狂粉會員｜送 10 期&lt;br/&gt;&lt;br/&gt;💡 iPhone、iPad 用戶可先用電腦或手機瀏覽器比較會員價格，會員權益相同。&lt;br/&gt;---&lt;br/&gt;&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;主持｜游筱燕&lt;br/&gt;來賓｜劉志明&lt;br/&gt;企劃｜吳匡庭&lt;br/&gt;攝影｜吳雨軒&lt;br/&gt;剪輯｜吳雨軒&lt;br/&gt;錄影時間｜2026.12.14&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_hS56qMIl2Zc_keyframes/wealth1974_hS56qMIl2Zc_000005.jpg" alt="【財訊】【會員影片節選】AI 機櫃價值重分配 散熱需求不減｜ #產業投資通 EP10" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#產業投資通 #財訊 #AI散熱 #液冷&lt;br/&gt;&lt;br/&gt;AI 伺服器機櫃改用液冷後，單櫃散熱零組件的價值為什麼跟著提高？本集從機櫃液冷升級談起，再看兩家散熱指標廠商如何切入晶片封裝與伺服器散熱。&lt;br/&gt;&lt;br/&gt;影片章節&lt;br/&gt;00:00 開場｜AI 散熱為何成為關鍵？&lt;br/&gt;00:42 單櫃液冷價值上升&lt;br/&gt;03:25 兩大散熱指標廠商  &lt;br/&gt;&lt;br/&gt;🔒 加入《財訊》頻道會員，接著看後四段：&lt;br/&gt;・ASIC 自研晶片帶來多少液冷商機？&lt;br/&gt;・液冷快接頭為什麼成了關鍵零件？&lt;br/&gt;・液冷從機櫃延伸到機房，商機在哪裡？&lt;br/&gt;・車用零件廠如何跨足 AI 液冷與低軌衛星？&lt;br/&gt;&lt;br/&gt;完整影片連結｜ https://youtu.be/_6VBDJX4Zr4&lt;br/&gt;&lt;br/&gt;---&lt;br/&gt;🎄《財訊》年終大回饋！新舊會員皆可參加，最高送 10 期《財訊》電子雜誌！&lt;br/&gt;&lt;br/&gt;👉 加入《財訊》YouTube 頻道會員&lt;br/&gt;https://lihi1.me/Fn3zN&lt;br/&gt;&lt;br/&gt;👉 填寫活動表單，領取會員專屬好禮&lt;br/&gt;https://lihi1.me/oyzvN&lt;br/&gt;&lt;br/&gt;📅 活動期間｜2026/12/16～2027/1/15&lt;br/&gt;活動期間內，現有會員或新加入的會員，填完表單即可依會員等級獲得《財訊》ZINIO 版電子雜誌。&lt;br/&gt;&lt;br/&gt;🎁 粉絲會員｜送 2 期&lt;br/&gt;🎁 鐵粉會員｜送 6 期&lt;br/&gt;🎁 狂粉會員｜送 10 期&lt;br/&gt;&lt;br/&gt;💡 iPhone、iPad 用戶可先用電腦或手機瀏覽器比較會員價格，會員權益相同。&lt;br/&gt;---&lt;br/&gt;&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;主持｜游筱燕&lt;br/&gt;來賓｜劉志明&lt;br/&gt;企劃｜吳匡庭&lt;br/&gt;攝影｜吳雨軒&lt;br/&gt;剪輯｜吳雨軒&lt;br/&gt;錄影時間｜2026.12.14&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_hS56qMIl2Zc_keyframes/wealth1974_hS56qMIl2Zc_000005.jpg" alt="【財訊】【會員影片節選】AI 機櫃價值重分配 散熱需求不減｜ #產業投資通 EP10" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_hS56qMIl2Zc.m4a" type="audio/mp4" length="14324322"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#產業投資通 #財訊 #AI散熱 #液冷
+
+AI 伺服器機櫃改用液冷後，單櫃散熱零組件的價值為什麼跟著提高？本集從機櫃液冷升級談起，再看兩家散熱指標廠商如何切入晶片封裝與伺服器散熱。
+
+影片章節
+00:00 開場｜AI 散熱為何成為關鍵？
+00:42 單櫃液冷價值上升
+03:25 兩大散熱指標廠商  
+
+🔒 加入《財訊》頻道會員，接著看後四段：
+・ASIC 自研晶片帶來多少液冷商機？
+・液冷快接頭為什麼成了關鍵零件？
+・液冷從機櫃延伸到機房，商機在哪裡？
+・車用零件廠如何跨足 AI 液冷與低軌衛星？
+
+完整影片連結｜ https://youtu.be/_6VBDJX4Zr4
+
+---
+🎄《財訊》年終大回饋！新舊會員皆可參加，最高送 10 期《財訊》電子雜誌！
+
+👉 加入《財訊》YouTube 頻道會員
+https://lihi1.me/Fn3zN
+
+👉 填寫活動表單，領取會員專屬好禮
+https://lihi1.me/oyzvN
+
+📅 活動期間｜2026/12/16～2027/1/15
+活動期間內，現有會員或新加入的會員，填完表單即可依會員等級獲得《財訊》ZINIO 版電子雜誌。
+
+🎁 粉絲會員｜送 2 期
+🎁 鐵粉會員｜送 6 期
+🎁 狂粉會員｜送 10 期
+
+💡 iPhone、iPad 用戶可先用電腦或手機瀏覽器比較會員價格，會員權益相同。
+---
+
+★ 打電話也可以訂財訊→(02)2551-5228 轉 10。
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。
+
+製作｜財訊雙週刊
+主持｜游筱燕
+來賓｜劉志明
+企劃｜吳匡庭
+攝影｜吳雨軒
+剪輯｜吳雨軒
+錄影時間｜2026.12.14</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:06:47</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 產業投資通, 產業投資通EP10, 財訊雙週刊, 游筱燕, 劉志明, AI散熱, AI伺服器散熱, AI液冷, 伺服器液冷, 液冷散熱, AI伺服器, 液冷機櫃, 資料中心散熱, 散熱供應鏈, 台廠散熱, 晶片散熱, 晶片封裝, ASIC, ASIC液冷, 自研晶片, 液冷快接頭, 水冷板, CDU, 列間式CDU, 機房液冷, 低軌衛星, 太空散熱</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_hS56qMIl2Zc_keyframes/wealth1974_hS56qMIl2Zc_000005.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_hS56qMIl2Zc_keyframes/wealth1974_hS56qMIl2Zc_000005.jpg"/>
+      <media:community><media:statistics views="240"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_hS56qMIl2Zc.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【游庭皓的財經皓角】2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】</title>

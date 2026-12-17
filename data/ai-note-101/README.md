@@ -13,6 +13,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】](ai-note-101_KDcW7gHpFZk_keyframes.md) | 2026-12-17 |
+| [Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts](ai-note-101_pwpWs1K5cRk_keyframes.md) | 2026-12-17 |
 | [首爾大學消費者學教授金蘭都說，拿 AI 砍掉一半客服，成本也許降了，客訴會大到不行 #Shorts](ai-note-101_1b9d6rRfcgg_keyframes.md) | 2026-12-16 |
 | [Mercor估值一年多翻10倍衝上200億美元，專案一暫停，替AI出題的專家每週工時上限直接歸零【AI新聞快報 2026/12/17】](ai-note-101_TxBiWbvqBdQ_keyframes.md) | 2026-12-16 |
 | [俄羅斯招募網絡涉嫌用AI騙人，赴俄工作承諾藏陷阱 #Shorts](ai-note-101_hHwoq53yW6U_keyframes.md) | 2026-12-16 |
