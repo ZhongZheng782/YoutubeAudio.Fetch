@@ -29,6 +29,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】](yutinghaofinance_j4sU9ruzsSY_keyframes.md) | 2026-12-17 |
 | [2026/12/16(三)輝達破底危機!緩跌要人命?外資大撤退 內資沒信心 央行如何接招?【早晨財經速解讀】](yutinghaofinance_5buf2yZ8TKM_keyframes.md) | 2026-12-16 |
 | [2026/12/15(二)甲骨文止血 AI缺錢不缺訂單?反彈無力!美股再探底?【早晨財經速解讀】](yutinghaofinance_xNHkuiZvJys_keyframes.md) | 2026-12-15 |
 | [2026/12/14(一)華許升息又放水 聯準會重啟購債 美股迎轉機?AI不缺需求 只缺救命錢?【早晨財經速解讀】](yutinghaofinance_V1OowMl34Yg_keyframes.md) | 2026-12-14 |

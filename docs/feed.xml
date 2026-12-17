@@ -9,12 +9,70 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1b9d6rRfcgg_keyframes/ai-note-101_1b9d6rRfcgg_000000.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_1b9d6rRfcgg_keyframes/ai-note-101_1b9d6rRfcgg_000000.jpg</url>
+      <url>https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_pwpWs1K5cRk</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=pwpWs1K5cRk</link>
+      <description>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA" alt="【AI 101】Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_pwpWs1K5cRk.m4a" type="audio/mp4" length="1484065"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Google推出資安AI模型Gemini Titanium，協助防守方發現、驗證和修補漏洞。Google稱，內部透過CodeMender檢查Chromium程式碼，找到140個先前未知漏洞。另一場測試由5名資安研究人員或團隊使用模型48小時，找到並通報超過100個零日漏洞，正進行負責任揭露。模型目前限經審核的組織透過Fairwind Beacon使用，漏洞挖得越快，修補速度就越關鍵。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:44</itunes:duration>
+      <itunes:keywords>Shorts</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/pwpWs1K5cRk/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYQyBcKGUwDw==&amp;rs=AOn4CLCQICJdZkTKRUgij87EnM5lEJrscA"/>
+      <media:community><media:statistics views="139"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【游庭皓的財經皓角】2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】</title>
+      <guid isPermaLink="false">yutinghaofinance_j4sU9ruzsSY</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=j4sU9ruzsSY</link>
+      <description>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;01:00 輝達市況&lt;br/&gt;04:25 全球股市&lt;br/&gt;08:00 2027目標價&lt;br/&gt;12:30 美股追蹤&lt;br/&gt;17:50 美中晶片戰&lt;br/&gt;23:40 聽證會風暴&lt;br/&gt;28:00 電力監管&lt;br/&gt;29:00 資安監管&lt;br/&gt;34:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_j4sU9ruzsSY_keyframes/yutinghaofinance_j4sU9ruzsSY_000034.jpg" alt="【游庭皓的財經皓角】2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。&lt;br/&gt;參加財經皓角總經訂閱：&lt;br/&gt;財經皓角會員 https://yutinghao.finance &lt;br/&gt;&lt;br/&gt;我的粉絲專頁 https://reurl.cc/n563rd&lt;br/&gt;網站參加會員手冊 https://reurl.cc/rvvqAr&lt;br/&gt;如有疑問，歡迎來信 jackieyutw@gmail.com&lt;br/&gt;""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)&lt;br/&gt;&lt;br/&gt;00:00 市場總覽&lt;br/&gt;01:00 輝達市況&lt;br/&gt;04:25 全球股市&lt;br/&gt;08:00 2027目標價&lt;br/&gt;12:30 美股追蹤&lt;br/&gt;17:50 美中晶片戰&lt;br/&gt;23:40 聽證會風暴&lt;br/&gt;28:00 電力監管&lt;br/&gt;29:00 資安監管&lt;br/&gt;34:30 總結&lt;br/&gt;&lt;br/&gt;《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。&lt;br/&gt;&lt;br/&gt;免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_j4sU9ruzsSY_keyframes/yutinghaofinance_j4sU9ruzsSY_000034.jpg" alt="【游庭皓的財經皓角】2026/12/17(四)反彈來襲 大空頭貝瑞翻多 美股迎來轉折?年底行情還有救?【早晨財經速解讀】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/yutinghaofinance_j4sU9ruzsSY.m4a" type="audio/mp4" length="74393148"/>
+      <itunes:author>游庭皓的財經皓角</itunes:author>
+      <itunes:summary>開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。
+參加財經皓角總經訂閱：
+財經皓角會員 https://yutinghao.finance 
+
+我的粉絲專頁 https://reurl.cc/n563rd
+網站參加會員手冊 https://reurl.cc/rvvqAr
+如有疑問，歡迎來信 jackieyutw@gmail.com
+""""" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D """"" (不提供退款服務)
+
+00:00 市場總覽
+01:00 輝達市況
+04:25 全球股市
+08:00 2027目標價
+12:30 美股追蹤
+17:50 美中晶片戰
+23:40 聽證會風暴
+28:00 電力監管
+29:00 資安監管
+34:30 總結
+
+《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。
+
+免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:35:17</itunes:duration>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_j4sU9ruzsSY_keyframes/yutinghaofinance_j4sU9ruzsSY_000034.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/yutinghaofinance/yutinghaofinance_j4sU9ruzsSY_keyframes/yutinghaofinance_j4sU9ruzsSY_000034.jpg"/>
+      <media:community><media:statistics views="76845"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/yutinghaofinance/transcripts/yutinghaofinance_j4sU9ruzsSY.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】首爾大學消費者學教授金蘭都說，拿 AI 砍掉一半客服，成本也許降了，客訴會大到不行 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_1b9d6rRfcgg</guid>
