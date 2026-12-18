@@ -39,7 +39,10 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [電價確定不漲！但你家每用一度電，台電要幫你出 1.39 元](wealth1974_T6eYcOWfXVI_keyframes.md) | 2026-12-18 |
+| [駭客攻擊一年一百億次 用 AI 對抗 AI｜#老謝開講 EP307 #財訊 feat. 中華電信董事長簡志誠](wealth1974_zOnJDumQ1OE_keyframes.md) | 2026-12-18 |
 | [【會員影片節選】AI 機櫃價值重分配 散熱需求不減｜ #產業投資通 EP10](wealth1974_hS56qMIl2Zc_keyframes.md) | 2026-12-17 |
+| [想等筆電降價再買？宏碁董事長陳俊聖：還要等很久](wealth1974_j2bleX2jaeo_keyframes.md) | 2026-12-17 |
 | [仁寶入主助轉型 普達搶攻歐洲市場｜#財訊不漏接 EP073 #財訊podcast #仁寶 #POS機](wealth1974_SFTIx1LVNiA_keyframes.md) | 2026-12-16 |
 | [想在北部蓋 AI 資料中心？台電：電不夠，先暫緩](wealth1974_539TV1z2GeQ_keyframes.md) | 2026-12-15 |
 | [從古都變全球AI重鎮！ 8年有成臺南正在加速](wealth1974_AX0V8559mIc_keyframes.md) | 2026-12-15 |

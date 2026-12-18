@@ -13,6 +13,11 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI 瀏覽器讀一封行事曆邀請，攝影機就被打開？資安研究員 Stav Cohen 在 DEF CON 34 示範：它分不清你下的指令和它讀到的內容 【AI 攻防：駭客大會現場】](ai-note-101_0xABZc2og1A_keyframes.md) | 2026-12-18 |
+| [AI 讀基因體讀出什麼？Anthropic 執行長：幾百個生物學猜想，拿 1 億美元請實驗室來驗 【AI 大人說】](ai-note-101_JVo8pp_RZGU_keyframes.md) | 2026-12-18 |
+| [UCL 教授：用 AI 才 10 分鐘就更常跳過難題，退步的是叫它直接給答案的人 #Shorts](ai-note-101_cZYCC0f0tuc_keyframes.md) | 2026-12-18 |
+| [AI 設計的抗癌藥多久能用上？《萬病之王》作者：實驗室三週一輪，人體試驗一步都省不了 【AI 大人說】](ai-note-101_w6owMQPZSZY_keyframes.md) | 2026-12-18 |
+| [費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts](ai-note-101_FKBE2RA7AMU_keyframes.md) | 2026-12-17 |
 | [AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】](ai-note-101_KDcW7gHpFZk_keyframes.md) | 2026-12-17 |
 | [Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts](ai-note-101_pwpWs1K5cRk_keyframes.md) | 2026-12-17 |
 | [首爾大學消費者學教授金蘭都說，拿 AI 砍掉一半客服，成本也許降了，客訴會大到不行 #Shorts](ai-note-101_1b9d6rRfcgg_keyframes.md) | 2026-12-16 |
