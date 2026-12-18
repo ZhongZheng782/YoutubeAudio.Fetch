@@ -67,8 +67,10 @@
 | [博士生讓Claude不到五小時，在NASA舊影像標出矮行星候選天體 #Shorts](ai-note-101_hqH2KUyn0IE_keyframes.md) | 2026-12-09 |
 | [物聯網大廠資安工程師 Andrew Bellini 在 DEF CON 34 坦言：他花十年學的逆向，AI 幾秒做到，卻把會讓馬達起火的 bug 評成小問題 【AI 攻防：駭客大會現場】](ai-note-101_mfU8JSfzebs_keyframes.md) | 2026-12-09 |
 | [以色列 8200 情報部隊出身的 Sanaz Yashar：以前找一個零時差漏洞要一年，現在 AI 天天找 #Shorts](ai-note-101_yf-E_6OwZw8_keyframes.md) | 2026-12-09 |
+| [以太坊研究員 Justin Drake 說，OpenAI 不准員工拿未發表模型問密碼學，AI 找到破口後換加密只剩九個月 #Shorts](ai-note-101_0hQ-78CnaOk_keyframes.md) | 2026-12-08 |
 | [參與開發將棋 AI 的棋士山下數毅說，AI 的分數說你領先，換你自己下未必有那麼高的勝率 #Shorts](ai-note-101_0zDQIjyu1ss_keyframes.md) | 2026-12-08 |
 | [Jane Street跟CoreWeave租算力，還多付25%買它的股票，房客為什麼想當房東？【AI新聞快報 2026/12/09】](ai-note-101_Ejpb2mPADhI_keyframes.md) | 2026-12-08 |
+| [前 Google 中國總裁李開復說，「先做出 AGI 就贏走一切」是胡說：中美前段班只差 3 到 15 個月 #Shorts](ai-note-101_RaDXZ01MFfc_keyframes.md) | 2026-12-08 |
 | [費爾茲獎得主陶哲軒：開鏡頭花一個多小時，讀 Anthropic 的 Claude 替不變子空間問題造的反例，讀完說自己一直只想證明它成立 【AI 大人說】](ai-note-101_qTZUP-jgLS0_keyframes.md) | 2026-12-08 |
 | [圖靈獎得主、RSA 發明人 Adleman 說他不信 AI 已經破解 RSA，除非有人能快速把大數拆成質數 #Shorts](ai-note-101_-UcOvUw1Ekw_keyframes.md) | 2026-12-07 |
 | [a16z 共同創辦人 Horowitz 對 Sam Altman 說：現在的加密只是人類還沒破解，AI 太快可能舊的先垮、新的來不及換上 #Shorts](ai-note-101_LfW5Lk12t3M_keyframes.md) | 2026-12-07 |
