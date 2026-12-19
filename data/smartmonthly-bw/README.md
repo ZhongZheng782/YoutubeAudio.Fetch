@@ -17,6 +17,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026 ETF績效三大驚奇！高股息勝市值、0050不輸正2、主動式8檔全敗。009816勝0050，贏在哪裡？2027 ETF投資要點？｜峰哥｜Smart智富．投資的一千零一夜263](smartmonthly-bw_cGAbxQASMo4_keyframes.md) | 2026-12-19 |
 | [政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字](smartmonthly-bw_XfPj1H18OGE_keyframes.md) | 2026-12-15 |
 | [避AI股震盪，2027資產配置新機會，這類股過去五年竟漲400%!｜峰哥ft.摩根資產管理投資專家黃珈瑜｜Smart智富．投資的一千零一夜262](smartmonthly-bw_GZ9P0HLNH4w_keyframes.md) | 2026-12-12 |
 | [AI時代下，如何用分紅保單兼顧保障與資產累積？](smartmonthly-bw_-ZEvBDD8FMA_keyframes.md) | 2026-12-11 |

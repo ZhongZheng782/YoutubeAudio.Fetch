@@ -23,6 +23,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [上班族怎樣建立投資系統？｜投資面對面 EP01](themarketmemo_SF87DNiAuKA_keyframes.md) | 2026-12-19 |
 | [從大賺 50% 到割肉離場，怎樣設定合理的盈利保護機制？](themarketmemo_qWQ1Q_SCmcY_keyframes.md) | 2026-12-09 |
 | [中美股市差異：為什麼遠離 A 股、投資美股是普通投資者最重要的財富選擇？](themarketmemo_adZAcsyYelU_keyframes.md) | 2026-12-05 |
 | [普通投資者（散戶）的優勢是什麼？](themarketmemo_PxsLbouxejg_keyframes.md) | 2026-12-03 |
