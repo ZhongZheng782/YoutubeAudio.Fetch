@@ -14,6 +14,7 @@
 | 影片 | 日期 |
 | --- | --- |
 | [德國哲學家 Precht 認為：AI 列出 A 到 G 七個重點，你讀完以為懂了，其實什麼都還沒懂 #Shorts](ai-note-101_-iZ0vNxWoSg_keyframes.md) | 2026-12-19 |
+| [Signal 總裁 Meredith Whittaker 認為，AI 代理照這樣裝進手機系統，Signal 撐不過一兩年 #Shorts](ai-note-101_IERMEYaR2-Y_keyframes.md) | 2026-12-19 |
 | [ChatGPT 問世後，戴爾創辦人 Michael Dell 告訴團隊：五年後會有新對手把我們打垮，唯一的辦法是自己變成那家公司 #Shorts](ai-note-101_Q6ROggGHJh8_keyframes.md) | 2026-12-19 |
 | [前美國國安局駭客部隊主管 Rob Joyce 認為，公司會寧可冒險更新到當機，也不留漏洞給駭客，因為自己弄壞的還救得回來 #Shorts](ai-note-101__f8I8mhq8pc_keyframes.md) | 2026-12-19 |
 | [fast.ai 共同創辦人 Jeremy Howard：AI 突然變得超笨，我就知道自己走到研究最前線了 #Shorts](ai-note-101_dBnVephB6Vo_keyframes.md) | 2026-12-19 |
