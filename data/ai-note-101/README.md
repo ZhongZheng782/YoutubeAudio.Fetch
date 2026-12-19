@@ -17,6 +17,7 @@
 | [AI 讀基因體讀出什麼？Anthropic 執行長：幾百個生物學猜想，拿 1 億美元請實驗室來驗 【AI 大人說】](ai-note-101_JVo8pp_RZGU_keyframes.md) | 2026-12-18 |
 | [UCL 教授：用 AI 才 10 分鐘就更常跳過難題，退步的是叫它直接給答案的人 #Shorts](ai-note-101_cZYCC0f0tuc_keyframes.md) | 2026-12-18 |
 | [AI 設計的抗癌藥多久能用上？《萬病之王》作者：實驗室三週一輪，人體試驗一步都省不了 【AI 大人說】](ai-note-101_w6owMQPZSZY_keyframes.md) | 2026-12-18 |
+| [川普政府拿89億美元公款換到英特爾近一成股份，六月一度值611億，可是裁判口袋裡放著其中一隊的股票，這場球怎麼吹？【AI新聞快報 2026/12/19】](ai-note-101_zybeb8mwkFM_keyframes.md) | 2026-12-18 |
 | [費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts](ai-note-101_FKBE2RA7AMU_keyframes.md) | 2026-12-17 |
 | [AI 怎麼證出掛谷極大猜想？陶哲軒：它借了另一群數學家的工具，人類要很久才想得到 【AI 大人說】](ai-note-101_KDcW7gHpFZk_keyframes.md) | 2026-12-17 |
 | [Google資安AI Gemini Titanium亮相，挖漏洞之後才是關鍵 #Shorts](ai-note-101_pwpWs1K5cRk_keyframes.md) | 2026-12-17 |
