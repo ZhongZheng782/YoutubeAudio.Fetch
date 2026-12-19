@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "FKBE2RA7AMU"
+      "youtube_sync_cursor": "_f8I8mhq8pc"
     },
     {
       "id": "jimainotebook",
@@ -344,6 +344,19 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCoIV0DWYTyrl5gCLDKWLK4A"
+        },
+        {
+          "channel_id": "UC2VKL-DkRvXtWkfjMzkYvmw",
+          "channel_name": "范琪斐的美國時間",
+          "channel_url": "https://www.youtube.com/channel/UC2VKL-DkRvXtWkfjMzkYvmw",
+          "storage_dir": "youtube-jmzkyvmw",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "Z3D_uTy4ryU"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UC2VKL-DkRvXtWkfjMzkYvmw"
         }
       ],
       "videos": [
@@ -546,6 +559,14 @@
           "channel_name": "Aiven聊AI",
           "channel_id": "UCoIV0DWYTyrl5gCLDKWLK4A",
           "channel_url": "https://www.youtube.com/channel/UCoIV0DWYTyrl5gCLDKWLK4A"
+        },
+        {
+          "video_id": "Z3D_uTy4ryU",
+          "title": "中國人特別愛被統治？習近平比皇帝更像皇帝？ft. 東吳政治系教授唐豪駿 | 斐姨所思【阿姨想知道】 EP303",
+          "date": "2026-06-09",
+          "channel_name": "范琪斐的美國時間",
+          "channel_id": "UC2VKL-DkRvXtWkfjMzkYvmw",
+          "channel_url": "https://www.youtube.com/channel/UC2VKL-DkRvXtWkfjMzkYvmw"
         }
       ]
     }
