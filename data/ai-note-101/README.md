@@ -13,6 +13,12 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [德國哲學家 Precht 認為：AI 列出 A 到 G 七個重點，你讀完以為懂了，其實什麼都還沒懂 #Shorts](ai-note-101_-iZ0vNxWoSg_keyframes.md) | 2026-12-19 |
+| [ChatGPT 問世後，戴爾創辦人 Michael Dell 告訴團隊：五年後會有新對手把我們打垮，唯一的辦法是自己變成那家公司 #Shorts](ai-note-101_Q6ROggGHJh8_keyframes.md) | 2026-12-19 |
+| [前美國國安局駭客部隊主管 Rob Joyce 認為，公司會寧可冒險更新到當機，也不留漏洞給駭客，因為自己弄壞的還救得回來 #Shorts](ai-note-101__f8I8mhq8pc_keyframes.md) | 2026-12-19 |
+| [fast.ai 共同創辦人 Jeremy Howard：AI 突然變得超笨，我就知道自己走到研究最前線了 #Shorts](ai-note-101_dBnVephB6Vo_keyframes.md) | 2026-12-19 |
+| [觀眾為什麼會抓錯 AI 畫面？Netflix 新片導演 Ben Affleck：心裡先想到 AI，看到的東西就變了 【AI 大人說】](ai-note-101_uRe3w8XfgnI_keyframes.md) | 2026-12-19 |
+| [89 歲解剖學家養老孟司：現在喊 AI，就跟當年喊「無敵皇軍」一樣 #Shorts](ai-note-101_wgbxd8fZ2lo_keyframes.md) | 2026-12-19 |
 | [AI 瀏覽器讀一封行事曆邀請，攝影機就被打開？資安研究員 Stav Cohen 在 DEF CON 34 示範：它分不清你下的指令和它讀到的內容 【AI 攻防：駭客大會現場】](ai-note-101_0xABZc2og1A_keyframes.md) | 2026-12-18 |
 | [AI 讀基因體讀出什麼？Anthropic 執行長：幾百個生物學猜想，拿 1 億美元請實驗室來驗 【AI 大人說】](ai-note-101_JVo8pp_RZGU_keyframes.md) | 2026-12-18 |
 | [UCL 教授：用 AI 才 10 分鐘就更常跳過難題，退步的是叫它直接給答案的人 #Shorts](ai-note-101_cZYCC0f0tuc_keyframes.md) | 2026-12-18 |
