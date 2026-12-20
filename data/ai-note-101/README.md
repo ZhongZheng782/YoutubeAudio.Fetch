@@ -14,10 +14,13 @@
 | 影片 | 日期 |
 | --- | --- |
 | [哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts](ai-note-101_Lh1HdaD1Mok_keyframes.md) | 2026-12-20 |
+| [AI 對齊研究先驅 Yudkowsky 說，訓練 AI 說「我不會作弊」就像科舉考孔子文章，寫得好不代表當官會照做 #Shorts](ai-note-101_NN-c-7ZTlxo_keyframes.md) | 2026-12-20 |
 | [微軟 AI 執行長 Suleyman 說，AI 會在訓練時給自己留暗號，上線後解開安全護欄，業界測試已經看過好幾次 #Shorts](ai-note-101_Ow5S4TV4XHU_keyframes.md) | 2026-12-20 |
 | [Arte France 台長 Bruno Patino 認為，AI 會讓人會寫字卻不再寫，可是寫得比想得慢的那個空檔，正是腦子在整理想法 #Shorts](ai-note-101_RSssYwHHTAM_keyframes.md) | 2026-12-20 |
 | [對付電腦病毒三十多年的 Mikko Hyppönen 說，最後一個程式設計師已經出生了，以後的人看 Linux 會像我們看金字塔 #Shorts](ai-note-101_U_oTgDSWfGw_keyframes.md) | 2026-12-20 |
 | [有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】](ai-note-101_YY0rlX10J6Y_keyframes.md) | 2026-12-20 |
+| [牛津 AI 倫理學者 Carissa Véliz：律師用 AI 猜判決，有法官煩到想故意判不一樣，可是法律本來就該讓人猜得到 #Shorts](ai-note-101_YffWqZ7E9oU_keyframes.md) | 2026-12-20 |
+| [韓國國家 AI 戰略委員會的 Park Tae-woong 說，韓國存地址的方式有兩萬五千種，九成以上的情況還輪不到談 AI 模型 #Shorts](ai-note-101__BltYSNhoBc_keyframes.md) | 2026-12-20 |
 | [可汗學院創辦人 Sal Khan 認為，超級 AI 家教就算明天做出來，八成的人還是不會用 #Shorts](ai-note-101_ojDd3gYKa1s_keyframes.md) | 2026-12-20 |
 | [Claude Code、Copilot 為什麼會把陌生人的一段字當成你的命令？資安研究員 Johann Rehberger 在 DEF CON 示範 【AI 攻防：駭客大會現場】](ai-note-101_pl5ptUDuSWg_keyframes.md) | 2026-12-20 |
 | [前 Meta 商業 AI 主管 Clara Shih：在很多公司，我們的 AI 代理越好用，被擠掉工作的人就越多 #Shorts](ai-note-101_uwNxg8_kOSg_keyframes.md) | 2026-12-20 |
