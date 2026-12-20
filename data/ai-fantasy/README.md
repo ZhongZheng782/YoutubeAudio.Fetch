@@ -34,4 +34,5 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [危險的直覺：諾貝爾得主康納曼親口講《快思慢想》｜Daniel Kahneman（Talks at Google）｜演講訪談系列](https://www.youtube.com/watch?v=iBDFuGmE4Ic) | 2026-11-05 |
 | [哈佛最紅的一堂課：桑德爾用電車難題證明，你的道德直覺會自己打架｜名校公開課](themarketmemo_QvV953p4C0s_keyframes.md) | 2026-11-04 |

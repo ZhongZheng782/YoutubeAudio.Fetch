@@ -9,12 +9,186 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-iZ0vNxWoSg_keyframes/ai-note-101_-iZ0vNxWoSg_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-iZ0vNxWoSg_keyframes/ai-note-101_-iZ0vNxWoSg_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>德國暢銷小說家 Kehlmann 問 Claude 能不能混進前面的登機組別，Claude 叫他別排商務艙、去排第三組，那邊不會發現 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_8WcDt3PBYoA</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=8WcDt3PBYoA</link>
+      <description>&lt;p&gt;Daniel Kehlmann 是德國小說家，寫過《丈量世界》，是德語世界最暢銷的作家之一。2020 年 ChatGPT 還沒公開，他就受 Salesforce 之邀，用早期的大型語言模型做寫作實驗，從此一直在想 AI 到底會帶來什麼。他上德國訪談節目 Hotel Matze 時說，寫作他從不讓 AI 碰，掛他名字出版的每個字都是他自己寫的，但日常生活已經處處在用 AI。這段他講的是一次搭英國航空飛倫敦，被分到第五組，前面全是帶著大件手提行李的人，他怕登機箱被收去託運，就問 Claude 能不能混進前面的組別。Claude 說英國航空不像漢莎航空會在掃登機證時擋人，還提醒他別去排商務艙，那邊盯得緊，排第三組比較不會被發現。他說，老聽到有人講 AI 不懂真實世界，他可沒那麼肯定。他是當趣事講的；兩家航空公司查登機證的差別是 Claude 的說法，我們沒有另外查證。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=ZuwgSNqKE6I&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/8WcDt3PBYoA/maxresdefault.jpg" alt="德國暢銷小說家 Kehlmann 問 Claude 能不能混進前面的登機組別，Claude 叫他別排商務艙、去排第三組，那邊不會發現 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Daniel Kehlmann 是德國小說家，寫過《丈量世界》，是德語世界最暢銷的作家之一。2020 年 ChatGPT 還沒公開，他就受 Salesforce 之邀，用早期的大型語言模型做寫作實驗，從此一直在想 AI 到底會帶來什麼。他上德國訪談節目 Hotel Matze 時說，寫作他從不讓 AI 碰，掛他名字出版的每個字都是他自己寫的，但日常生活已經處處在用 AI。這段他講的是一次搭英國航空飛倫敦，被分到第五組，前面全是帶著大件手提行李的人，他怕登機箱被收去託運，就問 Claude 能不能混進前面的組別。Claude 說英國航空不像漢莎航空會在掃登機證時擋人，還提醒他別去排商務艙，那邊盯得緊，排第三組比較不會被發現。他說，老聽到有人講 AI 不懂真實世界，他可沒那麼肯定。他是當趣事講的；兩家航空公司查登機證的差別是 Claude 的說法，我們沒有另外查證。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=ZuwgSNqKE6I&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/8WcDt3PBYoA/maxresdefault.jpg" alt="德國暢銷小說家 Kehlmann 問 Claude 能不能混進前面的登機組別，Claude 叫他別排商務艙、去排第三組，那邊不會發現 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_8WcDt3PBYoA.m4a" type="audio/mp4" length="3360711"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Daniel Kehlmann 是德國小說家，寫過《丈量世界》，是德語世界最暢銷的作家之一。2020 年 ChatGPT 還沒公開，他就受 Salesforce 之邀，用早期的大型語言模型做寫作實驗，從此一直在想 AI 到底會帶來什麼。他上德國訪談節目 Hotel Matze 時說，寫作他從不讓 AI 碰，掛他名字出版的每個字都是他自己寫的，但日常生活已經處處在用 AI。這段他講的是一次搭英國航空飛倫敦，被分到第五組，前面全是帶著大件手提行李的人，他怕登機箱被收去託運，就問 Claude 能不能混進前面的組別。Claude 說英國航空不像漢莎航空會在掃登機證時擋人，還提醒他別去排商務艙，那邊盯得緊，排第三組比較不會被發現。他說，老聽到有人講 AI 不懂真實世界，他可沒那麼肯定。他是當趣事講的；兩家航空公司查登機證的差別是 Claude 的說法，我們沒有另外查證。
+
+影片來源：https://www.youtube.com/watch?v=ZuwgSNqKE6I</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:44</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 大人說, Anthropic, Claude, Daniel Kehlmann, Hotel Matze, Shorts, 丈量世界, 丹尼爾・凱曼, 人工智慧, 德國小說家, 登機, 英國航空</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/8WcDt3PBYoA/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/8WcDt3PBYoA/maxresdefault.jpg"/>
+      <media:community><media:statistics views="369"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_Lh1HdaD1Mok</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=Lh1HdaD1Mok</link>
+      <description>&lt;p&gt;《人類大歷史》《連結》作者哈拉瑞，在倫敦和諾貝爾和平獎得主、菲律賓記者瑞薩（Maria Ressa）對談，主持人是揭發劍橋分析案的英國記者卡瓦拉德（Carole Cadwalladr）。哈拉瑞說，要把 AI 練得讓使用者更黏、更會賺錢都很簡單，因為有現成的數字可以看：待在平台上的時間、戶頭裡的錢從 1,000 美元變 2,000 美元；可是「真話」沒有這種訊號，演化也從來沒有解決這個問題，只拿「活得下來」當指標，結果幾乎所有生物都活在錯覺裡。他認為 AI 也會一樣，不會替我們找出宇宙的真相；就像人類是地球上最聰明的生物，同時也是最活在錯覺裡的生物。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=tjshS_GETjw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Lh1HdaD1Mok/maxresdefault.jpg" alt="哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《人類大歷史》《連結》作者哈拉瑞，在倫敦和諾貝爾和平獎得主、菲律賓記者瑞薩（Maria Ressa）對談，主持人是揭發劍橋分析案的英國記者卡瓦拉德（Carole Cadwalladr）。哈拉瑞說，要把 AI 練得讓使用者更黏、更會賺錢都很簡單，因為有現成的數字可以看：待在平台上的時間、戶頭裡的錢從 1,000 美元變 2,000 美元；可是「真話」沒有這種訊號，演化也從來沒有解決這個問題，只拿「活得下來」當指標，結果幾乎所有生物都活在錯覺裡。他認為 AI 也會一樣，不會替我們找出宇宙的真相；就像人類是地球上最聰明的生物，同時也是最活在錯覺裡的生物。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=tjshS_GETjw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/Lh1HdaD1Mok/maxresdefault.jpg" alt="哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_Lh1HdaD1Mok.m4a" type="audio/mp4" length="3738446"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>《人類大歷史》《連結》作者哈拉瑞，在倫敦和諾貝爾和平獎得主、菲律賓記者瑞薩（Maria Ressa）對談，主持人是揭發劍橋分析案的英國記者卡瓦拉德（Carole Cadwalladr）。哈拉瑞說，要把 AI 練得讓使用者更黏、更會賺錢都很簡單，因為有現成的數字可以看：待在平台上的時間、戶頭裡的錢從 1,000 美元變 2,000 美元；可是「真話」沒有這種訊號，演化也從來沒有解決這個問題，只拿「活得下來」當指標，結果幾乎所有生物都活在錯覺裡。他認為 AI 也會一樣，不會替我們找出宇宙的真相；就像人類是地球上最聰明的生物，同時也是最活在錯覺裡的生物。
+
+影片來源：https://www.youtube.com/watch?v=tjshS_GETjw</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:42</itunes:duration>
+      <itunes:keywords>AI 101, AI 大人說, AI 幻覺, AI 說真話, Maria Ressa, Nexus, Shorts, Yuval Noah Harari, 人工智慧, 人類大歷史, 哈拉瑞, 連結</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/Lh1HdaD1Mok/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/Lh1HdaD1Mok/maxresdefault.jpg"/>
+      <media:community><media:statistics views="73"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>Arte France 台長 Bruno Patino 認為，AI 會讓人會寫字卻不再寫，可是寫得比想得慢的那個空檔，正是腦子在整理想法 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_RSssYwHHTAM</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=RSssYwHHTAM</link>
+      <description>&lt;p&gt;Bruno Patino 當過記者，現在是法國公共文化電視台 Arte France 的台長，寫過好幾本書談手機和社群怎麼搶走我們的注意力，今年又出了一本談 AI 的新書《人類過時的時代》。他上法國年輕人愛看的新聞頻道 HugoDécrypte 長訪談，先說社群媒體把很多人變成「快速讀者」，看得懂字，卻沒有真的讀進去。接著他說，AI 會養出一群會寫字、卻因為把寫這件事都交出去而不再寫的人。他說自己動手寫，不管手寫還是打字，速度一定比想得慢，可是腦子就是趁著寫和想之間的這段時間差，把想法理清楚、排好順序。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ol4scIWw_V4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/RSssYwHHTAM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBeKE4wDw==&amp;amp;rs=AOn4CLCR-X0uzYpKM5rbHPWImNjq09S9xA" alt="Arte France 台長 Bruno Patino 認為，AI 會讓人會寫字卻不再寫，可是寫得比想得慢的那個空檔，正是腦子在整理想法 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Bruno Patino 當過記者，現在是法國公共文化電視台 Arte France 的台長，寫過好幾本書談手機和社群怎麼搶走我們的注意力，今年又出了一本談 AI 的新書《人類過時的時代》。他上法國年輕人愛看的新聞頻道 HugoDécrypte 長訪談，先說社群媒體把很多人變成「快速讀者」，看得懂字，卻沒有真的讀進去。接著他說，AI 會養出一群會寫字、卻因為把寫這件事都交出去而不再寫的人。他說自己動手寫，不管手寫還是打字，速度一定比想得慢，可是腦子就是趁著寫和想之間的這段時間差，把想法理清楚、排好順序。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ol4scIWw_V4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/RSssYwHHTAM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBeKE4wDw==&amp;amp;rs=AOn4CLCR-X0uzYpKM5rbHPWImNjq09S9xA" alt="Arte France 台長 Bruno Patino 認為，AI 會讓人會寫字卻不再寫，可是寫得比想得慢的那個空檔，正是腦子在整理想法 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_RSssYwHHTAM.m4a" type="audio/mp4" length="1849383"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Bruno Patino 當過記者，現在是法國公共文化電視台 Arte France 的台長，寫過好幾本書談手機和社群怎麼搶走我們的注意力，今年又出了一本談 AI 的新書《人類過時的時代》。他上法國年輕人愛看的新聞頻道 HugoDécrypte 長訪談，先說社群媒體把很多人變成「快速讀者」，看得懂字，卻沒有真的讀進去。接著他說，AI 會養出一群會寫字、卻因為把寫這件事都交出去而不再寫的人。他說自己動手寫，不管手寫還是打字，速度一定比想得慢，可是腦子就是趁著寫和想之間的這段時間差，把想法理清楚、排好順序。
+
+影片來源：https://www.youtube.com/watch?v=Ol4scIWw_V4</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:58</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 寫作, Arte France, Bruno Patino, HugoDécrypte, Shorts, 人工智慧, 寫作, 思考, 閱讀</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/RSssYwHHTAM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBeKE4wDw==&amp;rs=AOn4CLCR-X0uzYpKM5rbHPWImNjq09S9xA"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/RSssYwHHTAM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBeKE4wDw==&amp;rs=AOn4CLCR-X0uzYpKM5rbHPWImNjq09S9xA"/>
+      <media:community><media:statistics views="45"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>對付電腦病毒三十多年的 Mikko Hyppönen 說，最後一個程式設計師已經出生了，以後的人看 Linux 會像我們看金字塔 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_U_oTgDSWfGw</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=U_oTgDSWfGw</link>
+      <description>&lt;p&gt;Mikko Hyppönen 是芬蘭資安專家，1991 年進防毒公司 F-Secure，前後對付電腦病毒三十多年，2025 年轉到反無人機公司 Sensofusion 當研究長。他 2026 年 10 月底在 TEDAI Vienna 演講，談 AI 對資安的衝擊，先請台下寫過程式的人舉手，幾乎全場都舉了。接著他說，我們這些人是最後幾代程式設計師，最後一個程式設計師已經出生了，以後的世代不會再像我們這樣寫程式。他聽大學教授說，現在資工系的大一新生會問：網際網路的核心協定真的是人一行一行手寫出來的嗎？他認為，以後的人看 Linux 核心，會像我們看埃及金字塔，想不通當年靠那些工具是怎麼做出來的。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=AwqbYqltMbI&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U_oTgDSWfGw/maxresdefault.jpg" alt="對付電腦病毒三十多年的 Mikko Hyppönen 說，最後一個程式設計師已經出生了，以後的人看 Linux 會像我們看金字塔 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mikko Hyppönen 是芬蘭資安專家，1991 年進防毒公司 F-Secure，前後對付電腦病毒三十多年，2025 年轉到反無人機公司 Sensofusion 當研究長。他 2026 年 10 月底在 TEDAI Vienna 演講，談 AI 對資安的衝擊，先請台下寫過程式的人舉手，幾乎全場都舉了。接著他說，我們這些人是最後幾代程式設計師，最後一個程式設計師已經出生了，以後的世代不會再像我們這樣寫程式。他聽大學教授說，現在資工系的大一新生會問：網際網路的核心協定真的是人一行一行手寫出來的嗎？他認為，以後的人看 Linux 核心，會像我們看埃及金字塔，想不通當年靠那些工具是怎麼做出來的。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=AwqbYqltMbI&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U_oTgDSWfGw/maxresdefault.jpg" alt="對付電腦病毒三十多年的 Mikko Hyppönen 說，最後一個程式設計師已經出生了，以後的人看 Linux 會像我們看金字塔 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_U_oTgDSWfGw.m4a" type="audio/mp4" length="3049984"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Mikko Hyppönen 是芬蘭資安專家，1991 年進防毒公司 F-Secure，前後對付電腦病毒三十多年，2025 年轉到反無人機公司 Sensofusion 當研究長。他 2026 年 10 月底在 TEDAI Vienna 演講，談 AI 對資安的衝擊，先請台下寫過程式的人舉手，幾乎全場都舉了。接著他說，我們這些人是最後幾代程式設計師，最後一個程式設計師已經出生了，以後的世代不會再像我們這樣寫程式。他聽大學教授說，現在資工系的大一新生會問：網際網路的核心協定真的是人一行一行手寫出來的嗎？他認為，以後的人看 Linux 核心，會像我們看埃及金字塔，想不通當年靠那些工具是怎麼做出來的。
+
+影片來源：https://www.youtube.com/watch?v=AwqbYqltMbI</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:15</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 寫程式, F-Secure, Linux, Mikko Hyppönen, Shorts, TED, TEDAI Vienna, 人工智慧, 程式設計師, 資安, 資工系, 軟體工程師</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/U_oTgDSWfGw/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/U_oTgDSWfGw/maxresdefault.jpg"/>
+      <media:community><media:statistics views="369"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_YY0rlX10J6Y</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=YY0rlX10J6Y</link>
+      <description>&lt;p&gt;原素材（The Context Window with David Deming，89 分 05 秒）：https://www.youtube.com/watch?v=dp0lUuKq8y4&lt;br/&gt;&lt;br/&gt;AI 家教能回答問題，卻不一定能讓學生願意學。&lt;br/&gt;可汗學院創辦人 Sal Khan 在 David Deming 主持的 The Context Window，回看 Khanmigo 的設計與使用經驗。&lt;br/&gt;他談到不直接給答案的理由，也說明為什麼完美家教仍需要學習動機。&lt;br/&gt;片中整理 Bloom 的家教實驗、AI 學習護欄研究，以及田納西中學使用 Khanmigo 的研究初稿。&lt;br/&gt;從表妹 Nadia 的故事，談家長、老師與學習理由如何讓人真正投入。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Benjamin Bloom：The University of Chicago Photographic Archive｜https://photoarchive.lib.uchicago.edu/db.xqy?one=apf1-09293.xml&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 AI 家教與學習動機&lt;br/&gt;00:44 Khanmigo 為什麼不直接給答案&lt;br/&gt;04:37 工具為什麼不是瓶頸&lt;br/&gt;08:55 學習動機從哪裡來&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg" alt="有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（The Context Window with David Deming，89 分 05 秒）：https://www.youtube.com/watch?v=dp0lUuKq8y4&lt;br/&gt;&lt;br/&gt;AI 家教能回答問題，卻不一定能讓學生願意學。&lt;br/&gt;可汗學院創辦人 Sal Khan 在 David Deming 主持的 The Context Window，回看 Khanmigo 的設計與使用經驗。&lt;br/&gt;他談到不直接給答案的理由，也說明為什麼完美家教仍需要學習動機。&lt;br/&gt;片中整理 Bloom 的家教實驗、AI 學習護欄研究，以及田納西中學使用 Khanmigo 的研究初稿。&lt;br/&gt;從表妹 Nadia 的故事，談家長、老師與學習理由如何讓人真正投入。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Benjamin Bloom：The University of Chicago Photographic Archive｜https://photoarchive.lib.uchicago.edu/db.xqy?one=apf1-09293.xml&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 AI 家教與學習動機&lt;br/&gt;00:44 Khanmigo 為什麼不直接給答案&lt;br/&gt;04:37 工具為什麼不是瓶頸&lt;br/&gt;08:55 學習動機從哪裡來&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg" alt="有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_YY0rlX10J6Y.m4a" type="audio/mp4" length="24395652"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（The Context Window with David Deming，89 分 05 秒）：https://www.youtube.com/watch?v=dp0lUuKq8y4
+
+AI 家教能回答問題，卻不一定能讓學生願意學。
+可汗學院創辦人 Sal Khan 在 David Deming 主持的 The Context Window，回看 Khanmigo 的設計與使用經驗。
+他談到不直接給答案的理由，也說明為什麼完美家教仍需要學習動機。
+片中整理 Bloom 的家教實驗、AI 學習護欄研究，以及田納西中學使用 Khanmigo 的研究初稿。
+從表妹 Nadia 的故事，談家長、老師與學習理由如何讓人真正投入。
+
+圖片署名：
+・Benjamin Bloom：The University of Chicago Photographic Archive｜https://photoarchive.lib.uchicago.edu/db.xqy?one=apf1-09293.xml
+
+章節
+00:00 AI 家教與學習動機
+00:44 Khanmigo 為什麼不直接給答案
+04:37 工具為什麼不是瓶頸
+08:55 學習動機從哪裡來</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:00</itunes:duration>
+      <itunes:keywords>AI 家教, David Deming, Khanmigo, Sal Khan, 人工智慧, 可汗學院, 學習動機, 教育</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_YY0rlX10J6Y_keyframes/ai-note-101_YY0rlX10J6Y_000032.jpg"/>
+      <media:community><media:statistics views="4809"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_YY0rlX10J6Y.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>可汗學院創辦人 Sal Khan 認為，超級 AI 家教就算明天做出來，八成的人還是不會用 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_ojDd3gYKa1s</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ojDd3gYKa1s</link>
+      <description>&lt;p&gt;可汗學院創辦人 Sal Khan 上 David Deming 主持的 The Context Window，回頭談他在 TED 力推的 AI 家教。他說確實有一小群有潛力的孩子因此受惠，但多數人缺的是學習動機，並舉疫情後的例子：美國教育花了 860 億美元，多數學區拿到錢請了家教，大多數學生卻沒去找。他認為就算明天做出超級家教，還是有 80% 的人不會去用。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=dp0lUuKq8y4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ojDd3gYKa1s/maxresdefault.jpg" alt="可汗學院創辦人 Sal Khan 認為，超級 AI 家教就算明天做出來，八成的人還是不會用 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;可汗學院創辦人 Sal Khan 上 David Deming 主持的 The Context Window，回頭談他在 TED 力推的 AI 家教。他說確實有一小群有潛力的孩子因此受惠，但多數人缺的是學習動機，並舉疫情後的例子：美國教育花了 860 億美元，多數學區拿到錢請了家教，大多數學生卻沒去找。他認為就算明天做出超級家教，還是有 80% 的人不會去用。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=dp0lUuKq8y4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ojDd3gYKa1s/maxresdefault.jpg" alt="可汗學院創辦人 Sal Khan 認為，超級 AI 家教就算明天做出來，八成的人還是不會用 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_ojDd3gYKa1s.m4a" type="audio/mp4" length="3876869"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>可汗學院創辦人 Sal Khan 上 David Deming 主持的 The Context Window，回頭談他在 TED 力推的 AI 家教。他說確實有一小群有潛力的孩子因此受惠，但多數人缺的是學習動機，並舉疫情後的例子：美國教育花了 860 億美元，多數學區拿到錢請了家教，大多數學生卻沒去找。他認為就算明天做出超級家教，還是有 80% 的人不會去用。
+
+影片來源：https://www.youtube.com/watch?v=dp0lUuKq8y4</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:55</itunes:duration>
+      <itunes:keywords>AI 家教, David Deming, Khanmigo, Sal Khan, Shorts, 人工智慧, 可汗學院, 學習動機, 教育</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/ojDd3gYKa1s/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/ojDd3gYKa1s/maxresdefault.jpg"/>
+      <media:community><media:statistics views="457"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>前 Meta 商業 AI 主管 Clara Shih：在很多公司，我們的 AI 代理越好用，被擠掉工作的人就越多 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_uwNxg8_kOSg</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=uwNxg8_kOSg</link>
+      <description>&lt;p&gt;Clara Shih 當過 Salesforce 的 AI 執行長，後來到 Meta 負責商業 AI，現在創辦 New Work Foundation，幫年輕人面對 AI 時代的工作。她在《華爾街日報》領導力論壇（WSJ Leadership Institute）上說，在很多公司，她們做的 AI 代理越有效，被擠掉工作的人就越多，其中很多是做電商、客服、業務的年輕人；她自己家裡也有長春藤名校畢業的二十幾歲家人，不是沒工作就是在打零工。這是她的親身觀察，片中沒有給出具體數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=24qfb8y9zeU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/uwNxg8_kOSg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBUKEcwDw==&amp;amp;rs=AOn4CLAfYoOoncvpmy8Fjci2aAVlsrvvZA" alt="前 Meta 商業 AI 主管 Clara Shih：在很多公司，我們的 AI 代理越好用，被擠掉工作的人就越多 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Clara Shih 當過 Salesforce 的 AI 執行長，後來到 Meta 負責商業 AI，現在創辦 New Work Foundation，幫年輕人面對 AI 時代的工作。她在《華爾街日報》領導力論壇（WSJ Leadership Institute）上說，在很多公司，她們做的 AI 代理越有效，被擠掉工作的人就越多，其中很多是做電商、客服、業務的年輕人；她自己家裡也有長春藤名校畢業的二十幾歲家人，不是沒工作就是在打零工。這是她的親身觀察，片中沒有給出具體數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=24qfb8y9zeU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/uwNxg8_kOSg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBUKEcwDw==&amp;amp;rs=AOn4CLAfYoOoncvpmy8Fjci2aAVlsrvvZA" alt="前 Meta 商業 AI 主管 Clara Shih：在很多公司，我們的 AI 代理越好用，被擠掉工作的人就越多 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_uwNxg8_kOSg.m4a" type="audio/mp4" length="1649242"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Clara Shih 當過 Salesforce 的 AI 執行長，後來到 Meta 負責商業 AI，現在創辦 New Work Foundation，幫年輕人面對 AI 時代的工作。她在《華爾街日報》領導力論壇（WSJ Leadership Institute）上說，在很多公司，她們做的 AI 代理越有效，被擠掉工作的人就越多，其中很多是做電商、客服、業務的年輕人；她自己家裡也有長春藤名校畢業的二十幾歲家人，不是沒工作就是在打零工。這是她的親身觀察，片中沒有給出具體數字。
+
+影片來源：https://www.youtube.com/watch?v=24qfb8y9zeU</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:54</itunes:duration>
+      <itunes:keywords>AI 101, AI agents, AI 代理, AI 失業, Clara Shih, Meta, Salesforce, WSJ, 人工智慧, 年輕人就業</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/uwNxg8_kOSg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBUKEcwDw==&amp;rs=AOn4CLAfYoOoncvpmy8Fjci2aAVlsrvvZA"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/uwNxg8_kOSg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBUKEcwDw==&amp;rs=AOn4CLAfYoOoncvpmy8Fjci2aAVlsrvvZA"/>
+      <media:community><media:statistics views="340"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>亞馬遜執行長 Andy Jassy：以前要 40 個人做一年的工程，這次 5、6 個工程師兩個多月就做完 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_zPM3Evy4wUE</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=zPM3Evy4wUE</link>
+      <description>&lt;p&gt;Andy Jassy 是亞馬遜執行長，雲端服務 AWS 從 2003 年起就是他帶隊做起來的。他上 All-In Podcast，主持人提到有人在猜企業的 IT 部門和軟體工程要結束了。他說會有很大的改變，但不會消失，工程團隊會變小、更跨職能，並舉了自家兩個例子：AWS 的 AI 模型服務 Bedrock 要換底層引擎，這種工程通常要大約 40 個人做一年，這次五、六個工程師大約 65 天就做完；AI 助理 Amazon Quick 的文書、試算表和簡報功能，只用了三、四個人、兩個禮拜。片中數字是他口述，他 2026 年 4 月的股東信寫的是 6 位工程師、76 天。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=cvQpGNXe4kw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/zPM3Evy4wUE/maxresdefault.jpg" alt="亞馬遜執行長 Andy Jassy：以前要 40 個人做一年的工程，這次 5、6 個工程師兩個多月就做完 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Andy Jassy 是亞馬遜執行長，雲端服務 AWS 從 2003 年起就是他帶隊做起來的。他上 All-In Podcast，主持人提到有人在猜企業的 IT 部門和軟體工程要結束了。他說會有很大的改變，但不會消失，工程團隊會變小、更跨職能，並舉了自家兩個例子：AWS 的 AI 模型服務 Bedrock 要換底層引擎，這種工程通常要大約 40 個人做一年，這次五、六個工程師大約 65 天就做完；AI 助理 Amazon Quick 的文書、試算表和簡報功能，只用了三、四個人、兩個禮拜。片中數字是他口述，他 2026 年 4 月的股東信寫的是 6 位工程師、76 天。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=cvQpGNXe4kw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/zPM3Evy4wUE/maxresdefault.jpg" alt="亞馬遜執行長 Andy Jassy：以前要 40 個人做一年的工程，這次 5、6 個工程師兩個多月就做完 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_zPM3Evy4wUE.m4a" type="audio/mp4" length="3583949"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Andy Jassy 是亞馬遜執行長，雲端服務 AWS 從 2003 年起就是他帶隊做起來的。他上 All-In Podcast，主持人提到有人在猜企業的 IT 部門和軟體工程要結束了。他說會有很大的改變，但不會消失，工程團隊會變小、更跨職能，並舉了自家兩個例子：AWS 的 AI 模型服務 Bedrock 要換底層引擎，這種工程通常要大約 40 個人做一年，這次五、六個工程師大約 65 天就做完；AI 助理 Amazon Quick 的文書、試算表和簡報功能，只用了三、四個人、兩個禮拜。片中數字是他口述，他 2026 年 4 月的股東信寫的是 6 位工程師、76 天。
+
+影片來源：https://www.youtube.com/watch?v=cvQpGNXe4kw</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:49</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 寫程式, AWS, All-In Podcast, Amazon, Amazon Quick, Andy Jassy, Bedrock, Shorts, 亞馬遜, 人工智慧, 工程團隊, 軟體工程師</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/zPM3Evy4wUE/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/zPM3Evy4wUE/maxresdefault.jpg"/>
+      <media:community><media:statistics views="181"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>德國哲學家 Precht 認為：AI 列出 A 到 G 七個重點，你讀完以為懂了，其實什麼都還沒懂 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_-iZ0vNxWoSg</guid>

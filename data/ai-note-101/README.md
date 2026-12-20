@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】](ai-note-101_YY0rlX10J6Y_keyframes.md) | 2026-12-20 |
 | [德國哲學家 Precht 認為：AI 列出 A 到 G 七個重點，你讀完以為懂了，其實什麼都還沒懂 #Shorts](ai-note-101_-iZ0vNxWoSg_keyframes.md) | 2026-12-19 |
 | [Signal 總裁 Meredith Whittaker 認為，AI 代理照這樣裝進手機系統，Signal 撐不過一兩年 #Shorts](ai-note-101_IERMEYaR2-Y_keyframes.md) | 2026-12-19 |
 | [優必達在京都舞鶴蓋180億日圓AI機房，9月才動土，12月美國審查供貨就改成「原則上不予核准」，選好的Blackwell還進得來嗎？](ai-note-101_IujQBR3oMeA_keyframes.md) | 2026-12-19 |

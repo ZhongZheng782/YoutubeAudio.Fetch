@@ -39,6 +39,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [營收暴增 360%、毛利率直逼 87%　美光股價為什麼還跌？](wealth1974_N7h-B9pk_iM_keyframes.md) | 2026-12-20 |
 | [央行升息半碼又鬆綁房貸！千萬房貸每月多繳多少？](wealth1974_LNFJTGn4cF0_keyframes.md) | 2026-12-19 |
 | [電價確定不漲！但你家每用一度電，台電要幫你出 1.39 元](wealth1974_T6eYcOWfXVI_keyframes.md) | 2026-12-18 |
 | [駭客攻擊一年一百億次 用 AI 對抗 AI｜#老謝開講 EP307 #財訊 feat. 中華電信董事長簡志誠](wealth1974_zOnJDumQ1OE_keyframes.md) | 2026-12-18 |
