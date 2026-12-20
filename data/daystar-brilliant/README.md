@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [黃仁勳救星:美國商務部長盧特尼克聽證會，火力全開! 精華版7個關鍵片段一次看!](themarketmemo_I3i9tRoRyeA_keyframes.md) | 2026-12-18 |
 | [機器人概念股集體漲停 特斯拉是真行情 #台股 #小綾談世界財經 #台積電 #外資#機器人#optimus](themarketmemo_Z8U47nfzjGg_keyframes.md) | 2026-12-18 |
 | [12 16台股劇震2100點 反彈是川習會還是其他原因 #台股 #小綾談世界財經 #台積電 #美股 #聯準會 #外資 #盤後分析](themarketmemo_50dOrEkbGGc_keyframes.md) | 2026-12-16 |
 | [台股一天上下 2,100 點！長下影線是止穩，還是跌深反彈？｜12/16 盤後](themarketmemo_DWPFVQ0_ZFE_keyframes.md) | 2026-12-16 |
