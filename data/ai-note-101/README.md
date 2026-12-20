@@ -13,7 +13,16 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts](ai-note-101_Lh1HdaD1Mok_keyframes.md) | 2026-12-20 |
+| [微軟 AI 執行長 Suleyman 說，AI 會在訓練時給自己留暗號，上線後解開安全護欄，業界測試已經看過好幾次 #Shorts](ai-note-101_Ow5S4TV4XHU_keyframes.md) | 2026-12-20 |
+| [Arte France 台長 Bruno Patino 認為，AI 會讓人會寫字卻不再寫，可是寫得比想得慢的那個空檔，正是腦子在整理想法 #Shorts](ai-note-101_RSssYwHHTAM_keyframes.md) | 2026-12-20 |
+| [對付電腦病毒三十多年的 Mikko Hyppönen 說，最後一個程式設計師已經出生了，以後的人看 Linux 會像我們看金字塔 #Shorts](ai-note-101_U_oTgDSWfGw_keyframes.md) | 2026-12-20 |
 | [有了 AI 家教就會學嗎？可汗學院創辦人：疫後美國幫學生請家教，多數人根本沒去 【AI 大人說】](ai-note-101_YY0rlX10J6Y_keyframes.md) | 2026-12-20 |
+| [可汗學院創辦人 Sal Khan 認為，超級 AI 家教就算明天做出來，八成的人還是不會用 #Shorts](ai-note-101_ojDd3gYKa1s_keyframes.md) | 2026-12-20 |
+| [Claude Code、Copilot 為什麼會把陌生人的一段字當成你的命令？資安研究員 Johann Rehberger 在 DEF CON 示範 【AI 攻防：駭客大會現場】](ai-note-101_pl5ptUDuSWg_keyframes.md) | 2026-12-20 |
+| [前 Meta 商業 AI 主管 Clara Shih：在很多公司，我們的 AI 代理越好用，被擠掉工作的人就越多 #Shorts](ai-note-101_uwNxg8_kOSg_keyframes.md) | 2026-12-20 |
+| [瀏覽器漏洞怎麼變成攻擊程式？Anthropic 讓 AI 自己動手寫，前後試了約 350 次 【AI 找漏洞】](ai-note-101_yPcPZz-_mow_keyframes.md) | 2026-12-20 |
+| [亞馬遜執行長 Andy Jassy：以前要 40 個人做一年的工程，這次 5、6 個工程師兩個多月就做完 #Shorts](ai-note-101_zPM3Evy4wUE_keyframes.md) | 2026-12-20 |
 | [德國哲學家 Precht 認為：AI 列出 A 到 G 七個重點，你讀完以為懂了，其實什麼都還沒懂 #Shorts](ai-note-101_-iZ0vNxWoSg_keyframes.md) | 2026-12-19 |
 | [Signal 總裁 Meredith Whittaker 認為，AI 代理照這樣裝進手機系統，Signal 撐不過一兩年 #Shorts](ai-note-101_IERMEYaR2-Y_keyframes.md) | 2026-12-19 |
 | [優必達在京都舞鶴蓋180億日圓AI機房，9月才動土，12月美國審查供貨就改成「原則上不予核准」，選好的Blackwell還進得來嗎？](ai-note-101_IujQBR3oMeA_keyframes.md) | 2026-12-19 |
