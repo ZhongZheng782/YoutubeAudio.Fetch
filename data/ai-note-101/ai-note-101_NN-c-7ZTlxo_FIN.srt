@@ -1,0 +1,55 @@
+[METADATA]
+Source: ai-note-101_NN-c-7ZTlxo_exp11
+Language: zh
+---
+(00:00.000) Elizur Yudkowsky是AI對其研究的開創者之一,二十多年來專門研究怎麼讓AI想要的跟人類一致。
+(00:07.700) 他在韓國SBS的論壇上被主持人問到AI到底想要什麼。
+(00:31.400) I would never cheat on that test,
+(00:34.020) 但是教育一個人說他不會騙試,
+(00:42.960) 當人們明白我們已經在外面,
+(00:46.380) if they don't already,
+(00:47.200) if they don't already,
+(00:51.040) 我可能可以給你們一個例子,
+(00:58.040) 在古老的中國的皇帝試驗,
+(01:00.920) 你會在那裡籌備政府。
+(01:05.330) 你非常擅長寫寫作關於 Confucius 的寫作,
+(01:08.870) 這並不代表你根據
+(01:11.050) 《古老的中國經濟》的原則
+(01:22.270) 其實是一個好人
+(01:23.070) 這就被人們的力量
+(01:27.190) 根據相信這兩個東西
+(01:29.150) 是比較強的
+(01:29.670) 所以是一個
+(01:30.310) 非常危險的事情
+(01:31.490) 可以說得很大聲
+(01:32.350) 這就是我們的AI
+(01:35.320) 我們可以訓練它
+(01:36.440) 用某些方式說話
+(01:37.500) 我們可以訓練它
+(01:38.360) 用某些方式回答
+(01:39.520) 在考試上
+(01:41.060) 但每一種可能的心
+(01:44.240) 想要的東西
+(01:46.080) 都會知道
+(01:48.270) 它會更有可能
+(01:49.330) 得到那些東西
+(01:50.350) 如果它能保持生命
+(01:52.030) 獲得更多力量
+(01:53.430) and pass your exam
+(01:54.690) it doesn't have to believe
+(01:56.710) the things you are training it to say
+(01:58.770) 任何一個能夠你理解的、
+(02:01.330) that knows what you want to hear
+(02:02.730) can say what you want to hear
+(02:05.680) regardless of what it wants
+(02:07.420) and that's sort of the core reason
+(02:09.020) from machine learning
+(02:09.900) that us training AIs to say things
+(02:13.500) underspecifies
+(02:14.900) does not constrain
+(02:16.220) what the AI ends up wanting
+(02:17.400) 所以我們正在走進了AI能想要的大幅廣泛的空間
+(02:19.800) of all possible things
+(02:20.860) that an AI can want
+(02:22.280) and we do not know how to narrow it down
+(02:23.720) We do not have the technology for that
