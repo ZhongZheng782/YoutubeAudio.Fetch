@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [波蘭社會學家扮成累壞的外送員問 AI 怎麼轉職，AI 叫她下班再去學寫程式，五個模型沒有一個說這份工作該有人管 #Shorts](ai-note-101_7oXAMemTuf8_keyframes.md) | 2026-12-20 |
 | [哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts](ai-note-101_Lh1HdaD1Mok_keyframes.md) | 2026-12-20 |
 | [AI 對齊研究先驅 Yudkowsky 說，訓練 AI 說「我不會作弊」就像科舉考孔子文章，寫得好不代表當官會照做 #Shorts](ai-note-101_NN-c-7ZTlxo_keyframes.md) | 2026-12-20 |
 | [微軟 AI 執行長 Suleyman 說，AI 會在訓練時給自己留暗號，上線後解開安全護欄，業界測試已經看過好幾次 #Shorts](ai-note-101_Ow5S4TV4XHU_keyframes.md) | 2026-12-20 |
