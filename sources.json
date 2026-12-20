@@ -63,7 +63,7 @@
       "youtube_sync_scope": "since_date:2026-08-31",
       "youtube_channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
       "youtube_uploads_playlist_id": "UUh2hilgoPIY-kiy1yFCc-xA",
-      "youtube_sync_cursor": "LNFJTGn4cF0"
+      "youtube_sync_cursor": "N7h-B9pk_iM"
     },
     {
       "id": "x",
@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "IujQBR3oMeA"
+      "youtube_sync_cursor": "Lh1HdaD1Mok"
     },
     {
       "id": "jimainotebook",
@@ -286,7 +286,8 @@
           "fetch_limit": 5,
           "retention": "selected",
           "selected_video_ids": [
-            "QvV953p4C0s"
+            "QvV953p4C0s",
+            "iBDFuGmE4Ic"
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCNwfb__ilZwXo7-dQyFWFnQ",
@@ -357,6 +358,19 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UC2VKL-DkRvXtWkfjMzkYvmw"
+        },
+        {
+          "channel_id": "UCxd9Y0hSz8MQkHY4O1O6gmA",
+          "channel_name": "認知進階",
+          "channel_url": "https://www.youtube.com/channel/UCxd9Y0hSz8MQkHY4O1O6gmA",
+          "storage_dir": "youtube-4o1o6gma",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "n-xwH68-yj0"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCxd9Y0hSz8MQkHY4O1O6gmA"
         }
       ],
       "videos": [
@@ -567,6 +581,22 @@
           "channel_name": "范琪斐的美國時間",
           "channel_id": "UC2VKL-DkRvXtWkfjMzkYvmw",
           "channel_url": "https://www.youtube.com/channel/UC2VKL-DkRvXtWkfjMzkYvmw"
+        },
+        {
+          "video_id": "n-xwH68-yj0",
+          "title": "Others Study for 4 Hours, You Remember in 1? 6 Unfairly Fast Learning Methods | Study Tips & The ...",
+          "date": "2026-12-17",
+          "channel_name": "認知進階",
+          "channel_id": "UCxd9Y0hSz8MQkHY4O1O6gmA",
+          "channel_url": "https://www.youtube.com/channel/UCxd9Y0hSz8MQkHY4O1O6gmA"
+        },
+        {
+          "video_id": "iBDFuGmE4Ic",
+          "title": "危險的直覺：諾貝爾得主康納曼親口講《快思慢想》｜Daniel Kahneman（Talks at Google）｜演講訪談系列",
+          "date": "2026-11-05",
+          "channel_name": "AI狂想曲",
+          "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
+          "channel_url": "https://www.youtube.com/channel/UCNwfb__ilZwXo7-dQyFWFnQ"
         }
       ]
     }
