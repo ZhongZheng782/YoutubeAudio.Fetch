@@ -10911,6 +10911,34 @@
     "title": "六面向打造兆元幸福產業 瞄準長壽商機｜#聽了財知道 EP384 #長庚養生文化村 #退休",
     "view_count": 3025
   },
+  "_U7qfRThLPg": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-21",
+    "description": "Anthropic 在2026年12月17日放出一個研究用的程式語言 Rattle：寫程式的時候，要把「這段程式保證做到什麼」也寫下來，還要附上數學證明，證不出來就不給執行檔。\n\n這支片從2014年的 Heartbleed 講起（OpenSSL 少了一個長度檢查，伺服器記憶體裡的密碼和金鑰被陌生人一段一段抄走），再看同一件事用 Python、C++、Rattle 寫起來差在哪、Rattle 怎麼在編譯的時候擋下超出範圍的讀取、zlib 範例的速度和代價，以及工程師在已經證明過的解析器裡找到的三個錯。官方說明這是研究預覽，不要拿去正式上線。\n\n片中的 Python、C++ 對照和寫反的版本是我們寫的；OpenSSL 與 Rattle 的程式碼取自官方原始碼與教學，中文註解是我們加的。\n\n片中照片：Python © ™/®Python Software Foundation（GPL）／Linux © Larry Ewing (lewing@isc.tamu.edu) and The GIMP（Attribution）／Levent Alpöge © Marlene Ruf（CC BY-SA 2.0 de）\n\n配樂（依出場順序）：\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，Kevin MacLeod（取樣管弦樂編製） 演奏（CC BY 3.0（要署名，非公有領域）；https://commons.wikimedia.org/wiki/File:Dance_of_the_Sugar_Plum_Fairy_(ISRC_USUAN1100625).mp3；https://creativecommons.org/licenses/by/3.0）\n・蕭邦〈夜曲 Op.9 No.2〉，Frank Lévy（Musopen） 演奏（公有領域；https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac）\n・蕭邦〈降 A 大調圓舞曲 作品 69 之 1「告別」〉，Olga Gurevich 演奏（公有領域；https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._9_in_A-flat_major,_Op._69_No._1_'Farewell'_(Olga_Gurevich).flac）\n\n00:00 一行程式漏掉密碼\n00:41 你報多長就抄多長\n02:15 多出來的那一行\n03:26 證不出來就不給過\n04:51 很複雜的怎麼辦\n06:03 證明過還是有錯\n07:10 要讀的變成那幾行\n\n資料來源：\n・github.com｜https://github.com/anthropics/rattle\n・heartbleed.com｜https://heartbleed.com/\n・cbc.ca｜https://www.cbc.ca/news/business/heartbleed-bug-rcmp-asked-revenue-canada-to-delay-news-of-sin-thefts-1.2609192\n・en.wikipedia.org｜https://en.wikipedia.org/wiki/Heartbleed\n・github.com｜https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md\n・github.com｜https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md\n・github.com｜https://github.com/anthropics/rattle/blob/main/x86-model/x86-examples/README.md\n・modulovalue.com｜https://modulovalue.com/blog/bugs-in-a-verified-parser/\n・news.ycombinator.com｜https://news.ycombinator.com/item?id=50958822",
+    "duration": 495,
+    "tags": [
+      "AI",
+      "Anthropic",
+      "C++",
+      "Heartbleed",
+      "OpenSSL",
+      "Python",
+      "Rattle",
+      "Rust",
+      "形式驗證",
+      "數學證明",
+      "程式碼",
+      "程式語言",
+      "資安"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_U7qfRThLPg/maxresdefault.jpg",
+    "title": "AI 寫的程式，怎麼證明沒有錯？Anthropic 新語言 Rattle，從漏密碼的那一行講起",
+    "view_count": 2263
+  },
   "_dXF4dOjsjY": {
     "categories": [
       "Science & Technology"
@@ -11557,6 +11585,34 @@
     "thumbnail": "https://i.ytimg.com/vi/bQSonNebADo/maxresdefault.jpg",
     "title": "賴清德總統談居住問題",
     "view_count": 15176
+  },
+  "bS6XMWPcIQk": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-21",
+    "description": "Lina Khan 是前美國聯邦貿易委員會（FTC）主席，這個機構專管壟斷和消費者保護。她上 Pablo Torre Finds Out 節目談物價時說，有報導指出 AI 工具可能讓「監控定價」變得可行：公司手上有每個人夠多的個人資料，能照你當下的處境決定賣你多少錢。她舉了兩個假設的例子：家裡有人對堅果過敏，無堅果麥片會不會賣你更貴；家裡突然有人過世、得連夜搭飛機，機票會不會賣你更貴。她認為公司拿得到這種資料，有動機也有能力這樣哄抬價格。\n\n片中出現的新聞標題，是乘客控告達美航空（Delta），指控它的 AI 定價利用了個人旅行資料；節目主持人也提到，達美已向國會議員表示，公司沒有做監控定價。\n\n影片來源：https://www.youtube.com/watch?v=OFC1nM2rm3Q",
+    "duration": 65,
+    "tags": [
+      "AI 101",
+      "AI 大人說",
+      "FTC",
+      "Lina Khan",
+      "Shorts",
+      "surveillance pricing",
+      "人工智慧",
+      "個資",
+      "動態定價",
+      "反壟斷",
+      "機票",
+      "物價",
+      "監控定價"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/bS6XMWPcIQk/maxresdefault.jpg",
+    "title": "前美國反壟斷主管 Lina Khan 認為，AI 讓商家有能力看人開價：知道你急著奔喪，機票就能賣你更貴 #Shorts",
+    "view_count": 145
   },
   "bSQL7vbVYdg": {
     "categories": [
@@ -12917,6 +12973,33 @@
     "thumbnail": "https://i.ytimg.com/vi/gWVZugDXkbg/maxresdefault.jpg",
     "title": "前白宮網安官員 Neuberger 說，電力、供水這些老系統撐不住 AI 攻擊，你的銀行紀錄要在網路外留一份備份 #Shorts",
     "view_count": 48
+  },
+  "ghbSVPMx06M": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-21",
+    "description": "Kent C. Dodds 當過 PayPal 工程師，也是測試工具 React Testing Library 的作者，入行約 14 年，大半時間在教人寫網頁程式。他在 GitHub Universe 2026 的台上對談裡說，自己從今年 3 月起一個人靠 AI 做出 120 萬行程式碼的產品。同台的英國杜倫大學電腦科學教授 Sue Black 問他，這麼多程式碼要怎麼確定合用。他說，一個月上千個 PR 沒有人審得完，所以他只跟一個 AI 代理對話，由它叫出其他代理去改程式、互相審查、推上線，他自己什麼都不看，只在一開始把決定做好。他在同一場也提到，前提是先把出錯的範圍限制住：設計紀錄、三個 AI 審查、預覽環境、功能開關和災難復原都要先準備好。\n\n影片來源：https://www.youtube.com/watch?v=VY4jwwNF9No",
+    "duration": 55,
+    "tags": [
+      "AI",
+      "AI 101",
+      "AI 代理",
+      "AI 大人說",
+      "AI 寫程式",
+      "GitHub",
+      "GitHub Universe",
+      "Grok Bot",
+      "Kent C. Dodds",
+      "Sue Black",
+      "工程師",
+      "程式碼審查"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/ghbSVPMx06M/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYIiBMKH8wDw==&rs=AOn4CLDBMUZHzGzAnItKR7OCVVH7tlGy6g",
+    "title": "工程師 Kent C. Dodds：一個月上千個 PR 沒人審得完，AI 自己改、自己審、自己上線，我什麼都不看 #Shorts",
+    "view_count": 653
   },
   "gtxpFAVDySE": {
     "categories": [

@@ -14,7 +14,14 @@
 | 影片 | 日期 |
 | --- | --- |
 | [費爾茲獎得主陶哲軒：AI 寫的論文遠看很厲害，越細讀越不連貫，數學家越來越沒熱情讀 #Shorts](ai-note-101_-a-yhy_7VKg_keyframes.md) | 2026-12-21 |
+| [OpenAI 總裁 Greg Brockman 叫自家 AI 駭一台路由器：幾小時就拿到最高權限，再從同一個漏洞鑽回去修好 #Shorts](ai-note-101_9uMgyW88J0o_keyframes.md) | 2026-12-21 |
+| [柏克萊物理教授野村泰紀：你拚一輩子的題目，AI 公司可能早就解掉了，只是你不知道 #Shorts](ai-note-101_KAopRl9Bm_k_keyframes.md) | 2026-12-21 |
 | [Anthropic 共同創辦人 Jack Clark：叫 AI 摘要整本書等於沒學，他都先自己寫摘要再問 Claude #Shorts](ai-note-101_OViFJ-0tiPM_keyframes.md) | 2026-12-21 |
+| [柏林數學家許特：芬太尼換掉一顆氫原子，就只在發炎的地方止痛，這個改法最先是電腦想到的 #Shorts](ai-note-101_PNWSUVarN9U_keyframes.md) | 2026-12-21 |
+| [AI 寫的程式，怎麼證明沒有錯？Anthropic 新語言 Rattle，從漏密碼的那一行講起](ai-note-101__U7qfRThLPg_keyframes.md) | 2026-12-21 |
+| [英國經濟學家 Susskind：英國叫全國小孩學寫程式保一輩子，結果撐不到畢業 AI 就最會寫程式 #Shorts](ai-note-101_if7miFMplAs_keyframes.md) | 2026-12-21 |
+| [前美國數學學會會長 Bryna Kra：帶回家的考試、作業已經失去原本的意義，博士班要一路口試 #Shorts](ai-note-101_o7TshmiDozI_keyframes.md) | 2026-12-21 |
+| [Siri 共同創辦人 Tom Gruber 說，大平台的 AI 購物助理逃不掉一年一兆美元的廣告誘因 #Shorts](ai-note-101_zzUi5A1Nc78_keyframes.md) | 2026-12-21 |
 | [Anthropic連小模型的預訓練研究都不讓Claude幫外人做，開放派研究者回嗆：「知識在你們手裡，並不比在我們手裡更安全」【AI新聞快報 2026/12/21】](ai-note-101_5EBNT45FzvI_keyframes.md) | 2026-12-20 |
 | [波蘭社會學家扮成累壞的外送員問 AI 怎麼轉職，AI 叫她下班再去學寫程式，五個模型沒有一個說這份工作該有人管 #Shorts](ai-note-101_7oXAMemTuf8_keyframes.md) | 2026-12-20 |
 | [哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts](ai-note-101_Lh1HdaD1Mok_keyframes.md) | 2026-12-20 |

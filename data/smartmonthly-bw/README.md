@@ -17,6 +17,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [你適合買分紅保單嗎？投保前先問自己這3題](smartmonthly-bw_A0k2Wssl2Kc_keyframes.md) | 2026-12-21 |
 | [AI浪潮與地緣政治交織，2027年原物料市場迎來新機會？銅市長線仍大有可為｜Sunny、林泳光｜Smart投資教室](smartmonthly-bw_lP7Hh8VNv24_keyframes.md) | 2026-12-21 |
 | [2026 ETF績效三大驚奇！高股息勝市值、0050不輸正2、主動式8檔全敗。009816勝0050，贏在哪裡？2027 ETF投資要點？｜峰哥｜Smart智富．投資的一千零一夜263](smartmonthly-bw_cGAbxQASMo4_keyframes.md) | 2026-12-19 |
 | [政策鬆綁！購屋族該上車了嗎？回顧2026年房市三大變化｜永慶房屋陳賜傑、Amy｜房產關鍵字](smartmonthly-bw_XfPj1H18OGE_keyframes.md) | 2026-12-15 |
