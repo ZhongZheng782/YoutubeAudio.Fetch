@@ -19,6 +19,8 @@
 | [Anthropic 共同創辦人 Jack Clark：叫 AI 摘要整本書等於沒學，他都先自己寫摘要再問 Claude #Shorts](ai-note-101_OViFJ-0tiPM_keyframes.md) | 2026-12-21 |
 | [柏林數學家許特：芬太尼換掉一顆氫原子，就只在發炎的地方止痛，這個改法最先是電腦想到的 #Shorts](ai-note-101_PNWSUVarN9U_keyframes.md) | 2026-12-21 |
 | [AI 寫的程式，怎麼證明沒有錯？Anthropic 新語言 Rattle，從漏密碼的那一行講起](ai-note-101__U7qfRThLPg_keyframes.md) | 2026-12-21 |
+| [前美國反壟斷主管 Lina Khan 認為，AI 讓商家有能力看人開價：知道你急著奔喪，機票就能賣你更貴 #Shorts](ai-note-101_bS6XMWPcIQk_keyframes.md) | 2026-12-21 |
+| [工程師 Kent C. Dodds：一個月上千個 PR 沒人審得完，AI 自己改、自己審、自己上線，我什麼都不看 #Shorts](ai-note-101_ghbSVPMx06M_keyframes.md) | 2026-12-21 |
 | [英國經濟學家 Susskind：英國叫全國小孩學寫程式保一輩子，結果撐不到畢業 AI 就最會寫程式 #Shorts](ai-note-101_if7miFMplAs_keyframes.md) | 2026-12-21 |
 | [前美國數學學會會長 Bryna Kra：帶回家的考試、作業已經失去原本的意義，博士班要一路口試 #Shorts](ai-note-101_o7TshmiDozI_keyframes.md) | 2026-12-21 |
 | [Siri 共同創辦人 Tom Gruber 說，大平台的 AI 購物助理逃不掉一年一兆美元的廣告誘因 #Shorts](ai-note-101_zzUi5A1Nc78_keyframes.md) | 2026-12-21 |
