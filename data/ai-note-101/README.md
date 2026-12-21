@@ -13,6 +13,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [費爾茲獎得主陶哲軒：AI 寫的論文遠看很厲害，越細讀越不連貫，數學家越來越沒熱情讀 #Shorts](ai-note-101_-a-yhy_7VKg_keyframes.md) | 2026-12-21 |
+| [Anthropic 共同創辦人 Jack Clark：叫 AI 摘要整本書等於沒學，他都先自己寫摘要再問 Claude #Shorts](ai-note-101_OViFJ-0tiPM_keyframes.md) | 2026-12-21 |
 | [Anthropic連小模型的預訓練研究都不讓Claude幫外人做，開放派研究者回嗆：「知識在你們手裡，並不比在我們手裡更安全」【AI新聞快報 2026/12/21】](ai-note-101_5EBNT45FzvI_keyframes.md) | 2026-12-20 |
 | [波蘭社會學家扮成累壞的外送員問 AI 怎麼轉職，AI 叫她下班再去學寫程式，五個模型沒有一個說這份工作該有人管 #Shorts](ai-note-101_7oXAMemTuf8_keyframes.md) | 2026-12-20 |
 | [哈拉瑞認為 AI 不會找到宇宙的真相：要它賺錢、讓人黏著都有數字可練，「真話」沒有 #Shorts](ai-note-101_Lh1HdaD1Mok_keyframes.md) | 2026-12-20 |

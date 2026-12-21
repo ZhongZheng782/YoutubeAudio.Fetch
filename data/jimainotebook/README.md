@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [一次看懂 Anthropic 新程式語言 Rattle：AI 寫的程式，要怎麼證明它沒有寫錯？以後寫程式會變成什麼樣子？](jimainotebook_t2k2JmHO2do_keyframes.md) | 2026-12-21 |
 | [品味，是 AI 時代人類的最後堡壘？AI 會殺死你的創造力嗎 ft. PixAI](jimainotebook_TG2Mx-qd4KA_keyframes.md) | 2026-12-20 |
 | [馬斯克也點頭的預測：2027 年的 AI 會長什麼樣子？｜矽谷投資人 Elad Gil](jimainotebook_FflSvuegKSU_keyframes.md) | 2026-12-19 |
 | [規矩是怎麼來的？賽局理論給了答案｜牛津經濟學家 Peyton Young](jimainotebook_bSQL7vbVYdg_keyframes.md) | 2026-12-18 |
