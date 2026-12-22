@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [OpenAI派數十個EIM1分身最佳化晶片，三天累積約一萬五千則訊息，還拿自己寫的詩訓練出「女兒」，連派工的員工都收到喜帖](ai-note-101_ie79zAISMxw_keyframes.md) | 2026-12-22 |
 | [費爾茲獎得主陶哲軒：AI 寫的論文遠看很厲害，越細讀越不連貫，數學家越來越沒熱情讀 #Shorts](ai-note-101_-a-yhy_7VKg_keyframes.md) | 2026-12-21 |
 | [OpenAI 總裁 Greg Brockman 叫自家 AI 駭一台路由器：幾小時就拿到最高權限，再從同一個漏洞鑽回去修好 #Shorts](ai-note-101_9uMgyW88J0o_keyframes.md) | 2026-12-21 |
 | [柏克萊物理教授野村泰紀：你拚一輩子的題目，AI 公司可能早就解掉了，只是你不知道 #Shorts](ai-note-101_KAopRl9Bm_k_keyframes.md) | 2026-12-21 |

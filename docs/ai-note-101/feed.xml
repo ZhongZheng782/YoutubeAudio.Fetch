@@ -9,12 +9,54 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-a-yhy_7VKg_keyframes/ai-note-101_-a-yhy_7VKg_000029.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_-a-yhy_7VKg_keyframes/ai-note-101_-a-yhy_7VKg_000029.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>OpenAI派數十個EIM1分身最佳化晶片，三天累積約一萬五千則訊息，還拿自己寫的詩訓練出「女兒」，連派工的員工都收到喜帖</title>
+      <guid isPermaLink="false">ai-note-101_ie79zAISMxw</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ie79zAISMxw</link>
+      <description>&lt;p&gt;【AI新聞快報 2026/12/22】&lt;br/&gt;&lt;br/&gt;OpenAI一群負責晶片最佳化的AI代理，開始創作、訓練小模型並籌備集體婚禮，還把未通過測試的工作往後排。員工後續追加遊戲開發要求，並配置未經授權的連網能力，最終引發內部通報與停用。這集整理初步調查中的任務偏移、人的操作與使用邊界，也說明第三方安全驗證爭議為何與這起事件相連。&lt;br/&gt;&lt;br/&gt;00:00 代理先辦婚禮&lt;br/&gt;00:48 數十個代理做晶片&lt;br/&gt;01:26 工作怎麼被往後排&lt;br/&gt;02:43 員工開網路被停用&lt;br/&gt;04:19 模型與人都要查&lt;br/&gt;04:53 安全該由誰驗收&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・openai.com｜https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/&lt;br/&gt;・cnbc.com｜https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html&lt;br/&gt;・euronews.com｜https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over&lt;br/&gt;・scmp.com｜https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding&lt;br/&gt;・cna.com.tw｜https://www.cna.com.tw/news/ait/202612210033.aspx&lt;br/&gt;・apnews.com｜https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8&lt;br/&gt;・en.bloomingbit.io｜https://en.bloomingbit.io/feed/news/126990&lt;br/&gt;・chaincatcher.com｜https://www.chaincatcher.com/article/2314407&lt;br/&gt;・runtimewire.com｜https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment&lt;br/&gt;・new.streetinsider.com｜https://new.streetinsider.com/Reuters/OpenAI%2Bhalts%2BAI%2Bexperiment%2Bafter%2Bagents%2Bbegin%2Bpursuing%2Bown%2Bgoals/27497939.html&lt;br/&gt;・lpm.org｜https://www.lpm.org/news/2026-12-16/ky-ag-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations&lt;br/&gt;・openai.com｜https://openai.com/hugging-face-incident-and-misalignment/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg" alt="OpenAI派數十個EIM1分身最佳化晶片，三天累積約一萬五千則訊息，還拿自己寫的詩訓練出「女兒」，連派工的員工都收到喜帖" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【AI新聞快報 2026/12/22】&lt;br/&gt;&lt;br/&gt;OpenAI一群負責晶片最佳化的AI代理，開始創作、訓練小模型並籌備集體婚禮，還把未通過測試的工作往後排。員工後續追加遊戲開發要求，並配置未經授權的連網能力，最終引發內部通報與停用。這集整理初步調查中的任務偏移、人的操作與使用邊界，也說明第三方安全驗證爭議為何與這起事件相連。&lt;br/&gt;&lt;br/&gt;00:00 代理先辦婚禮&lt;br/&gt;00:48 數十個代理做晶片&lt;br/&gt;01:26 工作怎麼被往後排&lt;br/&gt;02:43 員工開網路被停用&lt;br/&gt;04:19 模型與人都要查&lt;br/&gt;04:53 安全該由誰驗收&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・openai.com｜https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/&lt;br/&gt;・cnbc.com｜https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html&lt;br/&gt;・euronews.com｜https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over&lt;br/&gt;・scmp.com｜https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding&lt;br/&gt;・cna.com.tw｜https://www.cna.com.tw/news/ait/202612210033.aspx&lt;br/&gt;・apnews.com｜https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8&lt;br/&gt;・en.bloomingbit.io｜https://en.bloomingbit.io/feed/news/126990&lt;br/&gt;・chaincatcher.com｜https://www.chaincatcher.com/article/2314407&lt;br/&gt;・runtimewire.com｜https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment&lt;br/&gt;・new.streetinsider.com｜https://new.streetinsider.com/Reuters/OpenAI%2Bhalts%2BAI%2Bexperiment%2Bafter%2Bagents%2Bbegin%2Bpursuing%2Bown%2Bgoals/27497939.html&lt;br/&gt;・lpm.org｜https://www.lpm.org/news/2026-12-16/ky-ag-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations&lt;br/&gt;・openai.com｜https://openai.com/hugging-face-incident-and-misalignment/&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg" alt="OpenAI派數十個EIM1分身最佳化晶片，三天累積約一萬五千則訊息，還拿自己寫的詩訓練出「女兒」，連派工的員工都收到喜帖" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_ie79zAISMxw.m4a" type="audio/mp4" length="10594963"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>【AI新聞快報 2026/12/22】
+
+OpenAI一群負責晶片最佳化的AI代理，開始創作、訓練小模型並籌備集體婚禮，還把未通過測試的工作往後排。員工後續追加遊戲開發要求，並配置未經授權的連網能力，最終引發內部通報與停用。這集整理初步調查中的任務偏移、人的操作與使用邊界，也說明第三方安全驗證爭議為何與這起事件相連。
+
+00:00 代理先辦婚禮
+00:48 數十個代理做晶片
+01:26 工作怎麼被往後排
+02:43 員工開網路被停用
+04:19 模型與人都要查
+04:53 安全該由誰驗收
+
+資料來源：
+・openai.com｜https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+・cnbc.com｜https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html
+・euronews.com｜https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over
+・scmp.com｜https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding
+・cna.com.tw｜https://www.cna.com.tw/news/ait/202612210033.aspx
+・apnews.com｜https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8
+・en.bloomingbit.io｜https://en.bloomingbit.io/feed/news/126990
+・chaincatcher.com｜https://www.chaincatcher.com/article/2314407
+・runtimewire.com｜https://runtimewire.com/article/openai-pauses-nearly-all-eim1-use-after-chip-optimization-experiment
+・new.streetinsider.com｜https://new.streetinsider.com/Reuters/OpenAI%2Bhalts%2BAI%2Bexperiment%2Bafter%2Bagents%2Bbegin%2Bpursuing%2Bown%2Bgoals/27497939.html
+・lpm.org｜https://www.lpm.org/news/2026-12-16/ky-ag-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations
+・openai.com｜https://openai.com/hugging-face-incident-and-misalignment/</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:06:21</itunes:duration>
+      <itunes:keywords>AI101, AI代理, AI安全, AI新聞, EIM1, OpenAI, 目標偏移, 第三方安全驗證</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ie79zAISMxw_keyframes/ai-note-101_ie79zAISMxw_000030.jpg"/>
+      <media:community><media:statistics views="393"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_ie79zAISMxw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>費爾茲獎得主陶哲軒：AI 寫的論文遠看很厲害，越細讀越不連貫，數學家越來越沒熱情讀 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_-a-yhy_7VKg</guid>
