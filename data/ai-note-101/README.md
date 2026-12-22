@@ -16,12 +16,18 @@
 | [前美國國安顧問 Susan Rice：AI 實驗室重要得像核武實驗室，門禁卻沒比沃爾瑪嚴多少 #Shorts](ai-note-101_-XebECKpJFM_keyframes.md) | 2026-12-22 |
 | [預算是零、跑 XP 的老機器又補不了，電廠要如何擋住有 AI 幫忙的駭客？工控資安專家 Aaron Crow 在 DEF CON 新加坡場講 【AI 攻防：駭客大會現場】](ai-note-101_6TFonQDBZjY_keyframes.md) | 2026-12-22 |
 | [量子物理學者 Matthew Pusey：AI 花 12 小時解出來我不難過，35 分鐘就做完才讓人受挫 #Shorts](ai-note-101_CCpnIwIqHiQ_keyframes.md) | 2026-12-22 |
+| [《人類大歷史》作者哈拉瑞認為，AI 男朋友永遠有空、從不生氣，初戀給了 AI 的人可能變得極度自戀 #Shorts](ai-note-101_Dik6GYvuDVo_keyframes.md) | 2026-12-22 |
 | [檢驗 AI 數學證明的 MIT 教授威廉斯說，OpenAI 試過的難題，據他了解解出來不到兩成 #Shorts](ai-note-101_Jx-Wlb-uCNs_keyframes.md) | 2026-12-22 |
 | [Anthropic 首席科學官卡普蘭說，AI 解數學難題越來越強，沒人能保證密碼學守得住 #Shorts](ai-note-101_QLNYIn5LgwY_keyframes.md) | 2026-12-22 |
+| [維基百科創辦人 Jimmy Wales 說，AI 假照片真正的麻煩是大家連真照片都不信了，他女兒就把真照片當成 AI 做的 #Shorts](ai-note-101_Qiw5pBC4XxI_keyframes.md) | 2026-12-22 |
+| [經濟學家 Fabio Scacciavillani 認為：電腦幾秒算完，經濟學家的工作反而變多，AI 也很像 #Shorts](ai-note-101_TK6LMqq0PVI_keyframes.md) | 2026-12-22 |
 | [韓國數學教授 Sang-hyun Kim 說，Claude 證黎曼猜想不是靠巧解，是把人類一百年的工作壓成一個月 #Shorts](ai-note-101_YeeniFGFz1E_keyframes.md) | 2026-12-22 |
 | [菲爾茲獎得主陶哲軒說：再多證一個數學新結果，現在幾乎沒有價值，幾百篇論文還沒人讀懂 #Shorts](ai-note-101__ikeOB2ifno_keyframes.md) | 2026-12-22 |
+| [美國軟體工程師徵才多了三成，瑞可利社長出木場久征認為：AI 只讓輸送帶中間變快，前後還是要靠人 #Shorts](ai-note-101_dD-KBhQwwqg_keyframes.md) | 2026-12-22 |
+| [前 OpenAI 研究主管 Kenneth Stanley 認為：餵 AI 越多好作品，它越只會模仿 #Shorts](ai-note-101_fmM6dj3oP3E_keyframes.md) | 2026-12-22 |
 | [OpenAI派數十個EIM1分身最佳化晶片，三天累積約一萬五千則訊息，還拿自己寫的詩訓練出「女兒」，連派工的員工都收到喜帖](ai-note-101_ie79zAISMxw_keyframes.md) | 2026-12-22 |
 | [華頓管理學教授 Ethan Mollick 說，他沒給任何指示，兩萬五千個 AI agent 就自己協調起來 #Shorts](ai-note-101_pQUiMkVV6mQ_keyframes.md) | 2026-12-22 |
+| [首爾大學密碼學教授對學生開玩笑：誰找到破解中本聰金鑰的方法，一定要先來找我商量 #Shorts](ai-note-101_r9CXhMjD_mk_keyframes.md) | 2026-12-22 |
 | [Roomba 之父 Colin Angle 認為：虐待機器人不會坐牢，但社會不會接受 #Shorts](ai-note-101_tza2WsgXFV8_keyframes.md) | 2026-12-22 |
 | [網際網路之父 Vint Cerf：你跟 AI 代理說要交通工具，它可能訂一台法拉利停在你家草坪 #Shorts](ai-note-101_zqC4i5gONXw_keyframes.md) | 2026-12-22 |
 | [費爾茲獎得主陶哲軒：AI 寫的論文遠看很厲害，越細讀越不連貫，數學家越來越沒熱情讀 #Shorts](ai-note-101_-a-yhy_7VKg_keyframes.md) | 2026-12-21 |
