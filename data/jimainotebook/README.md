@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [一次看懂 Palantir 執行長 Alex Karp 的年終談話：公司、員工與人生](jimainotebook_0mtEX7xHn1s_keyframes.md) | 2026-12-22 |
 | [一次看懂 Anthropic 新程式語言 Rattle：AI 寫的程式，要怎麼證明它沒有寫錯？以後寫程式會變成什麼樣子？](jimainotebook_t2k2JmHO2do_keyframes.md) | 2026-12-21 |
 | [品味，是 AI 時代人類的最後堡壘？AI 會殺死你的創造力嗎 ft. PixAI](jimainotebook_TG2Mx-qd4KA_keyframes.md) | 2026-12-20 |
 | [馬斯克也點頭的預測：2027 年的 AI 會長什麼樣子？｜矽谷投資人 Elad Gil](jimainotebook_FflSvuegKSU_keyframes.md) | 2026-12-19 |
