@@ -1,0 +1,2413 @@
+WEBVTT
+
+00:00:00.012 --> 00:00:02.092
+I'm the longest running tech CEO in the world. 我是全世界任期最長的科技公司執行長。
+
+00:00:02.092 --> 00:00:03.012
+Is that true? 真的嗎？
+
+00:00:03.012 --> 00:00:03.292
+Yeah. 對。
+
+00:00:03.292 --> 00:00:03.872
+Congratulations. 恭喜你。
+
+00:00:03.872 --> 00:00:05.512
+That's amazing. 太厲害了。
+
+00:00:05.512 --> 00:00:06.772
+You know, people ask me how. 大家都問我是怎麼做到的。
+
+00:00:06.772 --> 00:00:10.368
+All is, one, don't get fired. 訣竅就是，第一，不要被開除。
+
+00:00:10.368 --> 00:00:16.782
+The people at NVIDIA who have helped me. 輝達裡幫助過我的人。
+
+00:00:16.782 --> 00:00:19.502
+Many friends that are on the board. 還有許多在董事會的朋友。
+
+00:00:19.502 --> 00:00:21.022
+The decisions. 他們做的決定。
+
+00:00:21.022 --> 00:00:22.982
+You know, them giving me the opportunity. 就是他們給了我這個機會。
+
+00:00:22.982 --> 00:00:23.012
+Like when we were inventing this new computing approach, 比如當我們在開創這種新的運算方式時，
+
+00:00:23.012 --> 00:00:26.702
+And people, people don't believe you all the time. 而且人們總是不相信你。
+
+00:00:26.702 --> 00:00:30.235
+You're humiliated often, disbelieved most of the time. 你常常被羞辱，大多時候沒人相信你。
+
+00:00:30.235 --> 00:00:32.615
+How long can you keep this up? 你還能撐多久？
+
+00:00:32.615 --> 00:00:34.895
+I don't know, but so far. 我不知道，但目前還行。
+
+00:00:34.895 --> 00:00:36.195
+Could be next week. 也許下週就不行了。
+
+00:00:36.195 --> 00:00:36.446
+Sounds exhausting. 聽起來好累。
+
+00:00:36.446 --> 00:00:40.666
+And so we decided, let's just go to Japan and let's 所以我們決定，乾脆去日本，
+
+00:00:40.666 --> 00:00:47.506
+convince Sega to move those applications into the PC. 說服世嘉把那些應用程式搬到個人電腦上。
+
+00:00:47.506 --> 00:00:50.426
+And we would start the PC gaming, 然後我們就能開啟 PC 遊戲，
+
+00:00:50.426 --> 00:00:54.286
+the 3D gaming industry, partnering with Sega. 也就是 3D 遊戲產業，和世嘉合作。
+
+00:00:54.286 --> 00:00:55.226
+That's how NVIDIA started. 輝達就是這樣起步的。
+
+00:00:55.226 --> 00:00:56.786
+Wow. 哇。
+
+00:00:56.786 --> 00:01:00.446
+And so in exchange for them developing 所以作為交換，他們開發
+
+00:01:00.446 --> 00:01:05.506
+their games for our computers in the PC, 適用於我們 PC 電腦的遊戲，
+
+00:01:05.506 --> 00:01:10.036
+we would build a chip for their game console. 我們則替他們的遊戲主機打造一顆晶片。
+
+00:01:10.036 --> 00:01:11.996
+That was the partnership. 這就是那個合作模式。
+
+00:01:11.996 --> 00:01:13.946
+I build a chip for your game console. 我替你的遊戲主機做晶片，
+
+00:01:13.946 --> 00:01:18.866
+You port the Sega games to us. 你把世嘉的遊戲移植到我們這邊。
+
+00:01:18.866 --> 00:01:22.446
+And then they paid us, you know, at the time, 然後他們付錢給我們，在當時，
+
+00:01:22.446 --> 00:01:26.666
+quite a significant amount of money to build that game console. 是一筆相當可觀的金額，來開發那台遊戲主機。
+
+00:01:26.666 --> 00:01:31.666
+And that was kind of the beginning of NVIDIA getting started. 這算是輝達起步的開端。
+
+00:01:31.666 --> 00:01:34.066
+And we thought we were on our way. 我們以為自己已經上軌道了。
+
+00:01:34.066 --> 00:01:36.766
+And so I started with a business plan, 所以我一開始擬了一份商業計畫，
+
+00:01:36.766 --> 00:01:38.026
+a mission statement that was impossible. 一份根本不可能達成的使命宣言。
+
+00:01:38.026 --> 00:01:40.546
+We lucked into the Sega partnership. 我們很幸運才談成世嘉的合作。
+
+00:01:40.546 --> 00:01:45.066
+We started taking off, started building our game console. 我們開始起飛，開始打造我們的遊戲主機。
+
+00:01:45.066 --> 00:01:47.046
+And about a couple of years into it, 大約過了兩年，
+
+00:01:47.046 --> 00:01:52.386
+we discovered our first technology didn't work. 我們發現我們的第一項技術行不通。
+
+00:01:52.386 --> 00:01:54.946
+It was, it would have been a flaw. 那原本會是一個缺陷，
+
+00:01:54.946 --> 00:01:56.186
+It was a flaw. 那就是一個缺陷。
+
+00:01:56.186 --> 00:01:59.046
+And all of the technology ideas that we had, 我們所有的技術構想，
+
+00:01:59.046 --> 00:02:02.406
+the architecture concepts were sound. 架構概念本身都是正確可行的。
+
+00:02:02.406 --> 00:02:04.686
+But the way we were doing computer 但我們做電腦
+
+00:02:04.686 --> 00:02:07.266
+graphics was exactly backwards. 圖學的方式剛好完全相反。
+
+00:02:07.266 --> 00:02:11.026
+You know, instead of, I won't bore you with the technology, 就是，我就不用技術細節來煩你了，
+
+00:02:11.026 --> 00:02:14.166
+but instead of inverse texture mapping, 但不是採用逆向紋理映射，
+
+00:02:14.166 --> 00:02:16.826
+we were doing forward texture mapping. 而是採用正向紋理映射。
+
+00:02:16.826 --> 00:02:20.686
+Instead of triangles, we did curved surfaces. 我們不用三角形，而是用曲面。
+
+00:02:20.686 --> 00:02:23.206
+So other people did it flat. 別人都是做平面的。
+
+00:02:23.206 --> 00:02:26.826
+We did it round. 我們做的是圓的。
+
+00:02:26.826 --> 00:02:29.766
+Other technology, the technology that ultimately won, 另一種技術，也就是最後勝出的技術，
+
+00:02:29.766 --> 00:02:32.626
+the technology we use today has Z-buffers. 我們今天用的技術，有 Z 緩衝區。
+
+00:02:32.626 --> 00:02:35.416
+It automatically sorted. 它會自動排序。
+
+00:02:35.416 --> 00:02:37.846
+We had an architecture with no Z-buffers. 我們的架構沒有 Z 緩衝區。
+
+00:02:37.846 --> 00:02:39.486
+The application had to sort it. 得由應用程式自己來排序。
+
+00:02:39.486 --> 00:02:42.086
+So we chose a bunch of technology approaches 所以我們選了一堆技術路線，
+
+00:02:42.086 --> 00:02:46.586
+that three major technology choices, 那三個重大的技術選擇，
+
+00:02:46.586 --> 00:02:47.986
+all three choices were wrong. 三個選擇全都是錯的。
+
+00:02:47.986 --> 00:02:48.846
+Okay. 對。
+
+00:02:48.846 --> 00:02:51.046
+So this is how incredibly smart we were. 所以你看我們有多聰明。
+
+00:02:51.046 --> 00:02:55.806
+And so 1995, mid-95, 然後在 1995 年，1995 年中，
+
+00:02:55.806 --> 00:02:58.766
+we realized we were going down the wrong path. 我們發現自己走錯路了。
+
+00:02:58.766 --> 00:03:03.146
+Meanwhile, the Silicon Valley was 同時，矽谷到處都是
+
+00:03:03.146 --> 00:03:05.526
+packed with 3D graphics startups 3D 繪圖的新創公司，
+
+00:03:05.526 --> 00:03:09.586
+because it was the most exciting technology of that time. 因為那是當時最令人興奮的技術。
+
+00:03:09.586 --> 00:03:14.346
+And so 3dfx and Rendition and Silicon Graphics was coming in. 3dfx、Rendition 都在，Silicon Graphics 也要進來了。
+
+00:03:14.346 --> 00:03:15.546
+Intel was already in there. 英特爾早就在裡面了。
+
+00:03:15.546 --> 00:03:20.346
+And, you know, gosh, what added up eventually to a 而且，天啊，到最後累積起來有
+
+00:03:20.346 --> 00:03:23.006
+hundred different startups we had to compete against. 一百家新創公司是我們得面對的對手。
+
+00:03:23.006 --> 00:03:25.486
+Everybody had chosen the right technology 大家都選對了技術
+
+00:03:25.486 --> 00:03:28.666
+approach and we chose the wrong one. 路線，只有我們選錯了。
+
+00:03:28.666 --> 00:03:31.226
+And so we were the first company to start. 我們是最早起步的公司。
+
+00:03:31.226 --> 00:03:36.686
+We found ourselves essentially dead last with the wrong answer. 結果我們發現自己帶著錯誤的答案，基本上墊底。
+
+00:03:36.686 --> 00:03:44.606
+And so the company was in trouble. 所以公司陷入了困境。
+
+00:03:44.606 --> 00:03:48.136
+And ultimately we had to make several decisions. 最後我們得做出幾個決定。
+
+00:03:48.136 --> 00:03:55.666
+The first decision is, well, if we change now, 第一個決定是，如果我們現在轉向，
+
+00:03:55.666 --> 00:04:03.286
+we will be the last company. 我們就會是最後一家。
+
+00:04:03.286 --> 00:04:07.106
+And even if we changed into the technology that 而且就算我們轉向了
+
+00:04:07.106 --> 00:04:10.686
+we believe to be right, we'd still be dead. 我們認為正確的技術，我們還是死路一條。
+
+00:04:10.686 --> 00:04:14.226
+And so that argument, you know, 所以那個爭論就是，
+
+00:04:14.226 --> 00:04:17.146
+do we change and therefore be dead? 我們該轉向，然後死掉嗎？
+
+00:04:17.146 --> 00:04:20.026
+Don't change and make this technology work 還是不轉向，想辦法讓這個技術行得通，
+
+00:04:20.026 --> 00:04:24.986
+somehow or go do something completely different. 或是去做完全不同的事。
+
+00:04:24.986 --> 00:04:27.366
+That question stirred the company 這個問題讓整間公司在策略上
+
+00:04:27.366 --> 00:04:29.806
+strategically and was a hard question. 天翻地覆，是個很難的問題。
+
+00:04:29.806 --> 00:04:33.626
+I eventually, you know, advocated for, 我最後主張的是，
+
+00:04:33.626 --> 00:04:35.866
+we don't know what the right strategy is, 我們不知道正確的策略是什麼，
+
+00:04:35.866 --> 00:04:37.906
+but we know what the wrong technology is. 但我們知道什麼技術是錯的。
+
+00:04:37.906 --> 00:04:40.886
+So let's stop doing it the wrong way and let's give 所以我們別再用錯的方式做了，
+
+00:04:40.886 --> 00:04:43.486
+ourselves a chance to go figure out what the strategy is. 給自己一個機會去找出策略是什麼。
+
+00:04:43.486 --> 00:04:47.286
+The second thing, the second problem we had was 第二件事，我們的第二個問題是，
+
+00:04:47.286 --> 00:04:49.846
+our company was running out of money and I had, 公司快沒錢了，而我，
+
+00:04:49.846 --> 00:04:55.666
+I was in a contract with Sega and I owed them this game console. 我和世嘉簽了合約，欠他們這款遊戲主機。
+
+00:04:55.666 --> 00:05:00.406
+And if that contract would have been canceled, we'd be dead. 如果那份合約被取消，我們就完了。
+
+00:05:00.406 --> 00:05:04.146
+We would have vaporized instantly. 我們會瞬間蒸發。
+
+00:05:04.146 --> 00:05:10.546
+And so, so I, uh, I went to Japan and I explained to, 所以我去了日本，向
+
+00:05:10.546 --> 00:05:15.366
+uh, the CEO of Sega, Irimajiri, really great man. 世嘉的執行長入佐（Irimajiri）說明，他是位很棒的人。
+
+00:05:15.366 --> 00:05:19.326
+He was the former CEO of Honda USA, 他曾是美國本田的執行長，
+
+00:05:19.326 --> 00:05:24.026
+went back to Sega to run Sega, went back to Japan to run Sega. 後來回到世嘉主持業務，回日本經營世嘉。
+
+00:05:24.026 --> 00:05:27.466
+And I explained to him that, and I was, 我向他說明這件事，而當時我，
+
+00:05:27.466 --> 00:05:32.386
+uh, I guess I was what, 30, 33 years old. 我想我那時大概三十、三十三歲。
+
+00:05:32.386 --> 00:05:34.386
+You know, when I was 33 years old, 你知道，我三十三歲的時候，
+
+00:05:34.386 --> 00:05:36.966
+I still had acne and I got this, 臉上還長著青春痘，而他面對的是
+
+00:05:36.966 --> 00:05:42.626
+this, you know, Chinese kid that was super skinny. 一個瘦巴巴的華人小伙子。
+
+00:05:42.626 --> 00:05:46.546
+And he, he was already kind of elder. 而他當時已經算是年紀比較大的長輩了。
+
+00:05:46.546 --> 00:05:49.326
+And, uh, I went to him and I said, I said, 然後我去找他，我說，
+
+00:05:49.326 --> 00:05:52.906
+listen, I've got some bad news for you. 聽我說，我有些壞消息要告訴你。
+
+00:05:52.906 --> 00:05:57.206
+And, and first, the technology 首先，我們答應過你的那項技術，
+
+00:05:57.206 --> 00:06:02.186
+that we promised you doesn't work. 根本行不通。
+
+00:06:02.186 --> 00:06:11.686
+And second, we shouldn't finish your contract because we'd waste 第二，我們不該完成你的合約，因為那樣只會浪費
+
+00:06:11.686 --> 00:06:14.806
+all your money and you would have something that doesn't work. 你所有的錢，最後你拿到的東西還是不能用。
+
+00:06:14.806 --> 00:06:17.186
+And I recommend you find another 所以我建議你另外找一個
+
+00:06:17.186 --> 00:06:18.966
+partner to build your game console. 夥伴來做你的遊戲主機。
+
+00:06:18.966 --> 00:06:19.266
+Whoa. 哇。
+
+00:06:19.266 --> 00:06:20.206
+Whoa. 哇。
+
+00:06:20.206 --> 00:06:22.806
+And so I'm terribly sorry that we've 我真的非常抱歉，我們讓你的
+
+00:06:22.806 --> 00:06:27.766
+set you back in your product roadmap. 產品開發時程落後了。
+
+00:06:27.766 --> 00:06:32.126
+And third, even though you're going to, 第三，雖然你會……
+
+00:06:32.126 --> 00:06:36.006
+I'm asking you to let me out of the contract. 我是請你讓我解除合約。
+
+00:06:36.006 --> 00:06:39.146
+I still need the money. 但我還是需要那筆錢。
+
+00:06:39.146 --> 00:06:40.986
+Because if you didn't give me the money, 因為如果你不給我那筆錢，
+
+00:06:40.986 --> 00:06:46.846
+we'd vaporize overnight. 我們一夜之間就會消失。
+
+00:06:46.846 --> 00:06:52.686
+And so I explained it to him humbly, honestly. 所以我很謙卑、很誠實地向他解釋。
+
+00:06:52.686 --> 00:06:55.386
+I gave him the background. 我把來龍去脈告訴他。
+
+00:06:55.386 --> 00:06:58.326
+I explained to him why the technology doesn't work. 我向他解釋為什麼這項技術行不通。
+
+00:06:58.326 --> 00:07:00.586
+Why we thought it was going to work. 為什麼我們原本以為會成功。
+
+00:07:00.586 --> 00:07:03.326
+Why it doesn't work. 為什麼它行不通。
+
+00:07:03.326 --> 00:07:04.006
+It's not a good thing. 這不是什麼好事。
+
+00:07:04.006 --> 00:07:10.646
+And, um, and I asked him to, uh, 然後，嗯，我請他，呃，
+
+00:07:10.646 --> 00:07:13.786
+convert the last $5 million that they 把他們最後那500萬美元，
+
+00:07:13.786 --> 00:07:16.266
+were going to complete the contract. 原本要用來履行合約的那筆錢，
+
+00:07:16.266 --> 00:07:21.446
+To give us that money as an investment. 改成對我們的投資。
+
+00:07:21.446 --> 00:07:23.246
+Instead. 換成這樣做。
+
+00:07:23.246 --> 00:07:28.086
+And he said, but it's very likely 他說，但是很有可能，
+
+00:07:28.086 --> 00:07:29.726
+your company will go out of business, 你的公司會倒閉，
+
+00:07:29.726 --> 00:07:33.526
+even with my investment. 即使有我的投資也一樣。
+
+00:07:33.526 --> 00:07:35.746
+And it was completely true. 而這完全是事實。
+
+00:07:35.746 --> 00:07:39.726
+Back then, 1995, $5 million was a lot of money. 當時是1995年，500萬美元是一大筆錢。
+
+00:07:39.726 --> 00:07:40.866
+It's a lot of money today. 現在也是一大筆錢。
+
+00:07:40.866 --> 00:07:42.706
+$5 million was a lot of money. 500萬美元是一大筆錢。
+
+00:07:42.706 --> 00:07:45.986
+And here's a pile of competitors doing it right. 而且還有一大堆競爭對手做得很對。
+
+00:07:45.986 --> 00:07:49.026
+What are the chances that giving NVIDIA $5 million, 投資輝達500萬美元，有多大機率，
+
+00:07:49.026 --> 00:07:52.126
+that we would develop the right strategy? 讓我們能發展出正確的策略？
+
+00:07:52.126 --> 00:07:53.526
+That he would get a return on that 讓他能從那筆
+
+00:07:53.526 --> 00:07:55.506
+$5 million or even get it back. 500萬美元得到回報，或至少拿回本金？
+
+00:07:55.506 --> 00:07:57.066
+Zero percent. 零。
+
+00:07:57.066 --> 00:08:01.106
+You do the math, it's zero percent. 你自己算，機率是零。
+
+00:08:01.106 --> 00:08:05.086
+If I were sitting there right there, I wouldn't have done it. 如果換成我坐在那個位置，我不會投。
+
+00:08:05.086 --> 00:08:08.906
+$5 million was a amount of money to Sega at the time. 當時500萬美元對世嘉來說是一大筆錢。
+
+00:08:08.906 --> 00:08:20.586
+And so I told him that if you invested that $5 million in us, 所以我跟他說，如果你把那500萬美元投資在我們身上，
+
+00:08:20.586 --> 00:08:24.406
+it is most likely to be lost. 最有可能的結果是血本無歸。
+
+00:08:24.406 --> 00:08:27.826
+But if you didn't invest that money, we'd be out of business. 但如果你不投資，我們就會倒閉。
+
+00:08:27.826 --> 00:08:30.246
+And we would have no chance. 我們就完全沒有機會了。
+
+00:08:30.246 --> 00:08:36.526
+And I told him that I... 而且我跟他說，我……
+
+00:08:36.526 --> 00:08:39.326
+I don't even know exactly what I said in the end. 我甚至不確定最後到底說了什麼。
+
+00:08:39.326 --> 00:08:46.886
+But I told him that I would understand if he decided not to. 但我跟他說，如果他決定不投，我可以理解。
+
+00:08:46.886 --> 00:08:50.086
+But it would make the world to me if he did. 但如果他願意投，對我來說意義非凡。
+
+00:08:50.086 --> 00:08:51.926
+He went off and thought about it for a couple of days. 他離開後考慮了幾天。
+
+00:08:51.926 --> 00:08:53.546
+He came back and said, we'll do it. 他回來說：我們投。
+
+00:08:53.546 --> 00:08:55.846
+Wow. 哇。
+
+00:08:55.846 --> 00:08:58.266
+Did you have a strategy to how to 你有沒有什麼策略，來
+
+00:08:58.266 --> 00:09:00.266
+correct what it was doing wrong? 修正它當時做錯的地方？
+
+00:09:00.266 --> 00:09:01.366
+Did you explain that to him? 你有向他解釋這些嗎？
+
+00:09:01.366 --> 00:09:04.026
+Oh, man, wait until I tell you the rest of it. 噢，老兄，等我把後面的部分告訴你。
+
+00:09:04.026 --> 00:09:06.066
+It's scarier, even scarier. 更嚇人，真的更嚇人。
+
+00:09:06.066 --> 00:09:09.306
+Oh, no. 噢，不。
+
+00:09:09.306 --> 00:09:21.406
+And so what he decided was Jensen was a young man he liked. 所以他的決定是，黃仁勳是個他很喜歡的年輕人。
+
+00:09:21.406 --> 00:09:22.546
+That's it. 就這樣而已。
+
+00:09:22.546 --> 00:09:23.686
+Wow. 哇。
+
+00:09:23.686 --> 00:09:25.326
+To this day. 直到今天都是。
+
+00:09:25.326 --> 00:09:27.206
+That's nuts. 太扯了。
+
+00:09:27.206 --> 00:09:30.806
+Boy, the world owes that guy. 天啊，全世界都欠那個人一份情。
+
+00:09:30.806 --> 00:09:32.066
+No doubt. 那當然。
+
+00:09:32.066 --> 00:09:32.906
+Right? 對吧？
+
+00:09:32.906 --> 00:09:33.406
+Like, what a... 就像，真是……
+
+00:09:33.406 --> 00:09:34.226
+Crazy. 瘋狂。
+
+00:09:34.226 --> 00:09:37.686
+He celebrated today in Japan. 他今天在日本受到慶祝。
+
+00:09:37.686 --> 00:09:40.666
+And if he would have kept that five... 如果他當初一直留著那五……
+
+00:09:40.666 --> 00:09:43.186
+The investment, I think it'd be worth 那筆投資，我想今天價值會是
+
+00:09:43.186 --> 00:09:48.186
+probably about a trillion dollars today. 大概一兆美元。
+
+00:09:48.186 --> 00:09:49.246
+I know. 我知道。
+
+00:09:49.246 --> 00:09:51.966
+But the moment we went public, they sold it. 但我們一上市，他們就賣掉了。
+
+00:09:51.966 --> 00:09:53.366
+They go, wow, that's a miracle. 他們說，哇，這是奇蹟。
+
+00:09:53.366 --> 00:09:54.506
+And so... 所以……
+
+00:09:54.506 --> 00:09:55.126
+Wow. 哇。
+
+00:09:55.126 --> 00:09:55.706
+They sold it. 他們把它賣掉了。
+
+00:09:55.706 --> 00:09:59.506
+Yeah, they sold it at NVIDIA valuation about $3,000. 對，他們在輝達市值大約三千美元時賣掉了。
+
+00:09:59.506 --> 00:10:00.906
+$300 million. 三億美元。
+
+00:10:00.906 --> 00:10:03.846
+That's our IPO valuation, $300 million. 那是我們 IPO 時的估值，三億美元。
+
+00:10:03.846 --> 00:10:06.046
+Wow. 哇。
+
+00:10:06.046 --> 00:10:12.526
+And so, anyhow, I was incredibly grateful. 總之，我非常感激。
+
+00:10:12.526 --> 00:10:15.326
+And then now we had to figure out what to do. 接下來我們得想辦法該怎麼辦。
+
+00:10:15.326 --> 00:10:17.586
+Because we still were doing the wrong strategy, 因為我們用的策略還是錯的，
+
+00:10:17.586 --> 00:10:19.026
+wrong technology. 技術也是錯的。
+
+00:10:19.026 --> 00:10:21.826
+So, unfortunately, we had to lay off most of the company. 所以很遺憾，我們得裁掉公司大部分的人。
+
+00:10:21.826 --> 00:10:23.766
+We shrunk the company all back. 我們把公司規模全部縮減回去。
+
+00:10:23.766 --> 00:10:25.866
+All the people working on the game console, 所有做遊戲主機的人，
+
+00:10:25.866 --> 00:10:32.146
+you know, we had to shrink it all back. 你知道，我們都得縮編回去。
+
+00:10:32.146 --> 00:10:36.186
+And then somebody told me that, but Jensen, 然後有人跟我說，但是 Jensen，
+
+00:10:36.186 --> 00:10:39.546
+we've never built it this way before. 我們從來沒有這樣做過。
+
+00:10:39.546 --> 00:10:43.006
+We've never built it the right way before. 我們從來沒有用正確的方式做過。
+
+00:10:43.006 --> 00:10:46.706
+We've only known how to build it the wrong way. 我們只知道怎麼用錯誤的方式做。
+
+00:10:46.706 --> 00:10:49.206
+And so, nobody in the company knew how to 所以公司裡沒有人知道該怎麼
+
+00:10:49.206 --> 00:10:55.406
+build this supercomputing image generator, 打造這種超級電腦級的影像生成器，
+
+00:10:55.406 --> 00:10:58.666
+3D graphics thing that Silicon Graphics did. 就是 Silicon Graphics 做的那種 3D 圖形技術。
+
+00:10:58.666 --> 00:11:02.306
+And so, I said, okay. 所以我說，好吧。
+
+00:11:02.306 --> 00:11:04.226
+How hard can it be? 能有多難？
+
+00:11:04.226 --> 00:11:07.106
+You got all these 30 companies, you know, 50 companies doing it. 有三十家、五十家公司都在做這個。
+
+00:11:07.106 --> 00:11:08.866
+How hard can it be? 能有多難？
+
+00:11:08.866 --> 00:11:13.126
+And so, luckily, there was a textbook 還好，有一本教科書，
+
+00:11:13.126 --> 00:11:16.646
+written by the company, Silicon Graphics. 是 Silicon Graphics 公司自己寫的。
+
+00:11:16.646 --> 00:11:18.706
+And so, I went down to the store. 所以我就跑去書店。
+
+00:11:18.706 --> 00:11:20.446
+I had 200 bucks in my pocket. 我口袋裡有兩百塊美金。
+
+00:11:20.446 --> 00:11:22.526
+And I bought three textbooks. 我買了三本教科書。
+
+00:11:22.526 --> 00:11:24.186
+Only three they had. 他們只有三本。
+
+00:11:24.186 --> 00:11:26.026
+$60 a piece. 一本六十美元。
+
+00:11:26.026 --> 00:11:28.206
+I bought the three textbooks. 我把這三本教科書買下來。
+
+00:11:28.206 --> 00:11:30.986
+I brought it back and I gave one to each one of the architects. 我帶回公司，每位架構師發一本。
+
+00:11:30.986 --> 00:11:35.226
+And I said, read that and let's go save the company. 我說，讀一讀，我們去拯救公司。
+
+00:11:35.226 --> 00:11:40.146
+And so, they read this textbook. 於是他們就讀了這本教科書。
+
+00:11:40.146 --> 00:11:43.646
+Learned from the giant, at the time, 向當時的巨頭學習，
+
+00:11:43.646 --> 00:11:47.786
+Silicon Graphics about how to do 3D graphics. 也就是 Silicon Graphics，學怎麼做 3D 繪圖。
+
+00:11:47.786 --> 00:11:50.126
+It's a really incredible origin story. 這真的是很不可思議的起源故事。
+
+00:11:50.126 --> 00:11:51.806
+Oh, it's amazing. 哦，真的太神奇了。
+
+00:11:51.806 --> 00:11:54.666
+Like, you must be like, look back- Started with a disaster. 你回頭看一定會覺得，一開始就是一場災難。
+
+00:11:54.666 --> 00:11:57.326
+That $5 million, that pivot with that 那 500 萬美元，那次轉向，
+
+00:11:57.326 --> 00:11:58.806
+conversation with that gentleman. 還有和那位先生的那場對話。
+
+00:11:58.806 --> 00:12:01.806
+If he did not agree to that, if he did not like you, 如果他沒有同意，如果他不喜歡你，
+
+00:12:01.806 --> 00:12:03.626
+what would the world look like today? 今天的世界會是什麼模樣？
+
+00:12:03.626 --> 00:12:05.326
+That's crazy. 太瘋狂了。
+
+00:12:05.326 --> 00:12:10.126
+Then our entire life hung on another gentleman. 接著我們整個生死又繫於另一位先生身上。
+
+00:12:10.126 --> 00:12:13.126
+And so, now, here we are. 所以，才有了現在的我們。
+
+00:12:13.126 --> 00:12:13.666
+We built... 我們打造了……
+
+00:12:13.666 --> 00:12:16.786
+So, before GeForce, it was RIVA 128. 所以在 GeForce 之前，是 RIVA 128。
+
+00:12:16.786 --> 00:12:19.006
+RIVA 128 saved the company. RIVA 128 救了公司。
+
+00:12:19.006 --> 00:12:21.646
+It revolutionized computer graphics. 它徹底改變了電腦繪圖。
+
+00:12:21.646 --> 00:12:25.426
+The performance, cost-performance ratio of 3D 3D 的效能、性價比，
+
+00:12:25.426 --> 00:12:33.566
+graphics for gaming was off the charts amazing. 用在遊戲上的 3D 繪圖，好到不可思議。
+
+00:12:33.566 --> 00:12:36.526
+And we're getting ready to ship it. 而我們正準備要出貨。
+
+00:12:36.526 --> 00:12:37.286
+Get what? 得到什麼？
+
+00:12:37.286 --> 00:12:38.906
+We're building it. 我們正在打造它。
+
+00:12:38.906 --> 00:12:40.026
+But we're... 但我們……
+
+00:12:40.026 --> 00:12:43.686
+So, as you know, $5 million doesn't last long. 所以，你也知道，500 萬美元撐不了多久。
+
+00:12:43.686 --> 00:12:45.266
+And so, every single month, 所以，每一個月，
+
+00:12:45.266 --> 00:12:51.426
+every single month, we were drawing down. 每一個月，我們都在動用資金。
+
+00:12:51.426 --> 00:12:53.926
+You have to build it. 你得把它做出來。
+
+00:12:53.926 --> 00:12:54.706
+Prototype it. 做出原型。
+
+00:12:54.706 --> 00:12:55.506
+You have to design it. 你得先設計它。
+
+00:12:55.506 --> 00:12:57.946
+Prototype it. 做出原型。
+
+00:12:57.946 --> 00:13:02.986
+Get the silicon back, which costs a lot of money. 把晶片拿回來，這可是很花錢的。
+
+00:13:02.986 --> 00:13:06.146
+Test it with software. 用軟體來測試。
+
+00:13:06.146 --> 00:13:07.986
+Because without the software testing the chip, 因為如果沒有軟體來測試晶片，
+
+00:13:07.986 --> 00:13:11.006
+you don't know the chip works. 你就不知道晶片能不能運作。
+
+00:13:11.006 --> 00:13:14.306
+And then you're going to find a bug, probably. 然後你大概會發現有bug。
+
+00:13:14.306 --> 00:13:19.046
+Because every time you test something, you find bugs. 因為每次測試，你都會找到bug。
+
+00:13:19.046 --> 00:13:21.606
+Which means you have to tape it out again. 這代表你得再投片一次。
+
+00:13:21.606 --> 00:13:24.306
+Which is more time, more money. 那就是更多時間、更多錢。
+
+00:13:24.306 --> 00:13:25.626
+And so, we did the math. 所以我們算了一下。
+
+00:13:25.626 --> 00:13:27.686
+There was no chance somebody was going to survive it. 沒有任何公司有機會撐過這種做法。
+
+00:13:27.686 --> 00:13:30.786
+We didn't have that much time to tape out a chip, 我們沒有那麼多時間去投片一顆晶片，
+
+00:13:30.786 --> 00:13:32.806
+send it to a foundry, TSMC. 送到晶圓代工廠，也就是台積電。
+
+00:13:32.806 --> 00:13:36.506
+Get the silicon back, test it, send it back out again. 拿回矽晶片、測試，再送出去一次。
+
+00:13:36.506 --> 00:13:39.526
+There was no shot, no hope. 完全沒機會，沒希望。
+
+00:13:39.526 --> 00:13:45.086
+And so, the math, the spreadsheet doesn't allow us to do that. 所以，從算式和試算表來看，我們不可能這樣做。
+
+00:13:45.086 --> 00:13:49.186
+And so, I heard about this company. 然後，我聽說了一家公司。
+
+00:13:49.186 --> 00:13:52.686
+And this company built this machine. 這家公司造了一台機器。
+
+00:13:52.686 --> 00:13:55.886
+And this machine is an emulator. 這台機器是一種模擬器。
+
+00:13:55.886 --> 00:13:59.186
+You could take your design, 你可以把你的設計，
+
+00:13:59.186 --> 00:14:04.406
+all of the software that describes the chip. 也就是描述這顆晶片的所有軟體，
+
+00:14:04.406 --> 00:14:06.946
+And you could put it into this machine. 放進這台機器裡。
+
+00:14:06.946 --> 00:14:09.626
+And this machine will pretend it's our chip. 然後這台機器會假裝它就是我們的晶片。
+
+00:14:09.626 --> 00:14:11.986
+So, I don't have to send it to the fab. 這樣我就不用送去晶圓廠，
+
+00:14:11.986 --> 00:14:14.126
+Wait until the fab sends it back. 等晶圓廠送回來，
+
+00:14:14.126 --> 00:14:14.226
+Test. 再測試。
+
+00:14:14.226 --> 00:14:16.926
+I could have this machine pretend it's our chip. 我可以讓這台機器假裝是我們的晶片。
+
+00:14:16.926 --> 00:14:19.226
+And I could put all of the software on 我可以把所有軟體都放在
+
+00:14:19.226 --> 00:14:21.566
+top of this machine called an emulator. 這台叫模擬器的機器上面。
+
+00:14:21.566 --> 00:14:26.346
+And test all of the software on this pretend chip. 在這顆假想的晶片上測試所有軟體。
+
+00:14:26.346 --> 00:14:30.386
+And I could fix it all before I send it to the fab. 而且我能在送去晶圓廠之前全部修好。
+
+00:14:30.386 --> 00:14:30.746
+Whoa. 哇。
+
+00:14:30.746 --> 00:14:33.806
+And if I could do that, 如果我辦得到，
+
+00:14:33.806 --> 00:14:37.406
+when I send it to the fab, it should work. 送去晶圓廠時，它應該就能運作。
+
+00:14:37.406 --> 00:14:39.366
+Nobody knows, but it should work. 沒人知道，但它應該會成功。
+
+00:14:39.366 --> 00:14:43.606
+And so, we came to the conclusion that, 所以我們得出的結論是，
+
+00:14:43.606 --> 00:14:47.546
+let's take half of the money we had left in the bank. 把銀行裡剩下的錢拿一半出來。
+
+00:14:47.546 --> 00:14:50.426
+At the time, it was about a million dollars. 當時大概是一百萬美元。
+
+00:14:50.426 --> 00:14:54.586
+Take half of that money and go buy this machine. 拿那一半的錢去買這台機器。
+
+00:14:54.586 --> 00:14:57.306
+So, instead of keeping the money to stay alive, 所以，我沒有把錢留著維生，
+
+00:14:57.306 --> 00:14:59.926
+I took half of the money to go buy this machine. 而是拿一半的錢去買這台機器。
+
+00:14:59.926 --> 00:15:02.086
+Well, I called this guy up. 然後，我打電話給這個人。
+
+00:15:02.086 --> 00:15:05.046
+The company's called Ikos. 那家公司叫 Ikos。
+
+00:15:05.046 --> 00:15:06.666
+Called this company up and I said, hey, 我打給那家公司，說：嘿，
+
+00:15:06.666 --> 00:15:09.406
+listen, I heard about this machine. 聽著，我聽說過你們這台機器。
+
+00:15:09.406 --> 00:15:11.726
+I'd like to buy one. 我想買一台。
+
+00:15:11.726 --> 00:15:16.866
+And they go, oh, that's terrific, but we're out of business. 他們說：噢，太棒了，但我們已經倒閉了。
+
+00:15:16.866 --> 00:15:17.846
+I said, what? 我說：什麼？
+
+00:15:17.846 --> 00:15:19.686
+You're out of business? 你們倒閉了？
+
+00:15:19.686 --> 00:15:24.886
+He goes, yeah, we had no customers. 他說：對啊，我們沒有客戶。
+
+00:15:24.886 --> 00:15:27.166
+I said, wait, hang on a second. 我說：等等，先等一下。
+
+00:15:27.166 --> 00:15:28.746
+So, you never made the machine? 所以，你們根本沒做出那台機器？
+
+00:15:28.746 --> 00:15:31.466
+They go, no, no, no, we made the machine. 他們說：不不不，機器我們做了。
+
+00:15:31.466 --> 00:15:33.346
+We have one in inventory if you want it, 庫存裡還有一台，你要的話可以給你，
+
+00:15:33.346 --> 00:15:34.886
+but we're out of business. 但我們已經倒閉了。
+
+00:15:34.886 --> 00:15:38.966
+So, I bought one out of inventory. 所以，我從庫存裡買了一台。
+
+00:15:38.966 --> 00:15:40.006
+Okay. 好。
+
+00:15:40.006 --> 00:15:42.166
+After I bought it, they went out of business. 我買下之後，他們就倒閉了。
+
+00:15:42.166 --> 00:15:42.866
+Wow. 哇。
+
+00:15:42.866 --> 00:15:45.066
+I bought it out of inventory. 我是從庫存裡買的。
+
+00:15:45.066 --> 00:15:49.906
+And on this machine, we put NVIDIA's chip into it. 我們在這台機器裡裝上輝達的晶片。
+
+00:15:49.906 --> 00:15:54.086
+And we tested all of the software on top. 然後在上面測試所有的軟體。
+
+00:15:54.086 --> 00:15:58.006
+And at this point, we were on fumes. 那時候，我們已經快撐不下去了。
+
+00:15:58.006 --> 00:16:01.766
+But we convinced ourselves that chip is going to be great. 但我們說服自己，那顆晶片會很棒。
+
+00:16:01.766 --> 00:16:03.786
+And so, I had to call some other gentleman. 所以，我得打電話給另一位先生。
+
+00:16:03.786 --> 00:16:06.406
+So, I called TSMC. 我打給了台積電。
+
+00:16:06.406 --> 00:16:09.826
+And I told TSMC, listen, 我對台積電說：聽著，
+
+00:16:09.826 --> 00:16:12.126
+TSMC is the world's largest foundry today. 台積電現在是全球最大的晶圓代工廠。
+
+00:16:12.126 --> 00:16:19.086
+At the time, they were just a few hundred million dollars large. 在當時，它的規模只有幾億美元而已。
+
+00:16:19.086 --> 00:16:24.586
+Tiny little company. 一家很小的公司。
+
+00:16:24.586 --> 00:16:28.786
+And I explained to them what we were doing. 我向他們說明我們在做什麼。
+
+00:16:28.786 --> 00:16:31.886
+And I explained to them, I told them I had a lot of customers. 我告訴他們，我有很多客戶。
+
+00:16:31.886 --> 00:16:33.306
+I had one. 其實只有一個。
+
+00:16:33.306 --> 00:16:35.506
+You know, Diamond Multimedia. 就是 Diamond Multimedia。
+
+00:16:35.506 --> 00:16:37.366
+Probably one of the companies you bought the 你以前買的顯示卡，
+
+00:16:37.366 --> 00:16:40.106
+graphics card from back in the old days. 很可能就是他們家的。
+
+00:16:40.106 --> 00:16:41.466
+And I said, you know, 我說，你們知道，
+
+00:16:41.466 --> 00:16:45.706
+we have a lot of customers and the demand's really great. 我們客戶很多，需求也非常好。
+
+00:16:45.706 --> 00:16:49.406
+And we're going to tape out a chip to you. 我們會把晶片設計定案交給你們。
+
+00:16:49.406 --> 00:16:53.746
+And I like to go directly to production. 而且我想直接進入量產。
+
+00:16:53.746 --> 00:16:58.006
+Because I know it works. 因為我知道它行得通。
+
+00:16:58.006 --> 00:17:02.906
+And they said, nobody has ever done that before. 他們說，從來沒有人這樣做過。
+
+00:17:02.906 --> 00:17:07.026
+Nobody has ever taped out a chip that worked the first time. 沒有人的晶片第一次定案就能成功。
+
+00:17:07.026 --> 00:17:11.166
+And nobody starts out production without looking at it. 也沒有人沒看過成品就開始量產。
+
+00:17:11.166 --> 00:17:13.886
+But I knew that if I didn't start the production, 但我知道，如果我不開始量產，
+
+00:17:13.886 --> 00:17:16.366
+I'd be out of business anyways. 反正公司也會倒閉。
+
+00:17:16.366 --> 00:17:20.866
+And if I could start the production, I might have a chance. 如果能開始量產，我還有一線機會。
+
+00:17:20.866 --> 00:17:26.326
+And so, TSMC decided to support me. 所以台積電決定支持我。
+
+00:17:26.326 --> 00:17:29.826
+And this gentleman is named Morris Chang. 這位先生叫張忠謀。
+
+00:17:29.826 --> 00:17:33.966
+Morris Chang is the father of the foundry industry. 張忠謀是晶圓代工產業之父。
+
+00:17:33.966 --> 00:17:35.266
+The founder of TSMC. 台積電的創辦人。
+
+00:17:35.266 --> 00:17:39.746
+Really great man. 真的是一位很了不起的人。
+
+00:17:39.746 --> 00:17:42.186
+He decided to support our company. 他決定支持我們公司。
+
+00:17:42.186 --> 00:17:44.586
+I explained to them everything. 我把所有狀況都向他們解釋清楚了。
+
+00:17:44.586 --> 00:17:46.326
+He decided to support us. 他決定支持我們。
+
+00:17:46.326 --> 00:17:48.826
+Frankly, probably because they didn't 老實說，大概是因為他們
+
+00:17:48.826 --> 00:17:50.406
+have that many other customers anyhow. 反正也沒有那麼多其他客戶。
+
+00:17:50.406 --> 00:17:52.326
+But they were grateful. 但他們很感激。
+
+00:17:52.326 --> 00:17:55.186
+And I was immensely grateful. 而我更是萬分感激。
+
+00:17:55.186 --> 00:17:57.706
+And as we were starting the production, 當我們開始量產的時候，
+
+00:17:57.706 --> 00:18:00.426
+Morris flew to the United States. 張忠謀飛到了美國。
+
+00:18:00.426 --> 00:18:05.666
+And he didn't so many words ask me so. 他並沒有明說要問我這件事。
+
+00:18:05.666 --> 00:18:08.006
+But he asked me a whole lot of questions that 但他問了我一大堆問題，
+
+00:18:08.006 --> 00:18:12.766
+was trying to tease out, do I have any money? 想套出我到底有沒有錢。
+
+00:18:12.766 --> 00:18:15.626
+But he didn't directly ask me that. 但他沒有直接問我。
+
+00:18:15.626 --> 00:18:20.866
+And so, the truth is that we didn't have all the money. 說實話，我們的錢並不夠。
+
+00:18:20.866 --> 00:18:25.106
+But we had a strong PO from the customer. 但我們有客戶給的一張大訂單。
+
+00:18:25.106 --> 00:18:30.266
+And if it didn't work, some wafers would have been lost. 如果行不通，一些晶圓就會報銷。
+
+00:18:30.266 --> 00:18:32.586
+And I'm not exactly sure what would have happened, 我也不確定到時會怎樣，
+
+00:18:32.586 --> 00:18:34.706
+but we would have come short. 但我們資金一定會不夠。
+
+00:18:34.706 --> 00:18:37.106
+It would have been rough. 那會很難熬。
+
+00:18:37.106 --> 00:18:41.186
+But they supported us with all of that risk involved. 但他們冒著這一切風險支持了我們。
+
+00:18:41.186 --> 00:18:43.066
+We launched this chip. 我們推出了這顆晶片。
+
+00:18:43.066 --> 00:18:47.646
+Turns out to have been completely revolutionary. 結果證明它完全是革命性的。
+
+00:18:47.646 --> 00:18:49.706
+Knocked the ball out of the park. 直接來了一記全壘打。
+
+00:18:49.706 --> 00:18:53.306
+We became the fastest growing technology company 我們成為史上成長最快的科技公司，
+
+00:18:53.306 --> 00:18:57.066
+in history to go from zero to $1 billion. 從零做到十億美元。
+
+00:18:57.066 --> 00:18:59.406
+So, wild that you didn't test the chip. 所以，你們竟然沒測試晶片，真的太瘋狂了。
+
+00:18:59.406 --> 00:19:00.066
+I know. 我知道。
+
+00:19:00.066 --> 00:19:01.506
+We tested afterwards. 我們是事後才測試的。
+
+00:19:01.506 --> 00:19:01.766
+Yeah. 對。
+
+00:19:01.766 --> 00:19:02.646
+We tested afterwards. 我們是事後才測試的。
+
+00:19:02.646 --> 00:19:03.486
+Afterwards. 是事後。
+
+00:19:03.486 --> 00:19:06.546
+But he went into production already. 但他已經進入量產了。
+
+00:19:06.546 --> 00:19:11.346
+But by the way, by the way, that methodology that we developed 不過順帶一提，我們開發出來的那套方法
+
+00:19:11.346 --> 00:19:15.166
+to save the company is used throughout the world today. 用來拯救公司，現在全世界都在使用。
+
+00:19:15.166 --> 00:19:15.926
+That's amazing. 太厲害了。
+
+00:19:15.926 --> 00:19:16.466
+Yeah. 對。
+
+00:19:16.466 --> 00:19:20.086
+We changed the whole world's methodology of designing chips. 我們改變了全世界設計晶片的方法。
+
+00:19:20.086 --> 00:19:23.446
+The whole world's rhythm of designing chips. 全世界設計晶片的節奏。
+
+00:19:23.446 --> 00:19:25.586
+We changed everything. 我們改變了一切。
+
+00:19:25.586 --> 00:19:28.026
+How well did you sleep those days? 那段日子你睡得好嗎？
+
+00:19:28.026 --> 00:19:31.706
+It must have been so much stress. 壓力一定非常大。
+
+00:19:31.706 --> 00:19:39.786
+You know, what is that feeling where the 你知道，那種感覺叫什麼，就是
+
+00:19:39.786 --> 00:19:43.186
+world just kind of feels like it's flying? 整個世界好像在飛一樣？
+
+00:19:43.186 --> 00:19:47.466
+You have this, what do you call that feeling? 你有這種，那種感覺該怎麼說？
+
+00:19:47.466 --> 00:19:53.946
+You can't stop the feeling that everything's moving super fast. 你無法擺脫那種一切都快速運轉的感覺。
+
+00:19:53.946 --> 00:19:59.626
+You're laying in bed and the world just feels like, you know, 你躺在床上，覺得整個世界就像是，你知道的，
+
+00:19:59.626 --> 00:20:08.606
+and you feel deeply anxious, completely out of control. 你深感焦慮，完全失去掌控。
+
+00:20:08.606 --> 00:20:13.126
+I've felt that probably a couple of times in my life. 我這輩子大概有過幾次那種感覺。
+
+00:20:13.126 --> 00:20:15.166
+It's during that time. 就是在那段時期。
+
+00:20:15.166 --> 00:20:15.806
+Wow. 哇。
+
+00:20:15.806 --> 00:20:16.166
+Yeah. 對。
+
+00:20:16.166 --> 00:20:17.566
+It was incredible. 那真的很不可思議。
+
+00:20:17.566 --> 00:20:18.906
+What an incredible success. 多麼了不起的成功。
+
+00:20:18.906 --> 00:20:20.266
+But I learned a lot. 但我學到了很多。
+
+00:20:20.266 --> 00:20:22.726
+I learned about, I learned several things. 我學到了，我學到了好幾件事。
+
+00:20:22.726 --> 00:20:26.986
+I learned how to develop strategies. 我學會如何制定策略。
+
+00:20:26.986 --> 00:20:31.826
+I learned how to, and when I, you know, 我學會如何，而當我，你知道，
+
+00:20:31.826 --> 00:20:33.946
+our company learned how to develop strategies. 我們公司學會如何制定策略。
+
+00:20:33.946 --> 00:20:34.926
+What are winning strategies? 什麼是致勝策略？
+
+00:20:34.926 --> 00:20:36.566
+We learned how to create a market. 我們學會如何創造一個市場。
+
+00:20:36.566 --> 00:20:40.866
+We created the modern 3D gaming market. 我們創造了現代 3D 遊戲市場。
+
+00:20:40.866 --> 00:20:44.486
+We learned how, and so that exact same skill 我們學會如何，所以那項完全相同的技能
+
+00:20:44.486 --> 00:20:48.046
+is how we created the modern AI market. 就是我們創造現代 AI 市場的方法。
+
+00:20:48.046 --> 00:20:49.686
+It's exactly the same. 完全一模一樣。
+
+00:20:49.686 --> 00:20:50.266
+Wow. 哇。
+
+00:20:50.266 --> 00:20:50.786
+Yeah. 對。
+
+00:20:50.786 --> 00:20:52.246
+It's exactly the same skill. 就是完全相同的技能。
+
+00:20:52.246 --> 00:20:55.266
+Exactly the same blueprint. 完全相同的藍圖。
+
+00:20:55.266 --> 00:20:59.246
+And we learned how to deal with crisis. 我們也學會如何應對危機。
+
+00:20:59.246 --> 00:21:01.266
+How to stay calm. 如何保持冷靜。
+
+00:21:01.266 --> 00:21:04.886
+How to think through things systematically. 如何有條理地把事情想透。
+
+00:21:04.886 --> 00:21:10.506
+We learned how to remove all waste in the company and work from 我們學會如何去除公司裡所有的浪費，並且從
+
+00:21:10.506 --> 00:21:13.886
+first principles and doing only the things that are essential. 第一原理出發，只做真正必要的事。
+
+00:21:13.886 --> 00:21:17.726
+Everything else is waste because we have no money for it. 其他一切都是浪費，因為我們沒有錢花在那些上面。
+
+00:21:17.726 --> 00:21:21.546
+We learned how to live on fumes at all times. 我們學會如何隨時在彈盡援絕的狀態下過活。
+
+00:21:21.546 --> 00:21:25.326
+And the feeling, no different than the 那種感覺，就跟我
+
+00:21:25.326 --> 00:21:27.266
+feeling I had this morning when I woke up, 今天早上醒來時的感覺一樣，
+
+00:21:27.266 --> 00:21:30.806
+that you're going to be out of business soon. 覺得公司很快就要倒閉了。
+
+00:21:30.806 --> 00:21:34.766
+That, you know, the phrase 30 days from going out of business, 就是那句「距離倒閉只剩 30 天」，
+
+00:21:34.766 --> 00:21:37.466
+I've used for 33 years. 我已經用了 33 年。
+
+00:21:37.466 --> 00:21:38.186
+You still feel that? 你現在還是有這種感覺？
+
+00:21:38.186 --> 00:21:38.726
+Oh, yeah. 噢，當然。
+
+00:21:38.726 --> 00:21:39.046
+Oh, yeah. 噢，當然。
+
+00:21:39.046 --> 00:21:39.946
+Every morning. 每天早上都是。
+
+00:21:39.946 --> 00:21:40.546
+Every morning. 每天早上。
+
+00:21:40.546 --> 00:21:43.946
+But you guys are one of the biggest companies on planet Earth. 但你們已經是地球上最大的公司之一了。
+
+00:21:43.946 --> 00:21:46.206
+But the feeling doesn't change. 但那種感覺從沒變過。
+
+00:21:46.206 --> 00:21:46.946
+Wow. 哇。
+
+00:21:46.946 --> 00:21:50.006
+The sense of vulnerability, the sense of uncertainty, 那種脆弱感、不確定感，
+
+00:21:50.006 --> 00:21:56.426
+the sense of insecurity, it doesn't leave you. 那種不安全感，始終揮之不去。
+
+00:21:56.426 --> 00:21:57.966
+That's crazy. 太瘋狂了。
+
+00:21:57.966 --> 00:22:00.326
+We were, you know, we had nothing. 我們那時候一無所有。
+
+00:22:00.326 --> 00:22:01.546
+We had nothing. 什麼都沒有。
+
+00:22:01.546 --> 00:22:02.566
+We were dealing with giants. 我們面對的是一群巨人。
+
+00:22:02.566 --> 00:22:02.686
+And you still feel that? 你現在還是有這種感覺？
+
+00:22:02.686 --> 00:22:03.306
+Oh, yeah. 噢，當然。
+
+00:22:03.306 --> 00:22:03.686
+Oh, yeah. 噢，當然。
+
+00:22:03.686 --> 00:22:04.786
+Every day. 每一天。
+
+00:22:04.786 --> 00:22:05.446
+Every moment. 每一刻。
+
+00:22:05.446 --> 00:22:06.866
+Do you think that fuels you? 你覺得這是你的動力來源嗎？
+
+00:22:06.866 --> 00:22:09.606
+Is that part of the reason why the company is so successful? 這是公司這麼成功的原因之一嗎？
+
+00:22:09.606 --> 00:22:16.686
+That you have that hungry mentality? 就是你有那種飢餓的心態？
+
+00:22:16.686 --> 00:22:18.366
+That you never rest? 就是你從不鬆懈？
+
+00:22:18.366 --> 00:22:20.386
+You're never sitting on your laurels. 你從不吃老本。
+
+00:22:20.386 --> 00:22:24.366
+You're always on the edge. 你總是處在緊繃的邊緣。
+
+00:22:24.366 --> 00:22:30.326
+I have a greater drive from not wanting to 我的動力更多來自不想
+
+00:22:30.326 --> 00:22:37.406
+fail than the drive of wanting to succeed. 失敗，而不是想要成功。
+
+00:22:37.406 --> 00:22:40.246
+Isn't that like success coaches would tell 成功學教練不是都會說
+
+00:22:40.246 --> 00:22:42.466
+you that's completely the wrong psychology? 這種心態完全錯誤嗎？
+
+00:22:42.466 --> 00:22:43.446
+The world has just heard me say 全世界剛剛聽到我
+
+00:22:43.446 --> 00:22:45.486
+that out loud for the first time. 第一次大聲說出這件事。
+
+00:22:45.486 --> 00:22:47.626
+But it's true. 但這是真的。
+
+00:22:47.626 --> 00:22:48.846
+Well, that's so fascinating. 嗯，這真的太有意思了。
+
+00:22:48.846 --> 00:22:51.906
+The fear of failure drives me more 對失敗的恐懼比較能驅使我，
+
+00:22:51.906 --> 00:22:56.126
+than the greed or whatever it is. 勝過貪心或其他什麼的。
+
+00:22:56.126 --> 00:22:58.406
+Well, ultimately, that's probably a more healthy 嗯，說到底，這大概是比較健康的
+
+00:22:58.406 --> 00:23:01.646
+approach now that I'm thinking about it. 做法，現在我想想的話。
+
+00:23:01.646 --> 00:23:04.706
+Because like the fear- I'm not ambitious, for example. 因為像是恐懼，我並沒有野心，舉例來說。
+
+00:23:04.706 --> 00:23:05.446
+You know? 你知道嗎？
+
+00:23:05.446 --> 00:23:08.066
+I just want to stay alive, Joe. 我只是想活下去，喬。
+
+00:23:08.066 --> 00:23:10.326
+I want the company to thrive, you know? 我希望公司能蓬勃發展，你懂嗎？
+
+00:23:10.326 --> 00:23:12.106
+I want us to make an impact. 我希望我們能產生影響力。
+
+00:23:12.106 --> 00:23:13.426
+That's interesting. 這很有意思。
+
+00:23:13.426 --> 00:23:13.466
+Yeah. 是啊。
+
+00:23:13.466 --> 00:23:15.866
+Well, maybe that's why you're so humble. 嗯，也許這就是你這麼謙虛的原因。
+
+00:23:15.866 --> 00:23:18.486
+Maybe that's what keeps you grounded, you know? 也許這讓你腳踏實地，你知道嗎？
+
+00:23:18.486 --> 00:23:20.426
+Because with the kind of spectacular 因為有著這種驚人的
+
+00:23:20.426 --> 00:23:21.986
+success the company's achieved, 公司所達成的成功，
+
+00:23:21.986 --> 00:23:24.006
+it would be easy to get a big head. 很容易會自視甚高。
+
+00:23:24.006 --> 00:23:24.726
+No. 不會。
+
+00:23:24.726 --> 00:23:25.126
+Right? 對吧？
+
+00:23:25.126 --> 00:23:26.286
+But isn't that interesting? 但這不是很有意思嗎？
+
+00:23:26.286 --> 00:23:28.586
+It's like if you were the guy that 就像如果你是那種人，
+
+00:23:28.586 --> 00:23:32.646
+your main focus is just success, 你主要的重心就只是成功，
+
+00:23:32.646 --> 00:23:37.306
+you probably would go, well, made it, nailed it, I'm the man. 你大概會說：好，成了，搞定了，我是老大。
+
+00:23:37.306 --> 00:23:38.246
+Drop the mic. 放下麥克風，功成身退。
+
+00:23:38.246 --> 00:23:40.646
+Instead, you wake up, you're like, God, we can't f*** this up. 結果你一醒來卻想：天啊，我們可不能搞砸了。
+
+00:23:40.646 --> 00:23:41.226
+No. 不會。
+
+00:23:41.226 --> 00:23:41.566
+Exactly. 沒錯。
+
+00:23:41.566 --> 00:23:42.426
+Every morning. 每天早上都這樣。
+
+00:23:42.426 --> 00:23:43.206
+Every morning. 每天早上。
+
+00:23:43.206 --> 00:23:44.906
+No, every moment. 不，是每一刻。
+
+00:23:44.906 --> 00:23:46.026
+That's crazy. 太瘋狂了。
+
+00:23:46.026 --> 00:23:47.186
+Before I go to bed. 直到我上床睡覺前。
+
+00:23:47.186 --> 00:23:49.506
+Well, listen, if I was a major investor in your company, 聽我說，如果我是你公司的大股東，
+
+00:23:49.506 --> 00:23:50.846
+that's who I'd want running it. 我就會想要這樣的人來經營。
+
+00:23:50.846 --> 00:23:54.506
+I'd want a guy who's like terrified of- Yeah. 我會想要一個很害怕……－對。
+
+00:23:54.506 --> 00:23:55.526
+That's why I work. 所以我才這麼拚。
+
+00:23:55.526 --> 00:23:57.926
+That's why I work seven days a week. 所以我一週工作七天。
+
+00:23:57.926 --> 00:24:00.086
+Every moment I'm awake. 只要我醒著的每一刻。
+
+00:24:00.086 --> 00:24:01.466
+You work every moment you're awake? 你醒著的每一刻都在工作？
+
+00:24:01.466 --> 00:24:02.746
+Every moment I'm awake. 我醒著的每一刻。
+
+00:24:02.746 --> 00:24:03.706
+Wow. 哇。
+
+00:24:03.706 --> 00:24:05.866
+I'm thinking about solving a problem. 我都在想著怎麼解決問題。
+
+00:24:05.866 --> 00:24:09.526
+I'm thinking about- How long can you keep this up? 我在想……－你還能撐多久？
+
+00:24:09.526 --> 00:24:11.806
+I don't know, but so far. 我不知道，但目前還行。
+
+00:24:11.806 --> 00:24:13.106
+Could be next week. 也許下週就不行了。
+
+00:24:13.106 --> 00:24:14.546
+Sounds exhausting. 聽起來好累。
+
+00:24:14.546 --> 00:24:15.346
+It is exhausting. 確實很累。
+
+00:24:15.346 --> 00:24:17.426
+It sounds completely exhausting. 聽起來真的累翻了。
+
+00:24:17.426 --> 00:24:19.986
+Always in a state of anxiety. 總是處在焦慮的狀態。
+
+00:24:19.986 --> 00:24:20.626
+Wow. 哇。
+
+00:24:20.626 --> 00:24:21.066
+Yeah. 對。
+
+00:24:21.066 --> 00:24:22.606
+Always in a state of anxiety. 總是處在焦慮的狀態。
+
+00:24:22.606 --> 00:24:24.786
+Well, kudos to you for admitting that. 嗯，你願意承認這點，真的很值得稱讚。
+
+00:24:24.786 --> 00:24:26.466
+I think that's important for a lot of people to 我覺得這對很多人來說很重要，值得聽一聽，
+
+00:24:26.466 --> 00:24:30.366
+hear because there's probably some young people out 因為外面可能有一些年輕人，
+
+00:24:30.366 --> 00:24:34.266
+there that are in a similar position to where you 他們的處境跟你當年剛起步的時候很像，
+
+00:24:34.266 --> 00:24:37.986
+were when you were starting out that just feel like, 他們就是覺得，
+
+00:24:37.986 --> 00:24:39.366
+oh, those people that have made it, 哦，那些成功的人，
+
+00:24:39.366 --> 00:24:41.246
+they're just smarter than me and 就是比我聰明，
+
+00:24:41.246 --> 00:24:42.666
+they had more opportunities than 機會也比我多，
+
+00:24:42.666 --> 00:24:45.766
+me and it's just like it was handed to them or 好像一切都是別人直接送給他們的，
+
+00:24:45.766 --> 00:24:48.306
+they're just in the right place at the right time. 或者只是剛好天時地利。
+
+00:24:48.306 --> 00:24:50.486
+Joe, I just described to you somebody who didn't 喬，我剛剛描述的就是一個不知道
+
+00:24:50.486 --> 00:24:53.526
+know what was going on, actually did it wrong. 自己在幹嘛，其實還做錯了的人。
+
+00:24:53.526 --> 00:24:54.546
+Yeah. 對。
+
+00:24:54.546 --> 00:24:54.926
+Yeah. 對。
+
+00:24:54.926 --> 00:24:58.086
+And the ultimate diving catch like two or three times. 還有那種極致的撲接，一下子就接到兩三次。
+
+00:24:58.086 --> 00:24:59.006
+Crazy. 太瘋狂了。
+
+00:24:59.006 --> 00:24:59.226
+Yeah. 對。
+
+00:24:59.226 --> 00:25:02.626
+The ultimate diving catch is the perfect way to put it. 用極致的飛撲接球來形容，再貼切不過了。
+
+00:25:02.626 --> 00:25:03.426
+You know? 你知道吧？
+
+00:25:03.426 --> 00:25:05.966
+It's just like the edge of your glove. 就像是球剛好落在你手套的邊緣。
+
+00:25:05.966 --> 00:25:08.086
+It probably bounced off of somebody's 那球可能是先彈到別人的
+
+00:25:08.086 --> 00:25:12.726
+helmet and landed at the edge. 安全帽上，才落在邊緣。
+
+00:25:12.726 --> 00:25:14.606
+God, that's incredible. 天啊，太不可思議了。
+
+00:25:14.606 --> 00:25:16.066
+That's incredible, but it's also, 這真的很不可思議，而且也是，
+
+00:25:16.066 --> 00:25:18.686
+it's really cool that you have this perspective, 你有這樣的觀點真的很酷，
+
+00:25:18.686 --> 00:25:21.386
+that you look at it that way. 用這種方式看待這件事。
+
+00:25:21.386 --> 00:25:25.106
+Because, you know, a lot of people that have delusions 因為，你知道，很多人都有
+
+00:25:25.106 --> 00:25:28.426
+of grandeur or they have, you know, inflated... 誇大的妄想，或是自我膨脹……
+
+00:25:28.426 --> 00:25:32.006
+And their rewriting of history oftentimes 而他們改寫的歷史，往往
+
+00:25:32.006 --> 00:25:35.726
+had them somehow extraordinarily 讓自己不知怎的變得異常
+
+00:25:35.726 --> 00:25:38.846
+smart and they were geniuses and they 聰明，是天才，而且他們
+
+00:25:38.846 --> 00:25:41.566
+knew all along and they were spot on. 一直都知道，一切都料中了。
+
+00:25:41.566 --> 00:25:43.726
+The business plan was exactly what they thought. 商業計畫完全就如他們所想。
+
+00:25:43.726 --> 00:25:43.986
+Yeah. 對。
+
+00:25:43.986 --> 00:25:46.366
+They destroyed the competition and, 他們擊潰了競爭對手，而且，
+
+00:25:46.366 --> 00:25:51.546
+you know, and they emerged victorious. 你知道，最後勝利脫穎而出。
+
+00:25:51.546 --> 00:25:54.226
+Meanwhile, you're like, I'm scared every day. 而你卻是：我每天都在害怕。
+
+00:25:54.226 --> 00:25:56.066
+Exactly. 沒錯。
+
+00:25:56.066 --> 00:25:56.766
+Exactly. 沒錯。
+
+00:25:56.766 --> 00:25:58.786
+It's so funny. 太好笑了。
+
+00:25:58.786 --> 00:25:59.826
+Oh my God. 天啊。
+
+00:25:59.826 --> 00:26:00.806
+That's amazing. 太厲害了。
+
+00:26:00.806 --> 00:26:01.166
+It's so true though. 不過真的是這樣。
+
+00:26:01.166 --> 00:26:01.946
+It's amazing. 太厲害了。
+
+00:26:01.946 --> 00:26:02.766
+It's so true. 真的是這樣。
+
+00:26:02.766 --> 00:26:03.826
+It's amazing. 太厲害了。
+
+00:26:03.826 --> 00:26:06.546
+Well, but I think there's nothing inconsistent 不過，我覺得身為領導者
+
+00:26:06.546 --> 00:26:10.526
+with being a leader and being vulnerable. 和展現脆弱並不矛盾。
+
+00:26:10.526 --> 00:26:14.166
+You know, the company doesn't need me to be a 你知道，公司不需要我當一個
+
+00:26:14.166 --> 00:26:18.726
+genius right all along, right all the time. 永遠都對、時時都對的天才。
+
+00:26:18.726 --> 00:26:19.946
+I'm going to be absolutely certain about 我會非常確定
+
+00:26:19.946 --> 00:26:21.966
+what I'm trying to do and what I'm doing. 我想做的事，以及我正在做的事。
+
+00:26:21.966 --> 00:26:23.846
+The company doesn't need that. 公司不需要那種東西。
+
+00:26:23.846 --> 00:26:26.146
+The company wants me to succeed. 公司希望我成功。
+
+00:26:26.146 --> 00:26:29.926
+You know, the thing that, and we started out today talking 你知道，我們今天一開始聊到
+
+00:26:29.926 --> 00:26:33.286
+about President Trump and I was about to say something. 川普總統，我當時正想說點什麼。
+
+00:26:33.286 --> 00:26:36.166
+And listen, he is my president. 聽我說，他是我的總統。
+
+00:26:36.166 --> 00:26:37.686
+He is our president. 他是我們的總統。
+
+00:26:37.686 --> 00:26:40.046
+We should all, and we're talking about 我們都應該，我們現在談的是
+
+00:26:40.046 --> 00:26:41.626
+just because it's President Trump, 只因為他是川普總統，
+
+00:26:41.626 --> 00:26:42.726
+we all want him to be wrong. 就希望他出錯。
+
+00:26:42.726 --> 00:26:45.186
+I think the United States, 我認為美國，
+
+00:26:45.186 --> 00:26:48.066
+we all have to realize he is our president. 我們都得體認到，他是我們的總統。
+
+00:26:48.066 --> 00:26:50.246
+We want him to succeed. 我們希望他成功。
+
+00:26:50.246 --> 00:26:52.586
+No matter who's president, we should have that attitude. 不論誰當總統，我們都該有這種態度。
+
+00:26:52.586 --> 00:26:53.526
+That's right. 沒錯。
+
+00:26:53.526 --> 00:26:55.106
+We want him to succeed. 我們希望他成功。
+
+00:26:55.106 --> 00:26:58.266
+We need to help him succeed because it helps everybody, 我們得幫他成功，因為這對每個人都有益，
+
+00:26:58.266 --> 00:27:03.086
+all of us succeed. 我們大家都會成功。
+
+00:27:03.086 --> 00:27:06.686
+And I'm lucky that I work in a company where 我很幸運，我所在的公司裡
+
+00:27:06.686 --> 00:27:10.486
+I have 40,000 people who wants me to succeed. 有四萬名員工希望我成功。
+
+00:27:10.486 --> 00:27:12.726
+They want me to succeed, and I can tell. 他們希望我成功，我感受得到。
+
+00:27:12.726 --> 00:27:14.806
+And they're all, every single day, 而且他們每一天都在，
+
+00:27:14.806 --> 00:27:16.926
+to help me overcome these challenges, 幫助我克服這些挑戰，
+
+00:27:16.926 --> 00:27:22.906
+trying to realize what I describe to be our strategy, 努力實現我所描述的公司策略，
+
+00:27:22.906 --> 00:27:23.866
+doing their best. 盡他們最大的努力。
+
+00:27:23.866 --> 00:27:28.986
+And if it's somehow wrong or not perfectly right, 如果這策略有錯，或不完全正確，
+
+00:27:28.986 --> 00:27:31.666
+to tell me so that we could pivot. 他們就會告訴我，讓我們能轉向。
+
+00:27:31.666 --> 00:27:34.966
+And the more vulnerable we are as a leader, 身為領導者，我們越能示弱，
+
+00:27:34.966 --> 00:27:38.326
+the more able other people are able to tell you, 別人就越能夠告訴你，
+
+00:27:38.326 --> 00:27:40.526
+you know, that, Jensen, that's not exactly right. 像是「Jensen，這不完全對。」
+
+00:27:40.526 --> 00:27:44.386
+Or have you considered this information? 或是「你有考慮過這個資訊嗎？」
+
+00:27:44.386 --> 00:27:46.666
+And the more vulnerable we are, 我們越能示弱，
+
+00:27:46.666 --> 00:27:50.306
+the more able we're actually able to pivot. 就越能真正做出轉向。
+
+00:27:50.306 --> 00:27:53.286
+If we put ourselves into this superhuman capability, 如果我們把自己擺在超人般的位置，
+
+00:27:53.286 --> 00:27:55.066
+then it's hard for us to pivot strategy. 我們就很難轉換策略。
+
+00:27:55.066 --> 00:27:55.886
+Right. 對吧。
+
+00:27:55.886 --> 00:27:58.366
+Because we were supposed to be right all along. 因為我們應該一直都是對的。
+
+00:27:58.366 --> 00:28:01.626
+And so if you're always right, how can you possibly pivot? 如果你永遠都對，怎麼可能轉向？
+
+00:28:01.626 --> 00:28:03.866
+Because pivoting requires you to be wrong. 因為轉向需要你先承認自己錯了。
+
+00:28:03.866 --> 00:28:05.746
+And so I've got no trouble with being wrong. 所以我不介意犯錯。
+
+00:28:05.746 --> 00:28:09.026
+I just have to make sure that I stay alert, 我只需要確保自己保持警覺，
+
+00:28:09.026 --> 00:28:13.546
+that I reason about things from first principles all the time. 隨時都從第一原理去思考事情。
+
+00:28:13.546 --> 00:28:15.966
+Always break things down to first principles. 總是把事情拆解到第一原理。
+
+00:28:15.966 --> 00:28:18.866
+Understand why it's happening. 弄懂事情為什麼會發生。
+
+00:28:18.866 --> 00:28:20.546
+Reassess continuously. 持續重新評估。
+
+00:28:20.546 --> 00:28:23.366
+The reassessing continuously is kind of 持續重新評估這件事，
+
+00:28:23.366 --> 00:28:26.126
+partly what causes continuous anxiety. 有部分原因就是造成持續焦慮的來源。
+
+00:28:26.126 --> 00:28:28.506
+You know, because you're asking yourself, 因為你會問自己，
+
+00:28:28.506 --> 00:28:29.686
+were you wrong yesterday? 你昨天是不是錯了？
+
+00:28:29.686 --> 00:28:30.846
+Are you still right? 現在還是對的嗎？
+
+00:28:30.846 --> 00:28:32.386
+Is this the same? 情況還是一樣嗎？
+
+00:28:32.386 --> 00:28:33.826
+Has that changed? 有變了嗎？
+
+00:28:33.826 --> 00:28:35.246
+Has that conditioned? 條件有變嗎？
+
+00:28:35.246 --> 00:28:36.526
+Is that worse than you thought? 有比你想的更糟嗎？
+
+00:28:36.526 --> 00:28:39.386
+Because that mindset is perfect for your business, though. 不過這種心態很適合你的事業。
+
+00:28:39.386 --> 00:28:41.566
+Because this business is ever-changing. 因為這個行業一直在變。
+
+00:28:41.566 --> 00:28:42.446
+All the time. 隨時都在變。
+
+00:28:42.446 --> 00:28:44.706
+I've got competition coming from every direction. 競爭對手從四面八方而來。
+
+00:28:44.706 --> 00:28:49.226
+So much of it is kind of up in the air. 很多事情都還懸而未決。
+
+00:28:49.226 --> 00:28:50.946
+And you have to invent a future 而你得創造出一個未來，
+
+00:28:50.946 --> 00:28:56.026
+where 100 variables are included. 把上百個變數都考慮進去。
+
+00:28:56.026 --> 00:28:58.886
+And there's no way you could be right on all of them. 而且你不可能每一個都料中。
+
+00:28:58.886 --> 00:29:01.986
+And so you have to be, you have to surf. 所以你得，你得衝浪。
+
+00:29:01.986 --> 00:29:02.586
+Wow. 哇。
+
+00:29:02.586 --> 00:29:03.306
+You have to surf. 你得衝浪。
+
+00:29:03.306 --> 00:29:04.266
+That's a good way to put it. 這個說法很貼切。
+
+00:29:04.266 --> 00:29:05.106
+You have to surf. 你得衝浪。
+
+00:29:05.106 --> 00:29:05.806
+Yeah. 對。
+
+00:29:05.806 --> 00:29:08.046
+You're surfing waves of technology and innovation. 你是在科技與創新的浪潮上衝浪。
+
+00:29:08.046 --> 00:29:09.026
+That's right. 沒錯。
+
+00:29:09.026 --> 00:29:10.646
+You can't predict the waves. 你無法預測浪會怎麼來。
+
+00:29:10.646 --> 00:29:12.426
+You've got to deal with the ones you have. 只能應付眼前的浪。
+
+00:29:12.426 --> 00:29:13.546
+Wow. 哇。
+
+00:29:13.546 --> 00:29:15.746
+But skill matters. 但技術還是很重要。
+
+00:29:15.746 --> 00:29:17.446
+And I've been doing this for 30, 我做這行已經30年了，
+
+00:29:17.446 --> 00:29:19.526
+I'm the longest running tech CEO in the world. 我是全世界任期最長的科技公司執行長。
+
+00:29:19.526 --> 00:29:20.446
+Is that true? 真的嗎？
+
+00:29:20.446 --> 00:29:20.726
+Yeah. 對。
+
+00:29:20.726 --> 00:29:21.306
+Congratulations. 恭喜你。
+
+00:29:21.306 --> 00:29:22.946
+That's amazing. 太厲害了。
+
+00:29:22.946 --> 00:29:24.206
+You know, people ask me how. 大家都問我是怎麼做到的。
+
+00:29:24.206 --> 00:29:29.106
+All is, one, don't get fired. 訣竅就是，第一，不要被開除。
+
+00:29:29.106 --> 00:29:32.166
+That'll stop it short in a heartbeat. 一被開除，馬上就做不下去了。
+
+00:29:32.166 --> 00:29:34.706
+And then, two, don't get bored. 第二，不要覺得無聊。
+
+00:29:34.706 --> 00:29:35.386
+Yeah. 嗯。
+
+00:29:35.386 --> 00:29:41.166
+Well, how do you maintain your enthusiasm? 那你是怎麼保持熱情的？
+
+00:29:41.166 --> 00:29:43.986
+The honest truth is, it's not always enthusiasm. 老實說，並不是一直都靠熱情。
+
+00:29:43.986 --> 00:29:46.526
+It's, you know, sometimes it's enthusiasm. 有時候是熱情。
+
+00:29:46.526 --> 00:29:48.726
+Sometimes it's just good old-fashioned fear. 有時候單純是最傳統的恐懼。
+
+00:29:48.726 --> 00:29:53.106
+And then sometimes, you know, a healthy dose of frustration. 有時候則是適度的挫折感。
+
+00:29:53.106 --> 00:29:54.606
+You know, it's... 就是……
+
+00:29:54.606 --> 00:29:55.846
+Whatever keeps you moving. 什麼能讓你往前走都好。
+
+00:29:55.846 --> 00:29:56.506
+Yeah. 對。
+
+00:29:56.506 --> 00:29:57.986
+Just all the emotions. 就是所有的情緒。
+
+00:29:57.986 --> 00:30:01.926
+I think, you know, CEOs, we have all the emotions, right? 我想，我們執行長什麼情緒都有，對吧？
+
+00:30:01.926 --> 00:30:02.606
+You know? 你懂吧？
+
+00:30:02.606 --> 00:30:08.126
+And so, probably jacked up to the maximum because you're 所以情緒大概都被拉到最高，因為你
+
+00:30:08.126 --> 00:30:11.086
+kind of feeling it on behalf of the whole company. 等於是替整間公司在感受這一切。
+
+00:30:11.086 --> 00:30:14.586
+I'm feeling it on behalf of everybody at the same time. 我同時替每一個人在感受。
+
+00:30:14.586 --> 00:30:18.946
+And it kind of, you know, encapsulates into somebody. 這一切就濃縮在一個人身上。
+
+00:30:18.946 --> 00:30:21.966
+And so, I have to be mindful of the past. 所以我得顧及過去。
+
+00:30:21.966 --> 00:30:23.086
+I have to be mindful of the present. 我得顧及現在。
+
+00:30:23.086 --> 00:30:26.086
+I've got to be mindful of the future. 我也得顧及未來。
+
+00:30:26.086 --> 00:30:27.766
+And, you know, it can't... 而且，這不可能……
+
+00:30:27.766 --> 00:30:30.446
+It's not without emotion. 不可能沒有情緒。
+
+00:30:30.446 --> 00:30:33.466
+It's not just a job. 這不只是一份工作。
+
+00:30:33.466 --> 00:30:35.366
+Let's just put it that way. 就這麼說吧。
+
+00:30:35.366 --> 00:30:37.306
+This country creates opportunities. 這個國家會創造機會。
+
+00:30:37.306 --> 00:30:39.586
+It has opportunities for all of us. 它為我們每個人都準備了機會。
+
+00:30:39.586 --> 00:30:42.306
+You do have to strive. 你確實得努力奮鬥。
+
+00:30:42.306 --> 00:30:45.046
+You have to claw your way here. 你得拚了命才能爬上來。
+
+00:30:45.046 --> 00:30:45.526
+Yeah. 對。
+
+00:30:45.526 --> 00:30:48.946
+But if you put in the work, you can succeed. 但只要肯付出努力，你就能成功。
+
+00:30:48.946 --> 00:30:49.806
+Nobody works hard. 沒有人光靠努力就行。
+
+00:30:49.806 --> 00:30:53.306
+With a lot of luck and a lot of good decision making. 還要有很多運氣，和很多正確的決策。
+
+00:30:53.306 --> 00:30:54.926
+And the good graces of others. 還有別人的善意與照顧。
+
+00:30:54.926 --> 00:30:56.186
+Yes. 沒錯。
+
+00:30:56.186 --> 00:30:57.006
+That's really important. 這真的很重要。
+
+00:30:57.006 --> 00:30:57.226
+Yeah. 對。
+
+00:30:57.226 --> 00:31:01.166
+You and I spoke about two people who are very dear to me. 我們聊過兩位對我非常重要的人。
+
+00:31:01.166 --> 00:31:03.146
+But the list goes on. 但這份名單還很長。
+
+00:31:03.146 --> 00:31:09.566
+The people at NVIDIA who have helped me. 輝達裡幫助過我的人。
+
+00:31:09.566 --> 00:31:12.286
+Many friends that are on the board. 還有許多在董事會的朋友。
+
+00:31:12.286 --> 00:31:13.806
+The decisions. 他們做的決定。
+
+00:31:13.806 --> 00:31:15.766
+You know, them giving me the opportunity. 就是他們給了我這個機會。
+
+00:31:15.766 --> 00:31:18.226
+Like when we were inventing this new computing approach, 比如當我們在開創這種新的運算方式時，
+
+00:31:18.226 --> 00:31:21.246
+I tanked our stock price. 我讓我們的股價暴跌。
+
+00:31:21.246 --> 00:31:23.946
+Because we added this thing called CUDA to the chip. 因為我們在晶片裡加了一個叫 CUDA 的東西。
+
+00:31:23.946 --> 00:31:25.206
+We had this big idea. 我們有一個很大的構想。
+
+00:31:25.206 --> 00:31:26.946
+We added this thing called CUDA to the chip. 我們在晶片裡加了一個叫 CUDA 的東西。
+
+00:31:26.946 --> 00:31:28.586
+But nobody paid for it. 但沒有人願意為它付費。
+
+00:31:28.586 --> 00:31:29.666
+But our cost doubled. 但我們的成本卻翻了一倍。
+
+00:31:29.666 --> 00:31:33.446
+And so we had this graphics chip company. 所以當時我們是一家繪圖晶片公司。
+
+00:31:33.446 --> 00:31:35.546
+And we invented GPUs. 我們發明了 GPU。
+
+00:31:35.546 --> 00:31:37.406
+We invented programmable shaders. 我們發明了可程式化著色器。
+
+00:31:37.406 --> 00:31:41.926
+We invented everything modern computer graphics. 現代電腦繪圖的一切都是我們發明的。
+
+00:31:41.926 --> 00:31:44.146
+We invented real-time ray tracing. 我們發明了即時光線追蹤。
+
+00:31:44.146 --> 00:31:47.966
+That's why it went from GTX to RTX. 所以才從 GTX 變成 RTX。
+
+00:31:47.966 --> 00:31:49.246
+We invented all this stuff. 這些東西都是我們發明的。
+
+00:31:49.246 --> 00:31:51.286
+But every time we invented something, 但每次我們發明新東西，
+
+00:31:51.286 --> 00:31:54.726
+the market doesn't know how to appreciate it. 市場都不懂得欣賞。
+
+00:31:54.726 --> 00:31:56.146
+But the cost went way up. 但成本卻大幅上升。
+
+00:31:56.146 --> 00:31:59.666
+And in the case of CUDA that enabled AI. 像讓 AI 成真的 CUDA 就是如此。
+
+00:31:59.666 --> 00:32:02.906
+The cost increased a lot. 成本增加了很多。
+
+00:32:02.906 --> 00:32:05.066
+But we really believed it. 但我們真的深信不疑。
+
+00:32:05.066 --> 00:32:05.746
+You know? 你知道嗎？
+
+00:32:05.746 --> 00:32:07.806
+And so if you believe in that future 所以如果你相信那個未來，
+
+00:32:07.806 --> 00:32:10.046
+and you don't do anything about it, 卻什麼都不做，
+
+00:32:10.046 --> 00:32:12.966
+you're going to regret it for your life. 你會後悔一輩子。
+
+00:32:12.966 --> 00:32:15.326
+And so we always, you know, I always tell the team, 所以我總是告訴團隊，
+
+00:32:15.326 --> 00:32:17.866
+do you believe what, do we believe this or not? 我們到底相不相信這件事？
+
+00:32:17.866 --> 00:32:19.226
+And if you believe it, 如果你相信，
+
+00:32:19.226 --> 00:32:22.946
+and grounded on first principles, not random, you know, 而且是以第一原理為基礎，不是隨便，
+
+00:32:22.946 --> 00:32:25.906
+hearsay, and we believe it, we've got to, 道聽塗說，而我們相信它，我們就該，
+
+00:32:25.906 --> 00:32:27.946
+we owe it to ourselves to go pursue it. 我們對自己有責任去追求它。
+
+00:32:27.946 --> 00:32:29.966
+If we're the right people to go do it. 前提是我們是適合做這件事的人。
+
+00:32:29.966 --> 00:32:31.626
+If it's really, really hard to do, 如果這件事真的非常難做，
+
+00:32:31.626 --> 00:32:33.366
+it's worth doing, and we believe it. 那就值得做，而且我們相信它。
+
+00:32:33.366 --> 00:32:35.486
+Let's go pursue it. 那就去追吧。
+
+00:32:35.486 --> 00:32:36.586
+Well, we pursued it. 我們確實去追了。
+
+00:32:36.586 --> 00:32:38.706
+We launched the product. 我們推出了產品。
+
+00:32:38.706 --> 00:32:39.606
+Nobody knew. 沒人懂。
+
+00:32:39.606 --> 00:32:42.166
+It was exactly like when I launched DGX-1 and 就跟我發表 DGX-1 的時候一模一樣，
+
+00:32:42.166 --> 00:32:45.946
+the entire audience was like complete silence. 整個會場鴉雀無聲。
+
+00:32:45.946 --> 00:32:50.886
+When I launched CUDA, the audience was complete silence. 我發表 CUDA 的時候，台下也是鴉雀無聲。
+
+00:32:50.886 --> 00:32:53.186
+No customer wanted it. 沒有客戶想要。
+
+00:32:53.186 --> 00:32:55.286
+Nobody asked for it. 沒有人要求這個東西。
+
+00:32:55.286 --> 00:32:57.266
+Nobody understood it. 沒有人理解它。
+
+00:32:57.266 --> 00:32:58.626
+NVIDIA was a public company. 輝達當時已經是上市公司。
+
+00:32:58.626 --> 00:33:00.046
+What year was this? 那是哪一年？
+
+00:33:00.046 --> 00:33:10.286
+This is, let's see, 2006, 20 years ago. 我算算，2006 年，20 年前。
+
+00:33:10.286 --> 00:33:11.466
+2005. 是 2005 年。
+
+00:33:11.466 --> 00:33:13.126
+Wow. 哇。
+
+00:33:13.126 --> 00:33:17.406
+Our stock prices went poof. 我們的股價瞬間蒸發。
+
+00:33:17.406 --> 00:33:22.646
+I think our valuation went down to like $2 or $3 billion. 我想我們的市值掉到大概 20 或 30 億美元。
+
+00:33:22.646 --> 00:33:23.486
+From? 從多少掉下來的？
+
+00:33:23.486 --> 00:33:27.426
+From about 12 or something like that. 大概從 120 億左右吧。
+
+00:33:27.426 --> 00:33:31.946
+I crushed it in a very bad way. 我當時慘摔了一大跤。
+
+00:33:31.946 --> 00:33:34.446
+What is it now, though? 那現在呢？
+
+00:33:34.446 --> 00:33:38.066
+Yeah, it's higher. 嗯，現在比較高了。
+
+00:33:38.066 --> 00:33:39.526
+Very humble of you. 你還真謙虛。
+
+00:33:39.526 --> 00:33:42.606
+It's higher, but it changed the world. 是比較高，但它改變了世界。
+
+00:33:42.606 --> 00:33:43.266
+Yeah. 對。
+
+00:33:43.266 --> 00:33:44.846
+That invention changed the world. 那項發明改變了世界。
+
+00:33:44.846 --> 00:33:46.846
+And you've also, you seem very happy. 而且你看起來非常快樂。
+
+00:33:46.846 --> 00:33:50.406
+And you seem like you're 100% on the right path in this life. 你看起來百分之百走在這輩子對的路上。
+
+00:33:50.406 --> 00:33:51.006
+You know? 你知道嗎？
+
+00:33:51.006 --> 00:33:54.266
+You know, everybody says, you must love your job. 大家都說，你一定很愛你的工作。
+
+00:33:54.266 --> 00:33:55.626
+Not every day. 也不是每天都愛。
+
+00:33:55.626 --> 00:33:59.206
+That's not, that's part of the beauty of everything. 這也是一切美好的一部分。
+
+00:33:59.206 --> 00:33:59.486
+Yeah. 對。
+
+00:33:59.486 --> 00:34:00.846
+Is that there's ups and downs. 就是有起有落。
+
+00:34:00.846 --> 00:34:01.166
+That's right. 沒錯。
+
+00:34:01.166 --> 00:34:03.366
+It's never just like this giant dopamine high. 絕不會一直處在多巴胺的巨大亢奮裡。
+
+00:34:03.366 --> 00:34:06.026
+We leave this impression. 我們給人一種印象。
+
+00:34:06.026 --> 00:34:07.706
+Here's an impression I don't think is healthy. 我覺得這種印象並不健康。
+
+00:34:07.706 --> 00:34:12.466
+We, people who are successful leave the 我們這些成功的人，
+
+00:34:12.466 --> 00:34:18.306
+impression often that our job gives us great joy. 常讓人覺得我們的工作帶來極大的快樂。
+
+00:34:18.306 --> 00:34:21.526
+I think largely it does. 我想大致上是這樣沒錯。
+
+00:34:21.526 --> 00:34:26.946
+That our jobs, we're passionate about our work. 我們的工作，我們對工作充滿熱情。
+
+00:34:26.946 --> 00:34:31.666
+And that passion relates to, it's just so much fun. 而那份熱情就是，真的超有趣。
+
+00:34:31.666 --> 00:34:33.966
+I think it largely is. 我想大致上是如此。
+
+00:34:33.966 --> 00:34:37.506
+But it, it, it distracts from, in fact, 但這會模糊焦點，事實上，
+
+00:34:37.506 --> 00:34:41.866
+a lot of success comes from really, really hard work. 很多成功都來自非常非常辛苦的付出。
+
+00:34:41.866 --> 00:34:43.026
+Yes. 沒錯。
+
+00:34:43.026 --> 00:34:43.766
+Yeah. 對。
+
+00:34:43.766 --> 00:34:49.626
+There's long periods of suffering and loneliness and 會有很長一段時間充滿痛苦、孤獨、
+
+00:34:49.626 --> 00:34:55.786
+uncertainty and fear and embarrassment and humiliation. 不確定、恐懼、尷尬和羞辱。
+
+00:34:55.786 --> 00:35:01.646
+All of the feelings that we most not love. 所有我們最不愛的感受。
+
+00:35:01.646 --> 00:35:05.726
+That creating something from the ground up. 那就是從無到有打造出一樣東西。
+
+00:35:05.726 --> 00:35:08.646
+And, and Elon will tell you something similar. 馬斯克也會跟你說類似的話。
+
+00:35:08.646 --> 00:35:11.766
+Very difficult to invent, invent something new. 發明新東西非常困難。
+
+00:35:11.766 --> 00:35:11.946
+Yeah. 對。
+
+00:35:11.946 --> 00:35:15.666
+And people, people don't believe you all the time. 而且人們總是不相信你。
+
+00:35:15.666 --> 00:35:19.646
+You're humiliated often, disbelieved most of the time. 你常常被羞辱，大多時候沒人相信你。
+
+00:35:19.646 --> 00:35:23.606
+And so, so people forget that part of success. 所以人們都忘了成功的這一部分。
+
+00:35:23.606 --> 00:35:26.086
+And, and I, I don't think it's healthy. 而我覺得這樣並不健康。
+
+00:35:26.086 --> 00:35:28.126
+I think it's, it's good that we pass 我覺得把這件事傳承下去，
+
+00:35:28.126 --> 00:35:30.286
+that forward and let people know that, 讓大家知道，
+
+00:35:30.286 --> 00:35:32.026
+that it's just part of the journey. 這只是旅程的一部分，是很好的事。
+
+00:35:32.026 --> 00:35:33.146
+Yes. 沒錯。
+
+00:35:33.146 --> 00:35:33.706
+And then. 然後。
+
+00:35:33.706 --> 00:35:34.446
+Suffering is part of the journey. 受苦也是旅程的一部分。
+
+00:35:34.446 --> 00:35:36.506
+You will appreciate it so much, 你會格外珍惜，
+
+00:35:36.506 --> 00:35:38.086
+these horrible feelings that you have 那些你經歷過的糟糕感受，
+
+00:35:38.086 --> 00:35:39.906
+when things are not going so well, 在事情不太順利的時候，
+
+00:35:39.906 --> 00:35:42.826
+you will appreciate it so much more when they do go well. 等事情順利了，你會更加珍惜。
+
+00:35:42.826 --> 00:35:44.006
+Deeply grateful. 深深的感激。
+
+00:35:44.006 --> 00:35:44.826
+Yeah. 對。
+
+00:35:44.826 --> 00:35:45.286
+Yeah. 對。
+
+00:35:45.286 --> 00:35:47.526
+Deep, deep pride. 深深的自豪。
+
+00:35:47.526 --> 00:35:49.306
+Incredible pride. 無比的自豪。
+
+00:35:49.306 --> 00:35:51.426
+Incredible, incredible gratefulness and, 無比的感恩，還有，
+
+00:35:51.426 --> 00:35:54.266
+and, and surely incredible memories. 當然還有難忘的回憶。
+
+00:35:54.266 --> 00:35:55.486
+Absolutely. 一點也沒錯。
+
+00:35:55.486 --> 00:35:57.026
+Jensen, thank you so much for being here. 黃仁勳，非常感謝你來到這裡。
+
+00:35:57.026 --> 00:35:57.826
+This was really fun. 這次真的很有趣。
+
+00:35:57.826 --> 00:35:58.626
+I really enjoyed it. 我真的很喜歡。
+
+00:35:58.626 --> 00:36:01.126
+And your story is just absolutely 你的故事真的非常
+
+00:36:01.126 --> 00:36:03.206
+incredible and very inspirational. 精彩，而且很激勵人心。
+
+00:36:03.206 --> 00:36:07.286
+And, and I, you know, I think it really is the American dream. 我覺得這真的就是美國夢。
+
+00:36:07.286 --> 00:36:08.366
+It is the American dream. 這就是美國夢。
+
+00:36:08.366 --> 00:36:08.986
+It really is. 確實是。
+
+00:36:08.986 --> 00:36:09.746
+Thank you so much. 非常謝謝你。
+
+00:36:09.746 --> 00:36:10.466
+Thank you, Joe. 謝謝你，喬。
+
+00:36:10.466 --> 00:36:10.906
+All right. 好了。
+
+00:36:10.906 --> 00:36:14.906
+Bye, everybody. 各位，掰掰。

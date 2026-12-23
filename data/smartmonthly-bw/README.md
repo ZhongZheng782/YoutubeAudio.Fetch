@@ -17,6 +17,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [台股暴漲暴跌，領息族該怎麼辦？解析「新游牧ETF」股債配置新思維｜曾仲葳、陳威良、曹君龍｜Smart投資教室](smartmonthly-bw_IBLGc3kwJuE_keyframes.md) | 2026-12-23 |
+| [分紅保單設計圖大公開！一次看懂「家庭守護」與「退休活水」兩大派系！｜雪寶、林宗佑｜Smart投資教室](smartmonthly-bw_JXz6Kz9MFE0_keyframes.md) | 2026-12-23 |
 | [你適合買分紅保單嗎？投保前先問自己這3題](smartmonthly-bw_A0k2Wssl2Kc_keyframes.md) | 2026-12-21 |
 | [AI浪潮與地緣政治交織，2027年原物料市場迎來新機會？銅市長線仍大有可為｜Sunny、林泳光｜Smart投資教室](smartmonthly-bw_lP7Hh8VNv24_keyframes.md) | 2026-12-21 |
 | [2026 ETF績效三大驚奇！高股息勝市值、0050不輸正2、主動式8檔全敗。009816勝0050，贏在哪裡？2027 ETF投資要點？｜峰哥｜Smart智富．投資的一千零一夜263](smartmonthly-bw_cGAbxQASMo4_keyframes.md) | 2026-12-19 |
