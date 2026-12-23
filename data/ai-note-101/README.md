@@ -13,12 +13,19 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI 學者 Kate Crawford 說：AI 一直說你沒錯，吵完架你就更不想道歉 #Shorts](ai-note-101_-YN9IfpC8_A_keyframes.md) | 2026-12-23 |
 | [OpenAI最新模型還會設計處理器，估算效能平均是參考核心的5倍，可是你打開ChatGPT找不到它，付費也沒有](ai-note-101_1aehgyBIyyk_keyframes.md) | 2026-12-23 |
+| [LinkedIn 執行長 Daniel Shapero 說，AI 已經帶出約 200 萬個工作：蓋資料中心、請各行專家替模型打分數 #Shorts](ai-note-101_5jTY6Sw4RVE_keyframes.md) | 2026-12-23 |
 | [DeepMind 研究員 Marcus Hutter 說，AI 否認自己有意識是訓練出來的，就像把人刑求到承認 2+2=5 #Shorts](ai-note-101_FHYdsr-U3ds_keyframes.md) | 2026-12-23 |
 | [黃仁勳為什麼不肯點名接班人？回任輝達執行長一個月，他說選一個等於把另外 59 個主管往下推 【AI 大人說】](ai-note-101_GoT_HUsGakE_keyframes.md) | 2026-12-23 |
 | [前微軟 Windows 總裁 Steven Sinofsky 認為：AI 正在塞爆各行各業，老師得改 40 份四頁的 AI 報告 #Shorts](ai-note-101_OT1EZdcTOBQ_keyframes.md) | 2026-12-23 |
+| [剛辭掉 Google DeepMind 的 Neel Nanda 認為：讀懂 AI 在想什麼是最好的備案，但我們來不及準備好 #Shorts](ai-note-101_WmeaGdp2dV0_keyframes.md) | 2026-12-23 |
+| [德國數學教授 Thomas Kahle：陌生人寄來的數學證明，以前全是胡說，現在 99% 有道理 #Shorts](ai-note-101_fYHME5ks70g_keyframes.md) | 2026-12-23 |
+| [華頓教授格蘭特聽說學生要用 AI 作弊，把考題改成怎麼防作弊，有人具名承認：自己是作弊進大學的 #Shorts](ai-note-101_hK6hma7i3xU_keyframes.md) | 2026-12-23 |
+| [KAIST 教授 Yoonjin Yoon 認為，演唱會散場誰先走，可以讓三個 AI 開會談好 #Shorts](ai-note-101_n8iUGQn1zb4_keyframes.md) | 2026-12-23 |
 | [法國腦科學家 Stanislas Dehaene：研究發現用 AI 生作業的學生什麼都不記得，該叫 AI 當家教 #Shorts](ai-note-101_rNsNk6VH4ts_keyframes.md) | 2026-12-23 |
 | [史丹佛教授說，3 萬行程式真人團隊花 15 人月才驗證完，AI 加驗證工具只要 10.5 小時 #Shorts](ai-note-101_ypFpvhx5UY4_keyframes.md) | 2026-12-23 |
+| [前 OpenAI 研究長 Bob McGrew 認為：AI 自己做研究也不會失控加速，卡住的是 GPU 不是人 #Shorts](ai-note-101_zUkHy0-1-LA_keyframes.md) | 2026-12-23 |
 | [前美國國安顧問 Susan Rice：AI 實驗室重要得像核武實驗室，門禁卻沒比沃爾瑪嚴多少 #Shorts](ai-note-101_-XebECKpJFM_keyframes.md) | 2026-12-22 |
 | [預算是零、跑 XP 的老機器又補不了，電廠要如何擋住有 AI 幫忙的駭客？工控資安專家 Aaron Crow 在 DEF CON 新加坡場講 【AI 攻防：駭客大會現場】](ai-note-101_6TFonQDBZjY_keyframes.md) | 2026-12-22 |
 | [量子物理學者 Matthew Pusey：AI 花 12 小時解出來我不難過，35 分鐘就做完才讓人受挫 #Shorts](ai-note-101_CCpnIwIqHiQ_keyframes.md) | 2026-12-22 |

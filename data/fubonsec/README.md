@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI股震盪需求也變了嗎？從資本支出看科技產業趨勢｜國泰投信 陳韻竹專訪](fubonsec_PPvF9oyjFec_keyframes.md) | 2026-12-23 |
 | [50萬獎金生存戰開打 ！答錯就倒水！首關竟爆團滅危機？｜《考股學家》EP1](fubonsec_61uWobLo0YQ_keyframes.md) | 2026-12-18 |
 | [為什麼看景氣要先問採購經理人？一次看懂PMI的3大關鍵｜富邦Global Sight 美股小教室](fubonsec_K7HClro_zvI_keyframes.md) | 2026-12-16 |
 | [富邦證券突破 50 萬訂閱！送給投資人的一句話](fubonsec_OUvphvd_4CA_keyframes.md) | 2026-12-11 |
