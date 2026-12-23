@@ -47,7 +47,7 @@
       "youtube_sync_scope": "since_date:2026-08-01",
       "youtube_channel_id": "UC26mgnC13yyRANhG8bEf26g",
       "youtube_uploads_playlist_id": "UU26mgnC13yyRANhG8bEf26g",
-      "youtube_sync_cursor": "XfPj1H18OGE"
+      "youtube_sync_cursor": "IBLGc3kwJuE"
     },
     {
       "id": "wealth1974",
@@ -63,7 +63,7 @@
       "youtube_sync_scope": "since_date:2026-08-31",
       "youtube_channel_id": "UCh2hilgoPIY-kiy1yFCc-xA",
       "youtube_uploads_playlist_id": "UUh2hilgoPIY-kiy1yFCc-xA",
-      "youtube_sync_cursor": "YeXLB7dLSvE"
+      "youtube_sync_cursor": "h2SeZCYdzP0"
     },
     {
       "id": "x",
@@ -96,7 +96,7 @@
       "youtube_sync_scope": "since_date:2026-09-09",
       "youtube_channel_id": "UC1q6LKlcco02dF0BxE0G1zg",
       "youtube_uploads_playlist_id": "UU1q6LKlcco02dF0BxE0G1zg",
-      "youtube_sync_cursor": "1aehgyBIyyk"
+      "youtube_sync_cursor": "OT1EZdcTOBQ"
     },
     {
       "id": "jimainotebook",
@@ -371,6 +371,19 @@
           ],
           "processing": "audio_and_frames",
           "id": "themarketmemo-playlist:UCxd9Y0hSz8MQkHY4O1O6gmA"
+        },
+        {
+          "channel_id": "UCUCVCGBXda-Y38W67YvQmTw",
+          "channel_name": "一句英文 One Sentence English",
+          "channel_url": "https://www.youtube.com/channel/UCUCVCGBXda-Y38W67YvQmTw",
+          "storage_dir": "one-sentence-english-67yvqmtw",
+          "fetch_limit": 5,
+          "retention": "selected",
+          "selected_video_ids": [
+            "dQjT-OfMrDE"
+          ],
+          "processing": "audio_and_frames",
+          "id": "themarketmemo-playlist:UCUCVCGBXda-Y38W67YvQmTw"
         }
       ],
       "videos": [
@@ -597,6 +610,14 @@
           "channel_name": "AI狂想曲",
           "channel_id": "UCNwfb__ilZwXo7-dQyFWFnQ",
           "channel_url": "https://www.youtube.com/channel/UCNwfb__ilZwXo7-dQyFWFnQ"
+        },
+        {
+          "video_id": "dQjT-OfMrDE",
+          "title": "Jensen Huang on 30 Years as CEO: \"Don't Get Fired\" | Joe Rogan",
+          "date": "2026-11-27",
+          "channel_name": "一句英文 One Sentence English",
+          "channel_id": "UCUCVCGBXda-Y38W67YvQmTw",
+          "channel_url": "https://www.youtube.com/channel/UCUCVCGBXda-Y38W67YvQmTw"
         }
       ]
     }
