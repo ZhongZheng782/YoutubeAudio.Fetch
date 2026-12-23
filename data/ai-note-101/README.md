@@ -14,6 +14,11 @@
 | 影片 | 日期 |
 | --- | --- |
 | [OpenAI最新模型還會設計處理器，估算效能平均是參考核心的5倍，可是你打開ChatGPT找不到它，付費也沒有](ai-note-101_1aehgyBIyyk_keyframes.md) | 2026-12-23 |
+| [DeepMind 研究員 Marcus Hutter 說，AI 否認自己有意識是訓練出來的，就像把人刑求到承認 2+2=5 #Shorts](ai-note-101_FHYdsr-U3ds_keyframes.md) | 2026-12-23 |
+| [黃仁勳為什麼不肯點名接班人？回任輝達執行長一個月，他說選一個等於把另外 59 個主管往下推 【AI 大人說】](ai-note-101_GoT_HUsGakE_keyframes.md) | 2026-12-23 |
+| [前微軟 Windows 總裁 Steven Sinofsky 認為：AI 正在塞爆各行各業，老師得改 40 份四頁的 AI 報告 #Shorts](ai-note-101_OT1EZdcTOBQ_keyframes.md) | 2026-12-23 |
+| [法國腦科學家 Stanislas Dehaene：研究發現用 AI 生作業的學生什麼都不記得，該叫 AI 當家教 #Shorts](ai-note-101_rNsNk6VH4ts_keyframes.md) | 2026-12-23 |
+| [史丹佛教授說，3 萬行程式真人團隊花 15 人月才驗證完，AI 加驗證工具只要 10.5 小時 #Shorts](ai-note-101_ypFpvhx5UY4_keyframes.md) | 2026-12-23 |
 | [前美國國安顧問 Susan Rice：AI 實驗室重要得像核武實驗室，門禁卻沒比沃爾瑪嚴多少 #Shorts](ai-note-101_-XebECKpJFM_keyframes.md) | 2026-12-22 |
 | [預算是零、跑 XP 的老機器又補不了，電廠要如何擋住有 AI 幫忙的駭客？工控資安專家 Aaron Crow 在 DEF CON 新加坡場講 【AI 攻防：駭客大會現場】](ai-note-101_6TFonQDBZjY_keyframes.md) | 2026-12-22 |
 | [量子物理學者 Matthew Pusey：AI 花 12 小時解出來我不難過，35 分鐘就做完才讓人受挫 #Shorts](ai-note-101_CCpnIwIqHiQ_keyframes.md) | 2026-12-22 |
