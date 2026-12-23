@@ -879,6 +879,31 @@
     "title": "困擾 167 年的黎曼猜想被 AI 證明了？馬斯克說奇點來了，陶哲軒說人類跟不上",
     "view_count": 9948
   },
+  "1aehgyBIyyk": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-23",
+    "description": "【AI新聞快報 2026/12/23】\n\nOpenAI 的新模型 GPT-Ada 會設計處理器、會教機器人彈鋼琴，但是 ChatGPT 裡找不到它，只有 OpenAI 挑選過的企業付費才能用。這集看它在測試裡強在哪，又在哪一項輸給任何人付費就能用的 Claude Fable 5.2。也看 OpenAI 為什麼不直接開放給所有人，以及企業為什麼擔心對手先拿到。最後回頭看 GPT-2 和 Mythos Preview，這些先鎖起來的模型後來怎麼了。\n\n00:00 買不到的新模型\n00:37 Ada 有多強\n03:14 付費還要被挑選\n05:15 鎖著也影響外面\n\n資料來源：\n・openai.com｜https://openai.com/index/voyager/\n・techcrunch.com｜https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/\n・thenextweb.com｜https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios\n・cna.com.tw｜https://www.cna.com.tw/news/ait/202612220025.aspx\n・the-decoder.com｜https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/\n・deploymentsafety.openai.com｜https://deploymentsafety.openai.com/gpt-ada\n・techtimes.com｜https://www.techtimes.com/articles/332845/20261222/openai-voyager-opens-gpt-ada-model-select-firms-may-take-share-their-revenue.htm\n・anthropic.com｜https://www.anthropic.com/project/glasswing\n・techcrunch.com｜https://techcrunch.com/2026/06/09/anthropics-claude-fable-5-is-a-version-of-mythos-the-public-can-access-today/\n\n配樂（依出場順序）：\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，Kevin MacLeod（取樣管弦樂編製） 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Dance_of_the_Sugar_Plum_Fairy_(ISRC_USUAN1100625).mp3；https://creativecommons.org/licenses/by/3.0）\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，AI 101 自製鋼琴（Salamander Grand Piano V3，Alexander Holm，CC BY 3.0）：AI 101 自製（鋼琴取樣 Salamander Grand Piano V3，Alexander Holm，CC BY 3.0；https://creativecommons.org/licenses/by/3.0）\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，Russian National Orchestra／Vladislav Lavrik 指揮 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A4%D0%B5%D0%B8_%D0%94%D1%80%D0%B0%D0%B6%D0%B5_%D0%B8%D0%B7_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0_%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA.webm；https://creativecommons.org/licenses/by/3.0）\n・Kevin MacLeod〈Bossa Antigua〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Bossa_Antigua_(ISRC_USUAN1700069).mp3；https://creativecommons.org/licenses/by/3.0）\n・Kevin MacLeod〈Night on the Docks (Piano)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Night_on_the_Docks_-_Piano_(ISRC_USUAN1100135).mp3；https://creativecommons.org/licenses/by/3.0）\n以上配樂經剪輯、調整音量。\n\n照片與圖片：\n・Greg Brockman：TechCrunch（CC BY 2.0；https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_%2848838200316%29_%28cropped%29.jpg；https://creativecommons.org/licenses/by/2.0），經裁切\n・艾狄胥（Paul Erdős）：Topsy Kretts（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Erdos_head_budapest_fall_1992.jpg；https://creativecommons.org/licenses/by/3.0），經裁切\n・Linux 企鵝 Tux：Larry Ewing（lewing@isc.tamu.edu）and The GIMP（https://commons.wikimedia.org/wiki/File:Tux.svg）\n・柴可夫斯基肖像：Nikolai Kuznetsov（公有領域）",
+    "duration": 438,
+    "tags": [
+      "AI新聞",
+      "ChatGPT",
+      "Claude Fable 5.2",
+      "GPT-6.3 Astra",
+      "GPT-Ada",
+      "OpenAI",
+      "Voyager計畫",
+      "人工智慧",
+      "晶片設計",
+      "機器人"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1aehgyBIyyk/maxresdefault.jpg",
+    "title": "OpenAI最新模型還會設計處理器，估算效能平均是參考核心的5倍，可是你打開ChatGPT找不到它，付費也沒有",
+    "view_count": 453
+  },
   "1b9d6rRfcgg": {
     "categories": [
       "Science & Technology"
@@ -8427,6 +8452,35 @@
     "title": "三星 Google AI 眼鏡正式開賣，下單前還有兩件事要確認 #Shorts",
     "view_count": 288
   },
+  "S6Tz9grvOOQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-22",
+    "description": "0:00 Gowers（菲爾茲獎）：有人說 AI 解完數學了\n0:24 劍橋那場演講，與 Gowers 是誰\n1:25 AI 解數學三年：從高中題到奧林匹亞金牌\n2:57 Erdős 問題、單位距離問題、722 份手稿\n4:45 Gowers：巴比倫田地與二次方程式，答案不等於懂\n6:11 黑盒子的麻煩：思考過程、舊論文、要提示不要答案\n7:46 數學家的新工作：一座巨大的資料庫\n8:21 菲爾茲獎得主聯署，他為什麼沒有簽名\n9:26 Gowers（劍橋）：透明的證明、兩個博士生\n10:43 結論：數學被解完了嗎？\n\n菲爾茲獎得主 Timothy Gowers 2026年10月在劍橋大學數學學會的演講上說：外面有人說 AI 已經把數學解完了，他很困惑。這一集照他的說法走一遍：AI 三年內從高中數學走到研究題（單位距離問題、722 份手稿）；為什麼題目被解掉不等於數學被解完（二次方程式公式 vs 黑盒子）；以及數學家接下來要做什麼——把 AI 當成一座巨大的資料庫、讀懂並傳下去。\n\n🎤 演講原片（講者原聲為短段剪輯，加上中英字幕，用於評論與介紹）\n• What AI did during my summer holidays — Timothy Gowers｜The Archimedeans（劍橋大學數學學會），2026-10-10 https://www.youtube.com/watch?v=2tdvOgOJpXA\n原聲片段（皆出自劍橋場）：1:33:06.8–1:33:14.9 ＋ 3:30.5–3:42.7；1:33:33.3–1:33:59.9 ＋ 1:34:21.4–1:34:45.3；1:28:05.6–1:28:35.2\n巴黎 GOSIM 的演講與對談只在旁白轉述。\n\n【說明】AI 解題的進展以 Gowers 本人的描述與公開報導為準；OpenAI 722 份手稿的內容尚待數學界逐一查證。Gowers 部落格的英文段落為逐字摘錄（排版為本頻道所做）。本頻道與片中講者、劍橋大學數學學會 The Archimedeans、GOSIM 及片中提到的公司均無合作、業配或贊助關係。旁白為 AI 配音（ElevenLabs），背景音樂為自有音樂庫（ElevenLabs Music 生成）。\n\n📷 影像與截圖出處\n• Video still: The Archimedeans · Cambridge, 2026\n• Plimpton 322 · c. 1800 BC · Public domain（https://commons.wikimedia.org/wiki/File:Plimpton_322.jpg）\n• Slide rule · Photo: Roger McLassus · CC BY-SA 3.0（https://commons.wikimedia.org/wiki/File:Sliderule_2005.png）\n• Paul Erdős, Budapest 1992 · Photo: Kmhkmh · CC BY 3.0（https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992.jpg）\n• Collège de France, Paris · Photo: Celette · CC BY-SA 4.0（https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_de_France,_place_Marcelin-Berthelot,_Paris_5e.jpg）\n• Centre for Mathematical Sciences, Cambridge · Photo: Jim Barton · CC BY-SA 2.0（https://commons.wikimedia.org/wiki/File:Centre_for_Mathematical_Sciences,_Cambridge_-_geograph.org.uk_-_6068048.jpg）\n• Wikipedia · OpenAI bulk release of mathematical papers\n• erdosproblems.com (Thomas Bloom)\n• Gowers's Weblog · Sep 17, 2026 (excerpt)\n• Gil Kalai's blog · May 21, 2026\n\n📎 資料來源\n• What AI did during my summer holidays — Timothy Gowers｜The Archimedeans（劍橋大學數學學會），2026-10-10 https://www.youtube.com/watch?v=2tdvOgOJpXA\n• Can an AI Mathematician Be More Than Just a Black Box? — Timothy Gowers｜GOSIM Paris 2026 主題演講 https://www.youtube.com/watch?v=EsR15-VXQIo\n• GOSIM Paris 2026 對談：Timothy Gowers（計算尺比喻） https://www.youtube.com/watch?v=x6ll7vHOYb0\n• Timothy Gowers｜Why I didn’t sign the Fields medallists’ letter（2026-09-17） https://gowers.wordpress.com/2026/09/17/why-i-didnt-sign-the-fields-medallists-letter/\n• Gil Kalai｜Amazing: Erdős’ Unit Distance Problem was Disproved! It was achieved by AI!（2026-05-21） https://gilkalai.wordpress.com/2026/05/21/amazing-erdos-unit-distance-problem-was-disproved-it-was-achieved-by-ai/\n• Quanta Magazine｜Why the Legendary Erdős Problems Are Falling to AI（2026-08-03） https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/\n• Wikipedia｜OpenAI bulk release of mathematical papers https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers\n• Thomas Bloom｜Erdős Problems https://www.erdosproblems.com/\n• Collège de France｜Timothy Gowers（Combinatorics 講座教授） https://www.college-de-france.fr/en/person/timothy-gowers\n\n---\nJim AI Notebook | Note the Future\n每日深度解析 AI 最新進展\n\n#TimothyGowers #Gowers #菲爾茲獎 #AI數學 #數學 #OpenAI #Erdős #單位距離問題 #黎曼猜想 #黑盒子 #劍橋大學 #演講訪談系列 #JimAINotebook\n\n封面影像：Long Room, Trinity College Dublin，David Iliff（CC BY-SA 4.0，經裁切調色加字）；Caspar David Friedrich〈霧海上的旅人〉（公有領域）；Timothy Gowers 2009，AllenS（公有領域）",
+    "duration": 690,
+    "tags": [
+      "AI數學",
+      "Erdős",
+      "Gowers",
+      "JimAINotebook",
+      "OpenAI",
+      "TimothyGowers",
+      "yt:cc=on",
+      "劍橋大學",
+      "單位距離問題",
+      "數學",
+      "演講訪談系列",
+      "菲爾茲獎",
+      "黎曼猜想",
+      "黑盒子"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/S6Tz9grvOOQ/maxresdefault_en.jpg",
+    "title": "當答案變得廉價，什麼才是珍貴的？AI 時代的數學｜菲爾茲獎得主 Gowers",
+    "view_count": 714
+  },
   "SBO5VsoPNE4": {
     "categories": [
       "Science & Technology"
@@ -12056,6 +12110,26 @@
     "thumbnail": "https://i.ytimg.com/vi/biOxPqljHWU/maxresdefault.jpg",
     "title": "賴清德總統談關稅談判",
     "view_count": 13716
+  },
+  "bkMWHUAkTVE": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "晨星 DayStar Brilliant",
+    "channel_url": "https://www.youtube.com/channel/UC0SDKT4nH1JRYfPsAJV02yQ",
+    "date": "2026-12-22",
+    "description": "完整影片:https://www.youtube.com/watch?v=joFScRkhVFc&t=76s",
+    "duration": 58,
+    "tags": [
+      "AI",
+      "投資",
+      "財經",
+      "知識",
+      "科技"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/bkMWHUAkTVE/maxresdefault.jpg",
+    "title": "瑞昱5天強漲25 機器人晶片題材揭密 #小綾談世界財經 #台股 #外資 #台積電 #輝達 #盤後分析 #黃仁勳 #pcb",
+    "view_count": 2259
   },
   "bnbme8gNbD8": {
     "categories": [
@@ -17676,6 +17750,20 @@
     "thumbnail": "https://i.ytimg.com/vi_webp/vrLw6rf_zAw/maxresdefault.webp",
     "title": "耶魯金融課｜大家都知道會崩盤，為什麼還是一再崩盤？｜Robert Shiller｜中集",
     "view_count": 2984
+  },
+  "vuKev1H6jSA": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-23",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n02:10 台廠衝擊\n03:50 中方反制\n07:00 焦點轉移\n08:00 GPT-Ada\n12:20 美股追蹤\n14:30 台灣經濟外溢\n17:00 薪資大調升\n19:00 全台大缺工\n23:00 各產業薪資\n27:50 各產業缺工\n31:00 低薪產業挑戰\n33:45 資源稀缺\n35:00 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 2169,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/vuKev1H6jSA/maxresdefault.jpg",
+    "title": "2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】",
+    "view_count": 71672
   },
   "vyNgabvLfWY": {
     "categories": [

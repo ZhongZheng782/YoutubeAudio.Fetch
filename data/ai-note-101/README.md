@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [OpenAI最新模型還會設計處理器，估算效能平均是參考核心的5倍，可是你打開ChatGPT找不到它，付費也沒有](ai-note-101_1aehgyBIyyk_keyframes.md) | 2026-12-23 |
 | [前美國國安顧問 Susan Rice：AI 實驗室重要得像核武實驗室，門禁卻沒比沃爾瑪嚴多少 #Shorts](ai-note-101_-XebECKpJFM_keyframes.md) | 2026-12-22 |
 | [預算是零、跑 XP 的老機器又補不了，電廠要如何擋住有 AI 幫忙的駭客？工控資安專家 Aaron Crow 在 DEF CON 新加坡場講 【AI 攻防：駭客大會現場】](ai-note-101_6TFonQDBZjY_keyframes.md) | 2026-12-22 |
 | [量子物理學者 Matthew Pusey：AI 花 12 小時解出來我不難過，35 分鐘就做完才讓人受挫 #Shorts](ai-note-101_CCpnIwIqHiQ_keyframes.md) | 2026-12-22 |
