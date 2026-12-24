@@ -39,6 +39,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [AI生態系橫跨美中台 泛美超微集團詳解｜#聽了財知道 EP397 精彩片段](wealth1974_FrDaYHg5D88_keyframes.md) | 2026-12-24 |
 | [【會員影片節選】輝達 英特爾為何先付錢？獨家專訪 IBIDEN 社長河島浩二｜#聽了財投資 EP11 #載板 #ibiden #揖斐電](wealth1974_yMeP3GVPQgg_keyframes.md) | 2026-12-24 |
 | [進口車市占過半 國產車怎麼了 ?｜#聽了財知道 EP396 精彩片段](wealth1974_XKlXehxVSTU_keyframes.md) | 2026-12-23 |
 | [溢價近6成！美光認購環球晶5億美元CB預定產能　徐秀蘭：2027年產能全數售罄](wealth1974_aSI4FZCP6rE_keyframes.md) | 2026-12-23 |

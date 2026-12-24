@@ -15,6 +15,7 @@
 | --- | --- |
 | [隨時問 AI 就有答案，人為什麼不一定變強？西洋棋傳奇 Judit Polgár：我們是靠過程成長的 【AI 大人說】](ai-note-101_D61I_5yzf34_keyframes.md) | 2026-12-24 |
 | [AI 解開數學猜想就結束了嗎？費爾茲獎得主：猜想常常只是記號，背後還有更大的目標 【AI 大人說】](ai-note-101_XoTSGC5vOUE_keyframes.md) | 2026-12-24 |
+| [康乃爾數學教授叫研究生用 AI 一起做研究，整個週末沒有一個人動手，連他自己也沒有 #Shorts](ai-note-101_aTmPxFyybbw_keyframes.md) | 2026-12-24 |
 | [Anthropic兩週前才限制外界用自家AI開發新的密碼攻擊，轉頭就公開一大批AI寫的成果，專家有人興奮、有人不滿](ai-note-101_oWzJeck2ZnY_keyframes.md) | 2026-12-24 |
 | [KAIST 腦科學家 Jaeseung Jeong 說，編劇怕的是 AI 寫得太便宜，上班族以後也可能只剩扛責任 #Shorts](ai-note-101_u0_jFhA4uBM_keyframes.md) | 2026-12-24 |
 | [AI 學者 Kate Crawford 說：AI 一直說你沒錯，吵完架你就更不想道歉 #Shorts](ai-note-101_-YN9IfpC8_A_keyframes.md) | 2026-12-23 |
