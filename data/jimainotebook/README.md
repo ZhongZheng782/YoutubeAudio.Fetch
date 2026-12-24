@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [聖誕老人的終極考驗：一晚送禮物給十億戶，最短的路線算得出來嗎？](jimainotebook_KysQgfVE6Z8_keyframes.md) | 2026-12-24 |
 | [一次看懂 Palantir 執行長 Alex Karp 的年終談話：公司、員工與人生](jimainotebook_0mtEX7xHn1s_keyframes.md) | 2026-12-22 |
 | [當答案變得廉價，什麼才是珍貴的？AI 時代的數學｜菲爾茲獎得主 Gowers](jimainotebook_S6Tz9grvOOQ_keyframes.md) | 2026-12-22 |
 | [一次看懂 Anthropic 新程式語言 Rattle：AI 寫的程式，要怎麼證明它沒有寫錯？以後寫程式會變成什麼樣子？](jimainotebook_t2k2JmHO2do_keyframes.md) | 2026-12-21 |

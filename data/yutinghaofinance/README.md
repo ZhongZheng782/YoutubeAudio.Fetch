@@ -29,6 +29,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】](yutinghaofinance_PCE88SNb_r8_keyframes.md) | 2026-12-24 |
 | [2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】](yutinghaofinance_vuKev1H6jSA_keyframes.md) | 2026-12-23 |
 | [2026/12/22(二)2027大矛盾 AI需求無限 資金卻有限?全球資安告急 AI紅利剩多少？【早晨財經速解讀】](yutinghaofinance_zU3G5qpZE2k_keyframes.md) | 2026-12-22 |
 | [2026/12/21(一)晶片禁令再升級 外資放假 台股集氣 台股封關拚四萬?【早晨財經速解讀】](yutinghaofinance_WckxJjzKXDI_keyframes.md) | 2026-12-21 |

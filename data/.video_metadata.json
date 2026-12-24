@@ -6352,6 +6352,34 @@
     "date": "2026-09-26",
     "title": "OpenAI、Anthropic 執行長進安理會作證：AI 災難會怎麼發生？講最清楚的是今年夏天被 AI 打進去的那家【AI 大人說】"
   },
+  "KysQgfVE6Z8": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-24",
+    "description": "聖誕老人一個晚上要把禮物送到全世界的每一戶，最短的路線有辦法算出來嗎？這是數學上有名的「旅行推銷員問題」。這集從 NORAD 追蹤聖誕老人的由來講起：為什麼路線多到電腦也試不完、為什麼它跟百萬美元的 P 與 NP 難題有關、數學家怎麼用「下限」證明一條路線是最短的（英國 49,687 間酒吧，電腦算了 250 年），最近鄰居法、2-opt、LKH 和 Christofides 怎麼排出夠好的路線，UPS、Amazon 和 AI 現在怎麼做，最後真的幫聖誕老人排一次路線、算算他要飛多久。\n\n你每天上班、接小孩、跑腿的路線，是自己排的，還是交給導航？有沒有哪一次，你覺得自己排的比導航還好？留言告訴我。\n\n章節\n0:00 NORAD 追蹤聖誕老人：一個印錯的電話號碼（1955）\n0:34 主問題：聖誕老人的最短路線有辦法算出來嗎？\n1:18 路線多到算不完：5 戶 12 條，60 戶跟宇宙原子差不多多\n2:22 什麼叫「很快」：P、NP、NP 完全與百萬美元難題\n4:27 數學家怎麼證明最短：1954 年 49 城與「下限」\n5:02 地板怎麼算：最小生成樹、切平面法、分岔剪掉\n6:33 Concorde 與英國 49,687 間酒吧（算了 250 年）\n7:22 夠好就好：最近鄰居法、2-opt、Lin–Kernighan／LKH\n8:51 Christofides 的 1.5 倍保證與 2020 年的突破\n10:05 UPS 怎麼排路線：盡量少左轉\n10:44 AI 的三種用法：學司機、AI 寫規則、注意力模型\n12:53 幫聖誕老人排路線：照經度切、連起來、解開、接起來\n14:49 他要飛多久：1 億公里、每秒 900 公里\n\n資料來源\n・NPR（2014/12/19），NORAD's Santa Tracker Began With A Typo And A Good Sport\n  https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport\n・U.S. Air Force，NORAD observes 50th anniversary of tracking Santa\n  https://www.af.mil/News/Article-Display/Article/132400/norad-observes-50th-anniversary-of-tracking-santa\n・UNICEF，The State of the World's Children 2024\n  https://www.unicef.org/reports/state-of-worlds-children/2024\n・Clay Mathematics Institute，P vs NP（千禧年難題）\n  https://www.claymath.org/millennium/p-vs-np/\n・William Cook（University of Waterloo），Dantzig, Fulkerson, Johnson 1954：49 城\n  https://www.math.uwaterloo.ca/tsp/history/pictorial/dfj.html\n・William Cook，TSP 精確解紀錄年表（含 pla85900）\n  https://www.math.uwaterloo.ca/tsp/history/milestone.html\n・William Cook，UK Pubs Tour：49,687 間酒吧\n  https://www.math.uwaterloo.ca/tsp/uk/index.html\n・William Cook，World TSP：1,904,711 城\n  https://www.math.uwaterloo.ca/tsp/world/index.html\n・Karlin, Klein, Oveis Gharan，A (Slightly) Improved Approximation Algorithm for Metric TSP（2020）\n  https://arxiv.org/abs/2007.01409\n・INFORMS，UPS 2016 Franz Edelman Award（ORION）\n  https://www.informs.org/Recognizing-Excellence/Award-Recipients/UPS-2016-Edelman\n・Holland 等，UPS Optimizes Delivery Routes（Interfaces，2017）\n  https://pubsonline.informs.org/doi/abs/10.1287/inte.2016.0875\n・Amazon × MIT，Last Mile Routing Research Challenge（2021）\n  https://routingchallenge.mit.edu/\n・MIT News（2021/8/24），Last-mile routing research challenge awards\n  https://news.mit.edu/2021/last-mile-routing-research-challenge-three-winning-teams-0824\n・Liu 等，Evolution of Heuristics（EoH，2024）\n  https://arxiv.org/abs/2401.02051\n・Ye 等，ReEvo（2024）\n  https://arxiv.org/abs/2402.01145\n・Vinyals, Fortunato, Jaitly，Pointer Networks（2015）\n  https://arxiv.org/abs/1506.03134\n・Cook，The Complexity of Theorem-Proving Procedures（1971）\n  https://dl.acm.org/doi/10.1145/800157.805047\n・Karp，Reducibility Among Combinatorial Problems（1972）\n  https://doi.org/10.1007/978-1-4684-2001-2_9\n・Gasarch，The Third P =? NP Poll（SIGACT News，2019）\n  https://www.cs.umd.edu/users/gasarch/papers/poll3.pdf\n・Yato & Seta，Complexity and Completeness of Finding Another Solution（數獨 NP 完全，2003）\n  https://global.ieice.org/en_transactions/fundamentals/10.1587/e86-a_5_1052/_p\n・Lin & Kernighan，An Effective Heuristic Algorithm for the Traveling-Salesman Problem（Operations Research，1973）\n  https://doi.org/10.1287/opre.21.2.498\n・Helsgaun，LKH（Lin–Kernighan–Helsgaun）\n  http://webhotel4.ruc.dk/~keld/research/LKH/\n・Johnson & McGeoch，The Traveling Salesman Problem: A Case Study in Local Optimization（1997）\n  https://www.cs.ubc.ca/~hutter/previous-earg/EmpAlgReadingGroup/TSP-JohMcg97.pdf\n・Christofides，Worst-Case Analysis of a New Heuristic for the Travelling Salesman Problem（1976）\n  https://doi.org/10.1007/s43069-021-00101-z\n・William Cook，Amazon Last Mile Routing Challenge 冠軍隊說明（含技術報告連結）\n  https://www.math.uwaterloo.ca/tsp/amz/index.html\n・Kool, van Hoof, Welling，Attention, Learn to Solve Routing Problems!（ICLR 2019）\n  https://arxiv.org/abs/1803.08475\n\n影像\n・NORAD Tracks Santa 2025 B-Roll Package #2, SSgt Justin Todd / U.S. Air Force, via DVIDS (public domain)\n・Col. Harry Shoup, U.S. Air Force/NORAD file photo, public domain, via Wikimedia Commons\n・Video by Kindel Media on Pexels\n・Video by TYPHOON BRO on Pexels\n・Video by Mikhail Nilov on Pexels\n・NASA Earth Observatory (Black Marble 2016), public domain\n・George Weston Limited, c. 1910, public domain, via Wikimedia Commons\n・\"George Inn, Alfriston\" by Diliff, CC BY-SA 3.0, via Wikimedia Commons\n・地球夜景貼圖：NASA Earth Observatory（Black Marble，public domain）\n・英國酒吧位置：Open Pubs（Contains public sector information licensed under the Open Government Licence v3.0；FSA、ONS 資料）；路線為示意計算\n・1954 年 49 城、World TSP 城市位置與路線：William Cook（University of Waterloo）TSP 網站公開資料；世界城市位置源自 NIMA 地名資料（美國政府）\n・晶片佈線點陣：TSPLIB pla85900\n・地圖外框：Natural Earth（public domain）\n・文件卡為依原文重新排版的引用（retyped），不是原網頁截圖；聖誕老人的人數與時間是玩笑估算；地圖與路線動畫為依公開資料重繪的示意。\n\n本片旁白為 AI 語音（ElevenLabs）；背景音樂與音效含 AI 生成；封面的聖誕老人畫面為 AI 生成示意圖。\n\n#旅行推銷員問題 #聖誕老人 #演算法 #數學 #JimAINotebook",
+    "duration": 1015,
+    "tags": [
+      "AI",
+      "JimAINotebook",
+      "NORAD",
+      "P與NP",
+      "TSP",
+      "UPS",
+      "yt:cc=on",
+      "數學",
+      "旅行推銷員問題",
+      "最短路徑",
+      "演算法",
+      "物流",
+      "聖誕老人"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/KysQgfVE6Z8/maxresdefault_en.jpg",
+    "title": "聖誕老人的終極考驗：一晚送禮物給十億戶，最短的路線算得出來嗎？",
+    "view_count": 124
+  },
   "L1M_TQLDqVk": {
     "categories": [
       "Science & Technology"
@@ -7725,6 +7753,20 @@
     "thumbnail": "https://i.ytimg.com/vi/PBp96roxIIs/maxresdefault.jpg",
     "title": "台股重挫 926 點！投信一天倒貨 214 億　甲骨文財報到底算好還是不好？",
     "view_count": 4435
+  },
+  "PCE88SNb_r8": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-24",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n02:30 晶片管制\n06:10 美股概況\n08:30 個股輪動\n11:00 散戶買盤\n15:00 槓桿災難\n18:30 估值修正\n22:00 看好還是看上\n24:30 11月PCE\n27:30 奢侈品衰退\n31:10 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 2005,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/PCE88SNb_r8/maxresdefault.jpg",
+    "title": "2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】",
+    "view_count": 62237
   },
   "PHCZOl-6KlE": {
     "categories": [
@@ -15983,6 +16025,27 @@
     "thumbnail": "https://i.ytimg.com/vi/oNkR1IlL4rA/maxresdefault.jpg",
     "title": "史丹佛教授 Arvind Karunakaran：員工用 AI 各自變快，團隊交付的功能反而變少 #Shorts",
     "view_count": 232
+  },
+  "oWzJeck2ZnY": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-24",
+    "description": "【AI新聞快報 2026/12/24】\n\nAnthropic公開222篇署名Claude的密碼學研究筆記，引來研究者的興奮與質疑。文件包含導讀、證明與程式，但可信度仍得逐篇檢查。公司同時限制外界使用Claude發展新的密碼攻擊，讓討論延伸到誰能取得工具、親自參與研究。\n\n片中照片：Nadim Kobeissi © Nadim Kobeissi（CC BY 3.0）\n\n00:00 222篇筆記公開\n00:41 筆記裡有什麼\n02:47 哪種鎖容易被破\n04:39 公開卻限制研究\n\n配樂（依出場順序）：\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，Kevin MacLeod（取樣管弦樂編製） 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Dance_of_the_Sugar_Plum_Fairy_(ISRC_USUAN1100625).mp3；https://creativecommons.org/licenses/by/3.0）\n・柴可夫斯基〈胡桃鉗 糖梅仙子之舞〉，Russian National Orchestra／Vladislav Lavrik 指揮 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A4%D0%B5%D0%B8_%D0%94%D1%80%D0%B0%D0%B6%D0%B5_%D0%B8%D0%B7_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D0%B0_%D0%A9%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA.webm；https://creativecommons.org/licenses/by/3.0）\n・Kevin MacLeod〈Cool Vibes〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Cool_Vibes_(ISRC_USUAN1100863).mp3；https://creativecommons.org/licenses/by/3.0）\n以上配樂經剪輯、調整音量。",
+    "duration": 418,
+    "tags": [
+      "AI使用規範",
+      "AI新聞",
+      "Anthropic",
+      "Claude",
+      "密碼學",
+      "研究驗證"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/oWzJeck2ZnY/maxresdefault.jpg",
+    "title": "Anthropic兩週前才限制外界用自家AI開發新的密碼攻擊，轉頭就公開一大批AI寫的成果，專家有人興奮、有人不滿",
+    "view_count": 386
   },
   "ofaw0Gg0c-k": {
     "categories": [
