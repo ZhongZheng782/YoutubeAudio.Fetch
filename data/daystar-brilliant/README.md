@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [與敵人共度平安夜｜1914 年戰壕裡的真實故事](themarketmemo_9N0BBNZchMU_keyframes.md) | 2026-12-24 |
 | [最笨的買法，反而贏了！792 萬變 4,000 多萬｜0050](themarketmemo_qk4ev7_3kuk_keyframes.md) | 2026-12-24 |
 | [瑞昱5天強漲25 機器人晶片題材揭密 #小綾談世界財經 #台股 #外資 #台積電 #輝達 #盤後分析 #黃仁勳 #pcb](themarketmemo_bkMWHUAkTVE_keyframes.md) | 2026-12-22 |
 | [利空出盡還是假突破？台股站上月線，資金擴散到資訊服務、網通、IC 設計](themarketmemo_Wa7vuiLGlo0_keyframes.md) | 2026-12-21 |
