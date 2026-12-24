@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [隨時問 AI 就有答案，人為什麼不一定變強？西洋棋傳奇 Judit Polgár：我們是靠過程成長的 【AI 大人說】](ai-note-101_D61I_5yzf34_keyframes.md) | 2026-12-24 |
 | [Anthropic兩週前才限制外界用自家AI開發新的密碼攻擊，轉頭就公開一大批AI寫的成果，專家有人興奮、有人不滿](ai-note-101_oWzJeck2ZnY_keyframes.md) | 2026-12-24 |
 | [AI 學者 Kate Crawford 說：AI 一直說你沒錯，吵完架你就更不想道歉 #Shorts](ai-note-101_-YN9IfpC8_A_keyframes.md) | 2026-12-23 |
 | [OpenAI最新模型還會設計處理器，估算效能平均是參考核心的5倍，可是你打開ChatGPT找不到它，付費也沒有](ai-note-101_1aehgyBIyyk_keyframes.md) | 2026-12-23 |
