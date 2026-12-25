@@ -21,6 +21,7 @@
 | [歐巴馬說，馬斯克 2015 年就到白宮警告他 AGI 會毀滅人類，AI 老闆喊危險不是在炒股價 #Shorts](ai-note-101_kdBud0zj1vA_keyframes.md) | 2026-12-25 |
 | [日本工程師 Eddie：AI 三小時做完網站所有頁面，分毫不差，我反而非常沮喪 #Shorts](ai-note-101_lTQjMYWyYKA_keyframes.md) | 2026-12-25 |
 | [SK 集團會長崔泰源說，AI 沒讓工作變少，做複雜工作的人反而忙了十倍 #Shorts](ai-note-101_ngnr2IxNBVc_keyframes.md) | 2026-12-25 |
+| [IBM 執行長認為，喊 AI 會失控的人可能在自抬身價：汽車剛出現時也只准開 4 英里 #Shorts](ai-note-101_q-WIzi0G-KE_keyframes.md) | 2026-12-25 |
 | [隨時問 AI 就有答案，人為什麼不一定變強？西洋棋傳奇 Judit Polgár：我們是靠過程成長的 【AI 大人說】](ai-note-101_D61I_5yzf34_keyframes.md) | 2026-12-24 |
 | [AI 解開數學猜想就結束了嗎？費爾茲獎得主：猜想常常只是記號，背後還有更大的目標 【AI 大人說】](ai-note-101_XoTSGC5vOUE_keyframes.md) | 2026-12-24 |
 | [康乃爾數學教授叫研究生用 AI 一起做研究，整個週末沒有一個人動手，連他自己也沒有 #Shorts](ai-note-101_aTmPxFyybbw_keyframes.md) | 2026-12-24 |

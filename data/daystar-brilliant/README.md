@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [想投AI成長卻買高股息 0056為何踢掉聯發科 #小綾談世界財經 #台股 #台積電#etf #基金](themarketmemo_iokd9Ugz5Ms_keyframes.md) | 2026-12-25 |
 | [與敵人共度平安夜｜1914 年戰壕裡的真實故事](themarketmemo_9N0BBNZchMU_keyframes.md) | 2026-12-24 |
 | [最笨的買法，反而贏了！792 萬變 4,000 多萬｜0050](themarketmemo_qk4ev7_3kuk_keyframes.md) | 2026-12-24 |
 | [瑞昱5天強漲25 機器人晶片題材揭密 #小綾談世界財經 #台股 #外資 #台積電 #輝達 #盤後分析 #黃仁勳 #pcb](themarketmemo_bkMWHUAkTVE_keyframes.md) | 2026-12-22 |
