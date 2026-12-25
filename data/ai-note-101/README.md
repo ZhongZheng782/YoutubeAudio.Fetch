@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [一年半前才在國會說嚴格的事前審批會是「災難」，OpenAI執行長這次卻自己跑到華府，要求政府連研發過程都能進公司檢查](ai-note-101_brJPdo2bQSg_keyframes.md) | 2026-12-25 |
 | [隨時問 AI 就有答案，人為什麼不一定變強？西洋棋傳奇 Judit Polgár：我們是靠過程成長的 【AI 大人說】](ai-note-101_D61I_5yzf34_keyframes.md) | 2026-12-24 |
 | [AI 解開數學猜想就結束了嗎？費爾茲獎得主：猜想常常只是記號，背後還有更大的目標 【AI 大人說】](ai-note-101_XoTSGC5vOUE_keyframes.md) | 2026-12-24 |
 | [康乃爾數學教授叫研究生用 AI 一起做研究，整個週末沒有一個人動手，連他自己也沒有 #Shorts](ai-note-101_aTmPxFyybbw_keyframes.md) | 2026-12-24 |

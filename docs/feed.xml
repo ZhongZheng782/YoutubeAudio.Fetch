@@ -9,12 +9,59 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/0gV9i65UMOM/maxresdefault.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg"/>
     <image>
-      <url>https://i.ytimg.com/vi/0gV9i65UMOM/maxresdefault.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】一年半前才在國會說嚴格的事前審批會是「災難」，OpenAI執行長這次卻自己跑到華府，要求政府連研發過程都能進公司檢查</title>
+      <guid isPermaLink="false">ai-note-101_brJPdo2bQSg</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=brJPdo2bQSg</link>
+      <description>&lt;p&gt;【AI新聞快報 2026/12/25】&lt;br/&gt;&lt;br/&gt;OpenAI執行長Altman主張，由美國政府替最先進AI設下共同能力門檻，公司想跨越就得先提出安全證據。他提出的監管機構還能檢查研發過程，最終限制AI相對於人可以多聰明。從批評嚴格事前審批到推動共同門檻，這次立場轉變也伴隨OpenAI自己的安全難題。如何測量能力、審查證據並約束監管權力，仍有待具體規則。&lt;br/&gt;&lt;br/&gt;片中照片：Greg Brockman © TechCrunch（CC BY 2.0）／Sam Altman © Steve Jurvetson（CC BY 2.0）／Tim Sweeney © Official GDC（CC BY 2.0）&lt;br/&gt;&lt;br/&gt;00:00 替AI設聰明上限&lt;br/&gt;00:38 新機構要管什麼&lt;br/&gt;02:58 從反審批到設限&lt;br/&gt;04:42 新機構還卡在哪&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・techcrunch.com｜https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/&lt;br/&gt;・thewrap.com｜https://thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight&lt;br/&gt;・siliconangle.com｜https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/&lt;br/&gt;・itmedia.co.jp｜https://www.itmedia.co.jp/news/article/2612/24/2000004364/&lt;br/&gt;・x.com｜https://x.com/sama/status/2135841878721589325&lt;br/&gt;・thewrap.com｜https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart&lt;br/&gt;・openaiglobalaffairs.substack.com｜https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control&lt;br/&gt;・openai.com｜https://openai.com/index/openai-safety-cases-update/&lt;br/&gt;・judiciary.senate.gov｜https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence&lt;br/&gt;・commerce.senate.gov｜https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/&lt;br/&gt;・whitehouse.gov｜https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・Kevin MacLeod〈Backed Vibes (clean)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Backed_Vibes_(clean)_(ISRC_USUAN1100479).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;・巴哈〈無伴奏大提琴組曲第1號 前奏曲 BWV 1007〉，Chris（Commons：Fopseh） 演奏（CC0；https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg" alt="【AI 101】一年半前才在國會說嚴格的事前審批會是「災難」，OpenAI執行長這次卻自己跑到華府，要求政府連研發過程都能進公司檢查" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【AI新聞快報 2026/12/25】&lt;br/&gt;&lt;br/&gt;OpenAI執行長Altman主張，由美國政府替最先進AI設下共同能力門檻，公司想跨越就得先提出安全證據。他提出的監管機構還能檢查研發過程，最終限制AI相對於人可以多聰明。從批評嚴格事前審批到推動共同門檻，這次立場轉變也伴隨OpenAI自己的安全難題。如何測量能力、審查證據並約束監管權力，仍有待具體規則。&lt;br/&gt;&lt;br/&gt;片中照片：Greg Brockman © TechCrunch（CC BY 2.0）／Sam Altman © Steve Jurvetson（CC BY 2.0）／Tim Sweeney © Official GDC（CC BY 2.0）&lt;br/&gt;&lt;br/&gt;00:00 替AI設聰明上限&lt;br/&gt;00:38 新機構要管什麼&lt;br/&gt;02:58 從反審批到設限&lt;br/&gt;04:42 新機構還卡在哪&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・techcrunch.com｜https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/&lt;br/&gt;・thewrap.com｜https://thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight&lt;br/&gt;・siliconangle.com｜https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/&lt;br/&gt;・itmedia.co.jp｜https://www.itmedia.co.jp/news/article/2612/24/2000004364/&lt;br/&gt;・x.com｜https://x.com/sama/status/2135841878721589325&lt;br/&gt;・thewrap.com｜https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart&lt;br/&gt;・openaiglobalaffairs.substack.com｜https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control&lt;br/&gt;・openai.com｜https://openai.com/index/openai-safety-cases-update/&lt;br/&gt;・judiciary.senate.gov｜https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence&lt;br/&gt;・commerce.senate.gov｜https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/&lt;br/&gt;・whitehouse.gov｜https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・Kevin MacLeod〈Backed Vibes (clean)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Backed_Vibes_(clean)_(ISRC_USUAN1100479).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;・巴哈〈無伴奏大提琴組曲第1號 前奏曲 BWV 1007〉，Chris（Commons：Fopseh） 演奏（CC0；https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg" alt="【AI 101】一年半前才在國會說嚴格的事前審批會是「災難」，OpenAI執行長這次卻自己跑到華府，要求政府連研發過程都能進公司檢查" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_brJPdo2bQSg.m4a" type="audio/mp4" length="12952037"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>【AI新聞快報 2026/12/25】
+
+OpenAI執行長Altman主張，由美國政府替最先進AI設下共同能力門檻，公司想跨越就得先提出安全證據。他提出的監管機構還能檢查研發過程，最終限制AI相對於人可以多聰明。從批評嚴格事前審批到推動共同門檻，這次立場轉變也伴隨OpenAI自己的安全難題。如何測量能力、審查證據並約束監管權力，仍有待具體規則。
+
+片中照片：Greg Brockman © TechCrunch（CC BY 2.0）／Sam Altman © Steve Jurvetson（CC BY 2.0）／Tim Sweeney © Official GDC（CC BY 2.0）
+
+00:00 替AI設聰明上限
+00:38 新機構要管什麼
+02:58 從反審批到設限
+04:42 新機構還卡在哪
+
+資料來源：
+・techcrunch.com｜https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+・thewrap.com｜https://thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight
+・siliconangle.com｜https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/
+・itmedia.co.jp｜https://www.itmedia.co.jp/news/article/2612/24/2000004364/
+・x.com｜https://x.com/sama/status/2135841878721589325
+・thewrap.com｜https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/
+・thenextweb.com｜https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart
+・openaiglobalaffairs.substack.com｜https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control
+・openai.com｜https://openai.com/index/openai-safety-cases-update/
+・judiciary.senate.gov｜https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence
+・commerce.senate.gov｜https://www.commerce.senate.gov/meetings/winning-the-ai-race-strengthening-u-s-capabilities-in-computing-and-innovation/
+・whitehouse.gov｜https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf
+
+配樂（依出場順序）：
+・Kevin MacLeod〈Backed Vibes (clean)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Backed_Vibes_(clean)_(ISRC_USUAN1100479).mp3；https://creativecommons.org/licenses/by/3.0）
+・巴哈〈無伴奏大提琴組曲第1號 前奏曲 BWV 1007〉，Chris（Commons：Fopseh） 演奏（CC0；https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg）
+以上配樂經剪輯、調整音量。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:06:25</itunes:duration>
+      <itunes:keywords>AI安全, AI新聞, AI監管, OpenAI, Sam Altman, 美國國會</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_brJPdo2bQSg_keyframes/ai-note-101_brJPdo2bQSg_000025.jpg"/>
+      <media:community><media:statistics views="226"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_brJPdo2bQSg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】費爾茲獎得主 Jacob Tsimerman 談 AI 的黎曼猜想證明：連這都做得到，什麼都有可能 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_0gV9i65UMOM</guid>
