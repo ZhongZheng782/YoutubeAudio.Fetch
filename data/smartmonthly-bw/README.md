@@ -17,6 +17,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2027價值投資新方向！從「賣AI」到「用AI」？3步驟找出受益股｜雷浩斯、佑佑｜理財佑佑班](smartmonthly-bw_oFzvtGs2OIk_keyframes.md) | 2026-12-25 |
 | [台股暴漲暴跌，領息族該怎麼辦？解析「新游牧ETF」股債配置新思維｜曾仲葳、陳威良、曹君龍｜Smart投資教室](smartmonthly-bw_IBLGc3kwJuE_keyframes.md) | 2026-12-23 |
 | [分紅保單設計圖大公開！一次看懂「家庭守護」與「退休活水」兩大派系！｜雪寶、林宗佑｜Smart投資教室](smartmonthly-bw_JXz6Kz9MFE0_keyframes.md) | 2026-12-23 |
 | [高股息3.0新游牧ETF 00983T](smartmonthly-bw_sR0EZoPxXQY_keyframes.md) | 2026-12-23 |
