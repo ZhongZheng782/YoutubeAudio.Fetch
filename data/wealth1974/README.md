@@ -40,6 +40,7 @@
 | 影片 | 日期 |
 | --- | --- |
 | [老屋等不到建商青睞？自主都更拿回主導權｜#老謝開講 EP308 #財訊 feat. 台灣金聯董事長宮文萍](wealth1974_64J4HE-QXbA_keyframes.md) | 2026-12-25 |
+| [🎄 《財訊》會員年終回饋｜最高送 10 期電子雜誌](wealth1974_pd8DEC-ymQQ_keyframes.md) | 2026-12-25 |
 | [AI生態系橫跨美中台 泛美超微集團詳解｜#聽了財知道 EP397 精彩片段](wealth1974_FrDaYHg5D88_keyframes.md) | 2026-12-24 |
 | [【會員影片節選】輝達 英特爾為何先付錢？獨家專訪 IBIDEN 社長河島浩二｜#聽了財投資 EP11 #載板 #ibiden #揖斐電](wealth1974_yMeP3GVPQgg_keyframes.md) | 2026-12-24 |
 | [進口車市占過半 國產車怎麼了 ?｜#聽了財知道 EP396 精彩片段](wealth1974_XKlXehxVSTU_keyframes.md) | 2026-12-23 |

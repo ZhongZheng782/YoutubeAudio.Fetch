@@ -27,6 +27,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [投資定位戰開打！誰能守住最後一道生死題挺進下一關？｜《考股學家》EP2](fubonsec_3tGIaWDYu18_keyframes.md) | 2026-12-25 |
 | [2027台股展望： AI紅利還能撐起多頭？｜富邦說趨勢特別篇 2027財經趨勢論壇精華 EP1](fubonsec_zxy9MyNUtF0_keyframes.md) | 2026-12-24 |
 | [AI股震盪需求也變了嗎？從資本支出看科技產業趨勢｜國泰投信 陳韻竹專訪](fubonsec_PPvF9oyjFec_keyframes.md) | 2026-12-23 |
 | [50萬獎金生存戰開打 ！答錯就倒水！首關竟爆團滅危機？｜《考股學家》EP1](fubonsec_61uWobLo0YQ_keyframes.md) | 2026-12-18 |

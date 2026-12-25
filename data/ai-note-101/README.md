@@ -13,7 +13,14 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [Hugging Face 執行長 Clément Delangue 認為，少了免費的開源模型，AI 大公司把價格翻倍還是有人買 #Shorts](ai-note-101_9F3LGgG74DI_keyframes.md) | 2026-12-25 |
+| [前哈佛校長桑默斯認為：名人有人代筆，一般人用 AI 代寫也合理，但寫錯作者要負全責 #Shorts](ai-note-101_JQoTSdQzn38_keyframes.md) | 2026-12-25 |
+| [MIT 教授 Sherry Turkle 書裡的一位先生說，倒完垃圾太太只叫他洗碗，聊天機器人卻誇他「你真是太棒了」 #Shorts](ai-note-101_T8rIe1h7Pmw_keyframes.md) | 2026-12-25 |
+| [修補一公布，為什麼 AI 只要 5 分鐘就能做出攻擊？比利時資安顧問 Pedro Paniago 在 DEF CON 34 講自己的實驗 【AI 攻防：駭客大會現場】](ai-note-101_UmV8X-BCXBY_keyframes.md) | 2026-12-25 |
 | [一年半前才在國會說嚴格的事前審批會是「災難」，OpenAI執行長這次卻自己跑到華府，要求政府連研發過程都能進公司檢查](ai-note-101_brJPdo2bQSg_keyframes.md) | 2026-12-25 |
+| [歐巴馬說，馬斯克 2015 年就到白宮警告他 AGI 會毀滅人類，AI 老闆喊危險不是在炒股價 #Shorts](ai-note-101_kdBud0zj1vA_keyframes.md) | 2026-12-25 |
+| [日本工程師 Eddie：AI 三小時做完網站所有頁面，分毫不差，我反而非常沮喪 #Shorts](ai-note-101_lTQjMYWyYKA_keyframes.md) | 2026-12-25 |
+| [SK 集團會長崔泰源說，AI 沒讓工作變少，做複雜工作的人反而忙了十倍 #Shorts](ai-note-101_ngnr2IxNBVc_keyframes.md) | 2026-12-25 |
 | [隨時問 AI 就有答案，人為什麼不一定變強？西洋棋傳奇 Judit Polgár：我們是靠過程成長的 【AI 大人說】](ai-note-101_D61I_5yzf34_keyframes.md) | 2026-12-24 |
 | [AI 解開數學猜想就結束了嗎？費爾茲獎得主：猜想常常只是記號，背後還有更大的目標 【AI 大人說】](ai-note-101_XoTSGC5vOUE_keyframes.md) | 2026-12-24 |
 | [康乃爾數學教授叫研究生用 AI 一起做研究，整個週末沒有一個人動手，連他自己也沒有 #Shorts](ai-note-101_aTmPxFyybbw_keyframes.md) | 2026-12-24 |

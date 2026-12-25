@@ -5974,6 +5974,34 @@
     "date": "2026-08-31",
     "title": "【會員影片節選】AI 訂單讓台廠大賺錢 但卻缺自由現金｜#聽了財知道 EP364 #鴻海 #緯穎"
   },
+  "JPDJ0DFKnuU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-25",
+    "description": "亞當・薩維奇（Adam Savage）是《流言終結者》（MythBusters）的主持人，也是電影特效模型師。他在自己的頻道 Adam Savage’s Tested 開直播，觀眾問他，AI 對藝術家來說是不是只是另一種工具。他說自己在法國度假時花了一天試 AI 改圖，想替自己的獅子找剪影的靈感，生了大概一百張，一張都不打算拿出來給人看。他受不了 AI 圖的長相，覺得它沒有觀點，對他的創作方式沒有用。他在同一場直播也說，自己不是原則上反對 AI，像是把一張照片直接變成可以 3D 列印的檔案，他就覺得是驚人的改變。\n\n影片來源：https://www.youtube.com/watch?v=9CX6Sx_Z3ow",
+    "duration": 94,
+    "tags": [
+      "AI 大人說",
+      "AI 生圖",
+      "AI 繪圖",
+      "Adam Savage",
+      "MythBusters",
+      "Shorts",
+      "Tested",
+      "亞當・薩維奇",
+      "人工智慧",
+      "創作",
+      "流言終結者",
+      "藝術家",
+      "設計"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/JPDJ0DFKnuU/maxresdefault.jpg",
+    "title": "《流言終結者》主持人 Adam Savage 用 AI 生了一百張圖，他說沒什麼用，因為 AI 沒有觀點 #Shorts",
+    "view_count": 592
+  },
   "JQoTSdQzn38": {
     "categories": [
       "Science & Technology"
@@ -9941,6 +9969,26 @@
     "thumbnail": "https://i.ytimg.com/vi/Ulz539c38mw/maxresdefault.jpg",
     "title": "2026/9/18(五)台灣央行 為何不升息?第2戶貸款回7成 房市底部到了?【早晨財經速解讀】",
     "view_count": 304128
+  },
+  "UmV8X-BCXBY": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-25",
+    "description": "原素材（DEF CON 34 Bug Bounty Village，24 分 50 秒）：https://www.youtube.com/watch?v=0pJet2AADxM\n\nAI 找漏洞變快，防守的人卻沒有更多時間。\n漏洞獎金獵人 Pedro Paniago 在 2026 年 DEF CON 34 分享，把找漏洞交給 AI 的比賽經驗。\n從直接下指令失敗，到準備範圍、帳號、工具與記憶，他解釋自己怎麼調整工作方式。\n影片也整理企業服務的權限漏洞，以及他用 AI 反推 TeamCity、WordPress 漏洞的實驗。\n最後補上十二月的案例，談公司上線前測試與一般人的自動更新。\n演講錄影：DEF CON 官方頻道（CC BY）\n\n章節\n00:00 AI 找洞變快，防守時間變少\n01:29 同一個 AI，從失敗到第一名\n04:20 漏洞有多嚴重，哪裡還要靠人\n10:21 漏洞公布後，防守剩多少時間\n14:58 十二月的案例與自動更新",
+    "duration": 937,
+    "tags": [
+      "AI",
+      "DEF CON",
+      "Pedro Paniago",
+      "漏洞獎金",
+      "資安"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/UmV8X-BCXBY/maxresdefault.jpg",
+    "title": "修補一公布，為什麼 AI 只要 5 分鐘就能做出攻擊？比利時資安顧問 Pedro Paniago 在 DEF CON 34 講自己的實驗 【AI 攻防：駭客大會現場】",
+    "view_count": 1429
   },
   "Uz1HiKBYLgI": {
     "categories": [
@@ -16883,6 +16931,31 @@
     "thumbnail": "https://i.ytimg.com/vi_lc/pz7vjSw3WRc/maxresdefault_en.jpg",
     "title": "AI 總說你對，為什麼反而危險？｜AI 倫理哲學家 Vallor",
     "view_count": 44
+  },
+  "q-WIzi0G-KE": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-25",
+    "description": "IBM 董事長兼執行長 Arvind Krishna 接受印度 NDTV Profit 總編輯 Rahul Kanwal 專訪，被問到「AI 會讓人類滅絕」的恐懼有多誇大。他拿 1900 年前後的汽車來比：當時速限只有時速 4 英里，美國有些地方還要有人跑在車子前面揮旗。他認為每種新科技都會引來末日恐懼，AI 說到底是人控制得住的工具，說它控制不了的人可能是在替自己抬身價。他也說，新科技被拿去做壞事值得擔心，防護要設，但整體好處遠大於可能的壞處。這是他個人的看法，IBM 自己也做 AI 生意。\n\n影片來源：https://www.youtube.com/watch?v=C-I-siovjPw",
+    "duration": 85,
+    "tags": [
+      "AI",
+      "AI大人說",
+      "AI失控",
+      "AI安全",
+      "AI風險",
+      "Arvind Krishna",
+      "IBM",
+      "NDTV",
+      "人工智慧",
+      "科技史"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/q-WIzi0G-KE/maxresdefault.jpg",
+    "title": "IBM 執行長認為，喊 AI 會失控的人可能在自抬身價：汽車剛出現時也只准開 4 英里 #Shorts",
+    "view_count": 364
   },
   "q5d4vIAdOiQ": {
     "categories": [
