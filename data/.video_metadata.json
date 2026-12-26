@@ -6846,6 +6846,31 @@
     "title": "5萬點之後看什麼?台股邁向6萬點的關鍵條件｜富邦投顧 陳奕光 董事長《富邦說趨勢》 EP 96",
     "view_count": 99008
   },
+  "LbtaHFTgjqs": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-26",
+    "description": "德國杜賓根大學教授 Mario Krenn 研究怎麼用 AI 設計物理實驗。他在德國科學媒體中心（Science Media Center）的線上記者會上，講到和 LIGO 重力波團隊合作的經驗：AI 找到的偵測器設計，看起來比人類做的靈敏很多，一大群物理學家花了六個月想搞懂，到最後還是不知道為什麼會好這麼多。他說，這像是科學界一種全新的問題。重力波是黑洞相撞這類事件在時空中產生的波動。這裡講的是 AI 提出的設計圖，不是已經蓋好的偵測器。原聲為德語。\n\n影片來源：https://www.youtube.com/watch?v=jXQ4yp0zisQ",
+    "duration": 52,
+    "tags": [
+      "AI 大人說",
+      "AI 科學研究",
+      "LIGO",
+      "Mario Krenn",
+      "Shorts",
+      "人工智慧",
+      "杜賓根大學",
+      "物理學",
+      "重力波",
+      "黑洞"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/LbtaHFTgjqs/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYWSBkKGUwDw==&rs=AOn4CLD8BT7j_zdwGrpZ9Kr9h1_Vk_aFJQ",
+    "title": "德國教授 Mario Krenn：AI 設計的重力波偵測器看起來更靈敏，一群物理學家研究半年還是不懂為什麼 #Shorts",
+    "view_count": 2388
+  },
   "LfW5Lk12t3M": {
     "categories": [
       "Science & Technology"
@@ -8779,6 +8804,33 @@
     "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
     "date": "2026-10-06",
     "title": "DeepMind 研究員 Marcus Hutter：四年前以為還差 3 到 5 個大點子，現在只差 0 到 1 個【AI 大人說】"
+  },
+  "RC2-3-l9JNs": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-26",
+    "description": "前幾天的 AI 新聞快報裡，有一盞叫 Ada 的檯燈，會轉頭、會自己開過去、還會伸手拿東西。那 47 秒的畫面是 Claude 寫程式畫出來的，可是它看不到會動的影片，只能看一張一張不會動的圖。\n\n這一集從燈罩那個彎開始，一步一步解釋給你看：貝茲曲線怎麼用幾個點拉出來、書架怎麼用一段重複的程式長出來、不查資料怎麼畫出美國地圖、影子和夜色怎麼一層一層疊上去，最後一張不會動的圖，又是怎麼動起來的。\n\n片中檯燈的圖都用當時的原程式重算（機器人的手臂重畫過）；美國地圖是這一集另外做的示範。\n\n00:00 開場\n00:49 曲線，也是直接寫出來的嗎？\n03:19 顏色跟影子，怎麼疊上去？\n05:26 一張圖，怎麼動起來？\n06:52 結尾\n\n資料來源：\n・platform.claude.com｜https://platform.claude.com/docs/en/build-with-claude/vision\n\n配樂（依出場順序）：\n・Erik Satie〈Gymnopédie No. 1〉，Robin Alciatore 演奏（Musopen，公有領域；https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg）\n・薩提〈Gnossienne 第3號（鋼琴獨奏，Yamaha C-6）〉，Lnefpd（YouTube 自錄，2024-11-16） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=cJYsZXl2Uzg；https://creativecommons.org/licenses/by/3.0/）\n・薩提〈Gnossienne 第1號（鋼琴獨奏，平台鋼琴）〉，Eira Kudrow（YouTube 自錄） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=7Pz6KROq8Ww；https://creativecommons.org/licenses/by/3.0/）\n以上配樂經剪輯、調整音量。",
+    "duration": 450,
+    "tags": [
+      "AI",
+      "AI 動畫",
+      "Anthropic",
+      "Canvas",
+      "Claude",
+      "JavaScript",
+      "動畫",
+      "動畫製作",
+      "生成式 AI",
+      "程式畫圖",
+      "程式設計",
+      "貝茲曲線"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/RC2-3-l9JNs/maxresdefault.jpg",
+    "title": "Claude 看不到影片，怎麼做出會動的動畫？",
+    "view_count": 1304
   },
   "RFeRCi9NTgs": {
     "categories": [
