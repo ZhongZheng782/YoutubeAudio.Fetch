@@ -16,6 +16,7 @@
 | [Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts](ai-note-101_EG8YAIvLT0w_keyframes.md) | 2026-12-26 |
 | [有人戴AI眼鏡偷拍路人，該怪誰？Meta說是使用者的責任，法官回：設計、提供眼鏡的公司也有責任](ai-note-101_Hfb8MZNYC3g_keyframes.md) | 2026-12-26 |
 | [定理都能讓機器證明了，人為什麼還要學數學？費爾茲獎得主 Zelmanov：這是戰略性的本事，不能丟 【AI 大人說】](ai-note-101_J81IW-C8XnI_keyframes.md) | 2026-12-26 |
+| [德國教授 Mario Krenn：AI 設計的重力波偵測器看起來更靈敏，一群物理學家研究半年還是不懂為什麼 #Shorts](ai-note-101_LbtaHFTgjqs_keyframes.md) | 2026-12-26 |
 | [Claude 看不到影片，怎麼做出會動的動畫？](ai-note-101_RC2-3-l9JNs_keyframes.md) | 2026-12-26 |
 | [費爾茲獎得主 Efim Zelmanov 認為，數學跟汽車工業一樣，是不能丟的戰略本事 #Shorts](ai-note-101_jyLwEiTOSRI_keyframes.md) | 2026-12-26 |
 | [Hugging Face 執行長 Clément Delangue 認為，少了免費的開源模型，AI 大公司把價格翻倍還是有人買 #Shorts](ai-note-101_9F3LGgG74DI_keyframes.md) | 2026-12-25 |
