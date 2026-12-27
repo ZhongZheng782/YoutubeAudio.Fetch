@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [做出 AI 的人，猜得到你的工作會怎麼變嗎？哈佛教授 Pinker：他們懂的是模型，不是社會 【AI 大人說】](ai-note-101_kFnLJw5OQt0_keyframes.md) | 2026-12-27 |
 | [連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道](ai-note-101_vB293bxVJ4c_keyframes.md) | 2026-12-27 |
 | [Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts](ai-note-101_EG8YAIvLT0w_keyframes.md) | 2026-12-26 |
 | [有人戴AI眼鏡偷拍路人，該怪誰？Meta說是使用者的責任，法官回：設計、提供眼鏡的公司也有責任](ai-note-101_Hfb8MZNYC3g_keyframes.md) | 2026-12-26 |

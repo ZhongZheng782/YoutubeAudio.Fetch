@@ -15,6 +15,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [背叛明明比較划算，為什麼好人沒有被淘汰？](jimainotebook_UO-Xh2HOR_A_keyframes.md) | 2026-12-26 |
 | [馬斯克怎麼把火箭變便宜？一套你也能用的思考方法](jimainotebook_WE9idi2rBzs_keyframes.md) | 2026-12-25 |
 | [聖誕老人的終極考驗：一晚送禮物給十億戶，最短的路線算得出來嗎？](jimainotebook_KysQgfVE6Z8_keyframes.md) | 2026-12-24 |
 | [一次看懂 Palantir 執行長 Alex Karp 的年終談話：公司、員工與人生](jimainotebook_0mtEX7xHn1s_keyframes.md) | 2026-12-22 |

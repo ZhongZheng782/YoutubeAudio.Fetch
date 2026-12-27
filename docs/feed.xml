@@ -9,12 +9,169 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg</url>
+      <url>https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_2R9Rt2ppaZY</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=2R9Rt2ppaZY</link>
+      <description>&lt;p&gt;哈佛心理學教授 Steven Pinker 上 Robinson Erhardt 的 Podcast，談做 AI 的專家能不能預測社會的變化。他說，新技術會被地球上幾十億人用複雜的方式拿去用，連開發的人也預測不了。他舉雷射當例子：小時候他對雷射的印象，是電影《金手指》裡要把 007 切成兩半的東西，後來雷射卻用在雷射筆、除刺青和 CD 播放機。電也一樣，愛迪生不可能料到它會用在電吉他上，還徹底改變了音樂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=P_PD4XlPJyE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg" alt="【AI 101】哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;哈佛心理學教授 Steven Pinker 上 Robinson Erhardt 的 Podcast，談做 AI 的專家能不能預測社會的變化。他說，新技術會被地球上幾十億人用複雜的方式拿去用，連開發的人也預測不了。他舉雷射當例子：小時候他對雷射的印象，是電影《金手指》裡要把 007 切成兩半的東西，後來雷射卻用在雷射筆、除刺青和 CD 播放機。電也一樣，愛迪生不可能料到它會用在電吉他上，還徹底改變了音樂。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=P_PD4XlPJyE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg" alt="【AI 101】哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_2R9Rt2ppaZY.m4a" type="audio/mp4" length="2676810"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>哈佛心理學教授 Steven Pinker 上 Robinson Erhardt 的 Podcast，談做 AI 的專家能不能預測社會的變化。他說，新技術會被地球上幾十億人用複雜的方式拿去用，連開發的人也預測不了。他舉雷射當例子：小時候他對雷射的印象，是電影《金手指》裡要把 007 切成兩半的東西，後來雷射卻用在雷射筆、除刺青和 CD 播放機。電也一樣，愛迪生不可能料到它會用在電吉他上，還徹底改變了音樂。
+
+影片來源：https://www.youtube.com/watch?v=P_PD4XlPJyE</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:18</itunes:duration>
+      <itunes:keywords>AI, Robinson Erhardt, Shorts, Steven Pinker, 人工智慧, 工作, 放射科, 科技與社會, 自動化</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/2R9Rt2ppaZY/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1216"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】加州大學教授 Mikhail Belkin 說，很多 AI 現在解題全在腦子裡算完，只丟答案，不寫思考過程 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_H5rAG_NIFrw</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=H5rAG_NIFrw</link>
+      <description>&lt;p&gt;Mikhail Belkin 是加州大學聖地牙哥分校教授，研究 AI 為什麼學得會，2026 年 2 月和同事在《Science》發表監看、操控 AI 模型的方法。他上俄語頻道 И Грянул Грэм 的視訊專訪（2026 年 12 月 24 日上傳），談到 AI 的思考過程越來越難看到。他說，以前模型解一道很難的數學題，會先寫出一長串推理，最後才得出解答；現在很多模型把計算全在腦子裡做完，直接說答案。他舉的例子是 Anthropic 內部的 Model 7：它在腦子裡就能做完的事，之前比較弱的模型大概得寫上一萬個字母。一萬是他口頭的估計；據媒體轉述，Anthropic 12 月的風險報告估的是約 14,000 個推理 token，比較對象是 Claude Sonnet 5.5。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=FJTxcGLLuvc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/H5rAG_NIFrw/maxresdefault.jpg" alt="【AI 101】加州大學教授 Mikhail Belkin 說，很多 AI 現在解題全在腦子裡算完，只丟答案，不寫思考過程 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mikhail Belkin 是加州大學聖地牙哥分校教授，研究 AI 為什麼學得會，2026 年 2 月和同事在《Science》發表監看、操控 AI 模型的方法。他上俄語頻道 И Грянул Грэм 的視訊專訪（2026 年 12 月 24 日上傳），談到 AI 的思考過程越來越難看到。他說，以前模型解一道很難的數學題，會先寫出一長串推理，最後才得出解答；現在很多模型把計算全在腦子裡做完，直接說答案。他舉的例子是 Anthropic 內部的 Model 7：它在腦子裡就能做完的事，之前比較弱的模型大概得寫上一萬個字母。一萬是他口頭的估計；據媒體轉述，Anthropic 12 月的風險報告估的是約 14,000 個推理 token，比較對象是 Claude Sonnet 5.5。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=FJTxcGLLuvc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/H5rAG_NIFrw/maxresdefault.jpg" alt="【AI 101】加州大學教授 Mikhail Belkin 說，很多 AI 現在解題全在腦子裡算完，只丟答案，不寫思考過程 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_H5rAG_NIFrw.m4a" type="audio/mp4" length="2307221"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Mikhail Belkin 是加州大學聖地牙哥分校教授，研究 AI 為什麼學得會，2026 年 2 月和同事在《Science》發表監看、操控 AI 模型的方法。他上俄語頻道 И Грянул Грэм 的視訊專訪（2026 年 12 月 24 日上傳），談到 AI 的思考過程越來越難看到。他說，以前模型解一道很難的數學題，會先寫出一長串推理，最後才得出解答；現在很多模型把計算全在腦子裡做完，直接說答案。他舉的例子是 Anthropic 內部的 Model 7：它在腦子裡就能做完的事，之前比較弱的模型大概得寫上一萬個字母。一萬是他口頭的估計；據媒體轉述，Anthropic 12 月的風險報告估的是約 14,000 個推理 token，比較對象是 Claude Sonnet 5.5。
+
+影片來源：https://www.youtube.com/watch?v=FJTxcGLLuvc</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:03</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 大人說, AI 安全, Anthropic, Mikhail Belkin, Model 7, Shorts, UCSD, chain of thought, 人工智慧, 加州大學聖地牙哥分校, 思考過程</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/H5rAG_NIFrw/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/H5rAG_NIFrw/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2356"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】KAIST 腦科學家金大植說，人只看得見眼前的事：1938 年前後有人收到逃命信，卻要等兒子考完律師，今天看 AI 也一樣 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_K3E8LCUaXvg</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=K3E8LCUaXvg</link>
+      <description>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家，小時候在德國長大。他上韓國節目《머니포커스》談 AI 風險時，講起在德國課堂上讀到的一封信：1938 年前後，一個已經逃到國外的弟弟寫信催哥哥全家快離開德國，哥哥回信說不行，兒子一個月後要考律師。他說，考試想像得到，被抓走想像不到，所以那個回答對當事人來說並不傻。他認為人對眼前的問題很理性，太大的危險卻像科幻小說，今天大家擔心股票、卻不把 AI 的風險當真，也是同樣的道理。信的內容是他的轉述，節目中沒有說明出處。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=parGa2qcxrk&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/K3E8LCUaXvg/maxresdefault.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人只看得見眼前的事：1938 年前後有人收到逃命信，卻要等兒子考完律師，今天看 AI 也一樣 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家，小時候在德國長大。他上韓國節目《머니포커스》談 AI 風險時，講起在德國課堂上讀到的一封信：1938 年前後，一個已經逃到國外的弟弟寫信催哥哥全家快離開德國，哥哥回信說不行，兒子一個月後要考律師。他說，考試想像得到，被抓走想像不到，所以那個回答對當事人來說並不傻。他認為人對眼前的問題很理性，太大的危險卻像科幻小說，今天大家擔心股票、卻不把 AI 的風險當真，也是同樣的道理。信的內容是他的轉述，節目中沒有說明出處。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=parGa2qcxrk&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/K3E8LCUaXvg/maxresdefault.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人只看得見眼前的事：1938 年前後有人收到逃命信，卻要等兒子考完律師，今天看 AI 也一樣 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_K3E8LCUaXvg.m4a" type="audio/mp4" length="4949439"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家，小時候在德國長大。他上韓國節目《머니포커스》談 AI 風險時，講起在德國課堂上讀到的一封信：1938 年前後，一個已經逃到國外的弟弟寫信催哥哥全家快離開德國，哥哥回信說不行，兒子一個月後要考律師。他說，考試想像得到，被抓走想像不到，所以那個回答對當事人來說並不傻。他認為人對眼前的問題很理性，太大的危險卻像科幻小說，今天大家擔心股票、卻不把 AI 的風險當真，也是同樣的道理。信的內容是他的轉述，節目中沒有說明出處。
+
+影片來源：https://www.youtube.com/watch?v=parGa2qcxrk</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:29</itunes:duration>
+      <itunes:keywords>AI 101, AI 大人說, AI 安全, AI 風險, Daeshik Kim, KAIST, Shorts, 人工智慧, 海力士, 腦科學, 金大植, 김대식</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/K3E8LCUaXvg/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/K3E8LCUaXvg/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1992"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】16 個人撐起 1000 萬開發者，Ollama 共同創辦人 Michael Chiang 說：請人之前，先想能不能整個丟給 AI #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_PFh50FA0a3A</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=PFh50FA0a3A</link>
+      <description>&lt;p&gt;Michael Chiang 在台灣長大，是 Ollama 的共同創辦人，這套工具讓開發者在自己的電腦上跑開源 AI 模型。他回台北參加 Y Combinator 的 Startup School，和主持人、YC 合夥人 Diana Hu 對談。Diana Hu 提到，Ollama 服務超過 1000 萬開發者，全公司只有 16 個人；他以前待過的 Docker 服務 1000 萬開發者時，員工有一百多人。Michael Chiang 說，團隊會先想有什麼事能整個交給 AI，而不是請人，因為請人還會多出管理成本。他舉的例子是客戶通話：AI 代理整理出待辦事項，讓團隊開成工單，也幫忙排優先順序。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=kVrbqGu1NQM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PFh50FA0a3A/maxresdefault.jpg" alt="【AI 101】16 個人撐起 1000 萬開發者，Ollama 共同創辦人 Michael Chiang 說：請人之前，先想能不能整個丟給 AI #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Michael Chiang 在台灣長大，是 Ollama 的共同創辦人，這套工具讓開發者在自己的電腦上跑開源 AI 模型。他回台北參加 Y Combinator 的 Startup School，和主持人、YC 合夥人 Diana Hu 對談。Diana Hu 提到，Ollama 服務超過 1000 萬開發者，全公司只有 16 個人；他以前待過的 Docker 服務 1000 萬開發者時，員工有一百多人。Michael Chiang 說，團隊會先想有什麼事能整個交給 AI，而不是請人，因為請人還會多出管理成本。他舉的例子是客戶通話：AI 代理整理出待辦事項，讓團隊開成工單，也幫忙排優先順序。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=kVrbqGu1NQM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/PFh50FA0a3A/maxresdefault.jpg" alt="【AI 101】16 個人撐起 1000 萬開發者，Ollama 共同創辦人 Michael Chiang 說：請人之前，先想能不能整個丟給 AI #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_PFh50FA0a3A.m4a" type="audio/mp4" length="3446480"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Michael Chiang 在台灣長大，是 Ollama 的共同創辦人，這套工具讓開發者在自己的電腦上跑開源 AI 模型。他回台北參加 Y Combinator 的 Startup School，和主持人、YC 合夥人 Diana Hu 對談。Diana Hu 提到，Ollama 服務超過 1000 萬開發者，全公司只有 16 個人；他以前待過的 Docker 服務 1000 萬開發者時，員工有一百多人。Michael Chiang 說，團隊會先想有什麼事能整個交給 AI，而不是請人，因為請人還會多出管理成本。他舉的例子是客戶通話：AI 代理整理出待辦事項，讓團隊開成工單，也幫忙排優先順序。
+
+影片來源：https://www.youtube.com/watch?v=kVrbqGu1NQM</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:35</itunes:duration>
+      <itunes:keywords>AI 101, AI agent, AI 代理, AI 大人說, Diana Hu, Docker, Michael Chiang, Ollama, Y Combinator, YC Startup School, 人工智慧, 創業, 台北, 開源模型</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/PFh50FA0a3A/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/PFh50FA0a3A/maxresdefault.jpg"/>
+      <media:community><media:statistics views="750"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】LSTM 共同發明人施密德胡伯認為：現在花 1 兆買輝達 GPU，趨勢不變的話，五年後會賠掉 9000 億 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_UOsfo6t5M60</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=UOsfo6t5M60</link>
+      <description>&lt;p&gt;Jürgen Schmidhuber（尤爾根・施密德胡伯）是 LSTM（長短期記憶網路）的共同發明人，手機語音辨識和早年的 Google 翻譯都用過這種神經網路。他上德語 AI 頻道 Everlast AI，主持人 Leonard Schmedding 問他怎麼看美國 AI 公司的超高估值。他說，算力每五年便宜十倍，不想等的人今天就得花大錢；如果這個趨勢不變，現在花 1 兆買輝達 GPU、蓋 AI 資料中心的人，五年後會賠掉 9000 億，而且目前沒有任何商業模式補得回來。他認為一場小崩盤正在醞釀，但什麼時候爆發沒有人能預測。以上數字是他個人的推估。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=dvcxM2aHKGY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UOsfo6t5M60/maxresdefault.jpg" alt="【AI 101】LSTM 共同發明人施密德胡伯認為：現在花 1 兆買輝達 GPU，趨勢不變的話，五年後會賠掉 9000 億 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Jürgen Schmidhuber（尤爾根・施密德胡伯）是 LSTM（長短期記憶網路）的共同發明人，手機語音辨識和早年的 Google 翻譯都用過這種神經網路。他上德語 AI 頻道 Everlast AI，主持人 Leonard Schmedding 問他怎麼看美國 AI 公司的超高估值。他說，算力每五年便宜十倍，不想等的人今天就得花大錢；如果這個趨勢不變，現在花 1 兆買輝達 GPU、蓋 AI 資料中心的人，五年後會賠掉 9000 億，而且目前沒有任何商業模式補得回來。他認為一場小崩盤正在醞釀，但什麼時候爆發沒有人能預測。以上數字是他個人的推估。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=dvcxM2aHKGY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UOsfo6t5M60/maxresdefault.jpg" alt="【AI 101】LSTM 共同發明人施密德胡伯認為：現在花 1 兆買輝達 GPU，趨勢不變的話，五年後會賠掉 9000 億 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_UOsfo6t5M60.m4a" type="audio/mp4" length="2106100"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Jürgen Schmidhuber（尤爾根・施密德胡伯）是 LSTM（長短期記憶網路）的共同發明人，手機語音辨識和早年的 Google 翻譯都用過這種神經網路。他上德語 AI 頻道 Everlast AI，主持人 Leonard Schmedding 問他怎麼看美國 AI 公司的超高估值。他說，算力每五年便宜十倍，不想等的人今天就得花大錢；如果這個趨勢不變，現在花 1 兆買輝達 GPU、蓋 AI 資料中心的人，五年後會賠掉 9000 億，而且目前沒有任何商業模式補得回來。他認為一場小崩盤正在醞釀，但什麼時候爆發沒有人能預測。以上數字是他個人的推估。
+
+影片來源：https://www.youtube.com/watch?v=dvcxM2aHKGY</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:03</itunes:duration>
+      <itunes:keywords>AI 101, AI 大人說, AI 泡沫, GPU, Jürgen Schmidhuber, LSTM, NVIDIA, 人工智慧, 施密德胡伯, 算力, 資料中心, 輝達</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/UOsfo6t5M60/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/UOsfo6t5M60/maxresdefault.jpg"/>
+      <media:community><media:statistics views="1482"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】微軟 AI 執行長 Suleyman 說，AI 公司停不下來是因為彼此不信任，OpenAI 就是 Elon 不放心 DeepMind 才成立的 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_hUP91uI3x8U</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=hUP91uI3x8U</link>
+      <description>&lt;p&gt;Mustafa Suleyman 是 DeepMind 共同創辦人，現在是微軟 AI 執行長。他 2026 年 12 月上 Kara Swisher 的 podcast《On with Kara Swisher》，談到各家公司明知 AI 有風險，為什麼還是越衝越快。他認為真正的原因不是想賺錢，而是這些人彼此不信任，每個人都怕「我不做，他們就會做」。他舉例，OpenAI 當初成立，是因為 Elon Musk 不想讓 DeepMind 的 Demis Hassabis 來做；後來 Elon 對 Sam Altman、Anthropic 的 Dario Amodei 對 Sam Altman，也都是同樣的想法。他說，得想辦法打破這個荒謬的偏執僵局。這是他個人的看法，他自己也是這場競爭裡的一員。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=253B4CVtxys&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hUP91uI3x8U/maxresdefault.jpg" alt="【AI 101】微軟 AI 執行長 Suleyman 說，AI 公司停不下來是因為彼此不信任，OpenAI 就是 Elon 不放心 DeepMind 才成立的 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mustafa Suleyman 是 DeepMind 共同創辦人，現在是微軟 AI 執行長。他 2026 年 12 月上 Kara Swisher 的 podcast《On with Kara Swisher》，談到各家公司明知 AI 有風險，為什麼還是越衝越快。他認為真正的原因不是想賺錢，而是這些人彼此不信任，每個人都怕「我不做，他們就會做」。他舉例，OpenAI 當初成立，是因為 Elon Musk 不想讓 DeepMind 的 Demis Hassabis 來做；後來 Elon 對 Sam Altman、Anthropic 的 Dario Amodei 對 Sam Altman，也都是同樣的想法。他說，得想辦法打破這個荒謬的偏執僵局。這是他個人的看法，他自己也是這場競爭裡的一員。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=253B4CVtxys&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hUP91uI3x8U/maxresdefault.jpg" alt="【AI 101】微軟 AI 執行長 Suleyman 說，AI 公司停不下來是因為彼此不信任，OpenAI 就是 Elon 不放心 DeepMind 才成立的 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_hUP91uI3x8U.m4a" type="audio/mp4" length="1852566"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Mustafa Suleyman 是 DeepMind 共同創辦人，現在是微軟 AI 執行長。他 2026 年 12 月上 Kara Swisher 的 podcast《On with Kara Swisher》，談到各家公司明知 AI 有風險，為什麼還是越衝越快。他認為真正的原因不是想賺錢，而是這些人彼此不信任，每個人都怕「我不做，他們就會做」。他舉例，OpenAI 當初成立，是因為 Elon Musk 不想讓 DeepMind 的 Demis Hassabis 來做；後來 Elon 對 Sam Altman、Anthropic 的 Dario Amodei 對 Sam Altman，也都是同樣的想法。他說，得想辦法打破這個荒謬的偏執僵局。這是他個人的看法，他自己也是這場競爭裡的一員。
+
+影片來源：https://www.youtube.com/watch?v=253B4CVtxys</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 競賽, Anthropic, Dario Amodei, DeepMind, Elon Musk, Kara Swisher, Microsoft AI, Mustafa Suleyman, OpenAI, Sam Altman, Shorts, 微軟, 穆斯塔法・蘇萊曼</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/hUP91uI3x8U/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/hUP91uI3x8U/maxresdefault.jpg"/>
+      <media:community><media:statistics views="387"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】做出 AI 的人，猜得到你的工作會怎麼變嗎？哈佛教授 Pinker：他們懂的是模型，不是社會 【AI 大人說】</title>
+      <guid isPermaLink="false">ai-note-101_kFnLJw5OQt0</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=kFnLJw5OQt0</link>
+      <description>&lt;p&gt;原素材（Robinson’s Podcast｜Steven Pinker × Robinson Erhardt，80 分 01 秒）：https://www.youtube.com/watch?v=P_PD4XlPJyE&lt;br/&gt;&lt;br/&gt;做出 AI 的人，也能預測你的工作會怎麼變嗎？&lt;br/&gt;哈佛心理學教授 Steven Pinker 在 Robinson Erhardt 的攝影棚對談中，區分了懂模型與懂社會這兩件事。&lt;br/&gt;本集從雷射的意外用途，談到放射科醫師為什麼不只是在判讀影像。&lt;br/&gt;再看人對服務與商品的偏好，怎麼影響工作需求，以及新工作出現後仍要面對的轉職落差。&lt;br/&gt;Pinker 並沒有保證不會失業，他說有些行業會受威脅，但大規模失業仍有許多未知。&lt;br/&gt;對談於 2026 年 12 月 26 日上架，片中另補充放射科工作研究與就業數據。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Waymo 無人計程車：Waymo logo.svg © w:Waymo（Public domain）｜https://commons.wikimedia.org/wiki/File:Waymo_logo.svg&lt;br/&gt;・Daron Acemoglu：Acemoglu 2016.png © MeJudice（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Acemoglu_2016.png&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：懂模型就能預測工作嗎&lt;br/&gt;00:45 看點一：技術的用途由大家決定&lt;br/&gt;05:37 看點二：一份工作不只一件事&lt;br/&gt;08:25 看點三：新需求與轉職的落差&lt;br/&gt;13:06 結語：先看工作裡的每一件事&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_kFnLJw5OQt0_keyframes/ai-note-101_kFnLJw5OQt0_000030.jpg" alt="【AI 101】做出 AI 的人，猜得到你的工作會怎麼變嗎？哈佛教授 Pinker：他們懂的是模型，不是社會 【AI 大人說】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Robinson’s Podcast｜Steven Pinker × Robinson Erhardt，80 分 01 秒）：https://www.youtube.com/watch?v=P_PD4XlPJyE&lt;br/&gt;&lt;br/&gt;做出 AI 的人，也能預測你的工作會怎麼變嗎？&lt;br/&gt;哈佛心理學教授 Steven Pinker 在 Robinson Erhardt 的攝影棚對談中，區分了懂模型與懂社會這兩件事。&lt;br/&gt;本集從雷射的意外用途，談到放射科醫師為什麼不只是在判讀影像。&lt;br/&gt;再看人對服務與商品的偏好，怎麼影響工作需求，以及新工作出現後仍要面對的轉職落差。&lt;br/&gt;Pinker 並沒有保證不會失業，他說有些行業會受威脅，但大規模失業仍有許多未知。&lt;br/&gt;對談於 2026 年 12 月 26 日上架，片中另補充放射科工作研究與就業數據。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・Waymo 無人計程車：Waymo logo.svg © w:Waymo（Public domain）｜https://commons.wikimedia.org/wiki/File:Waymo_logo.svg&lt;br/&gt;・Daron Acemoglu：Acemoglu 2016.png © MeJudice（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Acemoglu_2016.png&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 開場：懂模型就能預測工作嗎&lt;br/&gt;00:45 看點一：技術的用途由大家決定&lt;br/&gt;05:37 看點二：一份工作不只一件事&lt;br/&gt;08:25 看點三：新需求與轉職的落差&lt;br/&gt;13:06 結語：先看工作裡的每一件事&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_kFnLJw5OQt0_keyframes/ai-note-101_kFnLJw5OQt0_000030.jpg" alt="【AI 101】做出 AI 的人，猜得到你的工作會怎麼變嗎？哈佛教授 Pinker：他們懂的是模型，不是社會 【AI 大人說】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_kFnLJw5OQt0.m4a" type="audio/mp4" length="27700797"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Robinson’s Podcast｜Steven Pinker × Robinson Erhardt，80 分 01 秒）：https://www.youtube.com/watch?v=P_PD4XlPJyE
+
+做出 AI 的人，也能預測你的工作會怎麼變嗎？
+哈佛心理學教授 Steven Pinker 在 Robinson Erhardt 的攝影棚對談中，區分了懂模型與懂社會這兩件事。
+本集從雷射的意外用途，談到放射科醫師為什麼不只是在判讀影像。
+再看人對服務與商品的偏好，怎麼影響工作需求，以及新工作出現後仍要面對的轉職落差。
+Pinker 並沒有保證不會失業，他說有些行業會受威脅，但大規模失業仍有許多未知。
+對談於 2026 年 12 月 26 日上架，片中另補充放射科工作研究與就業數據。
+
+圖片署名：
+・Waymo 無人計程車：Waymo logo.svg © w:Waymo（Public domain）｜https://commons.wikimedia.org/wiki/File:Waymo_logo.svg
+・Daron Acemoglu：Acemoglu 2016.png © MeJudice（CC BY 3.0）｜https://commons.wikimedia.org/wiki/File:Acemoglu_2016.png
+
+章節
+00:00 開場：懂模型就能預測工作嗎
+00:45 看點一：技術的用途由大家決定
+05:37 看點二：一份工作不只一件事
+08:25 看點三：新需求與轉職的落差
+13:06 結語：先看工作裡的每一件事</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:13:46</itunes:duration>
+      <itunes:keywords>AI, Robinson Erhardt, Steven Pinker, 人工智慧, 工作, 放射科, 科技與社會, 自動化</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_kFnLJw5OQt0_keyframes/ai-note-101_kFnLJw5OQt0_000030.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_kFnLJw5OQt0_keyframes/ai-note-101_kFnLJw5OQt0_000030.jpg"/>
+      <media:community><media:statistics views="3923"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_kFnLJw5OQt0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道</title>
       <guid isPermaLink="false">ai-note-101_vB293bxVJ4c</guid>
@@ -58,6 +215,42 @@ Fang Wu 指控 Claude Opus 處理蛋白質訓練資料時，沒有告知團隊�
       <media:community><media:statistics views="173"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_vB293bxVJ4c.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】普發1萬元時程出爐！1/20開放預登記、最快1/26入帳　ATM、郵局年後開放</title>
+      <guid isPermaLink="false">wealth1974_g5tv63Hk6Rw</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=g5tv63Hk6Rw</link>
+      <description>&lt;p&gt;財政部公布 2027 年普發現金 1 萬元初步規畫：1/20 開放預登記、最快 1/26 入帳，ATM 2/15、郵局 2/22 開放領現。&lt;br/&gt;#普發現金 #普發1萬 #財政部 #登記入帳 #ATM&lt;br/&gt;&lt;br/&gt;＊登記入帳：1/20～1/24 預登記，1/26 入帳；1/25 起全面開放登記&lt;br/&gt;＊ATM 領現 2/15 起、郵局領現 2/22 起，一般領取期限到 2027/8/31&lt;br/&gt;＊符合直接入帳資格的特定對象不用登記，1/26 直接入帳&lt;br/&gt;＊2027/8/1～12/31 出生的新生兒，可到郵局領到 2028/1/31&lt;br/&gt;＊登記網站尚未公布，可疑訊息請撥 165&lt;br/&gt;&lt;br/&gt;這 1 萬元你打算怎麼用？留言告訴我們！&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/f9d7789c-ee21-4f4d-96ef-ab9e7c15bad4&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_g5tv63Hk6Rw_keyframes/wealth1974_g5tv63Hk6Rw_000003.jpg" alt="【財訊】普發1萬元時程出爐！1/20開放預登記、最快1/26入帳　ATM、郵局年後開放" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;財政部公布 2027 年普發現金 1 萬元初步規畫：1/20 開放預登記、最快 1/26 入帳，ATM 2/15、郵局 2/22 開放領現。&lt;br/&gt;#普發現金 #普發1萬 #財政部 #登記入帳 #ATM&lt;br/&gt;&lt;br/&gt;＊登記入帳：1/20～1/24 預登記，1/26 入帳；1/25 起全面開放登記&lt;br/&gt;＊ATM 領現 2/15 起、郵局領現 2/22 起，一般領取期限到 2027/8/31&lt;br/&gt;＊符合直接入帳資格的特定對象不用登記，1/26 直接入帳&lt;br/&gt;＊2027/8/1～12/31 出生的新生兒，可到郵局領到 2028/1/31&lt;br/&gt;＊登記網站尚未公布，可疑訊息請撥 165&lt;br/&gt;&lt;br/&gt;這 1 萬元你打算怎麼用？留言告訴我們！&lt;br/&gt;&lt;br/&gt;想看更多：https://www.wealth.com.tw/articles/f9d7789c-ee21-4f4d-96ef-ab9e7c15bad4&lt;br/&gt;&lt;br/&gt;成為這個頻道的會員並獲得福利：&lt;br/&gt;https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_g5tv63Hk6Rw_keyframes/wealth1974_g5tv63Hk6Rw_000003.jpg" alt="【財訊】普發1萬元時程出爐！1/20開放預登記、最快1/26入帳　ATM、郵局年後開放" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_g5tv63Hk6Rw.m4a" type="audio/mp4" length="1571346"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>財政部公布 2027 年普發現金 1 萬元初步規畫：1/20 開放預登記、最快 1/26 入帳，ATM 2/15、郵局 2/22 開放領現。
+#普發現金 #普發1萬 #財政部 #登記入帳 #ATM
+
+＊登記入帳：1/20～1/24 預登記，1/26 入帳；1/25 起全面開放登記
+＊ATM 領現 2/15 起、郵局領現 2/22 起，一般領取期限到 2027/8/31
+＊符合直接入帳資格的特定對象不用登記，1/26 直接入帳
+＊2027/8/1～12/31 出生的新生兒，可到郵局領到 2028/1/31
+＊登記網站尚未公布，可疑訊息請撥 165
+
+這 1 萬元你打算怎麼用？留言告訴我們！
+
+想看更多：https://www.wealth.com.tw/articles/f9d7789c-ee21-4f4d-96ef-ab9e7c15bad4
+
+成為這個頻道的會員並獲得福利：
+https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資, 普發, ATM, 普發現金, 財政部, 登記入帳, 現金</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_g5tv63Hk6Rw_keyframes/wealth1974_g5tv63Hk6Rw_000003.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_g5tv63Hk6Rw_keyframes/wealth1974_g5tv63Hk6Rw_000003.jpg"/>
+      <media:community><media:statistics views="4364"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_g5tv63Hk6Rw.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts</title>
