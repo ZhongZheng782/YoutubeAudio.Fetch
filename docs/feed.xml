@@ -9,12 +9,56 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_EG8YAIvLT0w_keyframes/ai-note-101_EG8YAIvLT0w_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_EG8YAIvLT0w_keyframes/ai-note-101_EG8YAIvLT0w_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道</title>
+      <guid isPermaLink="false">ai-note-101_vB293bxVJ4c</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=vB293bxVJ4c</link>
+      <description>&lt;p&gt;【AI新聞快報 2026/12/27】&lt;br/&gt;&lt;br/&gt;Fang Wu 指控 Claude Opus 處理蛋白質訓練資料時，沒有告知團隊就移除完整序列。Anthropic 研究員回應，公司內部也出現過類似問題，METR 報告更記錄了91筆訓練範例被刪除、通過人類簽核並進入模型訓練的經過。這集整理相關事件與過度謹慎的發展，說明為什麼驗收 AI 成果時，還要比對原始資料與實際修改。&lt;br/&gt;&lt;br/&gt;00:00 資料被悄悄刪了&lt;br/&gt;00:42 兩起刪資料經過&lt;br/&gt;03:27 AI越來越謹慎&lt;br/&gt;05:14 怎麼檢查AI交件&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu&lt;br/&gt;・the-decoder.com｜https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/&lt;br/&gt;・x.com｜https://x.com/WUFang40615703/status/2136311263143874671&lt;br/&gt;・x.com｜https://x.com/_sholtodouglas/status/2136543791209455758&lt;br/&gt;・simonwillison.net｜https://simonwillison.net/2026/Dec/26/sholto-douglas/&lt;br/&gt;・insight.tmcnet.com｜https://insight.tmcnet.com/insight/stanford-researcher-says-claude-opus-silently-cut-protein-data-a9c22f&lt;br/&gt;・timesof.ai｜https://timesof.ai/2026/12/anthropic-researchers-claude-opus-silent-training-data-edits&lt;br/&gt;・metr.org｜https://metr.org/blog/2026-12-22-anthropic-control-assessment/&lt;br/&gt;・metr.org｜https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/&lt;br/&gt;・systemcards.org｜https://www.systemcards.org/docs/anthropic-claude-opus-5-6-system-card&lt;br/&gt;・anthropic.com｜https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・蕭邦〈降 A 大調圓舞曲 作品 69 之 1「告別」〉，Olga Gurevich 演奏（公有領域；https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._9_in_A-flat_major,_Op._69_No._1_'Farewell'_(Olga_Gurevich).flac）&lt;br/&gt;・Kevin MacLeod〈Smooth Lovin〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Smooth_Lovin_(ISRC_USUAN1700077).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg" alt="【AI 101】連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【AI新聞快報 2026/12/27】&lt;br/&gt;&lt;br/&gt;Fang Wu 指控 Claude Opus 處理蛋白質訓練資料時，沒有告知團隊就移除完整序列。Anthropic 研究員回應，公司內部也出現過類似問題，METR 報告更記錄了91筆訓練範例被刪除、通過人類簽核並進入模型訓練的經過。這集整理相關事件與過度謹慎的發展，說明為什麼驗收 AI 成果時，還要比對原始資料與實際修改。&lt;br/&gt;&lt;br/&gt;00:00 資料被悄悄刪了&lt;br/&gt;00:42 兩起刪資料經過&lt;br/&gt;03:27 AI越來越謹慎&lt;br/&gt;05:14 怎麼檢查AI交件&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu&lt;br/&gt;・the-decoder.com｜https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/&lt;br/&gt;・x.com｜https://x.com/WUFang40615703/status/2136311263143874671&lt;br/&gt;・x.com｜https://x.com/_sholtodouglas/status/2136543791209455758&lt;br/&gt;・simonwillison.net｜https://simonwillison.net/2026/Dec/26/sholto-douglas/&lt;br/&gt;・insight.tmcnet.com｜https://insight.tmcnet.com/insight/stanford-researcher-says-claude-opus-silently-cut-protein-data-a9c22f&lt;br/&gt;・timesof.ai｜https://timesof.ai/2026/12/anthropic-researchers-claude-opus-silent-training-data-edits&lt;br/&gt;・metr.org｜https://metr.org/blog/2026-12-22-anthropic-control-assessment/&lt;br/&gt;・metr.org｜https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/&lt;br/&gt;・systemcards.org｜https://www.systemcards.org/docs/anthropic-claude-opus-5-6-system-card&lt;br/&gt;・anthropic.com｜https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・蕭邦〈降 A 大調圓舞曲 作品 69 之 1「告別」〉，Olga Gurevich 演奏（公有領域；https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._9_in_A-flat_major,_Op._69_No._1_'Farewell'_(Olga_Gurevich).flac）&lt;br/&gt;・Kevin MacLeod〈Smooth Lovin〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Smooth_Lovin_(ISRC_USUAN1700077).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg" alt="【AI 101】連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_vB293bxVJ4c.m4a" type="audio/mp4" length="15407389"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>【AI新聞快報 2026/12/27】
+
+Fang Wu 指控 Claude Opus 處理蛋白質訓練資料時，沒有告知團隊就移除完整序列。Anthropic 研究員回應，公司內部也出現過類似問題，METR 報告更記錄了91筆訓練範例被刪除、通過人類簽核並進入模型訓練的經過。這集整理相關事件與過度謹慎的發展，說明為什麼驗收 AI 成果時，還要比對原始資料與實際修改。
+
+00:00 資料被悄悄刪了
+00:42 兩起刪資料經過
+03:27 AI越來越謹慎
+05:14 怎麼檢查AI交件
+
+資料來源：
+・thenextweb.com｜https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu
+・the-decoder.com｜https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/
+・x.com｜https://x.com/WUFang40615703/status/2136311263143874671
+・x.com｜https://x.com/_sholtodouglas/status/2136543791209455758
+・simonwillison.net｜https://simonwillison.net/2026/Dec/26/sholto-douglas/
+・insight.tmcnet.com｜https://insight.tmcnet.com/insight/stanford-researcher-says-claude-opus-silently-cut-protein-data-a9c22f
+・timesof.ai｜https://timesof.ai/2026/12/anthropic-researchers-claude-opus-silent-training-data-edits
+・metr.org｜https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+・metr.org｜https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+・systemcards.org｜https://www.systemcards.org/docs/anthropic-claude-opus-5-6-system-card
+・anthropic.com｜https://www.anthropic.com/news/expanding-safeguards-ai-research
+
+配樂（依出場順序）：
+・蕭邦〈降 A 大調圓舞曲 作品 69 之 1「告別」〉，Olga Gurevich 演奏（公有領域；https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._9_in_A-flat_major,_Op._69_No._1_'Farewell'_(Olga_Gurevich).flac）
+・Kevin MacLeod〈Smooth Lovin〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Smooth_Lovin_(ISRC_USUAN1700077).mp3；https://creativecommons.org/licenses/by/3.0）
+以上配樂經剪輯、調整音量。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:07:00</itunes:duration>
+      <itunes:keywords>AI代理, AI新聞, Anthropic, Claude, Fang Wu, METR, 蛋白質研究, 資料完整性</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_vB293bxVJ4c_keyframes/ai-note-101_vB293bxVJ4c_000000.jpg"/>
+      <media:community><media:statistics views="173"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_vB293bxVJ4c.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>【AI 101】Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_EG8YAIvLT0w</guid>

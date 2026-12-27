@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道](ai-note-101_vB293bxVJ4c_keyframes.md) | 2026-12-27 |
 | [Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts](ai-note-101_EG8YAIvLT0w_keyframes.md) | 2026-12-26 |
 | [有人戴AI眼鏡偷拍路人，該怪誰？Meta說是使用者的責任，法官回：設計、提供眼鏡的公司也有責任](ai-note-101_Hfb8MZNYC3g_keyframes.md) | 2026-12-26 |
 | [定理都能讓機器證明了，人為什麼還要學數學？費爾茲獎得主 Zelmanov：這是戰略性的本事，不能丟 【AI 大人說】](ai-note-101_J81IW-C8XnI_keyframes.md) | 2026-12-26 |
