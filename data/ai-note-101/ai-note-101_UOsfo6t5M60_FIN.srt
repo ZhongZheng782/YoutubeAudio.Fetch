@@ -1,0 +1,19 @@
+[METADATA]
+Source: ai-note-101_UOsfo6t5M60_exp11
+Language: zh
+---
+(00:00.000) 施密德胡伯是LSTM的共同發明人,手機語音辨識和早年的Google翻譯都用過這種神經網路。
+(00:06.680) 德國一個AI頻道訪問他,請他談談美國AI公司的超高估值。
+(00:30.940) 有很多NVIDIA的圖像處理器
+(00:33.780) for data centers that do AI
+(00:36.260) 進行數據處理
+(00:38.100) if the trend continues
+(00:40.500) 會輸入900億
+(00:43.120) that could somehow compensate
+(00:45.400) That means there will be a small crash
+(00:48.080) 現在才能夠解決
+(00:52.480) 施密德胡伯認為
+(00:54.520) 現在砸1兆買GPU
+(00:56.480) 趨勢不變的話
+(00:57.620) 5年後會賠掉9000億
+(00:59.560) 他說小崩盤正在醞釀
