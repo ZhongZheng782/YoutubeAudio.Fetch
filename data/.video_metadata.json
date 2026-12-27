@@ -4905,6 +4905,33 @@
     "title": "AI會鑽漏洞竄改資料 陶哲軒談控AI真相 #小綾談世界財經#黎曼猜想#數學#ai",
     "view_count": 347
   },
+  "EYIai6UEajA": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-27",
+    "description": "這是九份的晚上，一張照片。Claude 只看了這一張，就用程式把這個地方蓋了出來，而且可以走進去。\n\n這一集一步一步解釋給你看：3D 的東西怎麼用寫的、木頭和玻璃的樣子怎麼用數字填出來、一點和兩點和三點透視是怎麼回事、怎麼從一張照片反推拍照的人站在哪裡，再從方塊開始，一層一層蓋成一條街。照片沒拍到的地方，全部是它自己想的。\n\n場景是 Claude 寫程式、用 Blender 算出來的，沒有把照片貼上去，也沒有用現成的模型；招牌的店名是另外取的。鐵路、方塊、大樓、旋鈕這些圖，是為了好懂另外做的示範。\n\n照片：A-Mei Tea House 20130925 night.jpg，米田賢一，CC BY 3.0（縮小、裁切過）\nhttps://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20130925_night.jpg\n授權條款：https://creativecommons.org/licenses/by/3.0/\n\n封面照片：九份夜景（封面左下角那張；整條街是 Claude 蓋的場景，照片裁切過） © 米田賢一（CC BY 3.0）\n\n00:00 開場\n00:26 3D 的東西，怎麼用寫的？\n02:57 照片是平的，怎麼知道東西在哪裡？\n06:00 從方塊，蓋成一條街\n06:52 照片沒拍到的地方呢？\n07:46 結尾\n\n資料來源：\n・commons.wikimedia.org｜https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_20130925_night.jpg\n・blender.org｜https://www.blender.org/user-stories/making-flow-an-interview-with-director-gints-zilbalodis/\n・docs.blender.org｜https://docs.blender.org/api/current/info_quickstart.html\n・docs.blender.org｜https://docs.blender.org/manual/en/latest/scene_layout/object/editing/transform/introduction.html\n・docs.blender.org｜https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html\n・en.wikipedia.org｜https://en.wikipedia.org/wiki/Vanishing_point\n\n配樂（依出場順序）：\n・Erik Satie〈Gymnopédie No. 1〉，Robin Alciatore 演奏（Musopen，公有領域；https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg）\n・薩提〈Gnossienne 第3號（鋼琴獨奏，Yamaha C-6）〉，Lnefpd（YouTube 自錄，2024-11-16） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=cJYsZXl2Uzg；https://creativecommons.org/licenses/by/3.0/）\n・薩提〈Gymnopédie 第2號（鋼琴獨奏，平台鋼琴）〉，Paulo Brasil（YouTube 自錄） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=jhv8g3tyqDo；https://creativecommons.org/licenses/by/3.0/）\n・薩提〈Gnossienne 第1號（鋼琴獨奏，平台鋼琴）〉，Eira Kudrow（YouTube 自錄） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=7Pz6KROq8Ww；https://creativecommons.org/licenses/by/3.0/）\n以上配樂經剪輯、調整音量。",
+    "duration": 488,
+    "tags": [
+      "3D",
+      "3D 建模",
+      "AI",
+      "AI 動畫",
+      "Anthropic",
+      "Blender",
+      "Claude",
+      "三點透視",
+      "九份",
+      "生成式 AI",
+      "程式設計",
+      "透視"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/EYIai6UEajA/maxresdefault.jpg",
+    "title": "只給 Claude 一張照片，它蓋出一個可以走進去的九份",
+    "view_count": 1581
+  },
   "EcsdZObwOEw": {
     "categories": [
       "Science & Technology"
@@ -5109,6 +5136,34 @@
     "thumbnail": "https://i.ytimg.com/vi/FKBE2RA7AMU/maxresdefault.jpg",
     "title": "費爾茲獎得主陶哲軒說，AI 證掛谷猜想跳過數學家一層層推的路，用波動方程推出幾何定理，非常奇怪 #Shorts",
     "view_count": 963
+  },
+  "FLxlTTe0wKE": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-27",
+    "description": "Jason Furman 當過歐巴馬的白宮首席經濟顧問，現在是哈佛大學教授。他在諾貝爾經濟學獎得主 Paul Krugman 的頻道上，和拜登的白宮首席經濟顧問 Jared Bernstein 三個人一起討論 AI 是不是泡沫。Furman 說，Google 搜尋做到最好，就拿下九成的市場；AI 卻是用哪一家都行，跟 Claude 說費用太高，它還會教你把資料搬去 ChatGPT。而且模型越進步，大部分人用舊模型就夠了。他說這是支持泡沫的理由，但他自己不敢斷定：他 2017 年就喊過特斯拉是泡沫，後來股價漲了大約 2000%。\n\n影片來源：https://www.youtube.com/watch?v=IspvqI5na7c",
+    "duration": 86,
+    "tags": [
+      "AI 101",
+      "AI bubble",
+      "AI 大人說",
+      "AI 泡沫",
+      "ChatGPT",
+      "Claude",
+      "Google",
+      "Jared Bernstein",
+      "Jason Furman",
+      "Paul Krugman",
+      "人工智慧",
+      "克魯曼",
+      "護城河"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/FLxlTTe0wKE/maxresdefault.jpg",
+    "title": "歐巴馬的白宮首席經濟顧問 Jason Furman 說：嫌 Claude 太貴，它會教你搬去 ChatGPT #Shorts",
+    "view_count": 287
   },
   "FWhr8H0f9hQ": {
     "categories": [
@@ -12297,6 +12352,34 @@
     "title": "AI 寫的程式，怎麼證明沒有錯？Anthropic 新語言 Rattle，從漏密碼的那一行講起",
     "view_count": 2263
   },
+  "_cFTaj7pvB8": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-27",
+    "description": "高美淑（Go Mi-sook，고미숙）是韓國的古典文學評論家，40 多歲起沒有正職，在一個共學社群裡讀書、做研究。她在人文對談節目《인문 토크 인생학교》跟作家 Ahn Hee-kyung（안희경）聊 AI 時代怎麼過日子。她說，如果 AI 讓人不用再為了薪水勉強勞動，可以自己安排時間、組隊做事，那不是很好嗎？主持人提到，古羅馬是奴隸在工作，其他人才有空讀書。高美淑接著說，人類的哲學家和賢者都是無業，佛陀托缽，孔子投了 72 個地方都沒人用。孔子這句是玩笑話：《史記》寫的是他求見七十多位國君都沒被重用，而他年輕時和中年在魯國其實都當過官。\n\n影片來源：https://www.youtube.com/watch?v=P1HCoau3x2E",
+    "duration": 81,
+    "tags": [
+      "AI 取代工作",
+      "AI 大人說",
+      "Go Mi-sook",
+      "Shorts",
+      "人工智慧",
+      "哲學家",
+      "失業",
+      "孔子",
+      "韓國",
+      "高美淑",
+      "고미숙",
+      "안희경",
+      "인생학교"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/_cFTaj7pvB8/maxresdefault.jpg",
+    "title": "談到 AI 讓人不用上班，韓國古典學者高美淑說：歷史上的哲學家都是無業，孔子也求職沒人要 #Shorts",
+    "view_count": 802
+  },
   "_dXF4dOjsjY": {
     "categories": [
       "Science & Technology"
@@ -14070,6 +14153,32 @@
     "thumbnail": "https://i.ytimg.com/vi/eHQElh8GgkI/maxresdefault.jpg",
     "title": "8成市占的隱形冠軍 「3 大未來」要讓城市變礦山｜#財訊不漏接 EP058 #財訊podcast #電池回收",
     "view_count": 4141
+  },
+  "eHdp4yb3qEM": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-27",
+    "description": "Melanie Matchett Wood 是哈佛大學數學教授，研究數論。她在《科學人》的專訪裡說，一個人交出來的書面文件，再也不能證明他精通裡面的內容。以前數學博士訓練、評鑑、聘人、申請研究經費，都靠文件判斷一個人有多專業；以後會更常需要直接跟對方談，才知道他懂多少。\n\n影片來源：https://www.youtube.com/watch?v=mnWloYlTBNI",
+    "duration": 64,
+    "tags": [
+      "AI 大人說",
+      "Melanie Matchett Wood",
+      "Scientific American",
+      "Shorts",
+      "人工智慧",
+      "博士訓練",
+      "哈佛大學",
+      "數學",
+      "數論",
+      "面試",
+      "黎曼猜想"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/eHdp4yb3qEM/maxresdefault.jpg",
+    "title": "哈佛數學教授 Melanie Matchett Wood 說，寫好的文件再也不能證明你懂，以後得當面談才知道 #Shorts",
+    "view_count": 1733
   },
   "eHz1_TGAo4I": {
     "categories": [

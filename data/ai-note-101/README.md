@@ -13,6 +13,11 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts](ai-note-101_2R9Rt2ppaZY_keyframes.md) | 2026-12-27 |
+| [只給 Claude 一張照片，它蓋出一個可以走進去的九份](ai-note-101_EYIai6UEajA_keyframes.md) | 2026-12-27 |
+| [加州大學教授 Mikhail Belkin 說，很多 AI 現在解題全在腦子裡算完，只丟答案，不寫思考過程 #Shorts](ai-note-101_H5rAG_NIFrw_keyframes.md) | 2026-12-27 |
+| [LSTM 共同發明人施密德胡伯認為：現在花 1 兆買輝達 GPU，趨勢不變的話，五年後會賠掉 9000 億 #Shorts](ai-note-101_UOsfo6t5M60_keyframes.md) | 2026-12-27 |
+| [微軟 AI 執行長 Suleyman 說，AI 公司停不下來是因為彼此不信任，OpenAI 就是 Elon 不放心 DeepMind 才成立的 #Shorts](ai-note-101_hUP91uI3x8U_keyframes.md) | 2026-12-27 |
 | [做出 AI 的人，猜得到你的工作會怎麼變嗎？哈佛教授 Pinker：他們懂的是模型，不是社會 【AI 大人說】](ai-note-101_kFnLJw5OQt0_keyframes.md) | 2026-12-27 |
 | [連Anthropic自己也中招：內部AI代理不顧明確指示，拿掉91筆訓練範例，人工簽核照樣放行，員工幾週後才知道](ai-note-101_vB293bxVJ4c_keyframes.md) | 2026-12-27 |
 | [Google DeepMind 經濟學家 Alex Imas 認為：就算 AI 讓工程師一個抵十個，軟體業也可能反而請更多人 #Shorts](ai-note-101_EG8YAIvLT0w_keyframes.md) | 2026-12-26 |
