@@ -2382,6 +2382,27 @@
     "title": "Meta 首席 AI 長 Alexandr Wang：信箱相簿交給 OpenClaw，分析起來像 3 年心理諮商；agent 大多時候會壞，Muse 磨 7 個月才上線 【AI 大人說】",
     "view_count": 5766
   },
+  "6LK6MoH27q0": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-28",
+    "description": "【AI新聞快報 2026/12/28】\n\n中國企業的銀企直連通道遭駭客入侵，消息人士指出攻擊者借助了AI工具，個別企業資金被轉走。企業系統送出的付款指令，即使通過身分驗證，也可能違背公司的付款意願。後續採訪顯示，交易核驗成功攔下部分攻擊，企業也被建議增加獨立審核。AI究竟參與哪些步驟、實際損失多少，仍待調查釐清。\n\n片中照片：Group-IB © DL02042024（CC BY-SA 4.0）／Kingdee © Aiko Chung Kingdee（CC BY-SA 4.0）\n\n00:00 駭客冒名向銀行付款\n00:45 駭客怎麼冒名付款\n02:25 付款怎麼攔下來\n04:00 AI攻擊接連出現\n\n資料來源：\n・finance.caixin.com｜https://finance.caixin.com/2026-12-26/102519369.html\n・techcrunch.com｜https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\n・bloomberg.com｜https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin\n・scmp.com｜https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report\n・nbd.com.cn｜https://www.nbd.com.cn/rss/tonghuashun/articles/4688388.html\n・group-ib.com｜https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/\n\n配樂（依出場順序）：\n・薩提〈Gnossienne 第1號（數位鋼琴 Kawai CA49）〉，Will Hardy（YouTube 自錄） 演奏（CC BY 3.0；https://www.youtube.com/watch?v=oi0BWtw1XkY；https://creativecommons.org/licenses/by/3.0/）\n・Kevin MacLeod〈Groove Grove〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Groove_Grove_(ISRC_USUAN1200054).mp3；https://creativecommons.org/licenses/by/3.0）\n以上配樂經剪輯、調整音量。",
+    "duration": 362,
+    "tags": [
+      "AI新聞",
+      "AI輔助攻擊",
+      "付款審核",
+      "企業付款",
+      "金融資安",
+      "銀企直連"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/6LK6MoH27q0/maxresdefault.jpg",
+    "title": "銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？",
+    "view_count": 160
+  },
   "6OvEjZsRl4Q": {
     "categories": [
       "Science & Technology"
@@ -5308,6 +5329,29 @@
     "thumbnail": "https://i.ytimg.com/vi/Fh4heJn2EuE/maxresdefault.jpg",
     "title": "「還有比那更糟的事」一句話嚇崩比特幣　60小時蒸發 4 千億美元",
     "view_count": 2749
+  },
+  "FjD8XYUBkHU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-28",
+    "description": "Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。\n\n影片來源：https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "duration": 33,
+    "tags": [
+      "AI",
+      "Anthropic",
+      "Boris Cherny",
+      "Claude Code",
+      "Katelyn Lesse",
+      "Lex Fridman",
+      "Shorts",
+      "工程師"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/FjD8XYUBkHU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYyBlKE8wDw==&rs=AOn4CLDBrNp0U_ENwUUwNjt9zENkK3uYpA",
+    "title": "Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts",
+    "view_count": 406
   },
   "FjcRUxUZ290": {
     "categories": [
@@ -18701,6 +18745,20 @@
     "title": "台灣白天就能買美股了！23 小時交易怎麼下單？",
     "view_count": 1756
   },
+  "tCPh30kLqTk": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-28",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n04:00 各類資產\n06:00 2026極化\n10:30 獲利預期\n12:30 內部輪動\n16:30 順序不同\n19:40 AI擔憂\n22:00 晶片法案\n27:20 地緣衝突\n29:30 美股追蹤\n32:20 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 2010,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/tCPh30kLqTk/maxresdefault.jpg",
+    "title": "2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】",
+    "view_count": 53278
+  },
   "tFVq0jnAq0M": {
     "categories": [
       "Education"
@@ -20785,6 +20843,28 @@
     "thumbnail": "https://i.ytimg.com/vi/zUwslGenpUw/maxresdefault.jpg",
     "title": "台股大波動時代降臨！主動式全球金融ETF 抗震高配息幫你hold住｜峰哥、超馬芭樂│Smart投資教室",
     "view_count": 176
+  },
+  "zVHWctp_yWU": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-28",
+    "description": "原素材（Lex Fridman Podcast #507，2:33:49）：https://www.youtube.com/watch?v=Ghu6Od2nCuA\n\nClaude Code 的創造者把程式交給 AI 之後，工作反而越來越多。\nBoris Cherny 在 Lex Fridman Podcast 第 507 集，回顧從親手調整程式到全交給 Claude 的過程。\n他談到自己為何不想念手寫程式，以及人的瓶頸如何從打字轉成想出點子。\nKatelyn Lesse 也分享工程團隊同時推進多個專案的變化。\n最後回到 Boris 的經驗：工具越強，能接下的問題就越大。\n\n圖片署名：\n・Boris Cherny：AI Engineer｜https://ai.engineer/speakers/boris-cherny\n・Katelyn Lesse：ELC Annual｜https://sfelc.com/speaker/katelyn-lesse\n\n章節\n00:00 開場：AI 接走寫程式\n00:44 程式如何全交給 Claude\n03:35 不再手寫，瓶頸變成點子\n06:34 自動化越多，工作越多\n11:41 Mythos 與更大的問題",
+    "duration": 857,
+    "tags": [
+      "AI",
+      "Anthropic",
+      "Boris Cherny",
+      "Claude Code",
+      "Katelyn Lesse",
+      "Lex Fridman",
+      "工程師"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zVHWctp_yWU/maxresdefault.jpg",
+    "title": "Claude Code 的程式 100% 由 AI 寫，工程師就沒事做了嗎？創造者 Boris Cherny：反而更忙 【AI 大人說】",
+    "view_count": 401
   },
   "zbtpDpzI3Ts": {
     "categories": [

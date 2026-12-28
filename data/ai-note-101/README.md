@@ -13,6 +13,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？](ai-note-101_6LK6MoH27q0_keyframes.md) | 2026-12-28 |
+| [Claude Code 的程式 100% 由 AI 寫，工程師就沒事做了嗎？創造者 Boris Cherny：反而更忙 【AI 大人說】](ai-note-101_zVHWctp_yWU_keyframes.md) | 2026-12-28 |
 | [哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts](ai-note-101_2R9Rt2ppaZY_keyframes.md) | 2026-12-27 |
 | [只給 Claude 一張照片，它蓋出一個可以走進去的九份](ai-note-101_EYIai6UEajA_keyframes.md) | 2026-12-27 |
 | [歐巴馬的白宮首席經濟顧問 Jason Furman 說：嫌 Claude 太貴，它會教你搬去 ChatGPT #Shorts](ai-note-101_FLxlTTe0wKE_keyframes.md) | 2026-12-27 |
