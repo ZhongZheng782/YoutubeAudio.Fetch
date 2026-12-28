@@ -57,12 +57,57 @@
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_6LK6MoH27q0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
+      <title>不用登入、只送一個請求，為什麼就能讓網站當掉？資安公司 depthfirst 用 AI 掃 6 小時，找到藏了18年的漏洞 【AI 找漏洞】</title>
+      <guid isPermaLink="false">ai-note-101_An3yAW_pafU</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=An3yAW_pafU</link>
+      <description>&lt;p&gt;將近三成網站在用的網頁伺服器 nginx，今年修好兩個「長度算錯」的漏洞。第一個（CVE-2026-42945，又叫 NGINX Rift）2008 年就在，depthfirst 的 AI 分析系統掃 6 小時找到：量長度和放資料時用了不同的算法，資料寫出邊界。第二個（CVE-2026-27654）由 Calif 和 Claude 找到：減法減過頭，繞成天文數字。這支片講清楚兩個洞怎麼發生、AI 和人各做了哪一段、修補公開後多快有人動手，以及網站主現在要做什麼。&lt;br/&gt;&lt;br/&gt;修補狀態（2026年12月23日查證）：CVE-2026-42945 在 1.31.0／1.30.1 修好，CVE-2026-27654 在 1.29.7／1.28.3 修好；之後還有其他安全修補，請直接更新到目前的 1.31.11（主線版）或 1.30.9（穩定版）。用 Linux 套件安裝的，請安裝系統廠商的安全更新。&lt;br/&gt;&lt;br/&gt;片中照片：Linux © Larry Ewing (lewing@isc.tamu.edu) and The GIMP（Attribution）／Leo Lin（Tactile Manipulation Lab - UC Santa Cruz：https://tml.engineering.ucsc.edu/people/leo-lin/）&lt;br/&gt;&lt;br/&gt;00:00 網站門口的老洞&lt;br/&gt;00:56 盒子量得太小&lt;br/&gt;02:48 從當機到接管&lt;br/&gt;04:20 六小時和十八年&lt;br/&gt;05:59 三減五變天文數字&lt;br/&gt;07:35 兩個 Claude 兩個答案&lt;br/&gt;09:01 修補一出就開跑&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・nginx.org｜https://nginx.org/en/security_advisories.html&lt;br/&gt;・nginx.org｜https://nginx.org/en/CHANGES&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/2046b45aa0c6e712c216b9075886f3f26e9b4ca9&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/9739e755b8dd&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/ws-nginx&lt;br/&gt;・depthfirst.com｜https://depthfirst.com/research/nginx-rift-achieving-nginx-rce-via-an-18-year-old-vulnerability&lt;br/&gt;・cveawg.mitre.org｜https://cveawg.mitre.org/api/cve/CVE-2026-42945&lt;br/&gt;・nginx.org｜https://nginx.org/en/docs/http/ngx_http_dav_module.html&lt;br/&gt;・blog.calif.io｜https://blog.calif.io/p/claude-humans-vs-nginx-cve-2026-27654&lt;br/&gt;・helpnetsecurity.com｜https://www.helpnetsecurity.com/2026/05/18/ngnix-vulnerability-exploited-cve-2026-42945/&lt;br/&gt;・nginx.org｜https://nginx.org/en/download.html&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/3dbce2882117&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_An3yAW_pafU_keyframes/ai-note-101_An3yAW_pafU_000012.jpg" alt="不用登入、只送一個請求，為什麼就能讓網站當掉？資安公司 depthfirst 用 AI 掃 6 小時，找到藏了18年的漏洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;將近三成網站在用的網頁伺服器 nginx，今年修好兩個「長度算錯」的漏洞。第一個（CVE-2026-42945，又叫 NGINX Rift）2008 年就在，depthfirst 的 AI 分析系統掃 6 小時找到：量長度和放資料時用了不同的算法，資料寫出邊界。第二個（CVE-2026-27654）由 Calif 和 Claude 找到：減法減過頭，繞成天文數字。這支片講清楚兩個洞怎麼發生、AI 和人各做了哪一段、修補公開後多快有人動手，以及網站主現在要做什麼。&lt;br/&gt;&lt;br/&gt;修補狀態（2026年12月23日查證）：CVE-2026-42945 在 1.31.0／1.30.1 修好，CVE-2026-27654 在 1.29.7／1.28.3 修好；之後還有其他安全修補，請直接更新到目前的 1.31.11（主線版）或 1.30.9（穩定版）。用 Linux 套件安裝的，請安裝系統廠商的安全更新。&lt;br/&gt;&lt;br/&gt;片中照片：Linux © Larry Ewing (lewing@isc.tamu.edu) and The GIMP（Attribution）／Leo Lin（Tactile Manipulation Lab - UC Santa Cruz：https://tml.engineering.ucsc.edu/people/leo-lin/）&lt;br/&gt;&lt;br/&gt;00:00 網站門口的老洞&lt;br/&gt;00:56 盒子量得太小&lt;br/&gt;02:48 從當機到接管&lt;br/&gt;04:20 六小時和十八年&lt;br/&gt;05:59 三減五變天文數字&lt;br/&gt;07:35 兩個 Claude 兩個答案&lt;br/&gt;09:01 修補一出就開跑&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・nginx.org｜https://nginx.org/en/security_advisories.html&lt;br/&gt;・nginx.org｜https://nginx.org/en/CHANGES&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/2046b45aa0c6e712c216b9075886f3f26e9b4ca9&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/9739e755b8dd&lt;br/&gt;・w3techs.com｜https://w3techs.com/technologies/details/ws-nginx&lt;br/&gt;・depthfirst.com｜https://depthfirst.com/research/nginx-rift-achieving-nginx-rce-via-an-18-year-old-vulnerability&lt;br/&gt;・cveawg.mitre.org｜https://cveawg.mitre.org/api/cve/CVE-2026-42945&lt;br/&gt;・nginx.org｜https://nginx.org/en/docs/http/ngx_http_dav_module.html&lt;br/&gt;・blog.calif.io｜https://blog.calif.io/p/claude-humans-vs-nginx-cve-2026-27654&lt;br/&gt;・helpnetsecurity.com｜https://www.helpnetsecurity.com/2026/05/18/ngnix-vulnerability-exploited-cve-2026-42945/&lt;br/&gt;・nginx.org｜https://nginx.org/en/download.html&lt;br/&gt;・github.com｜https://github.com/nginx/nginx/commit/3dbce2882117&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_An3yAW_pafU_keyframes/ai-note-101_An3yAW_pafU_000012.jpg" alt="不用登入、只送一個請求，為什麼就能讓網站當掉？資安公司 depthfirst 用 AI 掃 6 小時，找到藏了18年的漏洞 【AI 找漏洞】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_An3yAW_pafU.m4a" type="audio/mp4" length="19832451"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>將近三成網站在用的網頁伺服器 nginx，今年修好兩個「長度算錯」的漏洞。第一個（CVE-2026-42945，又叫 NGINX Rift）2008 年就在，depthfirst 的 AI 分析系統掃 6 小時找到：量長度和放資料時用了不同的算法，資料寫出邊界。第二個（CVE-2026-27654）由 Calif 和 Claude 找到：減法減過頭，繞成天文數字。這支片講清楚兩個洞怎麼發生、AI 和人各做了哪一段、修補公開後多快有人動手，以及網站主現在要做什麼。
+
+修補狀態（2026年12月23日查證）：CVE-2026-42945 在 1.31.0／1.30.1 修好，CVE-2026-27654 在 1.29.7／1.28.3 修好；之後還有其他安全修補，請直接更新到目前的 1.31.11（主線版）或 1.30.9（穩定版）。用 Linux 套件安裝的，請安裝系統廠商的安全更新。
+
+片中照片：Linux © Larry Ewing (lewing@isc.tamu.edu) and The GIMP（Attribution）／Leo Lin（Tactile Manipulation Lab - UC Santa Cruz：https://tml.engineering.ucsc.edu/people/leo-lin/）
+
+00:00 網站門口的老洞
+00:56 盒子量得太小
+02:48 從當機到接管
+04:20 六小時和十八年
+05:59 三減五變天文數字
+07:35 兩個 Claude 兩個答案
+09:01 修補一出就開跑
+
+資料來源：
+・nginx.org｜https://nginx.org/en/security_advisories.html
+・nginx.org｜https://nginx.org/en/CHANGES
+・github.com｜https://github.com/nginx/nginx/commit/2046b45aa0c6e712c216b9075886f3f26e9b4ca9
+・github.com｜https://github.com/nginx/nginx/commit/9739e755b8dd
+・w3techs.com｜https://w3techs.com/technologies/details/ws-nginx
+・depthfirst.com｜https://depthfirst.com/research/nginx-rift-achieving-nginx-rce-via-an-18-year-old-vulnerability
+・cveawg.mitre.org｜https://cveawg.mitre.org/api/cve/CVE-2026-42945
+・nginx.org｜https://nginx.org/en/docs/http/ngx_http_dav_module.html
+・blog.calif.io｜https://blog.calif.io/p/claude-humans-vs-nginx-cve-2026-27654
+・helpnetsecurity.com｜https://www.helpnetsecurity.com/2026/05/18/ngnix-vulnerability-exploited-cve-2026-42945/
+・nginx.org｜https://nginx.org/en/download.html
+・github.com｜https://github.com/nginx/nginx/commit/3dbce2882117</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:29</itunes:duration>
+      <itunes:keywords>AI, AI找漏洞, Calif, Claude, NGINX Rift, depthfirst, nginx, 漏洞, 網頁伺服器, 緩衝區溢位, 資安</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_An3yAW_pafU_keyframes/ai-note-101_An3yAW_pafU_000012.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_An3yAW_pafU_keyframes/ai-note-101_An3yAW_pafU_000012.jpg"/>
+      <media:community><media:statistics views="188"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_An3yAW_pafU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
       <title>Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_FjD8XYUBkHU</guid>
       <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=FjD8XYUBkHU</link>
-      <description>&lt;p&gt;Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ghu6Od2nCuA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/FjD8XYUBkHU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYyBlKE8wDw==&amp;amp;rs=AOn4CLDBrNp0U_ENwUUwNjt9zENkK3uYpA" alt="Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ghu6Od2nCuA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/FjD8XYUBkHU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYyBlKE8wDw==&amp;amp;rs=AOn4CLDBrNp0U_ENwUUwNjt9zENkK3uYpA" alt="Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ghu6Od2nCuA&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_FjD8XYUBkHU_keyframes/ai-note-101_FjD8XYUBkHU_000006.jpg" alt="Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=Ghu6Od2nCuA&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_FjD8XYUBkHU_keyframes/ai-note-101_FjD8XYUBkHU_000006.jpg" alt="Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_FjD8XYUBkHU.m4a" type="audio/mp4" length="963396"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>Boris Cherny 是 Claude Code 的創造者，也帶領這個產品的團隊。他在 Lex Fridman Podcast 第 507 集，被主持人問到 Anthropic 官方 10 月在 X 上的說法：Claude Code 的程式碼大約 90% 是 Claude 寫的，現在到多少了？他回答，其實已經 100% 大約一年了，當時只是還在核對最後那 10% 該算誰寫的，想把數字講準。他說的 100%，指的是 Claude Code 這個產品自己的程式碼。
@@ -71,10 +116,128 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:33</itunes:duration>
       <itunes:keywords>AI, Anthropic, Boris Cherny, Claude Code, Katelyn Lesse, Lex Fridman, Shorts, 工程師</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/FjD8XYUBkHU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYyBlKE8wDw==&amp;rs=AOn4CLDBrNp0U_ENwUUwNjt9zENkK3uYpA"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/FjD8XYUBkHU/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYYyBlKE8wDw==&amp;rs=AOn4CLDBrNp0U_ENwUUwNjt9zENkK3uYpA"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_FjD8XYUBkHU_keyframes/ai-note-101_FjD8XYUBkHU_000006.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_FjD8XYUBkHU_keyframes/ai-note-101_FjD8XYUBkHU_000006.jpg"/>
       <media:community><media:statistics views="406"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_FjD8XYUBkHU.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>前澳洲總理陸克文說，習近平每天早上照鏡子時怎麼想，真的會左右台海是戰還是和 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_JaqPwr9-Bb0</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=JaqPwr9-Bb0</link>
+      <description>&lt;p&gt;陸克文（Kevin Rudd）是前澳洲總理，也當過澳洲駐美大使，牛津大學的博士論文寫的就是習近平的世界觀。他上美國智庫大西洋理事會的節目，跟執行長 Frederick Kempe 對談（2026 年 12 月 9 日上架），講到自己發明的「SMTX 公式」，意思是「習近平的刮鬍鏡測試」。他說，在一黨專政、只有一個領導人的國家，習近平每天早上照鏡子時怎麼想，真的會左右台灣海峽是戰還是和。他接著解釋，嚇阻永遠是兩件事加起來：一是美國整體的軍力，包括傳統武器和核武；二是對方評估美國有沒有動用這些軍力的政治意志和決心。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=zCO4qNqdh3w&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/JaqPwr9-Bb0/maxresdefault.jpg" alt="前澳洲總理陸克文說，習近平每天早上照鏡子時怎麼想，真的會左右台海是戰還是和 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;陸克文（Kevin Rudd）是前澳洲總理，也當過澳洲駐美大使，牛津大學的博士論文寫的就是習近平的世界觀。他上美國智庫大西洋理事會的節目，跟執行長 Frederick Kempe 對談（2026 年 12 月 9 日上架），講到自己發明的「SMTX 公式」，意思是「習近平的刮鬍鏡測試」。他說，在一黨專政、只有一個領導人的國家，習近平每天早上照鏡子時怎麼想，真的會左右台灣海峽是戰還是和。他接著解釋，嚇阻永遠是兩件事加起來：一是美國整體的軍力，包括傳統武器和核武；二是對方評估美國有沒有動用這些軍力的政治意志和決心。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=zCO4qNqdh3w&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/JaqPwr9-Bb0/maxresdefault.jpg" alt="前澳洲總理陸克文說，習近平每天早上照鏡子時怎麼想，真的會左右台海是戰還是和 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_JaqPwr9-Bb0.m4a" type="audio/mp4" length="3256201"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>陸克文（Kevin Rudd）是前澳洲總理，也當過澳洲駐美大使，牛津大學的博士論文寫的就是習近平的世界觀。他上美國智庫大西洋理事會的節目，跟執行長 Frederick Kempe 對談（2026 年 12 月 9 日上架），講到自己發明的「SMTX 公式」，意思是「習近平的刮鬍鏡測試」。他說，在一黨專政、只有一個領導人的國家，習近平每天早上照鏡子時怎麼想，真的會左右台灣海峽是戰還是和。他接著解釋，嚇阻永遠是兩件事加起來：一是美國整體的軍力，包括傳統武器和核武；二是對方評估美國有沒有動用這些軍力的政治意志和決心。
+
+影片來源：https://www.youtube.com/watch?v=zCO4qNqdh3w</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:34</itunes:duration>
+      <itunes:keywords>Atlantic Council, Kevin Rudd, Shorts, 台海, 嚇阻, 川普, 習近平, 陸克文</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/JaqPwr9-Bb0/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/JaqPwr9-Bb0/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2096"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>Google X 創辦人 Sebastian Thrun 說，做 Waymo 自駕車其實比開一家新的披薩店容易 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_fFg01uunI00</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=fFg01uunI00</link>
+      <description>&lt;p&gt;Sebastian Thrun（塞巴斯蒂安・特龍）創辦了 Google X，也帶出後來變成 Waymo 的 Google 自駕車計畫。他上 Marina Mogilko（瑪麗娜・莫吉爾科）的節目 Silicon Valley Girl，被問到是什麼讓優秀的人不敢做突破性的點子。他說做 Waymo 其實比開一家新的披薩店容易：披薩連鎖店募不到一百億美元，人也難請，每家賣的都差不多，利潤又薄；做自駕車，全世界最好的工程師會自己跑來，價錢也能收得更高。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9jyAYHFLEd0&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/fFg01uunI00/maxresdefault.jpg" alt="Google X 創辦人 Sebastian Thrun 說，做 Waymo 自駕車其實比開一家新的披薩店容易 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Sebastian Thrun（塞巴斯蒂安・特龍）創辦了 Google X，也帶出後來變成 Waymo 的 Google 自駕車計畫。他上 Marina Mogilko（瑪麗娜・莫吉爾科）的節目 Silicon Valley Girl，被問到是什麼讓優秀的人不敢做突破性的點子。他說做 Waymo 其實比開一家新的披薩店容易：披薩連鎖店募不到一百億美元，人也難請，每家賣的都差不多，利潤又薄；做自駕車，全世界最好的工程師會自己跑來，價錢也能收得更高。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=9jyAYHFLEd0&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/fFg01uunI00/maxresdefault.jpg" alt="Google X 創辦人 Sebastian Thrun 說，做 Waymo 自駕車其實比開一家新的披薩店容易 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_fFg01uunI00.m4a" type="audio/mp4" length="2128072"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Sebastian Thrun（塞巴斯蒂安・特龍）創辦了 Google X，也帶出後來變成 Waymo 的 Google 自駕車計畫。他上 Marina Mogilko（瑪麗娜・莫吉爾科）的節目 Silicon Valley Girl，被問到是什麼讓優秀的人不敢做突破性的點子。他說做 Waymo 其實比開一家新的披薩店容易：披薩連鎖店募不到一百億美元，人也難請，每家賣的都差不多，利潤又薄；做自駕車，全世界最好的工程師會自己跑來，價錢也能收得更高。
+
+影片來源：https://www.youtube.com/watch?v=9jyAYHFLEd0</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:03</itunes:duration>
+      <itunes:keywords>AI, AI 101, AI 大人說, Google X, Sebastian Thrun, Shorts, Silicon Valley Girl, Waymo, 人工智慧, 創業, 特龍, 矽谷, 自駕車</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/fFg01uunI00/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/fFg01uunI00/maxresdefault.jpg"/>
+      <media:community><media:statistics views="293"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>89 歲解剖學家養老孟司認為，世界上已經有 70 億個智慧，人工再做一個太浪費 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_hTFvf7S4jgo</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=hTFvf7S4jgo</link>
+      <description>&lt;p&gt;養老孟司是日本的解剖學家、東京大學名譽教授，也是暢銷書《傻瓜的圍牆》的作者，今年 89 歲。他上日本電視節目《深層NEWS》，主持人提到 Anthropic 共同創辦人 Clark 認為 AI 超越人類智慧的「奇點」已經到了，問他怎麼看。他說，「人工智慧」這個詞是他年輕時出現的，當時他馬上就想：世界上都有 70 億個智慧了，為什麼還要人工做一個，應該先把現有的用得更好。在他看來，這種想法等於認定人類就只有這點程度，會讓年輕人失去幹勁。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=bk4txVhKDuo&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hTFvf7S4jgo/maxresdefault.jpg" alt="89 歲解剖學家養老孟司認為，世界上已經有 70 億個智慧，人工再做一個太浪費 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;養老孟司是日本的解剖學家、東京大學名譽教授，也是暢銷書《傻瓜的圍牆》的作者，今年 89 歲。他上日本電視節目《深層NEWS》，主持人提到 Anthropic 共同創辦人 Clark 認為 AI 超越人類智慧的「奇點」已經到了，問他怎麼看。他說，「人工智慧」這個詞是他年輕時出現的，當時他馬上就想：世界上都有 70 億個智慧了，為什麼還要人工做一個，應該先把現有的用得更好。在他看來，這種想法等於認定人類就只有這點程度，會讓年輕人失去幹勁。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=bk4txVhKDuo&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/hTFvf7S4jgo/maxresdefault.jpg" alt="89 歲解剖學家養老孟司認為，世界上已經有 70 億個智慧，人工再做一個太浪費 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_hTFvf7S4jgo.m4a" type="audio/mp4" length="1980907"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>養老孟司是日本的解剖學家、東京大學名譽教授，也是暢銷書《傻瓜的圍牆》的作者，今年 89 歲。他上日本電視節目《深層NEWS》，主持人提到 Anthropic 共同創辦人 Clark 認為 AI 超越人類智慧的「奇點」已經到了，問他怎麼看。他說，「人工智慧」這個詞是他年輕時出現的，當時他馬上就想：世界上都有 70 億個智慧了，為什麼還要人工做一個，應該先把現有的用得更好。在他看來，這種想法等於認定人類就只有這點程度，會讓年輕人失去幹勁。
+
+影片來源：https://www.youtube.com/watch?v=bk4txVhKDuo</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:03</itunes:duration>
+      <itunes:keywords>AI 101, AI 大人說, Shorts, Yoro Takeshi, バカの壁, 人工智慧, 傻瓜的圍牆, 奇點, 日本, 東京大學, 深層NEWS, 解剖學, 養老孟司</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/hTFvf7S4jgo/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/hTFvf7S4jgo/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2050"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>AI 教父 Hinton 說，喊「不全速衝就輸給中國」的人，正是當初不管 Nvidia 晶片流進中國的人 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_t8byO9vw1ys</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=t8byO9vw1ys</link>
+      <description>&lt;p&gt;Geoffrey Hinton（傑佛瑞・辛頓）是諾貝爾物理獎得主，早年的神經網路研究是今天 AI 的基礎，被稱為 AI 教父。他上美國 ABC 新聞節目《This Week》接受 George Stephanopoulos 專訪（2026 年 12 月 27 日上架），被問到美國的 AI 能不能放慢腳步。他說，喊著不全速衝就會被中國超前的人，正是當初對 Nvidia 晶片流進中國視而不見的人；他沒有點名是誰。他也說，中國超前的擔心是真的，但同時是不管制 AI 的絕佳藉口。他認為 AI 軍備競賽跟全球核戰一樣沒有贏家，沒想清楚要跟什麼樣的智慧共享地球就做出超級智慧，人類很可能會被消滅。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=8VaxRMgN2EM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/t8byO9vw1ys/maxresdefault.jpg" alt="AI 教父 Hinton 說，喊「不全速衝就輸給中國」的人，正是當初不管 Nvidia 晶片流進中國的人 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Geoffrey Hinton（傑佛瑞・辛頓）是諾貝爾物理獎得主，早年的神經網路研究是今天 AI 的基礎，被稱為 AI 教父。他上美國 ABC 新聞節目《This Week》接受 George Stephanopoulos 專訪（2026 年 12 月 27 日上架），被問到美國的 AI 能不能放慢腳步。他說，喊著不全速衝就會被中國超前的人，正是當初對 Nvidia 晶片流進中國視而不見的人；他沒有點名是誰。他也說，中國超前的擔心是真的，但同時是不管制 AI 的絕佳藉口。他認為 AI 軍備競賽跟全球核戰一樣沒有贏家，沒想清楚要跟什麼樣的智慧共享地球就做出超級智慧，人類很可能會被消滅。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=8VaxRMgN2EM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/t8byO9vw1ys/maxresdefault.jpg" alt="AI 教父 Hinton 說，喊「不全速衝就輸給中國」的人，正是當初不管 Nvidia 晶片流進中國的人 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_t8byO9vw1ys.m4a" type="audio/mp4" length="2191425"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Geoffrey Hinton（傑佛瑞・辛頓）是諾貝爾物理獎得主，早年的神經網路研究是今天 AI 的基礎，被稱為 AI 教父。他上美國 ABC 新聞節目《This Week》接受 George Stephanopoulos 專訪（2026 年 12 月 27 日上架），被問到美國的 AI 能不能放慢腳步。他說，喊著不全速衝就會被中國超前的人，正是當初對 Nvidia 晶片流進中國視而不見的人；他沒有點名是誰。他也說，中國超前的擔心是真的，但同時是不管制 AI 的絕佳藉口。他認為 AI 軍備競賽跟全球核戰一樣沒有贏家，沒想清楚要跟什麼樣的智慧共享地球就做出超級智慧，人類很可能會被消滅。
+
+影片來源：https://www.youtube.com/watch?v=8VaxRMgN2EM</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:09</itunes:duration>
+      <itunes:keywords>ABC News, AI, AI 101, AI 大人說, AI 教父, AI 監管, Geoffrey Hinton, Nvidia, Shorts, 中國, 人工智慧, 超級智慧, 輝達, 辛頓</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/t8byO9vw1ys/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/t8byO9vw1ys/maxresdefault.jpg"/>
+      <media:community><media:statistics views="352"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>台海會不會打起來？前澳洲總理陸克文：要看北京信不信美國擋得住，而且真的會出手</title>
+      <guid isPermaLink="false">ai-note-101_uQcrLvq658I</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=uQcrLvq658I</link>
+      <description>&lt;p&gt;原素材（Atlantic Council《Inflection Points with Frederick Kempe》，43 分 32 秒）：https://www.youtube.com/watch?v=zCO4qNqdh3w&lt;br/&gt;&lt;br/&gt;台海嚇阻，陸克文拿習近平早上照的那面刮鬍鏡來解釋。&lt;br/&gt;前澳洲總理 Kevin Rudd 在大西洋理事會與 Frederick Kempe 對談，談美國的軍力與政治決心。&lt;br/&gt;他說能力仍在，讓北京起疑的是美國是否願意出手，川普難以預測也可能讓對方算錯。&lt;br/&gt;談到 2028 年初的台灣選舉，他強調這不是大概會發生的戰爭預測，而是需要留意的可能性。&lt;br/&gt;對談於 2026 年 12 月 9 日上架，早於邁阿密峰會；片中看法是陸克文個人的判斷。&lt;br/&gt;旁白補充軍售資訊截至 2026 年 12 月 27 日。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・愛國者飛彈：Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg © Ministerie van Defensie（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陸克文為什麼研究習近平&lt;br/&gt;00:41 刮鬍鏡測試：能力加意願&lt;br/&gt;02:54 美國擋不擋得住&lt;br/&gt;04:02 北京起疑的是美國決心&lt;br/&gt;05:36 2028 年初的風險與保留&lt;br/&gt;06:52 川普難預測，最怕嚇阻失敗&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_uQcrLvq658I_keyframes/ai-note-101_uQcrLvq658I_000000.jpg" alt="台海會不會打起來？前澳洲總理陸克文：要看北京信不信美國擋得住，而且真的會出手" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Atlantic Council《Inflection Points with Frederick Kempe》，43 分 32 秒）：https://www.youtube.com/watch?v=zCO4qNqdh3w&lt;br/&gt;&lt;br/&gt;台海嚇阻，陸克文拿習近平早上照的那面刮鬍鏡來解釋。&lt;br/&gt;前澳洲總理 Kevin Rudd 在大西洋理事會與 Frederick Kempe 對談，談美國的軍力與政治決心。&lt;br/&gt;他說能力仍在，讓北京起疑的是美國是否願意出手，川普難以預測也可能讓對方算錯。&lt;br/&gt;談到 2028 年初的台灣選舉，他強調這不是大概會發生的戰爭預測，而是需要留意的可能性。&lt;br/&gt;對談於 2026 年 12 月 9 日上架，早於邁阿密峰會；片中看法是陸克文個人的判斷。&lt;br/&gt;旁白補充軍售資訊截至 2026 年 12 月 27 日。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・愛國者飛彈：Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg © Ministerie van Defensie（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 陸克文為什麼研究習近平&lt;br/&gt;00:41 刮鬍鏡測試：能力加意願&lt;br/&gt;02:54 美國擋不擋得住&lt;br/&gt;04:02 北京起疑的是美國決心&lt;br/&gt;05:36 2028 年初的風險與保留&lt;br/&gt;06:52 川普難預測，最怕嚇阻失敗&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_uQcrLvq658I_keyframes/ai-note-101_uQcrLvq658I_000000.jpg" alt="台海會不會打起來？前澳洲總理陸克文：要看北京信不信美國擋得住，而且真的會出手" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_uQcrLvq658I.m4a" type="audio/mp4" length="18343785"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Atlantic Council《Inflection Points with Frederick Kempe》，43 分 32 秒）：https://www.youtube.com/watch?v=zCO4qNqdh3w
+
+台海嚇阻，陸克文拿習近平早上照的那面刮鬍鏡來解釋。
+前澳洲總理 Kevin Rudd 在大西洋理事會與 Frederick Kempe 對談，談美國的軍力與政治決心。
+他說能力仍在，讓北京起疑的是美國是否願意出手，川普難以預測也可能讓對方算錯。
+談到 2028 年初的台灣選舉，他強調這不是大概會發生的戰爭預測，而是需要留意的可能性。
+對談於 2026 年 12 月 9 日上架，早於邁阿密峰會；片中看法是陸克文個人的判斷。
+旁白補充軍售資訊截至 2026 年 12 月 27 日。
+
+圖片署名：
+・愛國者飛彈：Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg © Ministerie van Defensie（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Operatie-active-fence-Installatie-van-het-Nederlandse-Patriot-luchtverdedigingssysteem-in-Turkije.jpg
+
+章節
+00:00 陸克文為什麼研究習近平
+00:41 刮鬍鏡測試：能力加意願
+02:54 美國擋不擋得住
+04:02 北京起疑的是美國決心
+05:36 2028 年初的風險與保留
+06:52 川普難預測，最怕嚇阻失敗</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:08:55</itunes:duration>
+      <itunes:keywords>Atlantic Council, Kevin Rudd, 台海, 嚇阻, 川普, 習近平, 陸克文</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_uQcrLvq658I_keyframes/ai-note-101_uQcrLvq658I_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_uQcrLvq658I_keyframes/ai-note-101_uQcrLvq658I_000000.jpg"/>
+      <media:community><media:statistics views="1835"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_uQcrLvq658I.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>Claude Code 的程式 100% 由 AI 寫，工程師就沒事做了嗎？創造者 Boris Cherny：反而更忙 【AI 大人說】</title>
