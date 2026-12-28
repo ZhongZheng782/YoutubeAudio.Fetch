@@ -16,6 +16,8 @@
 | [銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？](ai-note-101_6LK6MoH27q0_keyframes.md) | 2026-12-28 |
 | [不用登入、只送一個請求，為什麼就能讓網站當掉？資安公司 depthfirst 用 AI 掃 6 小時，找到藏了18年的漏洞 【AI 找漏洞】](ai-note-101_An3yAW_pafU_keyframes.md) | 2026-12-28 |
 | [Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts](ai-note-101_FjD8XYUBkHU_keyframes.md) | 2026-12-28 |
+| [前澳洲總理陸克文說，習近平每天早上照鏡子時怎麼想，真的會左右台海是戰還是和 #Shorts](ai-note-101_JaqPwr9-Bb0_keyframes.md) | 2026-12-28 |
+| [89 歲解剖學家養老孟司認為，世界上已經有 70 億個智慧，人工再做一個太浪費 #Shorts](ai-note-101_hTFvf7S4jgo_keyframes.md) | 2026-12-28 |
 | [台海會不會打起來？前澳洲總理陸克文：要看北京信不信美國擋得住，而且真的會出手](ai-note-101_uQcrLvq658I_keyframes.md) | 2026-12-28 |
 | [Claude Code 的程式 100% 由 AI 寫，工程師就沒事做了嗎？創造者 Boris Cherny：反而更忙 【AI 大人說】](ai-note-101_zVHWctp_yWU_keyframes.md) | 2026-12-28 |
 | [哈佛心理學教授 Pinker 認為，發明技術的人也料不到大家會怎麼用：雷射後來拿去除刺青、聽 CD #Shorts](ai-note-101_2R9Rt2ppaZY_keyframes.md) | 2026-12-27 |
