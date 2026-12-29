@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [研究在家上班二十年的史丹佛經濟學家 Nick Bloom，勸自己念大學的小孩：暑期工別找遠距的 #Shorts](ai-note-101_Fqa2Z6p51-c_keyframes.md) | 2026-12-29 |
 | [川普會不會再打古巴？他在海湖莊園記者會說可能打到底，也說現在不必，接下來看三件事](ai-note-101_kJbiUWxDI-Y_keyframes.md) | 2026-12-29 |
 | [Block 裁掉四成，教全公司用 AI 的團隊後來呢？帶隊主管：一個月內全找到新工作 【AI 大人說】](ai-note-101_vOz4i_1h_-w_keyframes.md) | 2026-12-29 |
 | [剛畢業找不到工作，只能怪 AI 嗎？史丹佛經濟學家 Bloom 勸自己的學生：一週進公司三、四天 【AI 大人說】](ai-note-101_xSgjWCf9l_Y_keyframes.md) | 2026-12-29 |
