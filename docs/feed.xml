@@ -9,19 +9,39 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg"/>
     <image>
-      <url>https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg</url>
+      <url>https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】首爾大學教授千正熙：我們用 AI 寫完論文，隔天別人就有類似結果，我猜是我教會了 AI #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_1isfwXIgDH0</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=1isfwXIgDH0</link>
+      <description>&lt;p&gt;千正熙（천정희，Cheon Jung-hee，漢字為音譯）是首爾大學數理科學部教授，專長是密碼學，自己也開公司做加密技術。2026 年 12 月，他上韓國節目「언더스탠딩」（Understanding）談 AI 與資安，提到他們跟 AI 一起寫完論文，才過一天，別人就做出類似的結果。他說這可能是巧合，但這種情況明顯變多了，他的其中一個猜測是自己教會了 AI，下一個人再問同一個 AI，就問到了學得更多的 AI。這是他個人的推測，目前沒有證據證實。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=1PLL_-RgDyY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg" alt="【AI 101】首爾大學教授千正熙：我們用 AI 寫完論文，隔天別人就有類似結果，我猜是我教會了 AI #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;千正熙（천정희，Cheon Jung-hee，漢字為音譯）是首爾大學數理科學部教授，專長是密碼學，自己也開公司做加密技術。2026 年 12 月，他上韓國節目「언더스탠딩」（Understanding）談 AI 與資安，提到他們跟 AI 一起寫完論文，才過一天，別人就做出類似的結果。他說這可能是巧合，但這種情況明顯變多了，他的其中一個猜測是自己教會了 AI，下一個人再問同一個 AI，就問到了學得更多的 AI。這是他個人的推測，目前沒有證據證實。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=1PLL_-RgDyY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg" alt="【AI 101】首爾大學教授千正熙：我們用 AI 寫完論文，隔天別人就有類似結果，我猜是我教會了 AI #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_1isfwXIgDH0.m4a" type="audio/mp4" length="1777676"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>千正熙（천정희，Cheon Jung-hee，漢字為音譯）是首爾大學數理科學部教授，專長是密碼學，自己也開公司做加密技術。2026 年 12 月，他上韓國節目「언더스탠딩」（Understanding）談 AI 與資安，提到他們跟 AI 一起寫完論文，才過一天，別人就做出類似的結果。他說這可能是巧合，但這種情況明顯變多了，他的其中一個猜測是自己教會了 AI，下一個人再問同一個 AI，就問到了學得更多的 AI。這是他個人的推測，目前沒有證據證實。
+
+影片來源：https://www.youtube.com/watch?v=1PLL_-RgDyY</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:56</itunes:duration>
+      <itunes:keywords>AI 大人說, AI 寫論文, AI 訓練資料, Cheon Jung-hee, Shorts, 千正熙, 密碼學, 資安, 資料外流, 首爾大學, 언더스탠딩, 천정희</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/1isfwXIgDH0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYNSA0KH8wDw==&amp;rs=AOn4CLATqCDLPACViFi7mUuWvbqnu_fpFg"/>
+      <media:community><media:statistics views="1233"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>【AI 101】麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_3IFIfS9dcv0</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=3IFIfS9dcv0</link>
-      <description>&lt;p&gt;森迪爾・穆蘭納珊（Sendhil Mullainathan）是麻省理工學院的經濟學家、《匱乏經濟學》作者，跟同事寫過一篇論文，檢驗大型語言模型是不是真的理解概念。他在 Intrepid Growth Partners 的 Podcast〈Do AIs Understand?〉上，從老師考學生講起：問 50 題就敢說學生懂了整個領域，是因為人懂東西的方式就那幾種。同一套考題拿來考 AI，等於假設它懂的方式跟人一樣。他說 AI 會通過考試，卻在別的地方錯得讓人意外，所以他開始懷疑這些考試適不適合拿來測 AI。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=c2LgWcCXsbM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg" alt="【AI 101】麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;森迪爾・穆蘭納珊（Sendhil Mullainathan）是麻省理工學院的經濟學家、《匱乏經濟學》作者，跟同事寫過一篇論文，檢驗大型語言模型是不是真的理解概念。他在 Intrepid Growth Partners 的 Podcast〈Do AIs Understand?〉上，從老師考學生講起：問 50 題就敢說學生懂了整個領域，是因為人懂東西的方式就那幾種。同一套考題拿來考 AI，等於假設它懂的方式跟人一樣。他說 AI 會通過考試，卻在別的地方錯得讓人意外，所以他開始懷疑這些考試適不適合拿來測 AI。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=c2LgWcCXsbM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg" alt="【AI 101】麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;森迪爾・穆蘭納珊（Sendhil Mullainathan）是麻省理工學院的經濟學家、《匱乏經濟學》作者，跟同事寫過一篇論文，檢驗大型語言模型是不是真的理解概念。他在 Intrepid Growth Partners 的 Podcast〈Do AIs Understand?〉上，從老師考學生講起：問 50 題就敢說學生懂了整個領域，是因為人懂東西的方式就那幾種。同一套考題拿來考 AI，等於假設它懂的方式跟人一樣。他說 AI 會通過考試，卻在別的地方錯得讓人意外，所以他開始懷疑這些考試適不適合拿來測 AI。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=c2LgWcCXsbM&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg" alt="【AI 101】麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;森迪爾・穆蘭納珊（Sendhil Mullainathan）是麻省理工學院的經濟學家、《匱乏經濟學》作者，跟同事寫過一篇論文，檢驗大型語言模型是不是真的理解概念。他在 Intrepid Growth Partners 的 Podcast〈Do AIs Understand?〉上，從老師考學生講起：問 50 題就敢說學生懂了整個領域，是因為人懂東西的方式就那幾種。同一套考題拿來考 AI，等於假設它懂的方式跟人一樣。他說 AI 會通過考試，卻在別的地方錯得讓人意外，所以他開始懷疑這些考試適不適合拿來測 AI。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=c2LgWcCXsbM&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg" alt="【AI 101】麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_3IFIfS9dcv0.m4a" type="audio/mp4" length="4754454"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>森迪爾・穆蘭納珊（Sendhil Mullainathan）是麻省理工學院的經濟學家、《匱乏經濟學》作者，跟同事寫過一篇論文，檢驗大型語言模型是不是真的理解概念。他在 Intrepid Growth Partners 的 Podcast〈Do AIs Understand?〉上，從老師考學生講起：問 50 題就敢說學生懂了整個領域，是因為人懂東西的方式就那幾種。同一套考題拿來考 AI，等於假設它懂的方式跟人一樣。他說 AI 會通過考試，卻在別的地方錯得讓人意外，所以他開始懷疑這些考試適不適合拿來測 AI。
@@ -30,10 +50,11 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:29</itunes:duration>
       <itunes:keywords>AI, AI 評測, AI大人說, LLM, MIT, Sendhil Mullainathan, 人工智慧, 大型語言模型, 穆蘭納珊, 麻省理工</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/3IFIfS9dcv0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg"/>
       <media:community><media:statistics views="1140"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_3IFIfS9dcv0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】研究在家上班二十年的史丹佛經濟學家 Nick Bloom，勸自己念大學的小孩：暑期工別找遠距的 #Shorts</title>
@@ -61,8 +82,8 @@
       <guid isPermaLink="false">ai-note-101_HM47FkueDW0</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=HM47FkueDW0</link>
-      <description>&lt;p&gt;《人類大歷史》作者哈拉瑞（Yuval Noah Harari）靜坐冥想了 26 年。他在 Mindfulness and AI Festival 的視訊對談上說，這兩三年他越常跟 AI 打交道，就越不把腦中的念頭當成自己，因為那些念頭越來越像大型語言模型。他有時候會問自己：正在說、正在想的這句話，怎麼知道下一個字是什麼？他的答案是不知道。他說，這讓他跟念頭之間有了距離：念頭會影響他，但他不是他的念頭。這是他個人的冥想經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=5snuZNHUkDw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HM47FkueDW0/maxresdefault.jpg" alt="【AI 101】《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;《人類大歷史》作者哈拉瑞（Yuval Noah Harari）靜坐冥想了 26 年。他在 Mindfulness and AI Festival 的視訊對談上說，這兩三年他越常跟 AI 打交道，就越不把腦中的念頭當成自己，因為那些念頭越來越像大型語言模型。他有時候會問自己：正在說、正在想的這句話，怎麼知道下一個字是什麼？他的答案是不知道。他說，這讓他跟念頭之間有了距離：念頭會影響他，但他不是他的念頭。這是他個人的冥想經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=5snuZNHUkDw&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HM47FkueDW0/maxresdefault.jpg" alt="【AI 101】《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;《人類大歷史》作者哈拉瑞（Yuval Noah Harari）靜坐冥想了 26 年。他在 Mindfulness and AI Festival 的視訊對談上說，這兩三年他越常跟 AI 打交道，就越不把腦中的念頭當成自己，因為那些念頭越來越像大型語言模型。他有時候會問自己：正在說、正在想的這句話，怎麼知道下一個字是什麼？他的答案是不知道。他說，這讓他跟念頭之間有了距離：念頭會影響他，但他不是他的念頭。這是他個人的冥想經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=5snuZNHUkDw&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HM47FkueDW0_keyframes/ai-note-101_HM47FkueDW0_000000.jpg" alt="【AI 101】《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;《人類大歷史》作者哈拉瑞（Yuval Noah Harari）靜坐冥想了 26 年。他在 Mindfulness and AI Festival 的視訊對談上說，這兩三年他越常跟 AI 打交道，就越不把腦中的念頭當成自己，因為那些念頭越來越像大型語言模型。他有時候會問自己：正在說、正在想的這句話，怎麼知道下一個字是什麼？他的答案是不知道。他說，這讓他跟念頭之間有了距離：念頭會影響他，但他不是他的念頭。這是他個人的冥想經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=5snuZNHUkDw&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HM47FkueDW0_keyframes/ai-note-101_HM47FkueDW0_000000.jpg" alt="【AI 101】《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_HM47FkueDW0.m4a" type="audio/mp4" length="2112873"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>《人類大歷史》作者哈拉瑞（Yuval Noah Harari）靜坐冥想了 26 年。他在 Mindfulness and AI Festival 的視訊對談上說，這兩三年他越常跟 AI 打交道，就越不把腦中的念頭當成自己，因為那些念頭越來越像大型語言模型。他有時候會問自己：正在說、正在想的這句話，怎麼知道下一個字是什麼？他的答案是不知道。他說，這讓他跟念頭之間有了距離：念頭會影響他，但他不是他的念頭。這是他個人的冥想經驗。
@@ -71,18 +92,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:08</itunes:duration>
       <itunes:keywords>AI 101, AI 大人說, LLM, Shorts, Yuval Noah Harari, 人工智慧, 人類大歷史, 冥想, 哈拉瑞, 大型語言模型, 念頭, 正念</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/HM47FkueDW0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/HM47FkueDW0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HM47FkueDW0_keyframes/ai-note-101_HM47FkueDW0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HM47FkueDW0_keyframes/ai-note-101_HM47FkueDW0_000000.jpg"/>
       <media:community><media:statistics views="996"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_HM47FkueDW0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_UUuxvFTryE8</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=UUuxvFTryE8</link>
-      <description>&lt;p&gt;史蒂芬・沃爾夫勒姆（Stephen Wolfram）是物理學家，做出數學軟體 Mathematica 和問答網站 Wolfram|Alpha。2026 年 12 月，他上 Ryan Peterman 的節目，主持人說網路上有人嫌他太有自信。他說，自己進入一個領域時，都假設一定有人比他懂得多，後來常常發現並沒有，大型語言模型也是這樣：他寫過一份 ChatGPT 的簡單解說，AI 業界發明過關鍵技術的人竟然也來讀，因為大家其實不太知道它是怎麼運作的。這是他個人的觀察，他也自嘲這段話自大到嚇人。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fXyRLOkDz0o&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UUuxvFTryE8/maxresdefault.jpg" alt="【AI 101】Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;史蒂芬・沃爾夫勒姆（Stephen Wolfram）是物理學家，做出數學軟體 Mathematica 和問答網站 Wolfram|Alpha。2026 年 12 月，他上 Ryan Peterman 的節目，主持人說網路上有人嫌他太有自信。他說，自己進入一個領域時，都假設一定有人比他懂得多，後來常常發現並沒有，大型語言模型也是這樣：他寫過一份 ChatGPT 的簡單解說，AI 業界發明過關鍵技術的人竟然也來讀，因為大家其實不太知道它是怎麼運作的。這是他個人的觀察，他也自嘲這段話自大到嚇人。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fXyRLOkDz0o&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/UUuxvFTryE8/maxresdefault.jpg" alt="【AI 101】Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;史蒂芬・沃爾夫勒姆（Stephen Wolfram）是物理學家，做出數學軟體 Mathematica 和問答網站 Wolfram|Alpha。2026 年 12 月，他上 Ryan Peterman 的節目，主持人說網路上有人嫌他太有自信。他說，自己進入一個領域時，都假設一定有人比他懂得多，後來常常發現並沒有，大型語言模型也是這樣：他寫過一份 ChatGPT 的簡單解說，AI 業界發明過關鍵技術的人竟然也來讀，因為大家其實不太知道它是怎麼運作的。這是他個人的觀察，他也自嘲這段話自大到嚇人。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fXyRLOkDz0o&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_UUuxvFTryE8_keyframes/ai-note-101_UUuxvFTryE8_000000.jpg" alt="【AI 101】Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;史蒂芬・沃爾夫勒姆（Stephen Wolfram）是物理學家，做出數學軟體 Mathematica 和問答網站 Wolfram|Alpha。2026 年 12 月，他上 Ryan Peterman 的節目，主持人說網路上有人嫌他太有自信。他說，自己進入一個領域時，都假設一定有人比他懂得多，後來常常發現並沒有，大型語言模型也是這樣：他寫過一份 ChatGPT 的簡單解說，AI 業界發明過關鍵技術的人竟然也來讀，因為大家其實不太知道它是怎麼運作的。這是他個人的觀察，他也自嘲這段話自大到嚇人。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=fXyRLOkDz0o&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_UUuxvFTryE8_keyframes/ai-note-101_UUuxvFTryE8_000000.jpg" alt="【AI 101】Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_UUuxvFTryE8.m4a" type="audio/mp4" length="3583776"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>史蒂芬・沃爾夫勒姆（Stephen Wolfram）是物理學家，做出數學軟體 Mathematica 和問答網站 Wolfram|Alpha。2026 年 12 月，他上 Ryan Peterman 的節目，主持人說網路上有人嫌他太有自信。他說，自己進入一個領域時，都假設一定有人比他懂得多，後來常常發現並沒有，大型語言模型也是這樣：他寫過一份 ChatGPT 的簡單解說，AI 業界發明過關鍵技術的人竟然也來讀，因為大家其實不太知道它是怎麼運作的。這是他個人的觀察，他也自嘲這段話自大到嚇人。
@@ -91,18 +113,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:49</itunes:duration>
       <itunes:keywords>AI 101, AI 大人說, ChatGPT, LLM, Mathematica, Ryan Peterman, Shorts, Stephen Wolfram, Wolfram Alpha, 人工智慧, 大型語言模型, 沃爾夫勒姆</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/UUuxvFTryE8/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/UUuxvFTryE8/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_UUuxvFTryE8_keyframes/ai-note-101_UUuxvFTryE8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_UUuxvFTryE8_keyframes/ai-note-101_UUuxvFTryE8_000000.jpg"/>
       <media:community><media:statistics views="2348"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_UUuxvFTryE8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_d_g8HoqkXi4</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=d_g8HoqkXi4</link>
-      <description>&lt;p&gt;David Thorstad 是美國范德堡大學的哲學教授，寫過論文〈Against the Singularity Hypothesis〉反駁「AI 會越來越快地自我改進」的假設，也曾在牛津大學的全球優先研究所，跟 Nick Bostrom、Toby Ord 這些帶起 AI 滅絕風險討論的學者共事。他上 Cal Newport 的節目，補充 AI 末日論的來歷：他說大約早十年，同一套故事的主角是會自我複製的奈米機器人，一個變兩個、兩個變四個，最後淹沒整個地球；現在最知名的 AI 末日論者 Eliezer Yudkowsky，當時還想造出 AI 奇點來擋住奈米機器人。他認為，這次的劇本跟上次幾乎一模一樣。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=BJdmtPN_4Ck&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/d_g8HoqkXi4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBIKDswDw==&amp;amp;rs=AOn4CLCTJzsJi1e7NRNMi56L2bxRP5kVJw" alt="【AI 101】哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;David Thorstad 是美國范德堡大學的哲學教授，寫過論文〈Against the Singularity Hypothesis〉反駁「AI 會越來越快地自我改進」的假設，也曾在牛津大學的全球優先研究所，跟 Nick Bostrom、Toby Ord 這些帶起 AI 滅絕風險討論的學者共事。他上 Cal Newport 的節目，補充 AI 末日論的來歷：他說大約早十年，同一套故事的主角是會自我複製的奈米機器人，一個變兩個、兩個變四個，最後淹沒整個地球；現在最知名的 AI 末日論者 Eliezer Yudkowsky，當時還想造出 AI 奇點來擋住奈米機器人。他認為，這次的劇本跟上次幾乎一模一樣。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=BJdmtPN_4Ck&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/d_g8HoqkXi4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBIKDswDw==&amp;amp;rs=AOn4CLCTJzsJi1e7NRNMi56L2bxRP5kVJw" alt="【AI 101】哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;David Thorstad 是美國范德堡大學的哲學教授，寫過論文〈Against the Singularity Hypothesis〉反駁「AI 會越來越快地自我改進」的假設，也曾在牛津大學的全球優先研究所，跟 Nick Bostrom、Toby Ord 這些帶起 AI 滅絕風險討論的學者共事。他上 Cal Newport 的節目，補充 AI 末日論的來歷：他說大約早十年，同一套故事的主角是會自我複製的奈米機器人，一個變兩個、兩個變四個，最後淹沒整個地球；現在最知名的 AI 末日論者 Eliezer Yudkowsky，當時還想造出 AI 奇點來擋住奈米機器人。他認為，這次的劇本跟上次幾乎一模一樣。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=BJdmtPN_4Ck&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_d_g8HoqkXi4_keyframes/ai-note-101_d_g8HoqkXi4_000000.jpg" alt="【AI 101】哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;David Thorstad 是美國范德堡大學的哲學教授，寫過論文〈Against the Singularity Hypothesis〉反駁「AI 會越來越快地自我改進」的假設，也曾在牛津大學的全球優先研究所，跟 Nick Bostrom、Toby Ord 這些帶起 AI 滅絕風險討論的學者共事。他上 Cal Newport 的節目，補充 AI 末日論的來歷：他說大約早十年，同一套故事的主角是會自我複製的奈米機器人，一個變兩個、兩個變四個，最後淹沒整個地球；現在最知名的 AI 末日論者 Eliezer Yudkowsky，當時還想造出 AI 奇點來擋住奈米機器人。他認為，這次的劇本跟上次幾乎一模一樣。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=BJdmtPN_4Ck&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_d_g8HoqkXi4_keyframes/ai-note-101_d_g8HoqkXi4_000000.jpg" alt="【AI 101】哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_d_g8HoqkXi4.m4a" type="audio/mp4" length="1643863"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>David Thorstad 是美國范德堡大學的哲學教授，寫過論文〈Against the Singularity Hypothesis〉反駁「AI 會越來越快地自我改進」的假設，也曾在牛津大學的全球優先研究所，跟 Nick Bostrom、Toby Ord 這些帶起 AI 滅絕風險討論的學者共事。他上 Cal Newport 的節目，補充 AI 末日論的來歷：他說大約早十年，同一套故事的主角是會自我複製的奈米機器人，一個變兩個、兩個變四個，最後淹沒整個地球；現在最知名的 AI 末日論者 Eliezer Yudkowsky，當時還想造出 AI 奇點來擋住奈米機器人。他認為，這次的劇本跟上次幾乎一模一樣。
@@ -111,18 +134,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:51</itunes:duration>
       <itunes:keywords>AI 101, AI 大人說, AI 安全, AI 末日論, Cal Newport, David Thorstad, Eliezer Yudkowsky, Shorts, 人工智慧, 奇點, 奈米機器人, 超級智慧</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/d_g8HoqkXi4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBIKDswDw==&amp;rs=AOn4CLCTJzsJi1e7NRNMi56L2bxRP5kVJw"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/d_g8HoqkXi4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBIKDswDw==&amp;rs=AOn4CLCTJzsJi1e7NRNMi56L2bxRP5kVJw"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_d_g8HoqkXi4_keyframes/ai-note-101_d_g8HoqkXi4_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_d_g8HoqkXi4_keyframes/ai-note-101_d_g8HoqkXi4_000000.jpg"/>
       <media:community><media:statistics views="820"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_d_g8HoqkXi4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_ewmXW-7iex8</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=ewmXW-7iex8</link>
-      <description>&lt;p&gt;Hadi Hariri 在開發工具公司 JetBrains 待了將近 17 年，程式語言 Kotlin 就是這家公司做的，他今年 9 月底離職。2026 年 12 月，他上 David Giard 主持的節目 Technology and Friends，談到程式寫好之後送給同事審查的這一關。他說自己就遇過：他叫自己的 AI 去審，AI 回了一篇很長的說明，另一頭的同事收到後，也交給 AI 處理。他開玩笑說，那不如叫兩邊的 AI 自己去談，大家去打高爾夫，還說這種事已經在發生了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=CNskm92xN-4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ewmXW-7iex8/maxresdefault.jpg" alt="【AI 101】在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Hadi Hariri 在開發工具公司 JetBrains 待了將近 17 年，程式語言 Kotlin 就是這家公司做的，他今年 9 月底離職。2026 年 12 月，他上 David Giard 主持的節目 Technology and Friends，談到程式寫好之後送給同事審查的這一關。他說自己就遇過：他叫自己的 AI 去審，AI 回了一篇很長的說明，另一頭的同事收到後，也交給 AI 處理。他開玩笑說，那不如叫兩邊的 AI 自己去談，大家去打高爾夫，還說這種事已經在發生了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=CNskm92xN-4&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/ewmXW-7iex8/maxresdefault.jpg" alt="【AI 101】在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;Hadi Hariri 在開發工具公司 JetBrains 待了將近 17 年，程式語言 Kotlin 就是這家公司做的，他今年 9 月底離職。2026 年 12 月，他上 David Giard 主持的節目 Technology and Friends，談到程式寫好之後送給同事審查的這一關。他說自己就遇過：他叫自己的 AI 去審，AI 回了一篇很長的說明，另一頭的同事收到後，也交給 AI 處理。他開玩笑說，那不如叫兩邊的 AI 自己去談，大家去打高爾夫，還說這種事已經在發生了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=CNskm92xN-4&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ewmXW-7iex8_keyframes/ai-note-101_ewmXW-7iex8_000000.jpg" alt="【AI 101】在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Hadi Hariri 在開發工具公司 JetBrains 待了將近 17 年，程式語言 Kotlin 就是這家公司做的，他今年 9 月底離職。2026 年 12 月，他上 David Giard 主持的節目 Technology and Friends，談到程式寫好之後送給同事審查的這一關。他說自己就遇過：他叫自己的 AI 去審，AI 回了一篇很長的說明，另一頭的同事收到後，也交給 AI 處理。他開玩笑說，那不如叫兩邊的 AI 自己去談，大家去打高爾夫，還說這種事已經在發生了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=CNskm92xN-4&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ewmXW-7iex8_keyframes/ai-note-101_ewmXW-7iex8_000000.jpg" alt="【AI 101】在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_ewmXW-7iex8.m4a" type="audio/mp4" length="2191645"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>Hadi Hariri 在開發工具公司 JetBrains 待了將近 17 年，程式語言 Kotlin 就是這家公司做的，他今年 9 月底離職。2026 年 12 月，他上 David Giard 主持的節目 Technology and Friends，談到程式寫好之後送給同事審查的這一關。他說自己就遇過：他叫自己的 AI 去審，AI 回了一篇很長的說明，另一頭的同事收到後，也交給 AI 處理。他開玩笑說，那不如叫兩邊的 AI 自己去談，大家去打高爾夫，還說這種事已經在發生了。
@@ -131,10 +155,11 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:09</itunes:duration>
       <itunes:keywords>AI 101, AI 代理, AI 大人說, AI 寫程式, Hadi Hariri, JetBrains, Kotlin, Shorts, code review, pull request, 人工智慧, 程式審查, 軟體工程師</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/ewmXW-7iex8/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/ewmXW-7iex8/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ewmXW-7iex8_keyframes/ai-note-101_ewmXW-7iex8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ewmXW-7iex8_keyframes/ai-note-101_ewmXW-7iex8_000000.jpg"/>
       <media:community><media:statistics views="695"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_ewmXW-7iex8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】川普會不會再打古巴？他在海湖莊園記者會說可能打到底，也說現在不必，接下來看三件事</title>
@@ -179,8 +204,8 @@
       <guid isPermaLink="false">ai-note-101_oOzAXr-zm54</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=oOzAXr-zm54</link>
-      <description>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家。2026 年 12 月，他上韓國節目《머니포커스》，談到 AI 為什麼這麼會找軟體的錯誤。他說，程式語言對人類是外語，沒有人一出生就在學 Python，所以過去七十年的軟體，就像一個二十幾歲才到韓國學韓文的瑞典人寫的小說：文法都對，瑞典朋友讀了直說厲害，韓國文學教授一看卻處處不對勁。對 AI 來說，程式語言則是母語，所以人寫的程式哪裡怪，它很容易就看得出來。這是他用來解釋的比喻。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=iCu3IdqQMcM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/oOzAXr-zm54/maxresdefault.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家。2026 年 12 月，他上韓國節目《머니포커스》，談到 AI 為什麼這麼會找軟體的錯誤。他說，程式語言對人類是外語，沒有人一出生就在學 Python，所以過去七十年的軟體，就像一個二十幾歲才到韓國學韓文的瑞典人寫的小說：文法都對，瑞典朋友讀了直說厲害，韓國文學教授一看卻處處不對勁。對 AI 來說，程式語言則是母語，所以人寫的程式哪裡怪，它很容易就看得出來。這是他用來解釋的比喻。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=iCu3IdqQMcM&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/oOzAXr-zm54/maxresdefault.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家。2026 年 12 月，他上韓國節目《머니포커스》，談到 AI 為什麼這麼會找軟體的錯誤。他說，程式語言對人類是外語，沒有人一出生就在學 Python，所以過去七十年的軟體，就像一個二十幾歲才到韓國學韓文的瑞典人寫的小說：文法都對，瑞典朋友讀了直說厲害，韓國文學教授一看卻處處不對勁。對 AI 來說，程式語言則是母語，所以人寫的程式哪裡怪，它很容易就看得出來。這是他用來解釋的比喻。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=iCu3IdqQMcM&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oOzAXr-zm54_keyframes/ai-note-101_oOzAXr-zm54_000000.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家。2026 年 12 月，他上韓國節目《머니포커스》，談到 AI 為什麼這麼會找軟體的錯誤。他說，程式語言對人類是外語，沒有人一出生就在學 Python，所以過去七十年的軟體，就像一個二十幾歲才到韓國學韓文的瑞典人寫的小說：文法都對，瑞典朋友讀了直說厲害，韓國文學教授一看卻處處不對勁。對 AI 來說，程式語言則是母語，所以人寫的程式哪裡怪，它很容易就看得出來。這是他用來解釋的比喻。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=iCu3IdqQMcM&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oOzAXr-zm54_keyframes/ai-note-101_oOzAXr-zm54_000000.jpg" alt="【AI 101】KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_oOzAXr-zm54.m4a" type="audio/mp4" length="2233227"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>金大植（Daeshik Kim，김대식）是韓國科學技術院（KAIST）教授、腦科學家。2026 年 12 月，他上韓國節目《머니포커스》，談到 AI 為什麼這麼會找軟體的錯誤。他說，程式語言對人類是外語，沒有人一出生就在學 Python，所以過去七十年的軟體，就像一個二十幾歲才到韓國學韓文的瑞典人寫的小說：文法都對，瑞典朋友讀了直說厲害，韓國文學教授一看卻處處不對勁。對 AI 來說，程式語言則是母語，所以人寫的程式哪裡怪，它很容易就看得出來。這是他用來解釋的比喻。
@@ -189,18 +214,53 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:10</itunes:duration>
       <itunes:keywords>AI 101, AI 大人說, AI 寫程式, AI 抓 bug, Daeshik Kim, KAIST, Python, Shorts, 人工智慧, 程式語言, 軟體漏洞, 金大植, 김대식</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/oOzAXr-zm54/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/oOzAXr-zm54/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oOzAXr-zm54_keyframes/ai-note-101_oOzAXr-zm54_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oOzAXr-zm54_keyframes/ai-note-101_oOzAXr-zm54_000000.jpg"/>
       <media:community><media:statistics views="1540"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_oOzAXr-zm54.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】微軟讓 AI 改寫 Linux 的漏洞修補，成功率從一成拉到八成；剩下那兩成，攻擊者還能從哪裡鑽進來？ 【AI 攻防：駭客大會現場】</title>
+      <guid isPermaLink="false">ai-note-101_oWH3sYFoGvQ</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=oWH3sYFoGvQ</link>
+      <description>&lt;p&gt;原素材（Linux Plumbers Conference 2026，53 分 3 秒）：https://www.youtube.com/watch?v=Gi_aKgdjUHw&lt;br/&gt;&lt;br/&gt;AI 改好了程式，測試全過，漏洞卻可能還在。&lt;br/&gt;微軟 Azure Linux 團隊的 Kanishk Bansal 與 Balakumaran Kannan，在 Linux Plumbers Conference 2026 分享漏洞處理流程。&lt;br/&gt;從判斷哪些漏洞與自己的系統有關，到把上游修補改寫成舊版能用的版本，他們展示 AI、固定規則與人工審查各自負責什麼。&lt;br/&gt;分工、測試與失敗筆記提升了修補成功率，最後仍要確認攻擊入口是否關閉。&lt;br/&gt;台下的提問也帶出更新空窗的風險，以及測試通過與真正修好的差別。&lt;br/&gt;演講錄影：Linux Plumbers Conference 官方頻道（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 一半的漏洞修補交給 AI&lt;br/&gt;01:43 一個月 470 個漏洞，哪些可以不修&lt;br/&gt;03:51 AI 修程式，怎麼從一成做到八成&lt;br/&gt;12:32 台下質疑專門流程的必要性&lt;br/&gt;14:06 測試全過，洞為什麼還開著&lt;br/&gt;17:30 修補公開後的更新空窗&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oWH3sYFoGvQ_keyframes/ai-note-101_oWH3sYFoGvQ_000054.jpg" alt="【AI 101】微軟讓 AI 改寫 Linux 的漏洞修補，成功率從一成拉到八成；剩下那兩成，攻擊者還能從哪裡鑽進來？ 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Linux Plumbers Conference 2026，53 分 3 秒）：https://www.youtube.com/watch?v=Gi_aKgdjUHw&lt;br/&gt;&lt;br/&gt;AI 改好了程式，測試全過，漏洞卻可能還在。&lt;br/&gt;微軟 Azure Linux 團隊的 Kanishk Bansal 與 Balakumaran Kannan，在 Linux Plumbers Conference 2026 分享漏洞處理流程。&lt;br/&gt;從判斷哪些漏洞與自己的系統有關，到把上游修補改寫成舊版能用的版本，他們展示 AI、固定規則與人工審查各自負責什麼。&lt;br/&gt;分工、測試與失敗筆記提升了修補成功率，最後仍要確認攻擊入口是否關閉。&lt;br/&gt;台下的提問也帶出更新空窗的風險，以及測試通過與真正修好的差別。&lt;br/&gt;演講錄影：Linux Plumbers Conference 官方頻道（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 一半的漏洞修補交給 AI&lt;br/&gt;01:43 一個月 470 個漏洞，哪些可以不修&lt;br/&gt;03:51 AI 修程式，怎麼從一成做到八成&lt;br/&gt;12:32 台下質疑專門流程的必要性&lt;br/&gt;14:06 測試全過，洞為什麼還開著&lt;br/&gt;17:30 修補公開後的更新空窗&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oWH3sYFoGvQ_keyframes/ai-note-101_oWH3sYFoGvQ_000054.jpg" alt="【AI 101】微軟讓 AI 改寫 Linux 的漏洞修補，成功率從一成拉到八成；剩下那兩成，攻擊者還能從哪裡鑽進來？ 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_oWH3sYFoGvQ.m4a" type="audio/mp4" length="38378957"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Linux Plumbers Conference 2026，53 分 3 秒）：https://www.youtube.com/watch?v=Gi_aKgdjUHw
+
+AI 改好了程式，測試全過，漏洞卻可能還在。
+微軟 Azure Linux 團隊的 Kanishk Bansal 與 Balakumaran Kannan，在 Linux Plumbers Conference 2026 分享漏洞處理流程。
+從判斷哪些漏洞與自己的系統有關，到把上游修補改寫成舊版能用的版本，他們展示 AI、固定規則與人工審查各自負責什麼。
+分工、測試與失敗筆記提升了修補成功率，最後仍要確認攻擊入口是否關閉。
+台下的提問也帶出更新空窗的風險，以及測試通過與真正修好的差別。
+演講錄影：Linux Plumbers Conference 官方頻道（CC BY）
+
+章節
+00:00 一半的漏洞修補交給 AI
+01:43 一個月 470 個漏洞，哪些可以不修
+03:51 AI 修程式，怎麼從一成做到八成
+12:32 台下質疑專門流程的必要性
+14:06 測試全過，洞為什麼還開著
+17:30 修補公開後的更新空窗</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:18:34</itunes:duration>
+      <itunes:keywords>AI, Azure Linux, Balakumaran Kannan, Kanishk Bansal, Linux Plumbers Conference, SWE-agent, 漏洞修補, 資安</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oWH3sYFoGvQ_keyframes/ai-note-101_oWH3sYFoGvQ_000054.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_oWH3sYFoGvQ_keyframes/ai-note-101_oWH3sYFoGvQ_000054.jpg"/>
+      <media:community><media:statistics views="3305"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_oWH3sYFoGvQ.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_qJM29VRI58A</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=qJM29VRI58A</link>
-      <description>&lt;p&gt;Gina Raimondo 當過美國商務部長，任內負責管制先進晶片賣到中國。2026 年 12 月她上 The Bulwark 的節目《Receipts》，接受 Catherine Rampell 專訪，談美國國會通過的出口管制法案：這項法案要求荷蘭、日本等國跟著限制晶片製造設備賣給中國。她說自己支持，因為她在白宮和東京當面請過荷蘭、日本首相管制設備出口，他們不一定照做。艾司摩爾（ASML）是荷蘭做曝光機的公司，她轉述對方官員的說法：美國有一千家跟艾司摩爾一樣大的公司，我們只有一家。她同情他們的處境，但認為國家安全不能標價。「一千家」是她轉述的談判說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=NVX_R_dn1aY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/qJM29VRI58A/maxresdefault.jpg" alt="【AI 101】前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Gina Raimondo 當過美國商務部長，任內負責管制先進晶片賣到中國。2026 年 12 月她上 The Bulwark 的節目《Receipts》，接受 Catherine Rampell 專訪，談美國國會通過的出口管制法案：這項法案要求荷蘭、日本等國跟著限制晶片製造設備賣給中國。她說自己支持，因為她在白宮和東京當面請過荷蘭、日本首相管制設備出口，他們不一定照做。艾司摩爾（ASML）是荷蘭做曝光機的公司，她轉述對方官員的說法：美國有一千家跟艾司摩爾一樣大的公司，我們只有一家。她同情他們的處境，但認為國家安全不能標價。「一千家」是她轉述的談判說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=NVX_R_dn1aY&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/qJM29VRI58A/maxresdefault.jpg" alt="【AI 101】前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;Gina Raimondo 當過美國商務部長，任內負責管制先進晶片賣到中國。2026 年 12 月她上 The Bulwark 的節目《Receipts》，接受 Catherine Rampell 專訪，談美國國會通過的出口管制法案：這項法案要求荷蘭、日本等國跟著限制晶片製造設備賣給中國。她說自己支持，因為她在白宮和東京當面請過荷蘭、日本首相管制設備出口，他們不一定照做。艾司摩爾（ASML）是荷蘭做曝光機的公司，她轉述對方官員的說法：美國有一千家跟艾司摩爾一樣大的公司，我們只有一家。她同情他們的處境，但認為國家安全不能標價。「一千家」是她轉述的談判說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=NVX_R_dn1aY&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qJM29VRI58A_keyframes/ai-note-101_qJM29VRI58A_000000.jpg" alt="【AI 101】前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Gina Raimondo 當過美國商務部長，任內負責管制先進晶片賣到中國。2026 年 12 月她上 The Bulwark 的節目《Receipts》，接受 Catherine Rampell 專訪，談美國國會通過的出口管制法案：這項法案要求荷蘭、日本等國跟著限制晶片製造設備賣給中國。她說自己支持，因為她在白宮和東京當面請過荷蘭、日本首相管制設備出口，他們不一定照做。艾司摩爾（ASML）是荷蘭做曝光機的公司，她轉述對方官員的說法：美國有一千家跟艾司摩爾一樣大的公司，我們只有一家。她同情他們的處境，但認為國家安全不能標價。「一千家」是她轉述的談判說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=NVX_R_dn1aY&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qJM29VRI58A_keyframes/ai-note-101_qJM29VRI58A_000000.jpg" alt="【AI 101】前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_qJM29VRI58A.m4a" type="audio/mp4" length="2789905"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>Gina Raimondo 當過美國商務部長，任內負責管制先進晶片賣到中國。2026 年 12 月她上 The Bulwark 的節目《Receipts》，接受 Catherine Rampell 專訪，談美國國會通過的出口管制法案：這項法案要求荷蘭、日本等國跟著限制晶片製造設備賣給中國。她說自己支持，因為她在白宮和東京當面請過荷蘭、日本首相管制設備出口，他們不一定照做。艾司摩爾（ASML）是荷蘭做曝光機的公司，她轉述對方官員的說法：美國有一千家跟艾司摩爾一樣大的公司，我們只有一家。她同情他們的處境，但認為國家安全不能標價。「一千家」是她轉述的談判說法，不是統計數字。
@@ -209,10 +269,11 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:30</itunes:duration>
       <itunes:keywords>AI, AI 大人說, ASML, Catherine Rampell, Gina Raimondo, Shorts, The Bulwark, 出口管制, 半導體, 日本, 晶片管制, 曝光機, 艾司摩爾, 荷蘭, 黃仁勳</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/qJM29VRI58A/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/qJM29VRI58A/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qJM29VRI58A_keyframes/ai-note-101_qJM29VRI58A_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_qJM29VRI58A_keyframes/ai-note-101_qJM29VRI58A_000000.jpg"/>
       <media:community><media:statistics views="157"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_qJM29VRI58A.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】教 1 萬 2 千人用 AI 代理的團隊整組被裁，一個月內全找到新工作｜前 Block 主管 Angie Jones #Shorts</title>
@@ -232,6 +293,26 @@
       <itunes:image href="https://i.ytimg.com/vi/sFr7mvBwZv0/maxresdefault.jpg"/>
       <media:thumbnail url="https://i.ytimg.com/vi/sFr7mvBwZv0/maxresdefault.jpg"/>
       <media:community><media:statistics views="881"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】MIT 經濟學家 David Autor 說：AI 讓投履歷變得太容易，人人履歷都完美，公司改看名校和經驗 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_svYAQp3FsN0</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=svYAQp3FsN0</link>
+      <description>&lt;p&gt;David Autor 是 MIT 經濟學教授，專門研究科技怎麼改變工作和薪水。2026 年 12 月，他和哈佛經濟學家 Larry Katz 一起上研究機構 J-PAL 的 Podcast《J-PAL Voices》，談 AI 對就業市場的影響。他說，AI 讓每個人都拿得出完美的履歷和求職信，雇主反而更難看出誰適合，於是開始挑名校畢業、背景傳統的人，或是乾脆只請有經驗的人。他認為這是 AI 帶來的間接後果，而且看起來對經濟的影響不小。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=yNwBTyM7SsA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/svYAQp3FsN0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYVSBUKGUwDw==&amp;amp;rs=AOn4CLDiP4QfB207SFgZn7YxABEx58qvVQ" alt="【AI 101】MIT 經濟學家 David Autor 說：AI 讓投履歷變得太容易，人人履歷都完美，公司改看名校和經驗 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;David Autor 是 MIT 經濟學教授，專門研究科技怎麼改變工作和薪水。2026 年 12 月，他和哈佛經濟學家 Larry Katz 一起上研究機構 J-PAL 的 Podcast《J-PAL Voices》，談 AI 對就業市場的影響。他說，AI 讓每個人都拿得出完美的履歷和求職信，雇主反而更難看出誰適合，於是開始挑名校畢業、背景傳統的人，或是乾脆只請有經驗的人。他認為這是 AI 帶來的間接後果，而且看起來對經濟的影響不小。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=yNwBTyM7SsA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/svYAQp3FsN0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYVSBUKGUwDw==&amp;amp;rs=AOn4CLDiP4QfB207SFgZn7YxABEx58qvVQ" alt="【AI 101】MIT 經濟學家 David Autor 說：AI 讓投履歷變得太容易，人人履歷都完美，公司改看名校和經驗 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_svYAQp3FsN0.m4a" type="audio/mp4" length="1862266"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>David Autor 是 MIT 經濟學教授，專門研究科技怎麼改變工作和薪水。2026 年 12 月，他和哈佛經濟學家 Larry Katz 一起上研究機構 J-PAL 的 Podcast《J-PAL Voices》，談 AI 對就業市場的影響。他說，AI 讓每個人都拿得出完美的履歷和求職信，雇主反而更難看出誰適合，於是開始挑名校畢業、背景傳統的人，或是乾脆只請有經驗的人。他認為這是 AI 帶來的間接後果，而且看起來對經濟的影響不小。
+
+影片來源：https://www.youtube.com/watch?v=yNwBTyM7SsA</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:58</itunes:duration>
+      <itunes:keywords>AI, AI 101, David Autor, J-PAL, MIT, Shorts, 人工智慧, 就業市場, 履歷, 找工作, 新鮮人, 求職</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/svYAQp3FsN0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYVSBUKGUwDw==&amp;rs=AOn4CLDiP4QfB207SFgZn7YxABEx58qvVQ"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/svYAQp3FsN0/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYVSBUKGUwDw==&amp;rs=AOn4CLDiP4QfB207SFgZn7YxABEx58qvVQ"/>
+      <media:community><media:statistics views="128"/></media:community>
       <media:category>Science &amp; Technology</media:category>
     </item>
     <item>
@@ -314,8 +395,8 @@ Bloom 給自己學生的建議是，一週進公司三、四天。
       <guid isPermaLink="false">smartmonthly-bw_HJYWEjIR0fg</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=HJYWEjIR0fg</link>
-      <description>&lt;p&gt;2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」&lt;br/&gt;&lt;br/&gt;#AI #AI受益股 #投資展望&lt;br/&gt;#台股 #股票 #價值投資 #雷浩斯&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HJYWEjIR0fg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYJyBGKH8wDw==&amp;amp;rs=AOn4CLCnIfxUm8dSxn1gWmy_aYbc2daXRg" alt="【Smart智富月刊】2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」雷浩斯短影音" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」&lt;br/&gt;&lt;br/&gt;#AI #AI受益股 #投資展望&lt;br/&gt;#台股 #股票 #價值投資 #雷浩斯&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HJYWEjIR0fg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYJyBGKH8wDw==&amp;amp;rs=AOn4CLCnIfxUm8dSxn1gWmy_aYbc2daXRg" alt="【Smart智富月刊】2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」雷浩斯短影音" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」&lt;br/&gt;&lt;br/&gt;#AI #AI受益股 #投資展望&lt;br/&gt;#台股 #股票 #價值投資 #雷浩斯&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_HJYWEjIR0fg_keyframes/smartmonthly-bw_HJYWEjIR0fg_000000.jpg" alt="【Smart智富月刊】2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」雷浩斯短影音" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」&lt;br/&gt;&lt;br/&gt;#AI #AI受益股 #投資展望&lt;br/&gt;#台股 #股票 #價值投資 #雷浩斯&lt;br/&gt;#商周 #Smart #理財佑佑班 #林帝佑&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_HJYWEjIR0fg_keyframes/smartmonthly-bw_HJYWEjIR0fg_000000.jpg" alt="【Smart智富月刊】2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」雷浩斯短影音" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/smartmonthly-bw_HJYWEjIR0fg.m4a" type="audio/mp4" length="1538955"/>
       <itunes:author>Smart智富月刊</itunes:author>
       <itunes:summary>2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」
@@ -325,18 +406,19 @@ Bloom 給自己學生的建議是，一週進公司三、四天。
 #商周 #Smart #理財佑佑班 #林帝佑</itunes:summary>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:31</itunes:duration>
-      <itunes:image href="https://i.ytimg.com/vi/HJYWEjIR0fg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYJyBGKH8wDw==&amp;rs=AOn4CLCnIfxUm8dSxn1gWmy_aYbc2daXRg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/HJYWEjIR0fg/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYJyBGKH8wDw==&amp;rs=AOn4CLCnIfxUm8dSxn1gWmy_aYbc2daXRg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_HJYWEjIR0fg_keyframes/smartmonthly-bw_HJYWEjIR0fg_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/smartmonthly-bw/smartmonthly-bw_HJYWEjIR0fg_keyframes/smartmonthly-bw_HJYWEjIR0fg_000000.jpg"/>
       <media:community><media:statistics views="321"/></media:community>
       <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/smartmonthly-bw/transcripts/smartmonthly-bw_HJYWEjIR0fg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【財訊】台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段</title>
       <guid isPermaLink="false">wealth1974_A-4RXdss4t4</guid>
       <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=A-4RXdss4t4</link>
-      <description>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/A-4RXdss4t4/maxresdefault.jpg" alt="【財訊】台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/A-4RXdss4t4/maxresdefault.jpg" alt="【財訊】台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_A-4RXdss4t4_keyframes/wealth1974_A-4RXdss4t4_000004.jpg" alt="【財訊】台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_A-4RXdss4t4_keyframes/wealth1974_A-4RXdss4t4_000004.jpg" alt="【財訊】台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_A-4RXdss4t4.m4a" type="audio/mp4" length="2379525"/>
       <itunes:author>財訊</itunes:author>
       <itunes:summary>#金融 #亞洲資產管理中心 
@@ -349,9 +431,34 @@ Bloom 給自己學生的建議是，一週進公司三、四天。
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:09</itunes:duration>
       <itunes:keywords>財訊, 財經, 投資</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/A-4RXdss4t4/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/A-4RXdss4t4/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_A-4RXdss4t4_keyframes/wealth1974_A-4RXdss4t4_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_A-4RXdss4t4_keyframes/wealth1974_A-4RXdss4t4_000004.jpg"/>
       <media:community><media:statistics views="844"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_A-4RXdss4t4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【財訊】高階金融人才回台不易 新加坡是怎麼做的？｜#聽了財知道 EP38 精彩片段</title>
+      <guid isPermaLink="false">wealth1974_jFu6a9nUKEo</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=jFu6a9nUKEo</link>
+      <description>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/jFu6a9nUKEo/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBgwDw==&amp;amp;rs=AOn4CLBUSVyDp5jfmjMh5U9oHIjAfJwKVQ" alt="【財訊】高階金融人才回台不易 新加坡是怎麼做的？｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#金融 #亞洲資產管理中心 &lt;br/&gt;&lt;br/&gt;點我觀看完整影片→https://youtu.be/gqt2r9pxstU&lt;br/&gt;★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;企劃｜財訊雙週刊&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/jFu6a9nUKEo/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBgwDw==&amp;amp;rs=AOn4CLBUSVyDp5jfmjMh5U9oHIjAfJwKVQ" alt="【財訊】高階金融人才回台不易 新加坡是怎麼做的？｜#聽了財知道 EP38 精彩片段" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_jFu6a9nUKEo.m4a" type="audio/mp4" length="1206736"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#金融 #亞洲資產管理中心 
+
+點我觀看完整影片→https://youtu.be/gqt2r9pxstU
+★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。
+
+製作｜財訊雙週刊
+企劃｜財訊雙週刊</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:35</itunes:duration>
+      <itunes:keywords>財訊, 財經, 投資</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/jFu6a9nUKEo/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBgwDw==&amp;rs=AOn4CLBUSVyDp5jfmjMh5U9oHIjAfJwKVQ"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/jFu6a9nUKEo/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBgwDw==&amp;rs=AOn4CLBUSVyDp5jfmjMh5U9oHIjAfJwKVQ"/>
+      <media:community><media:statistics views="1162"/></media:community>
       <media:category>News &amp; Politics</media:category>
     </item>
     <item>

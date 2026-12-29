@@ -13,8 +13,16 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts](ai-note-101_3IFIfS9dcv0_keyframes.md) | 2026-12-29 |
 | [研究在家上班二十年的史丹佛經濟學家 Nick Bloom，勸自己念大學的小孩：暑期工別找遠距的 #Shorts](ai-note-101_Fqa2Z6p51-c_keyframes.md) | 2026-12-29 |
+| [《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts](ai-note-101_HM47FkueDW0_keyframes.md) | 2026-12-29 |
+| [Stephen Wolfram 說，發明 AI 關鍵技術的人，也在讀他寫的 ChatGPT 入門書 #Shorts](ai-note-101_UUuxvFTryE8_keyframes.md) | 2026-12-29 |
+| [哲學教授 Thorstad 說，AI 末日論是同一套劇本第二次上演，上一次的主角是奈米機器人 #Shorts](ai-note-101_d_g8HoqkXi4_keyframes.md) | 2026-12-29 |
+| [在 JetBrains 待了快 17 年的 Hadi Hariri 說，他和同事都叫 AI 審程式，人不如去打高爾夫 #Shorts](ai-note-101_ewmXW-7iex8_keyframes.md) | 2026-12-29 |
 | [川普會不會再打古巴？他在海湖莊園記者會說可能打到底，也說現在不必，接下來看三件事](ai-note-101_kJbiUWxDI-Y_keyframes.md) | 2026-12-29 |
+| [KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts](ai-note-101_oOzAXr-zm54_keyframes.md) | 2026-12-29 |
+| [微軟讓 AI 改寫 Linux 的漏洞修補，成功率從一成拉到八成；剩下那兩成，攻擊者還能從哪裡鑽進來？ 【AI 攻防：駭客大會現場】](ai-note-101_oWH3sYFoGvQ_keyframes.md) | 2026-12-29 |
+| [前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts](ai-note-101_qJM29VRI58A_keyframes.md) | 2026-12-29 |
 | [Block 裁掉四成，教全公司用 AI 的團隊後來呢？帶隊主管：一個月內全找到新工作 【AI 大人說】](ai-note-101_vOz4i_1h_-w_keyframes.md) | 2026-12-29 |
 | [剛畢業找不到工作，只能怪 AI 嗎？史丹佛經濟學家 Bloom 勸自己的學生：一週進公司三、四天 【AI 大人說】](ai-note-101_xSgjWCf9l_Y_keyframes.md) | 2026-12-29 |
 | [銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？](ai-note-101_6LK6MoH27q0_keyframes.md) | 2026-12-28 |
