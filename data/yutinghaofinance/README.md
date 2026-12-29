@@ -29,6 +29,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/29(二)標普死亡交叉 川普對外開戰 對內失權?晶片走私風暴 台廠誰能全身而退?【早晨財經速解讀】](yutinghaofinance_TubnJpz7jOA_keyframes.md) | 2026-12-29 |
 | [2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】](yutinghaofinance_tCPh30kLqTk_keyframes.md) | 2026-12-28 |
 | [2026/12/24(四)年底聖誕劫 多頭能翻身?月線連三黑 美股到底了?【早晨財經速解讀】](yutinghaofinance_PCE88SNb_r8_keyframes.md) | 2026-12-24 |
 | [2026/12/23(三)賣壓又來了 反彈盡頭?AI爆發 資源大短缺 誰能破瓶頸?【早晨財經速解讀】](yutinghaofinance_vuKev1H6jSA_keyframes.md) | 2026-12-23 |

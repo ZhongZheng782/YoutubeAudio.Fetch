@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [川普會不會再打古巴？他在海湖莊園記者會說可能打到底，也說現在不必，接下來看三件事](ai-note-101_kJbiUWxDI-Y_keyframes.md) | 2026-12-29 |
 | [銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？](ai-note-101_6LK6MoH27q0_keyframes.md) | 2026-12-28 |
 | [不用登入、只送一個請求，為什麼就能讓網站當掉？資安公司 depthfirst 用 AI 掃 6 小時，找到藏了18年的漏洞 【AI 找漏洞】](ai-note-101_An3yAW_pafU_keyframes.md) | 2026-12-28 |
 | [Claude Code 創造者 Boris Cherny 說：Claude Code 的程式碼 100% 由 Claude 寫，已經大約一年 #Shorts](ai-note-101_FjD8XYUBkHU_keyframes.md) | 2026-12-28 |
