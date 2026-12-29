@@ -23,6 +23,7 @@
 | [KAIST 腦科學家金大植說，人類寫程式就像瑞典人用韓文寫小說，AI 才是母語讀者，一眼就看出 bug #Shorts](ai-note-101_oOzAXr-zm54_keyframes.md) | 2026-12-29 |
 | [微軟讓 AI 改寫 Linux 的漏洞修補，成功率從一成拉到八成；剩下那兩成，攻擊者還能從哪裡鑽進來？ 【AI 攻防：駭客大會現場】](ai-note-101_oWH3sYFoGvQ_keyframes.md) | 2026-12-29 |
 | [前美國商務部長 Gina Raimondo：我請荷蘭別賣晶片設備給中國，他們說「美國有一千家，我們只有一家」 #Shorts](ai-note-101_qJM29VRI58A_keyframes.md) | 2026-12-29 |
+| [MIT 經濟學家 David Autor 說：AI 讓投履歷變得太容易，人人履歷都完美，公司改看名校和經驗 #Shorts](ai-note-101_svYAQp3FsN0_keyframes.md) | 2026-12-29 |
 | [Block 裁掉四成，教全公司用 AI 的團隊後來呢？帶隊主管：一個月內全找到新工作 【AI 大人說】](ai-note-101_vOz4i_1h_-w_keyframes.md) | 2026-12-29 |
 | [剛畢業找不到工作，只能怪 AI 嗎？史丹佛經濟學家 Bloom 勸自己的學生：一週進公司三、四天 【AI 大人說】](ai-note-101_xSgjWCf9l_Y_keyframes.md) | 2026-12-29 |
 | [銀行收到的付款單可能看不出異狀，下指令的人卻已經換了：中國有企業被轉走數百萬人民幣，這種錢要怎麼攔？](ai-note-101_6LK6MoH27q0_keyframes.md) | 2026-12-28 |
