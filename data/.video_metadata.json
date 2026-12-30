@@ -1806,6 +1806,28 @@
     "date": "2026-10-08",
     "title": "【會員影片節選】欣興百億投資吹號角 ABF PCB 族群訂單齊旺｜ #產業投資通 EP05 #abf載板 #pcb"
   },
+  "4cp2_LZkVO4": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-30",
+    "description": "【AI新聞快報 2026/12/30】\n\nAnthropic在Claude電腦版測試裝置檢查元件Umber Finch，事前沒有向使用者充分說明。外部研究者揭露後，公司承認程式能力超過測試需要，並關閉測試、移除桌面版元件。這集說明離線測出的能力與實際收集資料的差別，以及防詐欺為什麼引發透明度爭議。資料刪除、手機程式碼移除與未來是否事先告知，仍需要更完整的交代。\n\n片中照片：Patrick Wardle（SecureMac：https://www.securemac.com/interviews/the-securemac-interview-security-researcher-patrick-wardle-talks-nation-state-malware-and-the-future-of-macos）\n\n00:00 沒先說明的檢查\n00:34 它能查電腦什麼\n02:37 防詐為何惹議\n04:20 移除後還有疑問\n\n資料來源：\n・support.claude.com｜https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n・theverge.com｜https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n・the-decoder.com｜https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/\n・objective-see.org｜https://objective-see.org/blog/blog_0x8B.html\n・axios.com｜https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool\n・github.com｜https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\n・thenextweb.com｜https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users\n\n配樂（依出場順序）：\n・Kevin MacLeod〈Night on the Docks (Piano)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Night_on_the_Docks_-_Piano_(ISRC_USUAN1100135).mp3；https://creativecommons.org/licenses/by/3.0）\n・Kevin MacLeod〈Bossa Antigua〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Bossa_Antigua_(ISRC_USUAN1700069).mp3；https://creativecommons.org/licenses/by/3.0）\n以上配樂經剪輯、調整音量。",
+    "duration": 374,
+    "tags": [
+      "AI新聞",
+      "Anthropic",
+      "Claude",
+      "Umber Finch",
+      "裝置檢查",
+      "資訊安全",
+      "隱私"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4cp2_LZkVO4/maxresdefault.jpg",
+    "title": "硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？",
+    "view_count": 895
+  },
   "4fpL7-fvzIQ": {
     "categories": [
       "Education"
@@ -16587,6 +16609,29 @@
     "title": "川普會不會再打古巴？他在海湖莊園記者會說可能打到底，也說現在不必，接下來看三件事",
     "view_count": 148
   },
+  "kODhJoJRxhQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-29",
+    "description": "一百個 AI 一起做事，為什麼不會快一百倍？這一集用一本假設的台灣旅遊指南，從一個 AI 慢慢增加到一千個，看每增加一次，會碰到什麼新的問題：忘記一開始的要求、交接的時候漏掉一句、大家都去寫牛肉湯，最後還要等一個人檢查。\n\n【章節】\n0:00 四萬三千個 AI，同時在工作\n0:18 做一本台灣旅遊指南：從 1 個到 1,000 個\n0:50 一個代理人：為什麼寫到後面會忘記\n2:25 兩個：一個負責寫，一個負責檢查\n2:54 五個：主管派工，漏掉一句\n3:35 二十個：公告欄和全台灣的牛肉湯\n5:09 轉送站，以及五種合作方式\n5:32 一百個：增加人數，速度增加多少？\n6:58 為什麼有的工作不會變快？\n8:05 為什麼人多，一開始最沒用\n8:57 換一個更好的模型，還是組隊？\n10:00 一千個代理人，做得到什麼？\n11:37 最後的上限：誰來檢查？\n11:56 如果重新來一次，怎麼開始\n\n【說明】\n• 旅遊指南是假設的例子；引用的測試和論文都是真的。\n• 「十倍的人數，速度變成兩倍多／八倍」「想要快三倍，就要用九倍的人」是本片用報告的係數（0.38、0.91、約 0.5）換算的：人數的倍數^係數＝速度的倍數。\n• 兩種稅的實驗只用一個模型 gpt-oss-20b；題目除了收入和支出，還有手續費、暫扣和沖回。\n• 「看得到全部」和「只看得到三個」的最後成績是 0.697 和 0.713（人類冠軍的成績＝1），每種條件只測試 3 到 4 次。\n• 輪流修改的山坡是示意圖；論文使用較舊的模型，人數包含提意見的代理人。\n• Silo-Bench 成功率是零，只限最難一級、50 個代理人以上。\n• Anthropic 的報告是測試自己的產品，再由自己發表。五篇論文裡，兩篇通過學術會議審查，三篇是預印本。\n• 本片使用 Claude 等 AI 工具製作。\n• 本頻道與片中公司沒有合作關係。\n• 封面的機器人與場景為 AI 生成的示意圖。\n\n【資料來源】\n• Anthropic Institute (2026). Evidence from scaling agents at Anthropic https://www.anthropic.com/institute/scaling-agents\n• Anchan & Sen (2026). Attention Tax, Handoff Tax（預印本 preprint） https://arxiv.org/abs/2610.06069\n• Cao et al. (2026). Full Visibility Makes Agent Swarms Converge Prematurely（預印本 preprint） https://arxiv.org/abs/2612.10221\n• Wang et al. (2026). Scaling Up While Scaling Down: OpenTeam（預印本 preprint） https://arxiv.org/abs/2612.31619\n• Qian et al. (2025). Scaling Large Language Model-based Multi-Agent Collaboration. ICLR 2025 https://arxiv.org/abs/2406.07155\n• Zhang et al. (2026). Silo-Bench. ACL 2026 https://arxiv.org/abs/2603.01045\n• Anthropic (2026). Multi-agent coordination patterns https://claude.com/resources/articles/multi-agent-coordination-patterns\n• Anthropic (2026). Safely scaling multi-agent teams with Claude Fable 5.2 https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/\n• Anthropic. Harness design for long-running apps https://www.anthropic.com/engineering/harness-design-long-running-apps\n\n配樂與配音使用 ElevenLabs 製作。\n\n#AI #AI代理人 #多代理人 #Anthropic #人工智慧 #AINotebook",
+    "duration": 815,
+    "tags": [
+      "AI",
+      "AI代理人",
+      "Anthropic",
+      "OpenTeam",
+      "Silo-Bench",
+      "人工智慧",
+      "團隊合作",
+      "多代理人"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/kODhJoJRxhQ/maxresdefault_en.jpg",
+    "title": "AI Agent 到底要開幾個才夠？",
+    "view_count": 2256
+  },
   "kc2laN2jMBk": {
     "categories": [
       "Science & Technology"
@@ -20799,6 +20844,20 @@
     "thumbnail": "https://i.ytimg.com/vi/wqlS6kcCDEs/maxresdefault.jpg",
     "title": "張忠謀：「台灣的優勢會轉移」二、三十年後輪到越南、印尼？台積電的核心還留得住嗎",
     "view_count": 521
+  },
+  "wqxVl7tkrzw": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "游庭皓的財經皓角",
+    "channel_url": "https://www.youtube.com/channel/UC0lbAQVpenvfA2QqzsRtL_g",
+    "date": "2026-12-30",
+    "description": "開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n00:00 市場總覽\n02:00 利率預期\n04:30 融資成本\n07:10 舉債挑戰\n10:15 美股追蹤\n12:30 事後解讀\n15:00 2027GDP\n19:00 AI通膨\n21:00 房市疲憊\n23:30 K型分化\n25:00 於事無補\n29:00 資產差距\n33:10 總結\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。",
+    "duration": 2053,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/wqxVl7tkrzw/maxresdefault.jpg",
+    "title": "2026/12/30(三)標普死亡交叉 美債回5%!2027年資金大考驗 全球經濟被綁架?【早晨財經速解讀】",
+    "view_count": 64628
   },
   "wtMGVpB_r4g": {
     "categories": [

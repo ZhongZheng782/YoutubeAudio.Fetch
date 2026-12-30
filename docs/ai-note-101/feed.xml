@@ -9,12 +9,54 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_3IFIfS9dcv0_keyframes/ai-note-101_3IFIfS9dcv0_000000.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？</title>
+      <guid isPermaLink="false">ai-note-101_4cp2_LZkVO4</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=4cp2_LZkVO4</link>
+      <description>&lt;p&gt;【AI新聞快報 2026/12/30】&lt;br/&gt;&lt;br/&gt;Anthropic在Claude電腦版測試裝置檢查元件Umber Finch，事前沒有向使用者充分說明。外部研究者揭露後，公司承認程式能力超過測試需要，並關閉測試、移除桌面版元件。這集說明離線測出的能力與實際收集資料的差別，以及防詐欺為什麼引發透明度爭議。資料刪除、手機程式碼移除與未來是否事先告知，仍需要更完整的交代。&lt;br/&gt;&lt;br/&gt;片中照片：Patrick Wardle（SecureMac：https://www.securemac.com/interviews/the-securemac-interview-security-researcher-patrick-wardle-talks-nation-state-malware-and-the-future-of-macos）&lt;br/&gt;&lt;br/&gt;00:00 沒先說明的檢查&lt;br/&gt;00:34 它能查電腦什麼&lt;br/&gt;02:37 防詐為何惹議&lt;br/&gt;04:20 移除後還有疑問&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・support.claude.com｜https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude&lt;br/&gt;・theverge.com｜https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner&lt;br/&gt;・the-decoder.com｜https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/&lt;br/&gt;・objective-see.org｜https://objective-see.org/blog/blog_0x8B.html&lt;br/&gt;・axios.com｜https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool&lt;br/&gt;・github.com｜https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・Kevin MacLeod〈Night on the Docks (Piano)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Night_on_the_Docks_-_Piano_(ISRC_USUAN1100135).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;・Kevin MacLeod〈Bossa Antigua〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Bossa_Antigua_(ISRC_USUAN1700069).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg" alt="硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;【AI新聞快報 2026/12/30】&lt;br/&gt;&lt;br/&gt;Anthropic在Claude電腦版測試裝置檢查元件Umber Finch，事前沒有向使用者充分說明。外部研究者揭露後，公司承認程式能力超過測試需要，並關閉測試、移除桌面版元件。這集說明離線測出的能力與實際收集資料的差別，以及防詐欺為什麼引發透明度爭議。資料刪除、手機程式碼移除與未來是否事先告知，仍需要更完整的交代。&lt;br/&gt;&lt;br/&gt;片中照片：Patrick Wardle（SecureMac：https://www.securemac.com/interviews/the-securemac-interview-security-researcher-patrick-wardle-talks-nation-state-malware-and-the-future-of-macos）&lt;br/&gt;&lt;br/&gt;00:00 沒先說明的檢查&lt;br/&gt;00:34 它能查電腦什麼&lt;br/&gt;02:37 防詐為何惹議&lt;br/&gt;04:20 移除後還有疑問&lt;br/&gt;&lt;br/&gt;資料來源：&lt;br/&gt;・support.claude.com｜https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude&lt;br/&gt;・theverge.com｜https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner&lt;br/&gt;・the-decoder.com｜https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/&lt;br/&gt;・objective-see.org｜https://objective-see.org/blog/blog_0x8B.html&lt;br/&gt;・axios.com｜https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool&lt;br/&gt;・github.com｜https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md&lt;br/&gt;・thenextweb.com｜https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users&lt;br/&gt;&lt;br/&gt;配樂（依出場順序）：&lt;br/&gt;・Kevin MacLeod〈Night on the Docks (Piano)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Night_on_the_Docks_-_Piano_(ISRC_USUAN1100135).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;・Kevin MacLeod〈Bossa Antigua〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Bossa_Antigua_(ISRC_USUAN1700069).mp3；https://creativecommons.org/licenses/by/3.0）&lt;br/&gt;以上配樂經剪輯、調整音量。&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg" alt="硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_4cp2_LZkVO4.m4a" type="audio/mp4" length="12768580"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>【AI新聞快報 2026/12/30】
+
+Anthropic在Claude電腦版測試裝置檢查元件Umber Finch，事前沒有向使用者充分說明。外部研究者揭露後，公司承認程式能力超過測試需要，並關閉測試、移除桌面版元件。這集說明離線測出的能力與實際收集資料的差別，以及防詐欺為什麼引發透明度爭議。資料刪除、手機程式碼移除與未來是否事先告知，仍需要更完整的交代。
+
+片中照片：Patrick Wardle（SecureMac：https://www.securemac.com/interviews/the-securemac-interview-security-researcher-patrick-wardle-talks-nation-state-malware-and-the-future-of-macos）
+
+00:00 沒先說明的檢查
+00:34 它能查電腦什麼
+02:37 防詐為何惹議
+04:20 移除後還有疑問
+
+資料來源：
+・support.claude.com｜https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+・theverge.com｜https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
+・the-decoder.com｜https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/
+・objective-see.org｜https://objective-see.org/blog/blog_0x8B.html
+・axios.com｜https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool
+・github.com｜https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md
+・thenextweb.com｜https://thenextweb.com/news/alibaba-bans-claude-code-anthropic-tracking-chinese-users
+
+配樂（依出場順序）：
+・Kevin MacLeod〈Night on the Docks (Piano)〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Night_on_the_Docks_-_Piano_(ISRC_USUAN1100135).mp3；https://creativecommons.org/licenses/by/3.0）
+・Kevin MacLeod〈Bossa Antigua〉，Kevin MacLeod 演奏（CC BY 3.0；https://commons.wikimedia.org/wiki/File:Bossa_Antigua_(ISRC_USUAN1700069).mp3；https://creativecommons.org/licenses/by/3.0）
+以上配樂經剪輯、調整音量。</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:06:14</itunes:duration>
+      <itunes:keywords>AI新聞, Anthropic, Claude, Umber Finch, 裝置檢查, 資訊安全, 隱私</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4cp2_LZkVO4_keyframes/ai-note-101_4cp2_LZkVO4_000000.jpg"/>
+      <media:community><media:statistics views="895"/></media:community>
+      <media:category>Education</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_4cp2_LZkVO4.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>首爾大學教授千正熙：我們用 AI 寫完論文，隔天別人就有類似結果，我猜是我教會了 AI #Shorts</title>
       <guid isPermaLink="false">ai-note-101_1isfwXIgDH0</guid>
