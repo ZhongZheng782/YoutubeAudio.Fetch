@@ -31,6 +31,16 @@ from pathlib import Path
 
 try:
     from dotenv import load_dotenv
+    import sys as _sys
+    from pathlib import Path as _Path
+    _sys.path.extend(str(p / "Secret-Deck" / "scripts")
+                     for p in [*_Path(__file__).resolve().parents, _Path("/app/projects")])
+    try:
+        from secret_loader import load_from_secret
+    except ImportError:
+        pass
+    else:
+        load_from_secret(Path.cwd() / ".env")
     load_dotenv(Path.cwd() / ".env")
 except ImportError:
     pass
