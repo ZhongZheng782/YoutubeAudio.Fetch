@@ -14,6 +14,7 @@
 | 影片 | 日期 |
 | --- | --- |
 | [硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？](ai-note-101_4cp2_LZkVO4_keyframes.md) | 2026-12-30 |
+| [陶哲軒花 5 小時讀懂 AI 寫的證明：15 年前他想找的反例，為什麼找不到？ 【AI 大人說】](ai-note-101_HD-m_2bveA8_keyframes.md) | 2026-12-30 |
 | [麻省理工教授 Mullainathan 認為，考人的考卷未必考得出 AI 懂不懂 #Shorts](ai-note-101_3IFIfS9dcv0_keyframes.md) | 2026-12-29 |
 | [研究在家上班二十年的史丹佛經濟學家 Nick Bloom，勸自己念大學的小孩：暑期工別找遠距的 #Shorts](ai-note-101_Fqa2Z6p51-c_keyframes.md) | 2026-12-29 |
 | [《人類大歷史》作者哈拉瑞說，越用 AI，他越不把腦中的念頭當成自己：下一個字是什麼，他也不知道 #Shorts](ai-note-101_HM47FkueDW0_keyframes.md) | 2026-12-29 |

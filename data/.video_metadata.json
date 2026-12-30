@@ -2142,6 +2142,30 @@
     "title": "LinkedIn 執行長 Daniel Shapero 說，AI 已經帶出約 200 萬個工作：蓋資料中心、請各行專家替模型打分數 #Shorts",
     "view_count": 122
   },
+  "5jpXNd1yA-k": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "Jim AI Notebook",
+    "channel_url": "https://www.youtube.com/channel/UCwzazmPZmox_pCyiBd3-6UQ",
+    "date": "2026-12-28",
+    "description": "網路正在死掉嗎？有一個學生，二十年前在物理論壇寫過 74 篇文章，後來再也沒有登入。2025 年 1 月再看他的帳號，上面有 2,891 篇，多出來的都是 AI 寫的。這一集跟著這個論壇，替網路做一次健康檢查：機器人有多少、還有沒有人來、還有沒有人寫、以前寫的還在不在，還有真正的人去了哪裡。\n\n【章節】\n0:00 一個不再登入的帳號，多了 2,817 篇\n0:26 物理論壇裡的 110 個帳號\n0:45 死網路理論是什麼？\n1:05 第一項：機器人是不是變多了？\n1:56 第二項：還有沒有人來？\n2:27 AI 摘要讓點擊少了多少？\n3:02 第三項：還有沒有人寫？Stack Overflow 的燈\n3:41 第四項：以前寫的還在嗎？\n4:34 如果 AI 讀到這些文章\n5:34 真正的人去了哪裡？\n6:32 兩條路：證件，或是付錢\n6:55 網路正在死掉嗎？\n\n【說明】\n• 論壇的數字（74、2,891、約 115,000 篇、至少 110 個帳號）來自兩位作者 2025 年 1 月的調查，後兩個是抽樣和估計。2026 年 12 月我們再查時，帳號頁要登入才看得到。\n• 站長回覆說那是內部測試，論壇後來移除了一部分 AI 內容。\n• 53%／47% 是 2025 年的網站流量，不是文章數量；Imperva 是販售防機器人產品的公司。\n• 「大約七個月」用 SID 的估計換算：人類留下的數位文字約 8,690 兆個 Token，AI 在 2026 年約寫 14,650 兆個。\n• 隨機實驗是還沒有經過同儕審查的預印本：公開摘要寫的是點擊減少 38%（初版）；每次搜尋 0.62 次和 0.37 次，來自媒體對修訂版的報導。只計算會出現 AI 摘要的搜尋。\n• Stack Overflow：研究估計六個月減少 25%，作者認為是下限。2022 年 11 月 109,110 個新問題、2026 年 11 月 711 個，是 2026 年 12 月 26 日查詢公開 API 的結果，不含已刪除的問題。ChatGPT 推出以前，問題數就已經在下降。\n• 皮尤的 38%，是 2013 年的網頁到 2023 年 10 月的狀況。\n• 兔子的例子來自《自然》論文的小型語言模型（OPT-125m）；把人寫的原文一直保留下來，可以避免崩潰，但是也有研究得到不同的結果。\n• 英文維基百科的規定允許用 AI 修改自己文字的錯字，也允許輔助翻譯。\n• Kagi 的小網站以英文為主。\n• 畫面裡的文章片、燈和房子是示意圖；標出比例的圖照真實比例排列。\n• 本片使用 Claude 等 AI 工具製作；配樂與配音使用 ElevenLabs 製作。\n\n【資料來源】\n• David & Felipe (2025). PhysicsForums and the Dead Internet Theory. Hall of Impossible Dreams（CC BY 4.0） https://hallofdreams.org/posts/physicsforums/\n• Imperva (2026). Bad Bot Report 2026 https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/\n• SID (2026). LLM output vs. human text https://www.sid.ai/research/llm-output-vs-human-text\n• Graphite (2026). AI now writes as many online articles as humans do https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do\n• Graphite. AI content in search and LLMs https://graphite.io/research/ai-content-in-search-and-llms\n• Agarwal & Sen (2026). Google AI Overviews and Publisher Traffic（預印本 preprint） https://doi.org/10.2139/ssrn.6513059\n• ppc.land. AI Overviews cut publisher clicks 39.8% in first randomized study https://ppc.land/ai-overviews-cut-publisher-clicks-39-8-in-first-randomized-study/\n• Wang et al. (2026). AI in Search Reduces Publisher Referrals（預印本 preprint） https://arxiv.org/abs/2608.18352\n• del Rio-Chanona et al. (2024). PNAS Nexus https://pmc.ncbi.nlm.nih.gov/articles/PMC11421660/\n• Stack Exchange API https://api.stackexchange.com/\n• Pew Research Center (2024). When Online Content Disappears https://www.pewresearch.org/data-labs/2024/05/17/when-online-content-disappears/\n• Shumailov et al. (2024). AI models collapse when trained on recursively generated data. Nature https://pmc.ncbi.nlm.nih.gov/articles/PMC11269175/\n• Gerstgrasser et al. (2024). Is Model Collapse Inevitable? https://arxiv.org/abs/2404.01413\n• Dohmatob et al. (2024). Strong Model Collapse https://arxiv.org/abs/2410.04840\n• Strickler (2019). The Dark Forest Theory of the Internet https://www.ystrickler.com/the-dark-forest-theory-of-the-internet/\n• Wikipedia: Writing articles with large language models https://en.wikipedia.org/wiki/Wikipedia:Writing_articles_with_large_language_models\n• Hacker News Guidelines https://news.ycombinator.com/newsguidelines.html\n• Hacker News 留言 comments https://news.ycombinator.com/item?id=49254850 , https://news.ycombinator.com/item?id=47341826 , https://news.ycombinator.com/item?id=47341385 , https://news.ycombinator.com/item?id=47403304\n\n#死網路理論 #AI #人工智慧 #網路 #StackOverflow #AINotebook\n\n• 封面的機器人與場景為 AI 生成的示意圖。",
+    "duration": 469,
+    "tags": [
+      "AI",
+      "Dead Internet Theory",
+      "Model Collapse",
+      "Stack Overflow",
+      "人工智慧",
+      "模型崩潰",
+      "機器人",
+      "死網路理論",
+      "網路"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_lc/5jpXNd1yA-k/maxresdefault_en.jpg",
+    "title": "死網路理論：當 AI 寫的內容，開始取代真人",
+    "view_count": 5537
+  },
   "5jwAsjGaaUk": {
     "categories": [
       "Science & Technology"
@@ -5794,6 +5818,31 @@
     "thumbnail": "https://i.ytimg.com/vi/HBOEghm02aU/maxresdefault.jpg",
     "title": "亞馬遜一邊推自家Trainium，一邊還得部署超過100萬顆輝達GPU【AI新聞快報 2026/12/02】",
     "view_count": 3041
+  },
+  "HD-m_2bveA8": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2026-12-30",
+    "description": "原素材（Terence Tao 個人頻道｜Reading the solution to Rokhlin's problem on strong mixing: part I～V，77 分 47 秒＋57 分 40 秒＋48 分 26 秒＋62 分 5 秒＋69 分 32 秒）：https://www.youtube.com/watch?v=R1G8csiOboc\n\n陶哲軒花了五個小時左右，讀一份 AI 寫的 40 頁數學證明。這一題他 15 年前自己也想過，當時猜的答案，跟這份證明說的相反。\n前半段看他怎麼從看不懂讀到懂，讀完之後，他說以後的論文該怎麼讀。後半段是我們自己做的動畫，介紹這道 1949 年留下來的題目，還有，為什麼沒有反例。\nOpenAI 的做法是先假設有反例，推出兩條互相矛盾的式子。兩種攪法的時候，真的有反例；只有一種攪法，照 OpenAI 的證明，就沒有。\n陶哲軒說他懂了主要的想法，一般的情況沒有一行一行讀。OpenAI 附的 Lean 檔，我們沒有自己驗過。\n\n原影片（第一集）：https://www.youtube.com/watch?v=t1E8AyvHLdI\n原影片（第二集）：https://www.youtube.com/watch?v=IQ9-9sWgVno\n原影片（第三集）：https://www.youtube.com/watch?v=R1G8csiOboc\n原影片（第四集）：https://www.youtube.com/watch?v=n63wR7typW0\n原影片（第五集）：https://www.youtube.com/watch?v=kPuP91LrJyE\n論文與 Lean 檔：https://github.com/openai/math/tree/main/preprints/Rokhlins-multiple-mixing-problem-for-one-transformation-September-23-2026\n陶哲軒請 AI 濃縮的 12 頁版：https://teorth.github.io/tao-web/papers/rokhlin-k3-trivial-parameter.pdf\n\n音樂（節錄、有剪接、調過音量）：\nJ.S. Bach〈Cello Suite No. 1 Prelude, BWV 1007〉，大提琴 Chris（CC0）：https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg\n'Eidolon'、'Theory of Machines'、'Castles in the Sky'、'Solecism'、'Computations in a Snowstorm' by Scott Buckley (@ScottBuckley, musicbyscottb), released under CC-BY 4.0. www.scottbuckley.com.au\n\"Cello Suite #1 in G - Prelude\"、\"Tiny Fugue\"、\"Dreamy Flashback\"、\"Immersed\"、\"Harlequin\"、\"Invariance\"、\"Klockworx\"、\"Night Cave\"、\"Brittle Rille\"、\"Frost Waltz\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/\n\n章節\n00:00 開場：花五個小時，讀一份 AI 寫的證明\n00:56 看點一：看不懂的證明，怎麼讀到懂\n04:14 讀完之後的感想：以後要怎麼讀論文\n05:56 看點二：這道題到底在問什麼\n11:00 看點三：為什麼沒有反例\n12:51 第一條式子：有反例，就有一個特徵\n14:38 第二條式子：兩種變法，最後撞在一起\n21:16 一維用在哪裡",
+    "duration": 1401,
+    "tags": [
+      "AI",
+      "AI 大人說",
+      "AI 數學",
+      "Ledrappier",
+      "OpenAI",
+      "Rokhlin 問題",
+      "Terence Tao",
+      "數學證明",
+      "混合",
+      "陶哲軒"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/HD-m_2bveA8/maxresdefault.jpg",
+    "title": "陶哲軒花 5 小時讀懂 AI 寫的證明：15 年前他想找的反例，為什麼找不到？ 【AI 大人說】",
+    "view_count": 15184
   },
   "HDh0ttTCgZ4": {
     "categories": [
@@ -12694,6 +12743,44 @@
     "title": "六面向打造兆元幸福產業 瞄準長壽商機｜#聽了財知道 EP384 #長庚養生文化村 #退休",
     "view_count": 3025
   },
+  "_PabngZ9iQ4": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-30",
+    "description": "#財訊 #欣興\n\n欣興同一天公告兩項決定：出售在日本北海道生產 PCB 的子公司；2027年資本預算提高至891億元。一邊賣廠，一邊追加預算，欣興看見了怎樣的市場趨勢？\n\n影片章節：\n00:00 開場\n00:28 一邊賣廠一邊加碼的欣興\n04:30 大尺寸載板的台日對決\n08:33 欣興追趕揖斐電的布局\n14:03 留言QA\n\n歡迎成為《財訊》頻道的會員並獲得專屬福利：\nhttps://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join\n\n2027.1.1 星宇航空 高雄開航 天天直飛沖繩/神戶\nhttps://www.starlux-airlines.com/zh-TW\n\n本集廣告由「星宇航空」提供\n\n★ 訂閱財訊這裡請→https://store.wealth.com.tw\n★ 打電話也可以訂財訊→(02)2551-5228 轉 10。\n★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)2551-2561 轉 255。\n\n製作｜財訊雙週刊 \n主持｜陳碧珠\n來賓｜林苑卿\n企劃｜吳匡庭  \n攝影｜吳匡庭 \n剪輯｜吳尚哲\n後製｜吳尚哲\n錄製日期｜2026.12.23",
+    "duration": 961,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "欣興",
+      "欣興電子",
+      "欣興3037",
+      "揖斐電",
+      "IBIDEN",
+      "ABF載板",
+      "AI載板",
+      "IC載板",
+      "PCB",
+      "HDI",
+      "大尺寸載板",
+      "欣興擴產",
+      "欣興光復廠",
+      "先進封裝",
+      "CoWoS",
+      "EMIB-T",
+      "輝達",
+      "英特爾",
+      "台積電",
+      "聽了財知道"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi_webp/_PabngZ9iQ4/maxresdefault.webp",
+    "title": "這次比日本對手快！欣興搶先增產！良率能過關？｜#聽了財知道 EP399 #欣興 #載板",
+    "view_count": 3041
+  },
   "_U7qfRThLPg": {
     "categories": [
       "Education"
@@ -18499,6 +18586,32 @@
     "thumbnail": "https://i.ytimg.com/vi/qeRa1Tkbhd4/maxresdefault.jpg",
     "title": "科學家為什麼聯名反對造一種細菌？",
     "view_count": 5479
+  },
+  "qge3PNQ2dQ4": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2026-12-30",
+    "description": "新加坡 12/28 起訴 Megaspeed，指控它涉嫌合謀，非法轉移 576 台裝有輝達晶片的伺服器，總值約 1.6 億美元。 #輝達 #新加坡 #AI伺服器 #AI晶片 #Megaspeed #財訊\n\n＊其中 512 台為戴爾、64 台為華碩伺服器；華碩並非這次起訴對象 \n＊華碩 12/29 聲明：不評論個案，主管機關要求協助時將全力配合 \n＊Megaspeed 的律師不予置評，案件 2027/2/22 再開庭\n\n你覺得這樣擋得住非法轉賣嗎？留言告訴我們！\n\n想看更多：https://www.wealth.com.tw/articles/77cad41b-9b91-486a-9b98-99f537c92f24\n\n成為這個頻道的會員並獲得福利： https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA/join\n\n製作｜財訊雙週刊 企劃｜財訊雙週刊",
+    "duration": 56,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "輝達",
+      "Megaspeed",
+      "新加坡",
+      "AI伺服器",
+      "AI晶片",
+      "華碩",
+      "戴爾",
+      "晶片管制"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/qge3PNQ2dQ4/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyAYKBMwDw==&rs=AOn4CLB998UqbX9KUozuX7wr_JE6Du6UOg",
+    "title": "新加坡起訴Megaspeed　涉非法轉運576台輝達晶片伺服器",
+    "view_count": 1412
   },
   "qk4ev7_3kuk": {
     "categories": [

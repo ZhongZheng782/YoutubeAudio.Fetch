@@ -16,6 +16,7 @@
 | 影片 | 日期 |
 | --- | --- |
 | [AI Agent 到底要開幾個才夠？](jimainotebook_kODhJoJRxhQ_keyframes.md) | 2026-12-29 |
+| [死網路理論：當 AI 寫的內容，開始取代真人](jimainotebook_5jpXNd1yA-k_keyframes.md) | 2026-12-28 |
 | [背叛明明比較划算，為什麼好人沒有被淘汰？](jimainotebook_UO-Xh2HOR_A_keyframes.md) | 2026-12-26 |
 | [馬斯克怎麼把火箭變便宜？一套你也能用的思考方法](jimainotebook_WE9idi2rBzs_keyframes.md) | 2026-12-25 |
 | [聖誕老人的終極考驗：一晚送禮物給十億戶，最短的路線算得出來嗎？](jimainotebook_KysQgfVE6Z8_keyframes.md) | 2026-12-24 |
