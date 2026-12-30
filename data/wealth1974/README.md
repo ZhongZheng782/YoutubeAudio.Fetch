@@ -39,6 +39,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [新加坡起訴Megaspeed　涉非法轉運576台輝達晶片伺服器](wealth1974_qge3PNQ2dQ4_keyframes.md) | 2026-12-30 |
 | [台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段](wealth1974_A-4RXdss4t4_keyframes.md) | 2026-12-29 |
 | [高階金融人才回台不易 新加坡是怎麼做的？｜#聽了財知道 EP38 精彩片段](wealth1974_jFu6a9nUKEo_keyframes.md) | 2026-12-29 |
 | [台灣資產管理規模大增 迎接金融人才返鄉潮｜#聽了財知道 EP398](wealth1974_gqt2r9pxstU_keyframes.md) | 2026-12-28 |
