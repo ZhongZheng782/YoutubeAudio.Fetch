@@ -1,0 +1,22 @@
+[METADATA]
+Source: ai-note-101_1Nt0YqsbfOo_exp11
+Language: zh
+---
+(00:00.000) MIT數學家Andrew Sutherland管理數論學家共用的大型資料庫也親自研究過接下來這道題,
+(00:06.140) 這是一道曲線的分類題,
+(00:08.240) 一級比一級難,
+(00:09.660) 數學界花了快50年才做到第五級,
+(00:12.400) 他講的是同行Philip Nijman碰上第六級的事。
+(00:30.900) 是的,我可以做到,但這只是太多的工作了
+(00:34.980) It would just be so much work
+(00:36.640) 我無法預測自己想要做這項任務
+(00:39.360) to try to undertake that task
+(00:41.920) But then he asked an LLM a few weeks ago
+(00:44.380) Why not?
+(00:44.800) 他把LM提出來,在6度中解決了
+(00:47.280) 不只是6度,也有7,8,9和10度
+(00:49.680) Sutherland說
+(00:51.810) 同行Nagerman覺得第六級工程太大
+(00:54.450) 不想動手
+(00:55.190) 後來Nagerman問了AI
+(00:56.890) 第六到第十級都解出來了
