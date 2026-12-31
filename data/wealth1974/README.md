@@ -39,6 +39,8 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [一邊賣廠 一邊加大投資 欣興2027最新布局｜#聽了財知道 EP399 精彩片段](wealth1974_2BA2oPkbFQM_keyframes.md) | 2026-12-31 |
+| [載板升級面積翻倍 欣興、揖斐電搶市占｜#聽了財知道 EP399 精彩片段](wealth1974_VFgYDgbessI_keyframes.md) | 2026-12-31 |
 | [【會員影片節選】火箭回收壓低成本 低軌衛星非紅供應鏈受惠｜ #產業投資通 EP11 #低軌衛星](wealth1974_c7xUk82kQ5o_keyframes.md) | 2026-12-31 |
 | [新加坡起訴Megaspeed　涉非法轉運576台輝達晶片伺服器](wealth1974_qge3PNQ2dQ4_keyframes.md) | 2026-12-30 |
 | [台灣資產規模大增 海外菁英金融人才回流｜#聽了財知道 EP38 精彩片段](wealth1974_A-4RXdss4t4_keyframes.md) | 2026-12-29 |

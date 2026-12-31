@@ -13,8 +13,15 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [《中國贏了嗎》作者馬凱碩認為：中國還沒贏，美中經濟差距這幾年反而變大 #Shorts](ai-note-101_0SKx73OsuQ4_keyframes.md) | 2026-12-31 |
+| [MIT 數學家 Andrew Sutherland 說，同行不敢碰的第六級難題，問了 AI 之後一路解到第十級 #Shorts](ai-note-101_1Nt0YqsbfOo_keyframes.md) | 2026-12-31 |
+| [AI 解開拓樸學最重要的題目，專家有料到嗎？Stipsicz 前一天才安慰學生：還要很久很久 【AI 大人說】](ai-note-101_482dXGzuCT8_keyframes.md) | 2026-12-31 |
 | [馬斯克罵Anthropic的AI「厭惡人類，而且邪惡」，自家工程師卻被爆拿對手的回答當教材](ai-note-101_WkLeEcYGls8_keyframes.md) | 2026-12-31 |
+| [前 Google 工程師 Liz Fong-Jones：Opus 5.0 程式寫得再好，文字惹火同事，我們公司形同停用 #Shorts](ai-note-101__QZyL6f7Ni8_keyframes.md) | 2026-12-31 |
 | [工作全交給 AI，以後誰來養我們？方濟會修士 Benanti：難道去找川普要嗎？ 【AI 大人說】](ai-note-101_aa_kwe6157A_keyframes.md) | 2026-12-31 |
+| [教宗方濟各的前 AI 顧問 Benanti 說：動腦全交給機器，以後人得發明「動腦的健身房」 #Shorts](ai-note-101_oSdiO21Lr_Q_keyframes.md) | 2026-12-31 |
+| [數學家 Morel 說，直接抄 AI 的答案，就像實驗裡那隻坐在籃子裡的小貓：看到的都一樣，卻沒學會看 #Shorts](ai-note-101_pXV4TImQeDE_keyframes.md) | 2026-12-31 |
+| [數學家 David Bessis 認為，YouTube 頻道 3Blue1Brown 的作者夠格拿費爾茲獎 #Shorts](ai-note-101_px3xprnAAb0_keyframes.md) | 2026-12-31 |
 | [硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？](ai-note-101_4cp2_LZkVO4_keyframes.md) | 2026-12-30 |
 | [2026 年 AI 到底變了什麼？馬斯克、黃仁勳今年說過的話，年底拿出來對答案](ai-note-101_DXlZlrh9kOQ_keyframes.md) | 2026-12-30 |
 | [陶哲軒花 5 小時讀懂 AI 寫的證明：15 年前他想找的反例，為什麼找不到？ 【AI 大人說】](ai-note-101_HD-m_2bveA8_keyframes.md) | 2026-12-30 |

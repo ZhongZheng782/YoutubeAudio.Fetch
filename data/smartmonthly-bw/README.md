@@ -17,6 +17,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [導入AI就要裁員？雷浩斯：反而可能擴大徵才！](smartmonthly-bw_WMotDyAAUYs_keyframes.md) | 2026-12-31 |
 | [2027年AI投資新方向！雷浩斯：從「賣鏟子」到「用鏟子」雷浩斯短影音](smartmonthly-bw_HJYWEjIR0fg_keyframes.md) | 2026-12-29 |
 | [美國升息這把刀，會讓台股跛腳嗎？2027年台股最大危機！台積電獲利創高也救不了股價？｜峰哥｜Smart智富．投資的一千零一夜264](smartmonthly-bw_u7dtu05UiWQ_keyframes.md) | 2026-12-26 |
 | [2027價值投資新方向！從「賣AI」到「用AI」？3步驟找出受益股｜雷浩斯、佑佑｜理財佑佑班](smartmonthly-bw_oFzvtGs2OIk_keyframes.md) | 2026-12-25 |
