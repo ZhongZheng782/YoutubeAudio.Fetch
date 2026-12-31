@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [馬斯克罵Anthropic的AI「厭惡人類，而且邪惡」，自家工程師卻被爆拿對手的回答當教材](ai-note-101_WkLeEcYGls8_keyframes.md) | 2026-12-31 |
 | [硬碟有沒有加密、有沒有開VPN都在清單上，Anthropic為什麼想知道？](ai-note-101_4cp2_LZkVO4_keyframes.md) | 2026-12-30 |
 | [2026 年 AI 到底變了什麼？馬斯克、黃仁勳今年說過的話，年底拿出來對答案](ai-note-101_DXlZlrh9kOQ_keyframes.md) | 2026-12-30 |
 | [陶哲軒花 5 小時讀懂 AI 寫的證明：15 年前他想找的反例，為什麼找不到？ 【AI 大人說】](ai-note-101_HD-m_2bveA8_keyframes.md) | 2026-12-30 |

@@ -29,6 +29,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [2026/12/31(四)還是正報酬!美股四年牛市 2027AI 盛宴誰買單?台美同步陷入錢荒電荒?【早晨財經速解讀】](yutinghaofinance_vvB-e16OOd4_keyframes.md) | 2026-12-31 |
 | [2026/12/30(三)標普死亡交叉 美債回5%!2027年資金大考驗 全球經濟被綁架?【早晨財經速解讀】](yutinghaofinance_wqxVl7tkrzw_keyframes.md) | 2026-12-30 |
 | [2026/12/29(二)標普死亡交叉 川普對外開戰 對內失權?晶片走私風暴 台廠誰能全身而退?【早晨財經速解讀】](yutinghaofinance_TubnJpz7jOA_keyframes.md) | 2026-12-29 |
 | [2026/12/28(一)2026封關周 台股力拚4萬點?金管會出手 2027槓桿牛市迎考驗?【早晨財經速解讀】](yutinghaofinance_tCPh30kLqTk_keyframes.md) | 2026-12-28 |
