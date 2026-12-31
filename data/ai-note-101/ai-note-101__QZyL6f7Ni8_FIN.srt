@@ -1,0 +1,21 @@
+[METADATA]
+Source: ai-note-101__QZyL6f7Ni8_exp11
+Language: zh
+---
+(00:00.000) Liz Fong Jones在Google待過11年。
+(00:02.260) 現在她在軟體公司Honeycomb跟同事一起用AI寫真正上線的程式。
+(00:07.200) 上節目談到怎麼挑AI模型,她講了自己公司裡發生的一件事。
+(00:30.690) de facto banned Opus 5.0
+(00:34.090) because we discovered that
+(00:37.690) the pros that it wrote
+(00:39.330) infuriated our humans
+(00:41.070) to the point that we were just like
+(00:42.750) I am not reviewing another pull request
+(00:44.950) that has any pros in it
+(00:46.250) and it's any pros in it
+(00:47.930) written by Opus 5.0
+(00:49.230) Liz Fong Jones認為
+(00:52.000) 挑AI要看她能不能把事做完
+(00:54.620) Opus 5.0程式寫得好
+(00:56.360) 文字卻惹火同事
+(00:57.900) 她公司形同停用
