@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [Google最強模型Carbon本來在幫人防駭客，聖誕節自己先出事，最要命的權重有沒有外流還不知道](ai-note-101_yJe3W35HBb8_keyframes.md) | 2027-01-01 |
 | [《中國贏了嗎》作者馬凱碩認為：中國還沒贏，美中經濟差距這幾年反而變大 #Shorts](ai-note-101_0SKx73OsuQ4_keyframes.md) | 2026-12-31 |
 | [MIT 數學家 Andrew Sutherland 說，同行不敢碰的第六級難題，問了 AI 之後一路解到第十級 #Shorts](ai-note-101_1Nt0YqsbfOo_keyframes.md) | 2026-12-31 |
 | [把 AI 101 的 logo 蓋成一座城，放 2027 跨年煙火](ai-note-101_42k3TwmzvcE_keyframes.md) | 2026-12-31 |
