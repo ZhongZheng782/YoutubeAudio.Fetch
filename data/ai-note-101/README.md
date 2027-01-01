@@ -13,7 +13,13 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】](ai-note-101_4m18kGtmhhg_keyframes.md) | 2027-01-01 |
+| [軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts](ai-note-101_9sF9mtrGxp0_keyframes.md) | 2027-01-01 |
+| [史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts](ai-note-101_DNbb4XJHin8_keyframes.md) | 2027-01-01 |
+| [把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts](ai-note-101_HSmUSLxhVO8_keyframes.md) | 2027-01-01 |
+| [兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts](ai-note-101_OySKiJNzFFI_keyframes.md) | 2027-01-01 |
 | [中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來](ai-note-101_ToyPLVYCniA_keyframes.md) | 2027-01-01 |
+| [認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts](ai-note-101_U725KzXwyLA_keyframes.md) | 2027-01-01 |
 | [Google最強模型Carbon本來在幫人防駭客，聖誕節自己先出事，最要命的權重有沒有外流還不知道](ai-note-101_yJe3W35HBb8_keyframes.md) | 2027-01-01 |
 | [《中國贏了嗎》作者馬凱碩認為：中國還沒贏，美中經濟差距這幾年反而變大 #Shorts](ai-note-101_0SKx73OsuQ4_keyframes.md) | 2026-12-31 |
 | [MIT 數學家 Andrew Sutherland 說，同行不敢碰的第六級難題，問了 AI 之後一路解到第十級 #Shorts](ai-note-101_1Nt0YqsbfOo_keyframes.md) | 2026-12-31 |

@@ -9,19 +9,51 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>AI 101 — 由 YoutubeAudio.Fetch 自動彙整自 YouTube 頻道音訊</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg</url>
+      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg</url>
       <title>AI 101</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】</title>
+      <guid isPermaLink="false">ai-note-101_4m18kGtmhhg</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=4m18kGtmhhg</link>
+      <description>&lt;p&gt;原素材（Open Source in Finance Forum New York 2026｜FINOS，18 分 52 秒）：https://www.youtube.com/watch?v=1Wb53E7aLEM&lt;br/&gt;&lt;br/&gt;號稱找到 100 個安全漏洞，維護者查完卻幾乎不剩。&lt;br/&gt;Linux 穩定版維護者 Greg Kroah-Hartman 在紐約 Open Source in Finance Forum 分享 AI 漏洞回報的實際案例。&lt;br/&gt;這支片說明安全漏洞、一般錯誤與加固的差別，以及漏洞編號為何持續增加。&lt;br/&gt;同一個漏洞可能被多人同時找到，尚未公開的程式和機密資料也需要謹慎處理。&lt;br/&gt;別被誇大的漏洞數字嚇到，更新仍然要裝。&lt;br/&gt;演講錄影：Open Source in Finance Forum 官方頻道 FINOS（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 100 個漏洞查完剩什麼&lt;br/&gt;01:00 看點一：AI 回報的漏洞算數嗎&lt;br/&gt;03:39 看點二：漏洞編號為何暴增&lt;br/&gt;08:03 看點三：AI 找到的洞別人也有&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg" alt="兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Open Source in Finance Forum New York 2026｜FINOS，18 分 52 秒）：https://www.youtube.com/watch?v=1Wb53E7aLEM&lt;br/&gt;&lt;br/&gt;號稱找到 100 個安全漏洞，維護者查完卻幾乎不剩。&lt;br/&gt;Linux 穩定版維護者 Greg Kroah-Hartman 在紐約 Open Source in Finance Forum 分享 AI 漏洞回報的實際案例。&lt;br/&gt;這支片說明安全漏洞、一般錯誤與加固的差別，以及漏洞編號為何持續增加。&lt;br/&gt;同一個漏洞可能被多人同時找到，尚未公開的程式和機密資料也需要謹慎處理。&lt;br/&gt;別被誇大的漏洞數字嚇到，更新仍然要裝。&lt;br/&gt;演講錄影：Open Source in Finance Forum 官方頻道 FINOS（CC BY）&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 100 個漏洞查完剩什麼&lt;br/&gt;01:00 看點一：AI 回報的漏洞算數嗎&lt;br/&gt;03:39 看點二：漏洞編號為何暴增&lt;br/&gt;08:03 看點三：AI 找到的洞別人也有&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg" alt="兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_4m18kGtmhhg.m4a" type="audio/mp4" length="20961055"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Open Source in Finance Forum New York 2026｜FINOS，18 分 52 秒）：https://www.youtube.com/watch?v=1Wb53E7aLEM
+
+號稱找到 100 個安全漏洞，維護者查完卻幾乎不剩。
+Linux 穩定版維護者 Greg Kroah-Hartman 在紐約 Open Source in Finance Forum 分享 AI 漏洞回報的實際案例。
+這支片說明安全漏洞、一般錯誤與加固的差別，以及漏洞編號為何持續增加。
+同一個漏洞可能被多人同時找到，尚未公開的程式和機密資料也需要謹慎處理。
+別被誇大的漏洞數字嚇到，更新仍然要裝。
+演講錄影：Open Source in Finance Forum 官方頻道 FINOS（CC BY）
+
+章節
+00:00 100 個漏洞查完剩什麼
+01:00 看點一：AI 回報的漏洞算數嗎
+03:39 看點二：漏洞編號為何暴增
+08:03 看點三：AI 找到的洞別人也有</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:10:55</itunes:duration>
+      <itunes:keywords>AI, CVE, FINOS, Greg Kroah-Hartman, Linux, 資訊安全, 開源</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_4m18kGtmhhg_keyframes/ai-note-101_4m18kGtmhhg_000021.jpg"/>
+      <media:community><media:statistics views="4530"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_4m18kGtmhhg.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
     <item>
       <title>軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_9sF9mtrGxp0</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=9sF9mtrGxp0</link>
-      <description>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg" alt="軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg" alt="軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_9sF9mtrGxp0_keyframes/ai-note-101_9sF9mtrGxp0_000000.jpg" alt="軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_9sF9mtrGxp0_keyframes/ai-note-101_9sF9mtrGxp0_000000.jpg" alt="軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_9sF9mtrGxp0.m4a" type="audio/mp4" length="2271645"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。
@@ -30,18 +62,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:08</itunes:duration>
       <itunes:keywords>AI 101, AI 取代工作, AI 大人說, COBOL, Jon Hernández, Jordi Cabot, Shorts, Visual Basic, inteligencia artificial, no-code, 人工智慧, 喬迪卡博特, 寫程式, 工程師, 軟體工程師</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_9sF9mtrGxp0_keyframes/ai-note-101_9sF9mtrGxp0_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_9sF9mtrGxp0_keyframes/ai-note-101_9sF9mtrGxp0_000000.jpg"/>
       <media:community><media:statistics views="2881"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_9sF9mtrGxp0.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_DNbb4XJHin8</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=DNbb4XJHin8</link>
-      <description>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg" alt="史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg" alt="史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_DNbb4XJHin8_keyframes/ai-note-101_DNbb4XJHin8_000000.jpg" alt="史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_DNbb4XJHin8_keyframes/ai-note-101_DNbb4XJHin8_000000.jpg" alt="史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_DNbb4XJHin8.m4a" type="audio/mp4" length="4137955"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。
@@ -50,18 +83,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:02:10</itunes:duration>
       <itunes:keywords>AI 101, Shorts, Stephen Kotkin, 中共, 中國, 地緣政治, 政治改革, 歷史, 蘇聯</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_DNbb4XJHin8_keyframes/ai-note-101_DNbb4XJHin8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_DNbb4XJHin8_keyframes/ai-note-101_DNbb4XJHin8_000000.jpg"/>
       <media:community><media:statistics views="8329"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_DNbb4XJHin8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_HSmUSLxhVO8</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=HSmUSLxhVO8</link>
-      <description>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ" alt="把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ" alt="把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HSmUSLxhVO8_keyframes/ai-note-101_HSmUSLxhVO8_000000.jpg" alt="把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HSmUSLxhVO8_keyframes/ai-note-101_HSmUSLxhVO8_000000.jpg" alt="把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_HSmUSLxhVO8.m4a" type="audio/mp4" length="1729239"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。
@@ -70,18 +104,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:00:52</itunes:duration>
       <itunes:keywords>AI 101, AI Emma, AI avatar, AI 分身, Courtney Goffney, Joy Reid, Nuance Labs, The Joy Reid Show, 人工智慧, 肖像授權</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HSmUSLxhVO8_keyframes/ai-note-101_HSmUSLxhVO8_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_HSmUSLxhVO8_keyframes/ai-note-101_HSmUSLxhVO8_000000.jpg"/>
       <media:community><media:statistics views="692"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_HSmUSLxhVO8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_OySKiJNzFFI</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=OySKiJNzFFI</link>
-      <description>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg" alt="兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg" alt="兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_OySKiJNzFFI_keyframes/ai-note-101_OySKiJNzFFI_000000.jpg" alt="兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_OySKiJNzFFI_keyframes/ai-note-101_OySKiJNzFFI_000000.jpg" alt="兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_OySKiJNzFFI.m4a" type="audio/mp4" length="2210382"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。
@@ -90,10 +125,11 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:06</itunes:duration>
       <itunes:keywords>AI 101, AI Agent, AI 代理, AI 大人說, AI 客服, Bret Taylor, David Senra, OpenAI, Shorts, Sierra, 人工智慧, 布瑞特泰勒, 醫療理賠</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_OySKiJNzFFI_keyframes/ai-note-101_OySKiJNzFFI_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_OySKiJNzFFI_keyframes/ai-note-101_OySKiJNzFFI_000000.jpg"/>
       <media:community><media:statistics views="645"/></media:community>
       <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_OySKiJNzFFI.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來</title>
@@ -133,12 +169,32 @@
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_ToyPLVYCniA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
+      <title>西班牙 AI 教授 Senén Barro 說，有同事嫌帶博士生不划算，因為有 AI 了；可是沒有學徒，就不會有師傅 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_TtVC58id3YQ</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=TtVC58id3YQ</link>
+      <description>&lt;p&gt;Senén Barro（塞嫩・巴羅）是西班牙聖地牙哥德孔波斯特拉大學的 AI 教授，當過八年校長，現在是該校智慧科技研究中心 CiTIUS 的科學主任，2020 年獲西班牙國家資訊獎。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，說有些同事覺得指導博士論文不划算：一個年輕人要三、四年才寫得出論文，而以前博士生幫忙做的分析資料、讀文獻、做簡報，現在 AI 大半都能做。Barro 擔心的是，沒有學徒，以後就不會有師傅。同事的說法是他在節目上轉述的，他也說自己講得誇張了點。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=laMOUsMQgwg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/TtVC58id3YQ/maxresdefault.jpg" alt="西班牙 AI 教授 Senén Barro 說，有同事嫌帶博士生不划算，因為有 AI 了；可是沒有學徒，就不會有師傅 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Senén Barro（塞嫩・巴羅）是西班牙聖地牙哥德孔波斯特拉大學的 AI 教授，當過八年校長，現在是該校智慧科技研究中心 CiTIUS 的科學主任，2020 年獲西班牙國家資訊獎。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，說有些同事覺得指導博士論文不划算：一個年輕人要三、四年才寫得出論文，而以前博士生幫忙做的分析資料、讀文獻、做簡報，現在 AI 大半都能做。Barro 擔心的是，沒有學徒，以後就不會有師傅。同事的說法是他在節目上轉述的，他也說自己講得誇張了點。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=laMOUsMQgwg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/TtVC58id3YQ/maxresdefault.jpg" alt="西班牙 AI 教授 Senén Barro 說，有同事嫌帶博士生不划算，因為有 AI 了；可是沒有學徒，就不會有師傅 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_TtVC58id3YQ.m4a" type="audio/mp4" length="3038680"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Senén Barro（塞嫩・巴羅）是西班牙聖地牙哥德孔波斯特拉大學的 AI 教授，當過八年校長，現在是該校智慧科技研究中心 CiTIUS 的科學主任，2020 年獲西班牙國家資訊獎。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，說有些同事覺得指導博士論文不划算：一個年輕人要三、四年才寫得出論文，而以前博士生幫忙做的分析資料、讀文獻、做簡報，現在 AI 大半都能做。Barro 擔心的是，沒有學徒，以後就不會有師傅。同事的說法是他在節目上轉述的，他也說自己講得誇張了點。
+
+影片來源：https://www.youtube.com/watch?v=laMOUsMQgwg</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:35</itunes:duration>
+      <itunes:keywords>AI 101, AI 取代工作, AI 大人說, CiTIUS, Jon Hernández, Senén Barro, Shorts, inteligencia artificial, 人工智慧, 博士生, 塞嫩巴羅, 學術界, 指導教授, 新人培養, 研究生</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/TtVC58id3YQ/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/TtVC58id3YQ/maxresdefault.jpg"/>
+      <media:community><media:statistics views="3358"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
       <title>認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts</title>
       <guid isPermaLink="false">ai-note-101_U725KzXwyLA</guid>
       <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
       <link>https://www.youtube.com/watch?v=U725KzXwyLA</link>
-      <description>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg" alt="認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</description>
-      <content:encoded>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg" alt="認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <description>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_U725KzXwyLA_keyframes/ai-note-101_U725KzXwyLA_000000.jpg" alt="認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_U725KzXwyLA_keyframes/ai-note-101_U725KzXwyLA_000000.jpg" alt="認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
       <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_U725KzXwyLA.m4a" type="audio/mp4" length="3409247"/>
       <itunes:author>AI 101</itunes:author>
       <itunes:summary>德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。
@@ -147,9 +203,30 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:01:53</itunes:duration>
       <itunes:keywords>AI 101, AI consciousness, AI 意識, CIMC, Joscha Bach, LLM, Roman Yampolskiy, machine consciousness, 人工智慧, 語言模型</itunes:keywords>
-      <itunes:image href="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg"/>
-      <media:thumbnail url="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg"/>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_U725KzXwyLA_keyframes/ai-note-101_U725KzXwyLA_000000.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_U725KzXwyLA_keyframes/ai-note-101_U725KzXwyLA_000000.jpg"/>
       <media:community><media:statistics views="823"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_U725KzXwyLA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>奧數教練羅博深：數位流程會被駭，找對的人駭不進去；只為錢來的，一億美元就能買走 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_WH5wwLWOoq4</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=WH5wwLWOoq4</link>
+      <description>&lt;p&gt;卡內基美隆大學數學教授羅博深（Po-Shen Loh），曾帶美國隊拿下四次國際數學奧林匹亞冠軍，現在經營自己的數學教育公司，日常工作大量交給 AI agent。他在 Silicon Valley Girl 頻道接受 Marina Mogilko 專訪時說，經營公司最怕的是被駭：數位流程可能被勒索、被偷走個資，但請對了人，就駭不進去。他也補了一句，只為了錢而來的人不算，有人開價一億美元就能買走。以上是他個人的看法，他在同一場訪談裡也介紹了自己公司的課程。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=2fMtFuI55Jg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/WH5wwLWOoq4/maxresdefault.jpg" alt="奧數教練羅博深：數位流程會被駭，找對的人駭不進去；只為錢來的，一億美元就能買走 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;卡內基美隆大學數學教授羅博深（Po-Shen Loh），曾帶美國隊拿下四次國際數學奧林匹亞冠軍，現在經營自己的數學教育公司，日常工作大量交給 AI agent。他在 Silicon Valley Girl 頻道接受 Marina Mogilko 專訪時說，經營公司最怕的是被駭：數位流程可能被勒索、被偷走個資，但請對了人，就駭不進去。他也補了一句，只為了錢而來的人不算，有人開價一億美元就能買走。以上是他個人的看法，他在同一場訪談裡也介紹了自己公司的課程。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=2fMtFuI55Jg&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/WH5wwLWOoq4/maxresdefault.jpg" alt="奧數教練羅博深：數位流程會被駭，找對的人駭不進去；只為錢來的，一億美元就能買走 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_WH5wwLWOoq4.m4a" type="audio/mp4" length="1972153"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>卡內基美隆大學數學教授羅博深（Po-Shen Loh），曾帶美國隊拿下四次國際數學奧林匹亞冠軍，現在經營自己的數學教育公司，日常工作大量交給 AI agent。他在 Silicon Valley Girl 頻道接受 Marina Mogilko 專訪時說，經營公司最怕的是被駭：數位流程可能被勒索、被偷走個資，但請對了人，就駭不進去。他也補了一句，只為了錢而來的人不算，有人開價一億美元就能買走。以上是他個人的看法，他在同一場訪談裡也介紹了自己公司的課程。
+
+影片來源：https://www.youtube.com/watch?v=2fMtFuI55Jg</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:00</itunes:duration>
+      <itunes:keywords>AI 101, AI agent, Marina Mogilko, Po-Shen Loh, Silicon Valley Girl, 人工智慧, 羅博深, 職場, 資安, 駭客</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/WH5wwLWOoq4/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/WH5wwLWOoq4/maxresdefault.jpg"/>
+      <media:community><media:statistics views="890"/></media:community>
       <media:category>Science &amp; Technology</media:category>
     </item>
     <item>

@@ -1983,6 +1983,28 @@
     "title": "Anthropic 把末日風險與兩兆美元 IPO 綁在一起【AI新聞快報 2026/09/30】",
     "view_count": 6179
   },
+  "4m18kGtmhhg": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-01",
+    "description": "原素材（Open Source in Finance Forum New York 2026｜FINOS，18 分 52 秒）：https://www.youtube.com/watch?v=1Wb53E7aLEM\n\n號稱找到 100 個安全漏洞，維護者查完卻幾乎不剩。\nLinux 穩定版維護者 Greg Kroah-Hartman 在紐約 Open Source in Finance Forum 分享 AI 漏洞回報的實際案例。\n這支片說明安全漏洞、一般錯誤與加固的差別，以及漏洞編號為何持續增加。\n同一個漏洞可能被多人同時找到，尚未公開的程式和機密資料也需要謹慎處理。\n別被誇大的漏洞數字嚇到，更新仍然要裝。\n演講錄影：Open Source in Finance Forum 官方頻道 FINOS（CC BY）\n\n章節\n00:00 100 個漏洞查完剩什麼\n01:00 看點一：AI 回報的漏洞算數嗎\n03:39 看點二：漏洞編號為何暴增\n08:03 看點三：AI 找到的洞別人也有",
+    "duration": 655,
+    "tags": [
+      "AI",
+      "CVE",
+      "FINOS",
+      "Greg Kroah-Hartman",
+      "Linux",
+      "資訊安全",
+      "開源"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/4m18kGtmhhg/maxresdefault.jpg",
+    "title": "兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】",
+    "view_count": 4530
+  },
   "50dOrEkbGGc": {
     "categories": [
       "Science & Technology"
@@ -10611,6 +10633,36 @@
     "title": "清大5000萬變50億！操盤人林哲群公開「賺錢的方法」。50歲有一筆錢，怎麼投資？小資族如何從小錢開始累積資產？清大校務基金現在的持股組合？｜峰哥ft. 林哲群｜Smart智富．投資的一千零一夜248",
     "view_count": 228949
   },
+  "TtVC58id3YQ": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-01",
+    "description": "Senén Barro（塞嫩・巴羅）是西班牙聖地牙哥德孔波斯特拉大學的 AI 教授，當過八年校長，現在是該校智慧科技研究中心 CiTIUS 的科學主任，2020 年獲西班牙國家資訊獎。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，說有些同事覺得指導博士論文不划算：一個年輕人要三、四年才寫得出論文，而以前博士生幫忙做的分析資料、讀文獻、做簡報，現在 AI 大半都能做。Barro 擔心的是，沒有學徒，以後就不會有師傅。同事的說法是他在節目上轉述的，他也說自己講得誇張了點。\n\n影片來源：https://www.youtube.com/watch?v=laMOUsMQgwg",
+    "duration": 95,
+    "tags": [
+      "AI 101",
+      "AI 取代工作",
+      "AI 大人說",
+      "CiTIUS",
+      "Jon Hernández",
+      "Senén Barro",
+      "Shorts",
+      "inteligencia artificial",
+      "人工智慧",
+      "博士生",
+      "塞嫩巴羅",
+      "學術界",
+      "指導教授",
+      "新人培養",
+      "研究生"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/TtVC58id3YQ/maxresdefault.jpg",
+    "title": "西班牙 AI 教授 Senén Barro 說，有同事嫌帶博士生不划算，因為有 AI 了；可是沒有學徒，就不會有師傅 #Shorts",
+    "view_count": 3358
+  },
   "TubnJpz7jOA": {
     "categories": [
       "News & Politics"
@@ -11311,6 +11363,31 @@
     "thumbnail": "https://i.ytimg.com/vi_lc/WE9idi2rBzs/maxresdefault_en.jpg",
     "title": "馬斯克怎麼把火箭變便宜？一套你也能用的思考方法",
     "view_count": 3323
+  },
+  "WH5wwLWOoq4": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-01",
+    "description": "卡內基美隆大學數學教授羅博深（Po-Shen Loh），曾帶美國隊拿下四次國際數學奧林匹亞冠軍，現在經營自己的數學教育公司，日常工作大量交給 AI agent。他在 Silicon Valley Girl 頻道接受 Marina Mogilko 專訪時說，經營公司最怕的是被駭：數位流程可能被勒索、被偷走個資，但請對了人，就駭不進去。他也補了一句，只為了錢而來的人不算，有人開價一億美元就能買走。以上是他個人的看法，他在同一場訪談裡也介紹了自己公司的課程。\n\n影片來源：https://www.youtube.com/watch?v=2fMtFuI55Jg",
+    "duration": 60,
+    "tags": [
+      "AI 101",
+      "AI agent",
+      "Marina Mogilko",
+      "Po-Shen Loh",
+      "Silicon Valley Girl",
+      "人工智慧",
+      "羅博深",
+      "職場",
+      "資安",
+      "駭客"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/WH5wwLWOoq4/maxresdefault.jpg",
+    "title": "奧數教練羅博深：數位流程會被駭，找對的人駭不進去；只為錢來的，一億美元就能買走 #Shorts",
+    "view_count": 890
   },
   "WH9k3RIHbhM": {
     "categories": [
