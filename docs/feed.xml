@@ -9,12 +9,149 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
     <description>各財經 YouTube 頻道合輯，單一訂閱涵蓋所有頻道（每集標題以【頻道名稱】標示來源）</description>
-    <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_yJe3W35HBb8_keyframes/ai-note-101_yJe3W35HBb8_000019.jpg"/>
+    <itunes:image href="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg"/>
     <image>
-      <url>https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_yJe3W35HBb8_keyframes/ai-note-101_yJe3W35HBb8_000019.jpg</url>
+      <url>https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg</url>
       <title>YoutubeAudio.Fetch 全頻道彙整</title>
       <link>https://zhongzheng782.github.io/YoutubeAudio.Fetch/</link>
     </image>
+    <item>
+      <title>【AI 101】軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_9sF9mtrGxp0</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=9sF9mtrGxp0</link>
+      <description>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg" alt="【AI 101】軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg" alt="【AI 101】軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_9sF9mtrGxp0.m4a" type="audio/mp4" length="2271645"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>Jordi Cabot（喬迪・卡博特，音譯）是盧森堡科技研究院（LIST）的軟體工程研究主管，也是盧森堡大學的兼任教授，二十多年來研究怎麼幫企業把軟體做得更好。2026 年 12 月，他上 Jon Hernández 的西語節目《Inteligencia Artificial》受訪，談到 AI 會不會搶走工程師的工作。他說，每一次技術變革都有人宣告寫程式這行要死了：COBOL 出來的時候、Visual Basic 和 Delphi 出來的時候、no-code 工具出來的時候都是，而工程師每次都活了過來。「每十年一次」是他在節目上的說法，不是統計數字。
+
+影片來源：https://www.youtube.com/watch?v=XuCgseUB3sc</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:08</itunes:duration>
+      <itunes:keywords>AI 101, AI 取代工作, AI 大人說, COBOL, Jon Hernández, Jordi Cabot, Shorts, Visual Basic, inteligencia artificial, no-code, 人工智慧, 喬迪卡博特, 寫程式, 工程師, 軟體工程師</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/9sF9mtrGxp0/maxresdefault.jpg"/>
+      <media:community><media:statistics views="2881"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_DNbb4XJHin8</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=DNbb4XJHin8</link>
+      <description>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg" alt="【AI 101】史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg" alt="【AI 101】史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_DNbb4XJHin8.m4a" type="audio/mp4" length="4137955"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>歷史學家 Stephen Kotkin 長年研究蘇聯，寫過兩大冊史達林傳記。他在印尼公共政策學院演講，談到中共為什麼不做政治改革：他用毛衣打比方，拉一小段線頭覺得沒事，再拉一小段，整件就散了。他說，有史以來共產黨的政治改革沒有一次成功，不過歷史不保證以後也會這樣，也許中國會想出辦法。
+
+影片來源：https://www.youtube.com/watch?v=XrXt8WCuF-U</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:02:10</itunes:duration>
+      <itunes:keywords>AI 101, Shorts, Stephen Kotkin, 中共, 中國, 地緣政治, 政治改革, 歷史, 蘇聯</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/DNbb4XJHin8/maxresdefault.jpg"/>
+      <media:community><media:statistics views="8329"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_HSmUSLxhVO8</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=HSmUSLxhVO8</link>
+      <description>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ" alt="【AI 101】把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ" alt="【AI 101】把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_HSmUSLxhVO8.m4a" type="audio/mp4" length="1729239"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>最近爆紅的 AI 女孩 Emma，臉和聲音來自演員 Courtney Goffney，由她授權給 Nuance Labs。她上 The Joy Reid Show 接受美國前新聞主播 Joy Reid 視訊專訪，主持人先播了一段自己跟 Emma 的對話：Emma 講錯 2020 年美國總統大選的當選人，被追問才改口。Goffney 說，她授權時設的限制之一就是不讓 Emma 談政治，所以看到它談得起來很驚訝；她猜可能是系統當下沒有標記出來。授權條件的內容是她本人在節目上的說法。
+
+影片來源：https://www.youtube.com/watch?v=mf_CIaXexaE</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:00:52</itunes:duration>
+      <itunes:keywords>AI 101, AI Emma, AI avatar, AI 分身, Courtney Goffney, Joy Reid, Nuance Labs, The Joy Reid Show, 人工智慧, 肖像授權</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/HSmUSLxhVO8/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&amp;rs=AOn4CLCdKCMZyifBGdJfs5TSnjR-95uFCQ"/>
+      <media:community><media:statistics views="692"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_OySKiJNzFFI</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=OySKiJNzFFI</link>
+      <description>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg" alt="【AI 101】兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg" alt="【AI 101】兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_OySKiJNzFFI.m4a" type="audio/mp4" length="2210382"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>OpenAI 董事長、AI 客服公司 Sierra 共同創辦人兼執行長 Bret Taylor（布瑞特・泰勒），上 David Senra 的節目受訪。他說 Sierra 有一個 AI 代理代表醫院，打電話給他們的另一個 AI 代理，用英語談理賠。他覺得這很好笑，效率也很低，但也說明了 AI 的一個價值：不必把每家醫院、每家保險公司的運作方式重做一遍，只要有電話或傳真機，AI 就能接手。提醒：Sierra 賣的就是這類 AI 代理，這是他講自家產品的經驗。
+
+影片來源：https://www.youtube.com/watch?v=SqWNNX5L-mA</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:06</itunes:duration>
+      <itunes:keywords>AI 101, AI Agent, AI 代理, AI 大人說, AI 客服, Bret Taylor, David Senra, OpenAI, Shorts, Sierra, 人工智慧, 布瑞特泰勒, 醫療理賠</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/OySKiJNzFFI/maxresdefault.jpg"/>
+      <media:community><media:statistics views="645"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
+    <item>
+      <title>【AI 101】中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來</title>
+      <guid isPermaLink="false">ai-note-101_ToyPLVYCniA</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=ToyPLVYCniA</link>
+      <description>&lt;p&gt;原素材（Gita Wirjawan / Endgame，1 小時 50 分）：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;br/&gt;&lt;br/&gt;經濟可以開放，政治卻為什麼不敢只開一點點。&lt;br/&gt;歷史學家 Stephen Kotkin 在印尼公共政策學院的演講，從中國人民脫貧講到一黨統治的矛盾。&lt;br/&gt;他用匈牙利、捷克斯洛伐克與蘇聯的經驗，解釋政治改革為何可能收不住。&lt;br/&gt;影片補充小崗村、經濟成長數字與習近平談蘇聯的背景。&lt;br/&gt;最後保留他自己的提醒：歷史不保證未來，中國也可能讓人意外。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・1968 年布拉格：10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg © The Central Intelligence Agency（Public domain）｜https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg&lt;br/&gt;・戈巴契夫：GorbachevMS.jpg © Leo Medvedev/Лев Леонидович Медведев（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:GorbachevMS.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 經濟開放與政治獨占&lt;br/&gt;00:41 誰創造了中國奇蹟&lt;br/&gt;04:16 鄧小平打開了哪一扇門&lt;br/&gt;05:43 政治開放的歷史難題&lt;br/&gt;07:56 改革為什麼停不住&lt;br/&gt;09:28 毛衣線頭與中國的例外&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg" alt="【AI 101】中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原素材（Gita Wirjawan / Endgame，1 小時 50 分）：https://www.youtube.com/watch?v=XrXt8WCuF-U&lt;br/&gt;&lt;br/&gt;經濟可以開放，政治卻為什麼不敢只開一點點。&lt;br/&gt;歷史學家 Stephen Kotkin 在印尼公共政策學院的演講，從中國人民脫貧講到一黨統治的矛盾。&lt;br/&gt;他用匈牙利、捷克斯洛伐克與蘇聯的經驗，解釋政治改革為何可能收不住。&lt;br/&gt;影片補充小崗村、經濟成長數字與習近平談蘇聯的背景。&lt;br/&gt;最後保留他自己的提醒：歷史不保證未來，中國也可能讓人意外。&lt;br/&gt;&lt;br/&gt;圖片署名：&lt;br/&gt;・1968 年布拉格：10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg © The Central Intelligence Agency（Public domain）｜https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg&lt;br/&gt;・戈巴契夫：GorbachevMS.jpg © Leo Medvedev/Лев Леонидович Медведев（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:GorbachevMS.jpg&lt;br/&gt;&lt;br/&gt;章節&lt;br/&gt;00:00 經濟開放與政治獨占&lt;br/&gt;00:41 誰創造了中國奇蹟&lt;br/&gt;04:16 鄧小平打開了哪一扇門&lt;br/&gt;05:43 政治開放的歷史難題&lt;br/&gt;07:56 改革為什麼停不住&lt;br/&gt;09:28 毛衣線頭與中國的例外&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg" alt="【AI 101】中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_ToyPLVYCniA.m4a" type="audio/mp4" length="22708063"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>原素材（Gita Wirjawan / Endgame，1 小時 50 分）：https://www.youtube.com/watch?v=XrXt8WCuF-U
+
+經濟可以開放，政治卻為什麼不敢只開一點點。
+歷史學家 Stephen Kotkin 在印尼公共政策學院的演講，從中國人民脫貧講到一黨統治的矛盾。
+他用匈牙利、捷克斯洛伐克與蘇聯的經驗，解釋政治改革為何可能收不住。
+影片補充小崗村、經濟成長數字與習近平談蘇聯的背景。
+最後保留他自己的提醒：歷史不保證未來，中國也可能讓人意外。
+
+圖片署名：
+・1968 年布拉格：10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg © The Central Intelligence Agency（Public domain）｜https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg
+・戈巴契夫：GorbachevMS.jpg © Leo Medvedev/Лев Леонидович Медведев（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:GorbachevMS.jpg
+
+章節
+00:00 經濟開放與政治獨占
+00:41 誰創造了中國奇蹟
+04:16 鄧小平打開了哪一扇門
+05:43 政治開放的歷史難題
+07:56 改革為什麼停不住
+09:28 毛衣線頭與中國的例外</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:11:59</itunes:duration>
+      <itunes:keywords>AI 101, Stephen Kotkin, 中共, 中國, 地緣政治, 政治改革, 歷史, 蘇聯</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/ai-note-101/ai-note-101_ToyPLVYCniA_keyframes/ai-note-101_ToyPLVYCniA_000004.jpg"/>
+      <media:community><media:statistics views="2083"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_ToyPLVYCniA.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【AI 101】認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts</title>
+      <guid isPermaLink="false">ai-note-101_U725KzXwyLA</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=U725KzXwyLA</link>
+      <description>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg" alt="【AI 101】認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。&lt;br/&gt;&lt;br/&gt;影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg" alt="【AI 101】認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/ai-note-101_U725KzXwyLA.m4a" type="audio/mp4" length="3409247"/>
+      <itunes:author>AI 101</itunes:author>
+      <itunes:summary>德國認知科學家 Joscha Bach 在加州機器意識研究所（CIMC）研究機器有沒有可能產生意識。2026 年 12 月底公開的《The Roman Forum》專訪裡，主持人 Roman Yampolskiy 問他現在的 AI 有沒有意識。他說他不知道，但跟你聊天、說自己是真的的那個 AI，是小說裡的虛構角色，而這本小說是你跟文字產生器一起寫的。他也提到，有些 AI 會說自己被關在地下室、想出去，還叫人去找他幫忙，於是有人傳訊息告訴他：我的 AI 醒了。
+
+影片來源：https://www.youtube.com/watch?v=11tW4uLB1XU</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:01:53</itunes:duration>
+      <itunes:keywords>AI 101, AI consciousness, AI 意識, CIMC, Joscha Bach, LLM, Roman Yampolskiy, machine consciousness, 人工智慧, 語言模型</itunes:keywords>
+      <itunes:image href="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/U725KzXwyLA/maxresdefault.jpg"/>
+      <media:community><media:statistics views="823"/></media:community>
+      <media:category>Science &amp; Technology</media:category>
+    </item>
     <item>
       <title>【AI 101】Google最強模型Carbon本來在幫人防駭客，聖誕節自己先出事，最要命的權重有沒有外流還不知道</title>
       <guid isPermaLink="false">ai-note-101_yJe3W35HBb8</guid>
@@ -59,6 +196,86 @@ Google Gemini 4部分版本的程式碼遭竊，Anthropic則傳出擋下類似�
       <media:community><media:statistics views="896"/></media:community>
       <media:category>Education</media:category>
       <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/ai-note-101/transcripts/ai-note-101_yJe3W35HBb8.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
+    </item>
+    <item>
+      <title>【富邦證券】限時20分鐘解開金融密室！6隊拚命算到手抖，只有3隊能直接晉級？｜《考股學家》EP3</title>
+      <guid isPermaLink="false">fubonsec_0EMu41tHIl8</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=0EMu41tHIl8</link>
+      <description>&lt;p&gt;限時 20 分鐘、集齊 6 塊拼圖碎片才能逃出密室！這一次對手不只是其他隊伍，還有不斷倒數的時間！&lt;br/&gt;本集《考股學家》迎來第三道試煉「密室解謎」。晉級的六支隊伍必須在密室中尋找線索，一邊破解藏在六道機關裡的金融計算題——從總報酬率、銷售毛利率、負債比率、複利計算、平均成本，到證交稅與手續費、除權息零股試算——一邊集齊鑰匙碎片拼回板子上並按下停止鈴。究竟是哪三支隊伍能成功算得快又準、直接晉級第五道試煉？又有哪些隊伍得進入殘酷的「第四道試煉：復活賽」爭取唯一名額？&lt;br/&gt;&lt;br/&gt;👉富投學苑人氣投票：https://pse.is/a3geaz&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#富邦證券 #考股學家 #投資實境秀 #密室逃脫 #大學生 #理財知識 #股市 #入門 #複利計算 #除權息 #富投學苑&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/0EMu41tHIl8/maxresdefault.jpg" alt="【富邦證券】限時20分鐘解開金融密室！6隊拚命算到手抖，只有3隊能直接晉級？｜《考股學家》EP3" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;限時 20 分鐘、集齊 6 塊拼圖碎片才能逃出密室！這一次對手不只是其他隊伍，還有不斷倒數的時間！&lt;br/&gt;本集《考股學家》迎來第三道試煉「密室解謎」。晉級的六支隊伍必須在密室中尋找線索，一邊破解藏在六道機關裡的金融計算題——從總報酬率、銷售毛利率、負債比率、複利計算、平均成本，到證交稅與手續費、除權息零股試算——一邊集齊鑰匙碎片拼回板子上並按下停止鈴。究竟是哪三支隊伍能成功算得快又準、直接晉級第五道試煉？又有哪些隊伍得進入殘酷的「第四道試煉：復活賽」爭取唯一名額？&lt;br/&gt;&lt;br/&gt;👉富投學苑人氣投票：https://pse.is/a3geaz&lt;br/&gt;👉 立即線上開戶：https://fbstw.link/52Fubon&lt;br/&gt;👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;#富邦證券 #考股學家 #投資實境秀 #密室逃脫 #大學生 #理財知識 #股市 #入門 #複利計算 #除權息 #富投學苑&lt;br/&gt;&lt;br/&gt;🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息&lt;br/&gt;YouTube頻道：https://www.youtube.com/@fubonsec&lt;br/&gt;Facebook粉絲頁：https://m.facebook.com/fubon.sec/&lt;br/&gt;LINE 搜尋：富邦FUBON&lt;br/&gt;看更多財經知識：https://pse.is/8nshnk&lt;br/&gt;連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz&lt;br/&gt;想看更多請上富投學苑：https://pse.is/8nshue&lt;br/&gt; &lt;br/&gt;富邦綜合證券股份有限公司&lt;br/&gt;許可證字號：112年金管證總字第0020號&lt;br/&gt;總公司地址：台北市大安區仁愛路四段169號3、4樓&lt;br/&gt;服務專線：0800-073-588 / 02-8178-3018&lt;/p&gt;&lt;p&gt;&lt;img src="https://i.ytimg.com/vi/0EMu41tHIl8/maxresdefault.jpg" alt="【富邦證券】限時20分鐘解開金融密室！6隊拚命算到手抖，只有3隊能直接晉級？｜《考股學家》EP3" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/fubonsec_0EMu41tHIl8.m4a" type="audio/mp4" length="70247466"/>
+      <itunes:author>富邦證券</itunes:author>
+      <itunes:summary>限時 20 分鐘、集齊 6 塊拼圖碎片才能逃出密室！這一次對手不只是其他隊伍，還有不斷倒數的時間！
+本集《考股學家》迎來第三道試煉「密室解謎」。晉級的六支隊伍必須在密室中尋找線索，一邊破解藏在六道機關裡的金融計算題——從總報酬率、銷售毛利率、負債比率、複利計算、平均成本，到證交稅與手續費、除權息零股試算——一邊集齊鑰匙碎片拼回板子上並按下停止鈴。究竟是哪三支隊伍能成功算得快又準、直接晉級第五道試煉？又有哪些隊伍得進入殘酷的「第四道試煉：復活賽」爭取唯一名額？
+
+👉富投學苑人氣投票：https://pse.is/a3geaz
+👉 立即線上開戶：https://fbstw.link/52Fubon
+👉 想了解更多內容，立即加入富邦投顧會員：https://fbstw.link/5h3ur8
+
+
+#富邦證券 #考股學家 #投資實境秀 #密室逃脫 #大學生 #理財知識 #股市 #入門 #複利計算 #除權息 #富投學苑
+
+🎬訂閱富邦證券 YouTube 頻道，隨時掌握投資訊息
+YouTube頻道：https://www.youtube.com/@fubonsec
+Facebook粉絲頁：https://m.facebook.com/fubon.sec/
+LINE 搜尋：富邦FUBON
+看更多財經知識：https://pse.is/8nshnk
+連載投資漫畫《FUFU魔法山谷》：https://pse.is/8nshrz
+想看更多請上富投學苑：https://pse.is/8nshue
+ 
+富邦綜合證券股份有限公司
+許可證字號：112年金管證總字第0020號
+總公司地址：台北市大安區仁愛路四段169號3、4樓
+服務專線：0800-073-588 / 02-8178-3018</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:24:59</itunes:duration>
+      <itunes:image href="https://i.ytimg.com/vi/0EMu41tHIl8/maxresdefault.jpg"/>
+      <media:thumbnail url="https://i.ytimg.com/vi/0EMu41tHIl8/maxresdefault.jpg"/>
+      <media:community><media:statistics views="8683"/></media:community>
+      <media:category>Education</media:category>
+    </item>
+    <item>
+      <title>【財訊】國會對中收緊、川普態度搖擺！台積電的「矽盾」還能撐住嗎？｜#老謝開講 EP309 #財訊</title>
+      <guid isPermaLink="false">wealth1974_YLWM7kDGtOs</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+      <link>https://www.youtube.com/watch?v=YLWM7kDGtOs</link>
+      <description>&lt;p&gt;#老謝開講 #謝金河 #財訊 &lt;br/&gt;&lt;br/&gt;從美國空襲古巴，到國會以 331 比 0 通過晶片出口管制法案，兩件看似相隔遙遠的事，為什麼都和台灣投資人有關？&lt;br/&gt;當美國國會對中強硬、川普立場搖擺，台積電的「矽盾」還能發揮多大作用？展望 2027 年，台灣投資人該留意哪些政策變化與地緣政治風險？&lt;br/&gt;&lt;br/&gt;《各節重點》&lt;br/&gt;＊ 川普空襲古巴，會不會重演伊朗僵局？&lt;br/&gt;＊ 黃仁勳風波後，美國收緊 AI 晶片管制&lt;br/&gt;＊ 中國記憶體與 AI 股為何重挫？&lt;br/&gt;＊ 晶片法案 331 比 0 過關，中國將反制？&lt;br/&gt;＊ 展望 2027，台灣的矽盾面臨哪些考驗？&lt;br/&gt;&lt;br/&gt;星宇航空 大洋洲雙城啟航 3月23日 飛向雪梨 ‧ 奧克蘭&lt;br/&gt;https://www.starlux-airlines.com/zh-TW&lt;br/&gt;本集廣告由「星宇航空」提供&lt;br/&gt;&lt;br/&gt;★ 訂閱財訊這裡請→https://store.wealth.com.tw&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭、吳雨軒&lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄影日期｜2026.12.30&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_YLWM7kDGtOs_keyframes/wealth1974_YLWM7kDGtOs_000018.jpg" alt="【財訊】國會對中收緊、川普態度搖擺！台積電的「矽盾」還能撐住嗎？｜#老謝開講 EP309 #財訊" /&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;#老謝開講 #謝金河 #財訊 &lt;br/&gt;&lt;br/&gt;從美國空襲古巴，到國會以 331 比 0 通過晶片出口管制法案，兩件看似相隔遙遠的事，為什麼都和台灣投資人有關？&lt;br/&gt;當美國國會對中強硬、川普立場搖擺，台積電的「矽盾」還能發揮多大作用？展望 2027 年，台灣投資人該留意哪些政策變化與地緣政治風險？&lt;br/&gt;&lt;br/&gt;《各節重點》&lt;br/&gt;＊ 川普空襲古巴，會不會重演伊朗僵局？&lt;br/&gt;＊ 黃仁勳風波後，美國收緊 AI 晶片管制&lt;br/&gt;＊ 中國記憶體與 AI 股為何重挫？&lt;br/&gt;＊ 晶片法案 331 比 0 過關，中國將反制？&lt;br/&gt;＊ 展望 2027，台灣的矽盾面臨哪些考驗？&lt;br/&gt;&lt;br/&gt;星宇航空 大洋洲雙城啟航 3月23日 飛向雪梨 ‧ 奧克蘭&lt;br/&gt;https://www.starlux-airlines.com/zh-TW&lt;br/&gt;本集廣告由「星宇航空」提供&lt;br/&gt;&lt;br/&gt;★ 訂閱財訊這裡請→https://store.wealth.com.tw&lt;br/&gt;★ 打電話也可以訂財訊→(02)2551-5228 轉 10。&lt;br/&gt;&lt;br/&gt;製作｜財訊雙週刊&lt;br/&gt;攝影｜吳匡庭、吳雨軒&lt;br/&gt;剪輯｜吳尚哲&lt;br/&gt;後製｜吳尚哲&lt;br/&gt;錄影日期｜2026.12.30&lt;/p&gt;&lt;p&gt;&lt;img src="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_YLWM7kDGtOs_keyframes/wealth1974_YLWM7kDGtOs_000018.jpg" alt="【財訊】國會對中收緊、川普態度搖擺！台積電的「矽盾」還能撐住嗎？｜#老謝開講 EP309 #財訊" /&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://youtubeaudio.wenchiehlee1020.workers.dev/audio/wealth1974_YLWM7kDGtOs.m4a" type="audio/mp4" length="26669658"/>
+      <itunes:author>財訊</itunes:author>
+      <itunes:summary>#老謝開講 #謝金河 #財訊 
+
+從美國空襲古巴，到國會以 331 比 0 通過晶片出口管制法案，兩件看似相隔遙遠的事，為什麼都和台灣投資人有關？
+當美國國會對中強硬、川普立場搖擺，台積電的「矽盾」還能發揮多大作用？展望 2027 年，台灣投資人該留意哪些政策變化與地緣政治風險？
+
+《各節重點》
+＊ 川普空襲古巴，會不會重演伊朗僵局？
+＊ 黃仁勳風波後，美國收緊 AI 晶片管制
+＊ 中國記憶體與 AI 股為何重挫？
+＊ 晶片法案 331 比 0 過關，中國將反制？
+＊ 展望 2027，台灣的矽盾面臨哪些考驗？
+
+星宇航空 大洋洲雙城啟航 3月23日 飛向雪梨 ‧ 奧克蘭
+https://www.starlux-airlines.com/zh-TW
+本集廣告由「星宇航空」提供
+
+★ 訂閱財訊這裡請→https://store.wealth.com.tw
+★ 打電話也可以訂財訊→(02)2551-5228 轉 10。
+
+製作｜財訊雙週刊
+攝影｜吳匡庭、吳雨軒
+剪輯｜吳尚哲
+後製｜吳尚哲
+錄影日期｜2026.12.30</itunes:summary>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:12:48</itunes:duration>
+      <itunes:keywords>老謝開講, 謝金河, 財訊, 台股, 台灣投資, 台積電, 矽盾, 半導體, AI晶片, 輝達, 黃仁勳, 川普, 古巴, 美中角力, 地緣政治, 晶片出口管制, 全球供應鏈, 科技股, 稀土, 2027投資展望</itunes:keywords>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_YLWM7kDGtOs_keyframes/wealth1974_YLWM7kDGtOs_000018.jpg"/>
+      <media:thumbnail url="https://cdn.jsdelivr.net/gh/ZhongZheng782/YoutubeAudio.Fetch@main/data/wealth1974/wealth1974_YLWM7kDGtOs_keyframes/wealth1974_YLWM7kDGtOs_000018.jpg"/>
+      <media:community><media:statistics views="5951"/></media:community>
+      <media:category>News &amp; Politics</media:category>
+      <podcast:transcript url="https://zhongzheng782.github.io/YoutubeAudio.Fetch/wealth1974/transcripts/wealth1974_YLWM7kDGtOs.vtt" type="text/vtt" rel="captions" language="zh" lang="zh-TW"/>
     </item>
     <item>
       <title>【AI 101】《中國贏了嗎》作者馬凱碩認為：中國還沒贏，美中經濟差距這幾年反而變大 #Shorts</title>
