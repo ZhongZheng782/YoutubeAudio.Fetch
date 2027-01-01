@@ -19,7 +19,9 @@
 | [把臉授權給 AI 女孩 Emma 的演員說：我開過條件不准它談政治，看到它照談我很驚訝 #Shorts](ai-note-101_HSmUSLxhVO8_keyframes.md) | 2027-01-01 |
 | [兩個 AI 打電話用英文談理賠，OpenAI 董事長 Bret Taylor 說：很沒效率，但醫院和保險公司都不用改造 #Shorts](ai-note-101_OySKiJNzFFI_keyframes.md) | 2027-01-01 |
 | [中共為什麼只敢開放一邊？寫史達林傳記的歷史學家 Kotkin：政治改革一鬆手，就停不下來](ai-note-101_ToyPLVYCniA_keyframes.md) | 2027-01-01 |
+| [西班牙 AI 教授 Senén Barro 說，有同事嫌帶博士生不划算，因為有 AI 了；可是沒有學徒，就不會有師傅 #Shorts](ai-note-101_TtVC58id3YQ_keyframes.md) | 2027-01-01 |
 | [認知科學家 Joscha Bach：跟你說「我醒了」的 AI 是小說角色，你也是作者之一；它有沒有意識，他說不知道 #Shorts](ai-note-101_U725KzXwyLA_keyframes.md) | 2027-01-01 |
+| [奧數教練羅博深：數位流程會被駭，找對的人駭不進去；只為錢來的，一億美元就能買走 #Shorts](ai-note-101_WH5wwLWOoq4_keyframes.md) | 2027-01-01 |
 | [Google最強模型Carbon本來在幫人防駭客，聖誕節自己先出事，最要命的權重有沒有外流還不知道](ai-note-101_yJe3W35HBb8_keyframes.md) | 2027-01-01 |
 | [《中國贏了嗎》作者馬凱碩認為：中國還沒贏，美中經濟差距這幾年反而變大 #Shorts](ai-note-101_0SKx73OsuQ4_keyframes.md) | 2026-12-31 |
 | [MIT 數學家 Andrew Sutherland 說，同行不敢碰的第六級難題，問了 AI 之後一路解到第十級 #Shorts](ai-note-101_1Nt0YqsbfOo_keyframes.md) | 2026-12-31 |
