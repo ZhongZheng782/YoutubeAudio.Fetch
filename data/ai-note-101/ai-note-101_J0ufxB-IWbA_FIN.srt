@@ -1,0 +1,10 @@
+[METADATA]
+Source: ai-note-101_J0ufxB-IWbA_exp11
+Language: zh
+---
+(00:00.000) 密碼學家Bruce Schneier寫的《應用密碼學》,是城市設計師學加密的經典。
+(00:05.060) 他上Lex Fridman的節目,聊到Lex有個朋友Gmail被盜,還被人勒索。
+(00:28.650) Bruce Schneier說,
+(00:30.360) 信箱就是你的身份驗證系統,
+(00:32.860) Gmail被人拿走,
+(00:34.330) 對方就拿得到社群、銀行賬號。
