@@ -1,4 +1,11 @@
 # YoutubeAudio.Fetch v0.1.011
+
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [頻道資料](data) · [音訊清單](raw_youtube_audio_manifest.csv) · [腳本](scripts)
+
+## 專案說明
+
 Working space for YoutubeAudio.Fetch
 
 財經 YouTube 影片的音訊來源 repo，透過 `skills/skill-mlx-api-client-whisper` 觸發 Mac-mini 上的
