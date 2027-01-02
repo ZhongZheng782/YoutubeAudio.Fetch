@@ -13,6 +13,7 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [「我停了，中國會停嗎？」Anthropic執行長去年就談過發展速度，現在換傑佛瑞斯主張暫停最先進的模型](ai-note-101_8K314enL1_Q_keyframes.md) | 2027-01-02 |
 | [兩家公司都說用 AI 在 Linux 挖到一堆安全問題，是真的嗎？核心維護者 Greg Kroah-Hartman 把兩份清單逐一查完 【AI 攻防：駭客大會現場】](ai-note-101_4m18kGtmhhg_keyframes.md) | 2027-01-01 |
 | [軟體工程教授 Jordi Cabot 說，工程師每十年就被宣告死亡一次，從 COBOL 到 no-code，每次都活回來 #Shorts](ai-note-101_9sF9mtrGxp0_keyframes.md) | 2027-01-01 |
 | [史達林傳記作者 Stephen Kotkin 認為，中共不敢做政治改革，因為這就像拉毛衣的線頭，一拉整件都散 #Shorts](ai-note-101_DNbb4XJHin8_keyframes.md) | 2027-01-01 |

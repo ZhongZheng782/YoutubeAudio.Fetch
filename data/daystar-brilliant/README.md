@@ -17,6 +17,7 @@
 | --- | --- |
 | [40歲存退休金買QQQI嗎 揭開配息的代價 #台股 #小綾談世界財經#退休#小資#qqqi #買權](themarketmemo_66p7uFRcN8Y_keyframes.md) | 2026-12-31 |
 | [台股封關跌 240 點，上漲的股票卻比較多？台積電被賣，錢跑去哪裡｜1/4 開盤先看這兩個訊號](themarketmemo_jZJq_vZGdVw_keyframes.md) | 2026-12-31 |
+| [封關守住月線有救嗎 1 4賣壓一次宣洩嗎 #小綾談世界財經 #台股 #台積電 #外資 #盤後分析](themarketmemo_pqvXcRVoAE0_keyframes.md) | 2026-12-31 |
 | [20歲投資最怕走極端 月存7000滾出1200萬 #小綾談世界財經 #台股#etf #退休 #勞退 #勞保](themarketmemo_8aiauEUZy2Q_keyframes.md) | 2026-12-29 |
 | [1200萬資產怎麼存 其實本金只要300萬 #小綾談世界財經 #台股 #台積電#存錢#etf #小資#基金#致富#退休](themarketmemo_PCglQCkTdx8_keyframes.md) | 2026-12-29 |
 | [想投AI成長卻買高股息 0056為何踢掉聯發科 #小綾談世界財經 #台股 #台積電#etf #基金](themarketmemo_iokd9Ugz5Ms_keyframes.md) | 2026-12-25 |

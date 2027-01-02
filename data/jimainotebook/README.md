@@ -15,7 +15,9 @@
 
 | 影片 | 日期 |
 | --- | --- |
+| [瘋狂和遠見，差別只在時間？雲端巨頭狂砸錢買 AI 晶片｜AMD 執行長蘇姿丰](jimainotebook_mh8aimtYZC8_keyframes.md) | 2027-01-01 |
 | [看到別人賺錢，就覺得自己虧了，這是眼紅還是理性？｜經濟學家 Nageeb Ali](jimainotebook_xzCVhgBL4AQ_keyframes.md) | 2026-12-31 |
+| [今年改變世界的，是誰？Nature 2026 十大科學人物](jimainotebook_U70uts8-7Rg_keyframes.md) | 2026-12-30 |
 | [AI Agent 到底要開幾個才夠？](jimainotebook_kODhJoJRxhQ_keyframes.md) | 2026-12-29 |
 | [死網路理論：當 AI 寫的內容，開始取代真人](jimainotebook_5jpXNd1yA-k_keyframes.md) | 2026-12-28 |
 | [背叛明明比較划算，為什麼好人沒有被淘汰？](jimainotebook_UO-Xh2HOR_A_keyframes.md) | 2026-12-26 |
