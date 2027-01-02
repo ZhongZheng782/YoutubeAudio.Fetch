@@ -1088,6 +1088,28 @@
     "title": "EP11/23｜模型的潛意識學習：老師只寫數字、學生也愛上貓，OLMo 3 的諂媚就是這樣偷學來的 【AI可解釋性 - 2026 UCLA工作坊】",
     "view_count": 3306
   },
+  "1dCBYuNmB1A": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-02",
+    "description": "原素材（Lex Fridman Podcast #508，2 小時 39 分 40 秒）：https://www.youtube.com/watch?v=NljjYWP_4g0\n\n加密留了很大的餘裕，你的信箱卻未必。\n密碼學家 Bruce Schneier 在 Lex Fridman Podcast 談 AI 與網路安全，說明自己為什麼沒有跟著恐慌。\n這支片整理三個看點：找到弱點代表什麼、鑰匙長度有什麼差別，以及舊系統為什麼難換。\n搭配概念動畫與訪談原聲，補充政府公布的遷移時間表。\n最後回到每個人能做的事：安裝更新，並替信箱開啟兩步驟驗證。\n\n圖片署名：\n・Rob Joyce：Robert E. Joyce.jpg © Joyce N. Boghosian（Public domain）｜https://commons.wikimedia.org/wiki/File:Robert_E._Joyce.jpg\n・Matthew Green：Matthew Green.jpeg © Calhbca（CC BY-SA 4.0）｜https://commons.wikimedia.org/wiki/File:Matthew_Green.jpeg\n\n章節\n00:00 密碼學大師為什麼不慌\n00:43 找到弱點和讀到信的距離\n03:33 鑰匙加長一點點的差別\n08:01 換掉舊加密，守好自己的信箱\n09:27 駭客多半從偷帳號開始\n10:10 信箱是身分驗證的總開關\n11:12 短期悲觀，長期樂觀",
+    "duration": 759,
+    "tags": [
+      "AI",
+      "Bruce Schneier",
+      "Lex Fridman",
+      "信箱安全",
+      "兩步驟驗證",
+      "密碼學",
+      "網路安全"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/1dCBYuNmB1A/maxresdefault.jpg",
+    "title": "AI 讓網路保護變弱，你的信會被偷看嗎？密碼學大師 Schneier：駭客多半直接偷密碼 【AI 大人說】",
+    "view_count": 2903
+  },
   "1iFofmeO4S0": {
     "categories": [
       "Science & Technology"
@@ -6694,6 +6716,29 @@
     "title": "優必達在京都舞鶴蓋180億日圓AI機房，9月才動土，12月美國審查供貨就改成「原則上不予核准」，選好的Blackwell還進得來嗎？",
     "view_count": 279
   },
+  "J0ufxB-IWbA": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-02",
+    "description": "《應用密碼學》作者、密碼學家 Bruce Schneier 上 Lex Fridman 的 Podcast，談到信箱被盜為什麼特別嚴重。Lex 有個朋友的 Gmail 被人盜走，對方拿他的信箱到處寄信，還勒索他。Schneier 說，信箱就是你的身分驗證系統，很多網站登入都要你去收一封信，所以有人拿走你的 Gmail，就拿得到你的社群、銀行，幾乎所有帳號。\n\n影片來源：https://www.youtube.com/watch?v=NljjYWP_4g0",
+    "duration": 38,
+    "tags": [
+      "AI",
+      "Bruce Schneier",
+      "Lex Fridman",
+      "Shorts",
+      "信箱安全",
+      "兩步驟驗證",
+      "密碼學",
+      "網路安全"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/J0ufxB-IWbA/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBiKEUwDw==&rs=AOn4CLCtq3AMZM_o9SMeq24OVQBg0WzhzA",
+    "title": "密碼學家 Bruce Schneier 說，有人拿走你的 Gmail，就拿得到你的社群、銀行，幾乎所有帳號 #Shorts",
+    "view_count": 1315
+  },
   "J81IW-C8XnI": {
     "categories": [
       "Science & Technology"
@@ -11347,6 +11392,35 @@
     "thumbnail": "https://i.ytimg.com/vi/VR7go3t15p0/maxresdefault.jpg",
     "title": "前哈佛醫學院教授 Andy Beam：數學好驗證，AI 才解得出來；大部分科學不行，論文還很多是錯的 #Shorts",
     "view_count": 793
+  },
+  "VV12hIbqR_c": {
+    "categories": [
+      "Science & Technology"
+    ],
+    "channel_name": "AI 101",
+    "channel_url": "https://www.youtube.com/channel/UC1q6LKlcco02dF0BxE0G1zg",
+    "date": "2027-01-02",
+    "description": "Eon Systems 執行長 Michael Andregg 上 Ashlee Vance 主持的 Core Memory Podcast，回頭談 2026 年 3 月那則「我們上傳了一隻果蠅」的貼文。他說，很多人以為整隻果蠅都搬進電腦、所有行為都能運作，其實完全不是；當初要是寫「部分上傳」，就不會有問題。他們做的，是把果蠅大腦的電腦模型接上一個虛擬身體。那個大腦模型來自 Philip Shiu 等人 2024 年發表在《Nature》的研究，虛擬身體也是別的團隊做的。1.2 億次觀看是他在節目上自己說的數字。\n\n影片來源：https://www.youtube.com/watch?v=erX-7wXPHj4",
+    "duration": 58,
+    "tags": [
+      "AI 101",
+      "AI 大人說",
+      "Ashlee Vance",
+      "Core Memory",
+      "Eon Systems",
+      "Michael Andregg",
+      "Shorts",
+      "connectome",
+      "mind uploading",
+      "人工智慧",
+      "大腦模擬",
+      "意識上傳",
+      "果蠅",
+      "神經科學"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/VV12hIbqR_c/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBFKEIwDw==&rs=AOn4CLCvIwS3Qly7lWEUplA85UqoAwKH1g",
+    "title": "Eon 執行長 Michael Andregg 說，爆紅的「我們上傳了一隻果蠅」，當初該寫「部分上傳」 #Shorts",
+    "view_count": 227
   },
   "Vgi26nHgnpM": {
     "categories": [
@@ -20895,6 +20969,36 @@
     "title": "台股大跌1396點，法人卻只賣32億！到底是誰在賣？台積電2000元守得住嗎？",
     "view_count": 64087
   },
+  "uHXVryg9XTM": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2027-01-02",
+    "description": "#老謝 #老謝開講\n\n點我觀看完整影片 →  https://youtu.be/YLWM7kDGtOs\n★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。\n\n製作｜財訊雙週刊\n企劃｜財訊雙週刊\n攝影｜吳匡庭 吳雨軒\n剪輯｜吳尚哲\n後製｜吳尚哲\n錄影日期｜2026.12.30",
+    "duration": 55,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "老謝開講",
+      "謝金河",
+      "AI",
+      "美國",
+      "中國",
+      "晶片",
+      "監管",
+      "黃仁勳",
+      "台灣",
+      "供應鏈",
+      "毛利率",
+      "台廠"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/uHXVryg9XTM/hq720_2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYfyATKBgwDw==&rs=AOn4CLCb1Y2bk4hNAUdYuk5MeMeIUC1F5Q",
+    "title": "台灣的矽盾2027還撐得住？美國的看法是什麼？｜#老謝開講 EP309 精彩片段",
+    "view_count": 2057
+  },
   "uQ7SrqQXZHY": {
     "categories": [
       "People & Blogs"
@@ -22155,6 +22259,20 @@
     "title": "三件瓷器為何拍出天價？從宮廷工藝到收藏價值｜盧泰康專訪｜今天不聊股票",
     "view_count": 224
   },
+  "xpC3Tc_AEOs": {
+    "categories": [
+      "Education"
+    ],
+    "channel_name": "Smart智富月刊",
+    "channel_url": "https://www.youtube.com/channel/UC26mgnC13yyRANhG8bEf26g",
+    "date": "2027-01-02",
+    "description": "#smart智富 #峰哥 #1001夜",
+    "duration": 49,
+    "tags": [],
+    "thumbnail": "https://i.ytimg.com/vi/xpC3Tc_AEOs/maxresdefault.jpg",
+    "title": "台積電賺翻了！股價為何不一定漲 ？",
+    "view_count": 2987
+  },
   "xqiFNMOPCsM": {
     "categories": [
       "Science & Technology"
@@ -22875,6 +22993,36 @@
     "thumbnail": "https://i.ytimg.com/vi/zm31ljRVFi4/maxresdefault.jpg",
     "title": "擋下 WannaCry 的 Marcus Hutchins 說，駭客還沒大舉用 AI 攻擊，是因為釣魚免費，要用也是用偷來的 #Shorts",
     "view_count": 11
+  },
+  "zmao5gSQnfk": {
+    "categories": [
+      "News & Politics"
+    ],
+    "channel_name": "財訊",
+    "channel_url": "https://www.youtube.com/channel/UCh2hilgoPIY-kiy1yFCc-xA",
+    "date": "2027-01-02",
+    "description": "#老謝 #老謝開講\n\n點我觀看完整影片 →  https://youtu.be/YLWM7kDGtOs\n★ 商業合作請洽 ad@wealth.com.tw，或撥專線 (02)25512561轉249。\n\n製作｜財訊雙週刊\n企劃｜財訊雙週刊\n攝影｜吳匡庭 吳雨軒\n剪輯｜吳尚哲\n後製｜吳尚哲\n錄影日期｜2026.12.30",
+    "duration": 63,
+    "tags": [
+      "財訊",
+      "財經",
+      "投資",
+      "老謝開講",
+      "謝金河",
+      "AI",
+      "美國",
+      "中國",
+      "晶片",
+      "監管",
+      "黃仁勳",
+      "台灣",
+      "供應鏈",
+      "毛利率",
+      "台廠"
+    ],
+    "thumbnail": "https://i.ytimg.com/vi/zmao5gSQnfk/maxresdefault.jpg",
+    "title": "美國眾議院 331 票贊成、0 票反對，川普為什麼不簽？｜#老謝開講 EP309 精彩片段",
+    "view_count": 11799
   },
   "zqC4i5gONXw": {
     "categories": [
